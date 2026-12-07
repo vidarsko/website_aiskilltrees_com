@@ -22,7 +22,7 @@
 (function () {
   'use strict';
 
-  /* English fallback; every language is helptip-name in /i18n/<lang>/_site.json. */
+  /* English fallback; every language is helptip-name in /i18n/<lang>/site.json. */
   function label() {
     return (window.i18n && window.i18n.s) ? window.i18n.s('helptip-name', 'Explain') : 'Explain';
   }

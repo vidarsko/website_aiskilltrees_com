@@ -10,7 +10,7 @@
      - Every other language is a file, /i18n/<lang>/<page>.json, fetched when
        that language is chosen. <meta name="i18n-page" content="<page>">
        says which file. Site chrome (header, language menu, footer, the ?
-       bubbles) is /i18n/<lang>/_site.json.
+       bubbles) is /i18n/<lang>/site.json.
      - Which languages a page EXISTS in is <meta name="i18n-available">,
        written by tools/i18n-sync.py from the files that exist. The language
        menu in js/header.js shows those first and greys out the rest.
@@ -163,7 +163,7 @@
   function ensure(lang) {
     if (loaded[lang] === true) return Promise.resolve();
     if (loaded[lang]) return loaded[lang];
-    var jobs = [fetchJson('/i18n/' + lang + '/_site.json').then(function (d) { site[lang] = d; }, function () {})];
+    var jobs = [fetchJson('/i18n/' + lang + '/site.json').then(function (d) { site[lang] = d; }, function () {})];
     if (PAGE && lang !== DEFAULT_LANG) {
       jobs.push(fetchJson('/i18n/' + lang + '/' + PAGE + '.json').then(function (d) {
         Object.keys(d).forEach(function (k) {

@@ -20,7 +20,7 @@
   'use strict';
 
   /* English fallbacks. Every language, English included, is in
-     /i18n/<lang>/_site.json (keys footer-*), read through window.i18n.s(). */
+     /i18n/<lang>/site.json (keys footer-*), read through window.i18n.s(). */
   var T = {
     by: ['footer-by', 'AI Skill Trees — an open method by Vidar Skogvoll.'],
     licence: ['footer-licence', 'The engine is MIT-licensed; the instructions and the trees are CC BY 4.0.'],

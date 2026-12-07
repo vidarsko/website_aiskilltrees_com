@@ -6,7 +6,7 @@
    One file owns it, so the nav cannot drift between pages.
 
    Its labels are site chrome, not page content: English is the fallback
-   here, and every language (English included) is in /i18n/<lang>/_site.json,
+   here, and every language (English included) is in /i18n/<lang>/site.json,
    read through window.i18n.s(). The language list itself is in js/i18n.js.
 
    THE LANGUAGE MENU (2026-11-19, when the site went from three languages to
@@ -21,7 +21,7 @@
 (function () {
   'use strict';
 
-  /* The site's pages. Adding one is a line here, and a key in _site.json. */
+  /* The site's pages. Adding one is a line here, and a key in site.json. */
   var NAV = [
     { href: '/how-to-use/',    key: 'nav-how-to-use',    en: 'How to use' },
     { href: '/trees/',         key: 'nav-trees',         en: 'Trees' },
