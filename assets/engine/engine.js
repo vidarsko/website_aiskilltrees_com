@@ -343,6 +343,23 @@ const CONDITIONS = {
   simTasks:         ctx => !!ctx.sim && !!ctx.sim.tasks,
   simCritique:      ctx => !!ctx.sim && !!ctx.sim.critique,
   simExport:        ctx => !!ctx.sim && !!ctx.sim.export,
+  /* Og på kortet for diagnostiske spørsmål (fra 0.44.0). Se
+     prompts/diagnostic-questions.json. Standard: hengselspørsmål midt i
+     timen, tekst, ingen spørsmål først, oppfølging på (Vidar, 2026-12-08).
+     Ved forkunnskapssjekk står forkunnskapene inne i `prior`, så de vanlige
+     forkunnskapsseksjonene faller bort. */
+  diagHinge:        ctx => !!ctx.diag && (ctx.diag.purpose || 'hinge') === 'hinge',
+  diagExit:         ctx => !!ctx.diag && ctx.diag.purpose === 'exit',
+  diagPrior:        ctx => !!ctx.diag && ctx.diag.purpose === 'prior' && !!(ctx.ancestors && ctx.ancestors.length),
+  diagPriorNone:    ctx => !!ctx.diag && ctx.diag.purpose === 'prior' && !(ctx.ancestors && ctx.ancestors.length),
+  diagOnGoals:      ctx => !!ctx.diag && ctx.diag.purpose !== 'prior',
+  diagHasPrerequisites: ctx => !!ctx.diag && ctx.diag.purpose !== 'prior' && !!(ctx.ancestors && ctx.ancestors.length),
+  diagNoPrerequisites:  ctx => !!ctx.diag && ctx.diag.purpose !== 'prior' && !(ctx.ancestors && ctx.ancestors.length),
+  diagAskFirst:     ctx => !!ctx.diag && ctx.diag.workflow === 'ask',
+  diagBuildNow:     ctx => !!ctx.diag && ctx.diag.workflow !== 'ask',
+  diagText:         ctx => !!ctx.diag && ctx.diag.format !== 'html',
+  diagHtml:         ctx => !!ctx.diag && ctx.diag.format === 'html',
+  diagFollowUp:     ctx => !!ctx.diag && !!ctx.diag.followUp,
 };
 
 /* Betingelsen en seksjon har i en instruks, som navn, eller null. En
@@ -3913,6 +3930,7 @@ const RESOURCE_OPTIONS = {
   minutes: LESSON_DEFAULT_MINUTES,
   mini: { levels: 3, streak: 3, easyRead: true, readAloud: true, game: true, mixedTest: true },
   sim: { workflow: 'design', screen: 'laptop', tasks: true, critique: true, export: false },
+  diag: { purpose: 'hinge', format: 'text', workflow: 'build', followUp: true },
 };
 
 const LESSON_MINUTE_CHOICES = [30, 45, 60, 90];
@@ -3986,6 +4004,13 @@ function composeMiniTreeInstruction(nodes, opts) {
 function composeSimulationInstruction(nodes, opts) {
   return composePrompt('simulation', resourceContext(nodes, {
     sim: opts,
+    vars: { goalList: resourceGoalList(nodes, false) },
+  }));
+}
+
+function composeDiagnosticInstruction(nodes, opts) {
+  return composePrompt('diagnostic', resourceContext(nodes, {
+    diag: opts,
     vars: { goalList: resourceGoalList(nodes, false) },
   }));
 }
@@ -4384,6 +4409,40 @@ function renderResourcePicker(picker, nodes) {
     }));
   }
 
+  /* 4. Diagnostiske spørsmål, etter Craig Barton. Reglene står fast i
+     instruksen; valgene her er hvordan spørsmålene brukes. */
+  if (CORE.prompts.diagnostic) {
+    const d = o.diag;
+    list.appendChild(resourceCard('diagnostic', {
+      title: t('make.diagnostic.title'),
+      desc: t('make.diagnostic.desc'),
+      fields: [
+        resourceField(t('make.diagnostic.purposeLabel'), segmented(t('make.diagnostic.purposeLabel'), [
+          { value: 'prior', label: t('make.diagnostic.prior') },
+          { value: 'hinge', label: t('make.diagnostic.hinge') },
+          { value: 'exit', label: t('make.diagnostic.exit') },
+        ], d.purpose, v => { d.purpose = v; })),
+        resourceField(t('make.diagnostic.formatLabel'), segmented(t('make.diagnostic.formatLabel'), [
+          { value: 'text', label: t('make.diagnostic.text') },
+          { value: 'html', label: t('make.htmlBadge') },
+        ], d.format, v => { d.format = v; })),
+        resourceField(t('make.diagnostic.workflowLabel'), segmented(t('make.diagnostic.workflowLabel'), [
+          { value: 'build', label: t('make.diagnostic.build') },
+          { value: 'ask', label: t('make.diagnostic.ask') },
+        ], d.workflow, v => { d.workflow = v; })),
+        resourceField(t('make.diagnostic.extrasLabel'), (() => {
+          const box = makeEl('div', 'switches');
+          box.appendChild(switchToggle(t('make.diagnostic.followUp'), d.followUp, v => { d.followUp = v; }));
+          return box;
+        })()),
+      ],
+      copy: copyButton(t('make.copy'),
+        () => composeDiagnosticInstruction(getLessonSelectionNodes(), d),
+        () => trackCopy('diagnostic', { node_count: nodes.length })),
+      credit: t('make.diagnostic.credit'),
+    }));
+  }
+
   picker.appendChild(list);
 }
 
@@ -4424,7 +4483,7 @@ function segGlyph(name) {
    bilde ville måttet ligge i den nedlastede fila. Fargene er CSS-variabler,
    så illustrasjonene følger dag/natt og treets egne farger. Hver flate er
    samme farge med ulik dekkevne - det er det som gir det fasetterte. */
-const ART_HUE = { lesson: '--primary', minitree: '--amber', simulation: '--blue', exam: '--primary', motivation: '--primary' };
+const ART_HUE = { lesson: '--primary', minitree: '--amber', simulation: '--blue', diagnostic: '--primary', exam: '--primary', motivation: '--primary' };
 
 /* Deterministisk «tilfeldig», så bildet er likt hver gang. */
 function artRandom(seed) {
@@ -4537,6 +4596,16 @@ const ART_FOREGROUND = {
     facetBall(64, 64, 11, hue) +
     poly('0,96 30,84 52,92', '--primary', 0.55) + poly('52,92 78,82 96,96', '--amber', 0.6) +
     poly('30,84 52,92 0,96', '--primary', 0.35),
+  /* Fire svaralternativer der ett er valgt, og hender som rekker opp
+     fingre: hele klassen svarer på en gang. */
+  diagnostic: hue =>
+    poly('20,12 76,12 48,30', hue, 1) + poly('76,12 76,84 48,30', hue, 0.78) +
+    poly('76,84 20,84 48,30', hue, 0.64) + poly('20,84 20,12 48,30', hue, 0.88) +
+    '<g fill="none" style="stroke:var(--surface)" stroke-width="3" stroke-linecap="round" stroke-opacity="0.95">' +
+      '<circle cx="32" cy="27" r="4.5"/><circle cx="32" cy="44" r="4.5"/><circle cx="32" cy="61" r="4.5"/>' +
+      '<path d="M43 27h22M43 44h22M43 61h22M43 76h16"/></g>' +
+    '<circle cx="32" cy="76" r="4.5" style="fill:var(--surface)"/>' +
+    poly('70,58 90,58 80,72', '--amber', 1) + poly('80,72 90,58 92,66', '--amber', 0.7),
 };
 
 function resourceArt(kind) {
@@ -4545,7 +4614,7 @@ function resourceArt(kind) {
   svg.setAttribute('viewBox', '0 0 96 96');
   svg.setAttribute('aria-hidden', 'true');
   const hue = ART_HUE[kind] || '--primary';
-  const seed = { lesson: 7, minitree: 19, simulation: 31, exam: 43, motivation: 53 }[kind] || 3;
+  const seed = { lesson: 7, minitree: 19, simulation: 31, diagnostic: 61, exam: 43, motivation: 53 }[kind] || 3;
   svg.innerHTML = lowPolyBackground(hue, seed) + (ART_FOREGROUND[kind] ? ART_FOREGROUND[kind](hue) : '');
   return svg;
 }
