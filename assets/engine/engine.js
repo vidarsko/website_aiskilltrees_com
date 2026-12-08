@@ -345,7 +345,8 @@ const CONDITIONS = {
   simExport:        ctx => !!ctx.sim && !!ctx.sim.export,
   /* Og på kortet for diagnostiske spørsmål (fra 0.44.0). Se
      prompts/diagnostic-questions.json. Standard: hengselspørsmål midt i
-     timen, tekst, ingen spørsmål først, oppfølging på (Vidar, 2026-12-08).
+     timen, tre spørsmål, tekst, ingen spørsmål først (Vidar, 2026-12-08).
+     Oppfølgingen for hvert galt svar er alltid med (fra 0.45.0).
      Ved forkunnskapssjekk står forkunnskapene inne i `prior`, så de vanlige
      forkunnskapsseksjonene faller bort. */
   diagHinge:        ctx => !!ctx.diag && (ctx.diag.purpose || 'hinge') === 'hinge',
@@ -359,7 +360,8 @@ const CONDITIONS = {
   diagBuildNow:     ctx => !!ctx.diag && ctx.diag.workflow !== 'ask',
   diagText:         ctx => !!ctx.diag && ctx.diag.format !== 'html',
   diagHtml:         ctx => !!ctx.diag && ctx.diag.format === 'html',
-  diagFollowUp:     ctx => !!ctx.diag && !!ctx.diag.followUp,
+  diagCountOne:     ctx => !!ctx.diag && Number(ctx.diag.count) === 1,
+  diagCountMany:    ctx => !!ctx.diag && Number(ctx.diag.count) !== 1,
 };
 
 /* Betingelsen en seksjon har i en instruks, som navn, eller null. En
@@ -3930,7 +3932,7 @@ const RESOURCE_OPTIONS = {
   minutes: LESSON_DEFAULT_MINUTES,
   mini: { levels: 3, streak: 3, easyRead: true, readAloud: true, game: true, mixedTest: true },
   sim: { workflow: 'design', screen: 'laptop', tasks: true, critique: true, export: false },
-  diag: { purpose: 'hinge', format: 'text', workflow: 'build', followUp: true },
+  diag: { purpose: 'hinge', count: 3, format: 'text', workflow: 'build' },
 };
 
 const LESSON_MINUTE_CHOICES = [30, 45, 60, 90];
@@ -4011,7 +4013,7 @@ function composeSimulationInstruction(nodes, opts) {
 function composeDiagnosticInstruction(nodes, opts) {
   return composePrompt('diagnostic', resourceContext(nodes, {
     diag: opts,
-    vars: { goalList: resourceGoalList(nodes, false) },
+    vars: { goalList: resourceGoalList(nodes, false), questionCount: opts.count },
   }));
 }
 
@@ -4422,6 +4424,8 @@ function renderResourcePicker(picker, nodes) {
           { value: 'hinge', label: t('make.diagnostic.hinge') },
           { value: 'exit', label: t('make.diagnostic.exit') },
         ], d.purpose, v => { d.purpose = v; })),
+        resourceField(t('make.diagnostic.countLabel'), chipStepper(t('make.diagnostic.countLabel'),
+          [1, 3, 5, 10], d.count, 1, 1, 20, v => String(v), v => { d.count = v; })),
         resourceField(t('make.diagnostic.formatLabel'), segmented(t('make.diagnostic.formatLabel'), [
           { value: 'text', label: t('make.diagnostic.text') },
           { value: 'html', label: t('make.htmlBadge') },
@@ -4430,15 +4434,10 @@ function renderResourcePicker(picker, nodes) {
           { value: 'build', label: t('make.diagnostic.build') },
           { value: 'ask', label: t('make.diagnostic.ask') },
         ], d.workflow, v => { d.workflow = v; })),
-        resourceField(t('make.diagnostic.extrasLabel'), (() => {
-          const box = makeEl('div', 'switches');
-          box.appendChild(switchToggle(t('make.diagnostic.followUp'), d.followUp, v => { d.followUp = v; }));
-          return box;
-        })()),
       ],
       copy: copyButton(t('make.copy'),
         () => composeDiagnosticInstruction(getLessonSelectionNodes(), d),
-        () => trackCopy('diagnostic', { node_count: nodes.length })),
+        () => trackCopy('diagnostic', { node_count: nodes.length, question_count: d.count })),
       credit: t('make.diagnostic.credit'),
     }));
   }

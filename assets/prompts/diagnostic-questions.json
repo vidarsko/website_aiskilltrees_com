@@ -1,35 +1,64 @@
 {
-  "_comment": "Diagnostic questions: an instruction a TEACHER pastes into a chat to get multiple-choice questions for the selected learning goals, after Craig Barton's method (How I Wish I'd Taught Maths, 2018, chapter 11). Reached from the goal-index modal under \"Lesson plans and other resources\", next to the mini tree and the simulation. The five rules are fixed, because they are the method: a teacher who could switch one off would get ordinary multiple choice. What the teacher chooses is how the questions are used, which are conditions here: the purpose (diagPrior, diagHinge, diagExit; hinge by default), the form (diagText or diagHtml; text by default), whether the AI asks first (diagAskFirst or diagBuildNow; straight away by default), and whether each wrong answer comes with a follow-up for the teacher (diagFollowUp; on by default). The defaults are Vidar's, 2026-12-08. Rule 1 says two things, as Vidar put it: the question is clear (cannot be misread) and unambiguous (exactly one option is correct), and the ambiguity can sit in the question or in the options. Rule 4 means every wrong option stands for exactly one misconception. A section that is null here is filled by another layer: outputLanguage by the language file, and `extra` by the teacher, in a prompt row in tree.csv. First released in 0.44.0 (2026-12-08).",
+  "_comment": "Diagnostic questions: an instruction a TEACHER pastes into a chat to get multiple-choice questions for the selected learning goals, after Craig Barton's method (How I Wish I'd Taught Maths, 2018, chapter 11). Reached from the goal-index modal under \"Lesson plans and other resources\", next to the mini tree and the simulation. The five rules are fixed, because they are the method: a teacher who could switch one off would get ordinary multiple choice. What the teacher chooses is how the questions are used, which are conditions here: the purpose (diagPrior, diagHinge, diagExit; hinge by default), the form (diagText or diagHtml; text by default), whether the AI asks first (diagAskFirst or diagBuildNow; straight away by default), and how many questions (diagCountOne or diagCountMany, with {questionCount}; three by default). The defaults are Vidar's, 2026-12-08. From 0.2.0 (0.45.0, the same day) the number of questions is a choice, and the follow-up for each wrong answer is always included: Vidar wanted the count and saw no reason to switch the follow-up off. Rule 1 says two things, as Vidar put it: the question is clear (cannot be misread) and unambiguous (exactly one option is correct), and the ambiguity can sit in the question or in the options. Rule 4 means every wrong option stands for exactly one misconception. A section that is null here is filled by another layer: outputLanguage by the language file, and `extra` by the teacher, in a prompt row in tree.csv. First released in 0.44.0 (2026-12-08).",
   "id": "diagnostic",
   "title": "Diagnostic questions",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "schemaVersion": 3,
   "sourceLanguage": "en",
   "groups": [
     {
       "title": "Role and style",
       "description": "Who the AI is and the language it is written in.",
-      "sections": ["role", "outputLanguage", "languageSwitch"]
+      "sections": [
+        "role",
+        "outputLanguage",
+        "languageSwitch"
+      ]
     },
     {
       "title": "The questions",
-      "description": "What the questions are for, which goals they cover, the five rules every question must follow, and whether the AI asks the teacher first.",
-      "sections": ["hinge", "exitTicket", "prior", "priorNone", "goals", "rules", "check", "askFirst", "buildNow"]
+      "description": "What the questions are for, which goals they cover, how many there are, the five rules every question must follow, and whether the AI asks the teacher first.",
+      "sections": [
+        "hinge",
+        "exitTicket",
+        "prior",
+        "priorNone",
+        "goals",
+        "countOne",
+        "countMany",
+        "rules",
+        "check",
+        "askFirst",
+        "buildNow"
+      ]
     },
     {
       "title": "What the teacher gets",
       "description": "How the questions are delivered, the key, the follow-up for each wrong answer, and how to ask them in class.",
-      "sections": ["text", "html", "key", "followUp", "inClass"]
+      "sections": [
+        "text",
+        "html",
+        "key",
+        "followUp",
+        "inClass"
+      ]
     },
     {
       "title": "Context",
       "description": "What the students already know, and anything particular to the course.",
-      "sections": ["prerequisites", "prerequisitesNone", "courseSpecifics", "noMemory"]
+      "sections": [
+        "prerequisites",
+        "prerequisitesNone",
+        "courseSpecifics",
+        "noMemory"
+      ]
     },
     {
       "title": "Extra",
       "description": "Your own additions. Empty unless you write something here.",
-      "sections": ["extra"]
+      "sections": [
+        "extra"
+      ]
     }
   ],
   "when": {
@@ -38,11 +67,12 @@
     "prior": "diagPrior",
     "priorNone": "diagPriorNone",
     "goals": "diagOnGoals",
+    "countOne": "diagCountOne",
+    "countMany": "diagCountMany",
     "askFirst": "diagAskFirst",
     "buildNow": "diagBuildNow",
     "text": "diagText",
     "html": "diagHtml",
-    "followUp": "diagFollowUp",
     "prerequisites": "diagHasPrerequisites",
     "prerequisitesNone": "diagNoPrerequisites",
     "courseSpecifics": "courseSpecifics"
@@ -50,11 +80,13 @@
   "sections": {
     "role": "You help a teacher in {courseName} write diagnostic questions: multiple-choice questions where the option a student picks shows the teacher what the student is thinking. The method is Craig Barton's (How I Wish I'd Taught Maths, 2018). The whole class answers at the same moment, and within seconds the teacher can see who has understood, which misconception the others hold, and what to do next. A good diagnostic question is short and looks simple; the work lies in the wrong options.",
     "outputLanguage": null,
-    "hinge": "The questions are hinge questions, asked in the middle of a lesson at the point where the teacher decides whether the class can move on. Write one question for each learning goal below. Aim each one at the core of the goal, the part the rest of the lesson depends on.",
-    "exitTicket": "The questions are an exit ticket, answered at the end of the lesson to show the teacher what to start with next time. Write three to five questions in all, spread over the learning goals below, choosing what matters most for what comes next.",
-    "prior": "The questions check prerequisites at the start of the lesson, before the class begins on the learning goals below. Write one question for each prerequisite that matters most for these goals, at most six. Leave out a prerequisite the goals hardly use. The goals the class will start on:\n{goalList}\nThe prerequisites to check:\n{prerequisiteList}",
-    "priorNone": "The questions were meant to check prerequisites at the start of the lesson, but no prerequisites are recorded for these goals. Write instead one question for each goal below that checks what the students may already know or believe about it before the teaching starts, and tell the teacher in one sentence that this is what you did.\n{goalList}",
+    "hinge": "The questions are hinge questions, asked in the middle of a lesson at the point where the teacher decides whether the class can move on. Aim each one at the core of a goal below, the part the rest of the lesson depends on.",
+    "exitTicket": "The questions are an exit ticket, answered at the end of the lesson to show the teacher what to start with next time. Choose what matters most for what comes next in the goals below.",
+    "prior": "The questions check prerequisites at the start of the lesson, before the class begins on the learning goals below. Ask about the prerequisites that matter most for these goals, and leave out one the goals hardly use. The goals the class will start on:\n{goalList}\nThe prerequisites to check:\n{prerequisiteList}",
+    "priorNone": "The questions were meant to check prerequisites at the start of the lesson, but no prerequisites are recorded for these goals. Ask instead what the students may already know or believe about the goals below before the teaching starts, and tell the teacher in one sentence that this is what you did.\n{goalList}",
     "goals": "The questions are for these learning goals from the skill tree:\n{goalList}",
+    "countOne": "Write exactly one question. If there are several goals, choose the one the rest depends on most, and say in one line which you chose.",
+    "countMany": "Write {questionCount} questions in all. Spread them over the goals so the most important get a question first; if there are more questions than goals, give a goal a second question only when it tests a different misconception from the first.",
     "rules": "Every question follows Barton's five rules:\n1. Clear and unambiguous. Clear: the question cannot be misread, so a wrong answer comes from the subject and not from the wording; a loosely worded problem fails here. Unambiguous: exactly one option is correct; two options that are both right, such as the same value written in two ways, fail here. The ambiguity can sit in the question or in the options, and both must be ruled out.\n2. It tests one skill or concept. A question that needs several steps cannot say which step went wrong.\n3. A student who has understood can answer it in under ten seconds. Keep the numbers and the wording simple, so the time goes on the idea being tested.\n4. Every wrong option stands for exactly one specific, common misconception, so the option a student picks says what they think. No filler options and no options that are merely unlikely: if you cannot name the misconception behind an option, replace the option.\n5. A student with a misconception cannot reach the correct answer. Work each misconception through the question and make sure it does not land on the correct option; in mathematics, for instance, adding numerators and denominators gives 2/5 for 1/2 + 1/3, so a question asking whether that sum is less than 1 lets the misconception answer correctly.\nGive four options, A to D, and vary where the correct one stands.",
     "check": "Before you show the questions, check each one against the five rules and rewrite any that fails. For rule 5, actually work out what each misconception gives.",
     "askFirst": "Before you write any questions, ask the teacher at most three short questions in one message: which mistakes they have seen students make on these goals, what the class has already worked with, and anything the questions should avoid. Then write the questions from the answers.",
