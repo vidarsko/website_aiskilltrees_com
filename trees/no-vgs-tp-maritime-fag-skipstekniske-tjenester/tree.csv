@@ -1,0 +1,391 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Fartøyets konstruksjon;Stabilitet;Tekniske systemer og beregninger;Sveising og gass i reparasjoner;Overflatebehandling;Metaller og spenningsrekken;Skipsrenhold;Ergonomi og arbeidsteknikk;Varme arbeider;Arbeidsordre, tegninger, kostnader og standarder;Engelske maritime begreper;Sjøklargjøring;Stropping, anhuking og signalgiving;Tauverk og vaier;Fastmontert løfteutstyr og taljer;Last: behandling, håndtering og sikring",,,
+,config,,title,Skipstekniske tjenester,,,
+,config,,description,"Fartøyets konstruksjon og stabilitet, tekniske systemer, sveising og overflatebehandling, metaller og korrosjon, renhold, ergonomi, varme arbeider, arbeidsordre og kostnader, engelske faguttrykk, sjøklargjøring, stropping, tauverk, løfteutstyr og lastsikring på Vg2 maritime fag — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-tp-maritime-fag-skipstekniske-tjenester-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"skipstekniske tjenester, programfag på Vg2 maritime fag (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"blander tyngdepunkt (G), oppdriftssenter (B) og metasenter (M); tror et fartøy er stabilt bare fordi det ligger dypt; tror en halvfull tank er tryggere enn en full (fri væskeoverflate gjør stabiliteten dårligere); blander krenging og trim; tror en stiv båt med stor GM alltid er best; blander fribord og dypgang; tror det edleste metallet korroderer ved galvanisk korrosjon, når det er det uedleste; tror offeranoden beskytter ved å male over stålet; blander bunnstoff og korrosjonsbeskyttelse; blander sveising og lodding; tror varmt arbeid er ferdig når sveisingen stopper (brannvakten fortsetter etter arbeidet); tror personlig verneutstyr er det første tiltaket, når det er det siste; blander stropping og lastsikring; tror en talje gir mindre arbeid, når den gir mindre kraft men lengre tauvei; tror en knute er like sterk som tauet; og tror engelske faguttrykk bare trengs på utenlandske skip",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 maritime fag og har skipstekniske tjenester som ett av tre programfag; de andre, dokumentasjon og kvalitet og det valgfrie programfaget dekk eller maskin, handler om sikkerhets- og beredskapssystemer, regelverk og konvensjoner, kvalitetssikring, avvik, vedlikeholdssystem og yrkesfellesskap, og om navigasjon, maritim radio, last, fortøyning og vakt på dekk eller om framdriftsanlegg, motorer og vakt i maskinrommet. Eksemplene skal hentes fra arbeidet til matroser og skipsmotormekanikere (tidligere kalt motormenn) på dekk og i maskinrommet på lasteskip, offshorefartøy, ferger og andre fartøy, gjerne fra elevens egen praksis; deretter følger læretid om bord fram til fagprøven. Faget vurderes med standpunktkarakter, og elevene skal opp til en lokal tverrfaglig praktisk eksamen med forberedelsesdel der skipstekniske tjenester, dokumentasjon og kvalitet og ett valgfritt programfag (dekk eller maskin) inngår. Grunnleggende sikkerhetsopplæring etter Sjøfartsdirektoratets krav tas som eget kurs og inngår ikke i karakteren. Praktiske mål, som å sveise en reparasjon, overflatebehandle en ståldel, gjennomføre et varmt arbeid, anhuke en last eller bruke tauverk og taljer, kan ikke gjøres i samtalen: la eleven planlegge, forklare, begrunne, beregne, vurdere og dokumentere, og lat aldri som du kan se eleven utføre noe eller se fartøyet, utstyret eller lasten. Treet erstatter ikke opplæring med instruktør: varme arbeider, løfteutstyr, arbeid i lukkede rom og i høyden og nødutstyr skal læres praktisk under tilsyn, og eleven skal følge rederiets prosedyrer og fabrikantens dokumentasjon. Lover, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Sjøfartsdirektoratet, Kystverket eller Lovdata, før de brukes i en ekte sak. Noen begreper er repetisjon fra Vg1-fagene produksjon og tjenester, konstruksjons- og styringsteknikk og produktivitet og kvalitetsstyring, som arbeidsplan, sveising, overflatebehandling, korrosjon, ergonomi og risikovurdering: ta utgangspunkt i det eleven kan fra før, og gå dypere der målene i dette faget ber om det.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 maritime fag",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,MAR2Z10,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,technology-industry,,,
+,config,,keywords,skipstekniske tjenester; maritime fag; teknologi- og industrifag; MAR; programfag Vg2; matros; skipsmotormekaniker; skrog; skott; dobbeltbunn; stabilitet; metasenter; tyngdepunkt; fri væskeoverflate; ballast; pumper; kjølesystem; sveising; skjærebrenning; overflatebehandling; bunnstoff; spenningsrekken; offeranode; renhold; ergonomi; varme arbeider; arbeidsordre; kalkulasjon; engelske faguttrykk; sjøklargjøring; stropping; anhuking; tauverk; vaier; talje; kran; lastsikring,,,
+,config,,updated,2026-12-09,,,
+fartoyets-konstruksjon,concept,Fartøyets konstruksjon,"Skrog, spanter, skott og dobbeltbunn","Skrog: den delen av fartøyet som holder det flytende, med baug, akterdel, skrogsider og kjøl.
+Spanter: ribbene som står på rekke innvendig i skroget, på tvers ut fra kjølen og opp langs skipssiden, og utgjør den bærende konstruksjonen.
+Skott: vertikale vegger inne i skipet; vanntette skott deler skipet i vanntette rom, så en skade i skroget ikke fyller hele skipet med vann.
+Dobbeltbunn: en ytterbunn og en innerbunn med et rom imellom, som er en ekstra sikring ved grunnstøting og ofte brukes til tanker for ballast og drivstoff.",,,"Bruk et fartøy eleven kjenner fra praksis, og spør hvor de vanntette skottene og tankene i dobbeltbunnen sitter."
+skipstyper,concept,Fartøyets konstruksjon,Skipstyper og bruksområder,"Bulkskip: skip uten mellomdekk for løse laster som malm, korn, kunstgjødsel og kull.
+Tankskip: skip bygd for flytende last i tanker, f.eks. råolje, oljeprodukter, kjemikalier eller nedkjølt gass.
+Containerskip: skip bygd for å frakte containere, med celler i lasterommene og containere stablet på dekk.
+Ferge: fartøy som frakter passasjerer og kjøretøy over korte strekninger i fast rute.",fartoyets-konstruksjon,,"Spør hvordan lasten påvirker konstruksjonen, f.eks. hvorfor et bulkskip ikke har mellomdekk og et kjemikalieskip ofte har tanker av rustfritt stål."
+skipsklassifikasjon,concept,Fartøyets konstruksjon,Klasseselskap og byggeregler,"Skipsklassifikasjon (klassing): en teknisk gjennomgang av om et fartøys konstruksjon og materialer følger byggereglene til et klasseselskap, f.eks. DNV.
+Klassesertifikat: beviset på at fartøyet er klasset; uten det får fartøyet i praksis problemer med forsikring, finansiering, registrering og anløp i mange havner.
+Vanntette skott og andre deler av konstruksjonen skal oppfylle kravene i skipssikkerhetsloven og godkjennes av klasseselskapet.",fartoyets-konstruksjon,,Spør hvorfor et rederi klasser fartøyet selv om klassing ikke er direkte lovpålagt.
+beskrive-konstruksjon,skill,Fartøyets konstruksjon,Beskrive hvordan et fartøy er konstruert,"beskrive hovedelementene i konstruksjonen til et fartøy, som skrog, spanter, dekk, skott, dobbeltbunn, tanker og overbygg, og forklare hva hvert element gjør.",skipstyper,,"La eleven beskrive et fartøy fra praksis eller et bilde hen kjenner, og be om fagordene underveis. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+reflektere-konstruksjon,skill,Fartøyets konstruksjon,Reflektere over hvordan ulike fartøyer er konstruert,"sammenligne konstruksjonen til to fartøyer med ulik bruk og drøfte hvordan lasten, farvannet, sikkerhetskravene og kostnadene har påvirket valgene.",beskrive-konstruksjon;skipsklassifikasjon,,"Gi to fartøyer, f.eks. et bulkskip og en ferge, og be om både likheter og forskjeller og begrunnelsen for dem."
+oppdrift-deplasement,concept,Stabilitet,"Oppdrift, deplasement, dypgang og trim","Oppdrift: kraften oppover fra vannet, som er lik tyngden av vannet skroget fortrenger (Arkimedes' lov); den virker gjennom oppdriftssenteret (B), tyngdepunktet til den delen av skroget som er under vann.
+Deplasement: vekten av vannet skroget fortrenger, som er lik fartøyets vekt med alt om bord.
+Dypgang: hvor dypt fartøyet stikker i vannet, avlest på dypgangsmerkene forut, midtskips og akter.
+Trim: forskjellen mellom dypgangen forut og akter.",,,"Spør hva som skjer med dypgangen når fartøyet går fra saltvann inn i ferskvann, og hvorfor."
+flytestabilitet,concept,Stabilitet,Stabilitet for fartøy,"Stabilitet: et fartøys evne til å rette seg opp igjen etter å ha krenget. Den avhenger av hvor tyngdepunktet (G) ligger i forhold til metasenteret (M): ligger M over G, har fartøyet positiv stabilitet. Last som plasseres høyt, fri væskeoverflate i tanker og is på dekk hever tyngdepunktet og gir dårligere stabilitet; derfor gjøres stabilitetsberegninger ved lasting.",oppdrift-deplasement,,"Bruk en tegning eleven lager selv med G, B og M. Ikke oppgi krav til GM; si at stabilitetskravene står i fartøyets stabilitetsdata og regelverket."
+metasenterhoyde,concept,Stabilitet,Metasenterhøyde og rettende moment,"Metasenterhøyde (GM): den loddrette avstanden mellom tyngdepunktet G og metasenteret M; den bestemmer hvor godt fartøyet retter seg opp etter krenging.
+Rettende moment: når fartøyet krenger, flytter B seg ut mot den laveste siden, og tyngden gjennom G og oppdriften gjennom B danner et moment som dreier fartøyet tilbake så lenge M ligger over G.
+Stiv og rank: stor GM gir et stivt fartøy med krappe, korte slingrebevegelser; liten GM gir et rankt fartøy med større og langsommere bevegelser.",flytestabilitet,,Spør hvorfor både for stor og for liten GM kan være et problem. Ikke oppgi tallkrav.
+fribord-lastelinje,concept,Stabilitet,Fribord og lastelinje,"Fribord: høyden av skipssiden over vannet, målt fra det laveste punktet på dekk der sjøvann kan trenge inn og ned til vannlinjen.
+Lastelinje (lastemerke, plimsollmerke): et permanent merke på skroget som viser det minste fribordet fartøyet kan ha når det er fullt lastet; det tillatte fribordet varierer med årstid, farvann, skipstype og last.",oppdrift-deplasement,,"Spør hvorfor lastemerket har ulike linjer for sommer, vinter og ferskvann."
+fri-vaeskeoverflate,concept,Stabilitet,Fri væskeoverflate og ballast,"Fri væskeoverflate: væske i en tank som ikke er full, eller vann på dekk, flytter seg mot den laveste siden når fartøyet krenger, så tyngdepunktet flytter seg samme vei og stabiliteten blir dårligere; Estonia-ulykken i 1994 er et eksempel der sjøvann på bildekket fikk fartøyet til å kantre.
+Ballast: ekstra vekt om bord, i dag vanligvis vann i tanker, ofte i dobbeltbunnen, som pumpes inn og ut for å gi fartøyet riktig dypgang og stabilitet.",flytestabilitet,,"Spør hvorfor man helst skal ha tankene enten fulle eller tomme, og hvorfor ballast pumpes inn når et skip går uten last."
+moment-tyngdepunkt,concept,Stabilitet,Moment og felles tyngdepunkt,"Vektmoment: en vekt ganget med avstanden fra et referansepunkt, f.eks. kjølen (K), målt i tonnmeter.
+Felles tyngdepunkt: summen av vektmomentene delt på summen av vektene; for fartøyet gir det KG, høyden av tyngdepunktet over kjølen.
+Vekt som lastes høyt eller flyttes oppover, hever G; vekt som lastes lavt eller losses høyt oppe, senker G.",flytestabilitet,,"Gi enkle tall og la eleven sette opp en tabell med vekt, høyde over kjølen og moment."
+beregne-tyngdepunkt,skill,Stabilitet,Beregne fartøyets tyngdepunkt etter lasting,"beregne fartøyets nye tyngdepunkt (KG) når vekter lastes, losses eller flyttes, ved å summere vekter og momenter, og si om stabiliteten blir bedre eller dårligere.",moment-tyngdepunkt,,"Gi et fartøy med kjent vekt og KG og to–tre laster som lastes, losses eller flyttes, og be eleven sette opp momenttabellen. Bruk enkle, oppdiktede tall og si at det er et øvingseksempel."
+beregne-gm,skill,Stabilitet,Beregne metasenterhøyden GM,"finne metasenterhøyden som GM = KM − KG, med KM fra fartøyets stabilitetsdata, og forklare hva en større eller mindre GM betyr for hvordan fartøyet oppfører seg i sjøen.",beregne-tyngdepunkt;metasenterhoyde,,Oppgi KM som et tall fra fartøyets stabilitetsdata i oppgaven. Ikke oppgi krav til minste GM; si at kravene står i fartøyets stabilitetsdata og regelverket.
+forklare-stabilitetsfaktorer,skill,Stabilitet,Forklare faktorer som påvirker stabiliteten,"forklare hvordan lasting og lossing, ballast, fri væskeoverflate, forbruk av drivstoff, vann og is på dekk og løft med fartøyets egen kran påvirker G, GM og stabiliteten, med et eksempel for hver.",fri-vaeskeoverflate;fribord-lastelinje;beregne-gm,,"Spør hvorfor ising på dekk og i rigg er farlig for mindre fartøy, og hva et løft med egen kran gjør med tyngdepunktet."
+skipets-tekniske-systemer,concept,Tekniske systemer og beregninger,Fartøyets tekniske systemer,"Framdriftsanlegg: hovedmotoren eller elektromotorene som driver propellen gjennom aksel og eventuelt gir.
+Hjelpemotorer: motorer som ikke brukes til framdrift, men driver generatorer som lager strøm til lys, pumper, vinsjer og annet utstyr.
+Styremaskin: maskinen som beveger roret etter rattet eller autopiloten, i dag drevet elektrisk eller elektrohydraulisk.
+Dekksmaskineri: ankerspill, vinsjer, kraner og annet utstyr på dekk, som oftest drevet hydraulisk eller elektrisk.
+Rørsystemer: f.eks. ballast-, lense-, brannslokke-, drivstoff- og kjølevannssystemet, med pumper, ventiler og tanker.",,,"Spør hvilke av systemene eleven har sett i praksis, og hvilke som må virke for at fartøyet skal kunne gå trygt."
+pumper-separatorer,concept,Tekniske systemer og beregninger,Pumper og separatorer,"Pumpe: en maskin som øker trykket i en væske så den kan transporteres; sentrifugalpumpen er mest brukt og har et skovlhjul som roterer i et lukket pumpehus, og flertrinns sentrifugalpumper brukes f.eks. som brannpumper og lensepumper.
+Fortrengningspumpe: en pumpe som flytter en bestemt mengde væske for hvert slag eller hver omdreining, f.eks. en stempelpumpe eller tannhjulspumpe.
+Separator (oljesentrifuge): en sentrifuge som skiller vann og partikler fra drivstoff eller smøreolje om bord; oljen varmes først så viskositeten blir lavere.",skipets-tekniske-systemer,,Spør hvorfor drivstoffet må renses før det går til motoren.
+kjolesystem-marint,concept,Tekniske systemer og beregninger,Marint kjølesystem,"Direkte sjøvannskjøling: sjøvann pumpes gjennom motoren og pumpes over bord igjen; det er enkelt, men gir fare for korrosjon og tilstopping, og brukes mest på mindre motorer.
+Indirekte sjøvannskjøling: kjølevæske (ferskvann med glykol og tilsetninger) sirkulerer i en lukket krets gjennom motoren og kjøles av sjøvann, så motoren ikke kommer i kontakt med saltvann.
+Termostat: en ventil som regulerer gjennomstrømningen så motoren holder riktig temperatur.",skipets-tekniske-systemer,,"Spør hva som kan skje om sjøvannsfilteret tettes til, og hvordan det ville vist seg på motortemperaturen."
+trykk,concept,Tekniske systemer og beregninger,"Trykk, trykkenheter og trykkmåling","Trykk: kraft per areal, p = F / A. SI-enheten er pascal (Pa), som er 1 newton per kvadratmeter; i teknikken brukes ofte bar, og 1 bar = 100 000 Pa. En hydraulisk sylinder gir derfor kraften F = p · A.
+Hydrostatisk trykk: trykket i en væske øker med dybden, p = p₀ + ρ · g · h; derfor stiger trykket nedover i en brønn fylt med boreslam.
+Manometer: instrument som måler trykk; de fleste viser overtrykket i forhold til lufttrykket.",,,"Bruk eksempler fra fartøyet, som trykket i hydraulikken til en dekkskran, i brannslokkesystemet eller i ballastsystemet. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+hydraulikk,concept,Tekniske systemer og beregninger,Hydraulikk,"Hydraulikk: å overføre kraft og bevegelse med væske (hydraulikkolje) under trykk. En pumpe skaper oljestrømmen, ventiler styrer trykk, mengde og retning, og sylindere og hydraulikkmotorer gjør arbeidet; det gir store krefter, f.eks. i gravemaskiner, kraner, løftebukker og presser.
+Pascals lov: trykket i en innesperret væske forplanter seg likt i alle retninger.
+Oljen står under høyt trykk: en lekkasje kan gi alvorlige skader, og systemet skal være trykkløst før det åpnes.",trykk,,"Knytt hydraulikken til styremaskinen, lukene, kranene og vinsjene om bord. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+volum-volumstrom,concept,Tekniske systemer og beregninger,"Volum, volumstrøm og masse","Volum av en rektangulær tank: lengde · bredde · høyde, i kubikkmeter (m³); 1 m³ = 1000 liter.
+Volumstrøm (pumpekapasitet): hvor mye væske en pumpe flytter per tid, ofte i m³/h; tiden det tar å fylle eller tømme en tank er volum delt på volumstrøm.
+Masse: volum ganget med tettheten, m = ρ · V; sjøvann er tyngre enn ferskvann per kubikkmeter.",skipets-tekniske-systemer,,"Bruk ballast- og drivstofftanker som eksempler, og la eleven regne om mellom liter og kubikkmeter."
+beregne-tank-pumpe,skill,Tekniske systemer og beregninger,"Beregne tankvolum, masse og pumpetid","beregne volumet og massen av væsken i en tank og hvor lang tid en pumpe med gitt kapasitet bruker på å fylle eller tømme den, med riktige enheter.",volum-volumstrom,,"Gi oppgaver med en ballasttank eller drivstofftank og en pumpekapasitet, og be eleven vise utregningen med enheter."
+beregne-trykk-kraft,skill,Tekniske systemer og beregninger,"Beregne trykk, kraft og areal i et hydraulisk eller pneumatisk anlegg","beregne trykk, kraft eller stempelareal i et hydraulisk eller pneumatisk anlegg med p = F / A, og regne om mellom bar og pascal.",trykk;hydraulikk,,Bruk en hydraulisk sylinder på en luke eller en kran om bord som eksempel.
+beskrive-tekniske-systemer,skill,Tekniske systemer og beregninger,Beskrive et teknisk system om bord,"beskrive oppbygningen og virkemåten til et teknisk system om bord, f.eks. ballast-, lense-, kjøle- eller drivstoffsystemet, ut fra et enkelt skjema, og forklare hva som skjer om en komponent svikter.",pumper-separatorer;kjolesystem-marint;hydraulikk,,"La eleven tegne systemet med ord og pumper, ventiler og tanker i riktig rekkefølge. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+sveising-lodding,concept,Sveising og gass i reparasjoner,"Sammenføyning: sveising, lodding, liming og mekaniske forbindelser","Termisk sammenføyning: delene forbindes med varme.
+Sveising: delene smeltes sammen, med eller uten tilsatsmateriale; buesveising (f.eks. MIG/MAG og TIG) bruker en lysbue, gassveising en flamme.
+Lodding: bare tilsatsmaterialet (loddet) smelter og trekkes inn i fugen; hardlodding skjer over 450 °C og gir sterkere forbindelser enn myklodding.
+Kjemisk sammenføyning: liming, f.eks. av ruter og karosserideler.
+Mekanisk sammenføyning: skruer, bolter, nagler og falsing, som kan demonteres eller ikke.",,,"Bruk reparasjoner av dekks- og maskinutstyr, som en sprukket brakett, et rekkverk eller et fundament i maskinrommet. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+beskyttelsesgass,concept,Sveising og gass i reparasjoner,Beskyttelsesgass og brenngass,"Beskyttelsesgass (dekkgass): gass, f.eks. argon, karbondioksid eller en blanding, som fortrenger lufta rundt lysbuen og smeltebadet, så oksygen og nitrogen ikke ødelegger sveisen. Den brukes ved MIG/MAG- og TIG-sveising.
+Brenngass: gass som brennes med oksygen for å gi en svært varm flamme til gassveising, lodding og skjærebrenning, f.eks. acetylen.",sveising-lodding,,"Spør hvorfor sveisen blir porøs om det trekker på dekk ved MIG/MAG-sveising, og hvorfor oksygen- og acetylenflasker krever ekstra forsiktighet om bord. Dette er repetisjon fra Vg1; gå dypere der målet ber om det."
+gassutstyr-skjaering,concept,Sveising og gass i reparasjoner,Gassutstyr og skjærebrenning,"Gassutstyr: oksygen og brenngass, f.eks. acetylen, i trykkflasker med reduksjonsventil, slanger og brenner, brukt til gassveising, varming og skjærebrenning.
+Oksygenskjæring (skjærebrenning): stålet forvarmes med en flamme av brenngass og oksygen, og en stråle av ren oksygen brenner jernet så slaggen spyles ut av snittet; metoden brukes på ulegert og lavlegert stål.
+Gassflasker: flaskene står under høyt trykk, skal være merket med innholdet og sikret mot å velte, og håndteres etter rederiets rutiner.",beskyttelsesgass,,"Spør hvorfor oksygenskjæring ikke virker på rustfritt stål og aluminium, og hvorfor gassflaskene skal sikres om bord."
+sveiseprosedyre,concept,Sveising og gass i reparasjoner,Sveiseprosedyre og reparasjonssveising,"Sveiseprosedyre: en skriftlig beskrivelse av hvordan en sveis skal utføres, f.eks. metode, tilsatsmateriale, beskyttelsesgass, fugeform, forvarming og sveiseposisjon, så sveisen får kjent kvalitet.
+Reparasjonssveising: å sveise en sprekk, et brudd eller en slitt del i stedet for å skifte den; sprekken må finnes, slipes ut og sveises etter prosedyren, ofte med forvarming.
+Påleggssveising: å sveise på et lag metall, ofte en annen legering, for å gi bedre slitasje- eller korrosjonsmotstand eller erstatte materiale som er slitt bort, f.eks. slitebelegg på gravemaskinskuffer (hardsveising).",sveising-lodding;stal;standard,,"Spør hvorfor man borer et hull i enden av en sprekk før den sveises, og hvorfor klasseselskapet eller fabrikanten kan kreve godkjent prosedyre og sertifisert sveiser for sveising på skrog og trykksatte deler."
+planlegge-reparasjonssveising,skill,Sveising og gass i reparasjoner,Planlegge en reparasjon med sveise- eller gassutstyr,"planlegge en reparasjon av dekks- eller maskinutstyr med sveise- eller gassutstyr, med valg av metode og tilsatsmateriale, forberedelse av delen, verneutstyr, tiltak mot brann og kontroll av resultatet.",sveiseprosedyre;gassutstyr-skjaering;brannvern-varmt-arbeid,,"Gi en konkret skade, f.eks. et brukket feste på et rekkverk eller en sprukket brakett til en pumpe, og be om planen trinn for trinn. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+vurdere-sveis,skill,Sveising og gass i reparasjoner,Vurdere en sveis etter en reparasjon,"beskrive hvordan en sveis kontrolleres visuelt for feil som sprekker, porer, sidekutt og manglende gjennomsveising, og avgjøre om reparasjonen kan godkjennes eller må gjøres om.",planlegge-reparasjonssveising,,"La eleven beskrive en sveis med ord og vurdere den. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+overflatebehandling,concept,Overflatebehandling,Overflatebehandling,"Overflatebehandling: å gi en overflate bedre motstand mot korrosjon, slitasje og vær, eller et nytt utseende. Forbehandling (rengjøring, avfetting, sliping, sandblåsing) er avgjørende for at belegget skal sitte. Vanlige metoder er maling og lakk, pulverlakk, galvanisering (et sinkbelegg på stål) og kjemiske behandlinger, som brunering av våpendeler. Valget avhenger av materialet, bruken, miljøet og helse- og miljøhensyn ved påføringen.",korrosjon,,"Bruk eksempler fra fartøyet: dekk, skrog, luker, rekkverk og tanker, der salt og sjøsprøyt gjør korrosjonen raskere. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+belegg-metoder,concept,Overflatebehandling,Forbehandling og beleggsmetoder,"Sandblåsing: skarp sand slynges med trykkluft mot flaten for å rense den og gjøre den ru, så belegget fester bedre; det krever ventilasjon og verneutstyr.
+Grunning (primer): første strøk på et underlag, som gir feste for de neste strøkene og på metall også beskytter mot korrosjon.
+Pulverlakk: lakk som sprøytes på som pulver, ofte elektrostatisk, og smelter og herder når gjenstanden varmes.
+Galvanisering (forsinking): å legge et belegg av sink på stål, som regel ved å dyppe det i smeltet sink (varmgalvanisering).",overflatebehandling,,"Gi tre oppgaver fra fartøyet: et rustangrep på dekk, et nytt rekkverk og en ballasttank. La eleven velge metode og forbehandling. Dette er repetisjon fra Vg1; gå dypere der målet ber om det."
+skipsmaling,concept,Overflatebehandling,Skipsmaling og bunnstoff,"Skipsmaling: spesialmaling som skal beskytte fartøyet mot korrosjon av sjøvann under vannlinjen og av salt, fuktig luft over vannlinjen, og mot begroing.
+Malingssystem på skrog: stålplatene får først en grunning, deretter korrosjonshemmende maling, og under vannlinjen grohemmende maling (bunnstoff) ytterst.
+Begroing (groe): alger, rur, blåskjell og andre organismer som fester seg til skroget under vannlinjen; de øker motstanden i vannet og dermed drivstofforbruket, og kan spre arter til nye farvann.",belegg-metoder,,"Spør hvorfor bunnstoff er et miljøspørsmål, og hvorfor begroing gir høyere drivstofforbruk."
+velge-overflatebehandling,skill,Overflatebehandling,Velge overflatebehandling til et materiale og en bruk,"velge forbehandling og overflatebehandling til et emne ut fra materialet, bruken, miljøet det skal stå i, og helse- og miljøhensyn, og begrunne valget.",skipsmaling;overflatebehandling,,"Spør også hvilke helse- og miljøhensyn valget fører med seg om bord, f.eks. løsemidler i maling i trange rom og støv og rustflak ved rustbanking og sandblåsing."
+planlegge-overflatebehandling,skill,Overflatebehandling,Planlegge en overflatebehandling,"planlegge en overflatebehandling trinn for trinn, med rengjøring og forbehandling, påføring, tørking eller herding, kontroll av resultatet og HMS-tiltak.",velge-overflatebehandling,,"Bruk en jobb om bord, f.eks. rustbanking og maling av et dekksparti. Ikke oppgi tørketider eller filmtykkelser; si at de står i produktdatabladet. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+vurdere-overflatebehandling,skill,Overflatebehandling,Vurdere en utført overflatebehandling,"beskrive hvordan en ferdig overflatebehandling kontrolleres for dekning, rennere, blærer, rust som kommer igjennom og manglende forbehandling, og foreslå hva som må gjøres om.",planlegge-overflatebehandling,,"La eleven beskrive resultatet med ord og knytte feilene til årsaker i forbehandling eller påføring. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+stal,concept,Metaller og spenningsrekken,"Metaller, legeringer og stål","Metall: et materiale som leder strøm og varme godt, har metallisk glans og kan formes uten å brekke.
+Legering: en blanding av et metall med ett eller flere andre stoffer for å få bedre egenskaper.
+Stål: en legering av jern og karbon med høyst om lag 2 vektprosent karbon; mer karbon gir hardere og sterkere stål som kan herdes, men som blir mindre formbart og vanskeligere å sveise.
+Rustfritt stål: stål med minst om lag 11–12 vektprosent krom, som danner en tynn beskyttende hinne på overflaten. Aluminium er et lett metall som brukes mye i kjøretøy, fartøy og konstruksjoner.",,,"Bruk metaller fra fartøyet: skrogstål, rustfrie rør og tanker, aluminium i overbygg og mindre båter. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+korrosjon,concept,Metaller og spenningsrekken,"Korrosjon, spenningsrekken og korrosjonsvern","Korrosjon: at metall brytes ned ved elektrokjemiske reaksjoner med omgivelsene; rust er korrosjon av jern og stål.
+Spenningsrekken: metallene ordnet etter hvor edle de er.
+Galvanisk korrosjon: når to ulike metaller er i kontakt i en elektrolytt, som sjøvann, korroderer det uedleste metallet. Metall beskyttes med overflatebehandling, riktig materialvalg og offeranoder av et uedlere metall, f.eks. sink på skipsskrog.",stal,,"Bruk propell, skrog og sjøvannsrør som eksempler på galvanisk korrosjon i sjøvann. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+metaller-om-bord,concept,Metaller og spenningsrekken,Metaller om bord og bruksområdene deres,"Stål: skrog, dekk, skott og de fleste konstruksjoner om bord; sterkt og billig, men korroderer i sjøvann uten beskyttelse.
+Rustfritt stål: rør, beslag og tanker, f.eks. lastetanker på kjemikalieskip, der korrosjonsbestandighet er viktig.
+Aluminium: lett metall som brukes i skip og båter der vekten betyr mye; det beskyttes av et tynt oksidlag, men tæres raskt i kontakt med edlere metaller i sjøvann.
+Kobberlegeringer: bronse og messing, f.eks. manganbronse i skipspropeller.
+Sink: brukes i offeranoder og i sinkbelegg på stål.",korrosjon,,Spør hva som skjer om man fester et rustfritt beslag direkte på et aluminiumsdekk uten isolasjon.
+offeranode-katodisk,concept,Metaller og spenningsrekken,Offeranode og katodisk beskyttelse,"Katodisk beskyttelse: når to metaller er i kontakt i en elektrolytt som sjøvann, korroderer det uedleste metallet (anoden), mens det edleste (katoden) beskyttes.
+Offeranode: et stykke av et uedlere metall, vanligvis sink, aluminium eller magnesium, som festes til en stålkonstruksjon, f.eks. skroget, rorhjulet eller rundt propellen, og korroderer i stedet for stålet; den må kontrolleres og skiftes når den er brukt opp.",korrosjon,,"Spør hvorfor en offeranode som er malt over, ikke virker, og hvorfor anodene ser «spist» ut etter en tid."
+forutsi-korrosjon,skill,Metaller og spenningsrekken,Forutsi hvilket metall som korroderer,"bruke spenningsrekken til å avgjøre hvilket metall som korroderer når to metaller er i kontakt i sjøvann, og foreslå tiltak som isolasjon, riktig materialvalg eller offeranoder.",offeranode-katodisk;metaller-om-bord,,"Gi par som stål og bronse, aluminium og rustfritt stål, og sink og stål."
+velge-materiale,skill,Metaller og spenningsrekken,Velge materiale til en del og begrunne valget,"velge materiale til en del ut fra belastning, miljø, bearbeiding, sammenføyning, pris og miljøpåvirkning, og begrunne valget.",metaller-om-bord;korrosjon,,"Gi en del om bord, f.eks. et beslag på dekk, et sjøvannsrør eller en brakett i maskinrommet, og be om to alternativer med fordeler og ulemper."
+skipsrenhold,concept,Skipsrenhold,Skipsrenhold,"Renhold: å fjerne smuss, salt, olje og rust så maskiner og utstyr virker som de skal, materialene varer lenger og det er trygt, hygienisk og trivelig om bord; renhold er en del av vedlikeholdet.
+Skipsrenhold: renhold av dekk, lasterom, maskinrom, verksted og innredning, der metode og midler velges etter hva som skal rengjøres og hva som var der, f.eks. lasterester, olje eller salt.
+Orden og ryddighet: verktøy og utstyr på plass og ingen løse gjenstander eller oljesøl gjør det lettere å holde rent og hindrer fall og skader, særlig i sjøgang.",,,Spør hvorfor renhold av maskinrommet også handler om brannsikkerhet og om å oppdage lekkasjer.
+renholdsmidler,concept,Skipsrenhold,Renholdsmidler og metoder,"Renholdsmidler: vaskemidler, avfettingsmidler og andre kjemiske produkter som velges etter smusset og underlaget; mange er etsende eller helseskadelige, og sikkerhetsdatabladet sier hvilket verneutstyr som trengs.
+Mekaniske metoder: f.eks. feiing, skraping, børsting og spyling med høytrykksspyler, som ofte kan redusere bruken av kjemikalier.
+Avfall fra renhold: oljeholdig vann, lasterester og brukte kjemikalier skal ikke slippes over bord, men samles og leveres etter regelverket og fartøyets avfallsplan.",skipsrenhold,,"Spør hvorfor man ikke skal blande ulike rengjøringsmidler, og hvor vaskevannet fra maskinrommet skal gjøres av."
+planlegge-renhold,skill,Skipsrenhold,Planlegge et skipsrenhold,"planlegge renhold av et område om bord, f.eks. et lasterom før ny last, maskinrommet eller en lugar, med metode, midler, utstyr, verneutstyr, rekkefølge og håndtering av avfallet.",renholdsmidler,,"Gi et konkret område og hva som var der før, og be om planen trinn for trinn. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+kontrollere-renhold,skill,Skipsrenhold,Kontrollere og dokumentere et renhold,"kontrollere et utført renhold mot kravene for området, f.eks. at et lasterom er klart for neste last, og dokumentere hva som er gjort og hva som avvek.",planlegge-renhold,,"La eleven sette opp en enkel sjekkliste for kontrollen. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+ergonomi,concept,Ergonomi og arbeidsteknikk,Ergonomi og arbeidsteknikk,"Ergonomi: å tilpasse arbeidsplassen, verktøyet og arbeidsoppgavene til mennesket, f.eks. arbeidshøyde, løftehjelpemidler, belysning og verktøy som passer hånden.
+Arbeidsteknikk: å bruke kroppen og hjelpemidlene slik at arbeidet gjøres uten unødig kraft og uten skader, f.eks. å løfte nær kroppen, variere stilling og ta pauser.
+Belastningslidelser: plager i muskler, sener og ledd etter langvarige eller gjentatte belastninger, f.eks. arbeid over hodet under en bil på løftebukk eller i trange maskinrom.",,,"Knytt ergonomien til arbeidet om bord: trange maskinrom, arbeid over hodet, glatte dekk, sjøgang og tunge løft av proviant, reservedeler og tauverk. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+loftehjelpemidler,concept,Ergonomi og arbeidsteknikk,Løftehjelpemidler og sikring av tunge komponenter,"Jekk: et redskap for å løfte tunge gjenstander, mekanisk med skrue eller hydraulisk med pumpe og løftesylinder.
+Sikring av løftet last: en maskin eller komponent som er løftet med jekk eller kran, skal støttes opp med bukker eller annen sikring før noen arbeider under den; jekken alene er ikke sikring.
+Løfteutstyr i verkstedet: traverskran, talje og løfteåk, som skal være merket, kontrollert og brukt av personer med opplæring.",ergonomi,,"Spør hvilke løftehjelpemidler som finnes i maskinrommet og på dekk, og hvorfor ingen skal være under en last som bare henger i kranen eller taljen. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+vurdere-ergonomi,skill,Ergonomi og arbeidsteknikk,Vurdere en arbeidsstilling og foreslå ergonomiske tiltak,"beskrive belastningene i en arbeidsoperasjon og foreslå endringer i arbeidshøyde, hjelpemidler og arbeidsteknikk som reduserer dem.",ergonomi,,"La eleven beskrive en arbeidsstilling fra praksis om bord med ord, f.eks. arbeid under dørk i maskinrommet. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+velge-arbeidsteknikk,skill,Ergonomi og arbeidsteknikk,Velge arbeidsteknikk og arbeidsstilling for en oppgave om bord,"planlegge hvordan en tung eller langvarig oppgave om bord kan gjøres med riktig arbeidsstilling, løfteteknikk, hjelpemidler, pauser og samarbeid, og begrunne valgene med hensyn til både helse og sikkerhet i sjøgang.",vurdere-ergonomi;loftehjelpemidler,,"Gi en oppgave, f.eks. å bære proviant om bord, skifte et filter under dørk eller male et skott over hodehøyde. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+risikovurdering,concept,Varme arbeider,Risikovurdering,"Risikovurdering: risikoanalyse og risikoevaluering til sammen, altså en gjennomgang av hva som kan skje, hvorfor, hvor sannsynlig og alvorlig det er, og om risikoen er så høy at det trengs tiltak som forebygger hendelsen eller begrenser skadene. I dagligtale brukes ordene risikoanalyse og risikovurdering ofte om hverandre. Eksempler: løfte en motor ut av en arbeidsmaskin, lakkere i kabin, bruke traverskran, kjøre truck, arbeide på et kjøretøy med høyspenningsanlegg.",,,"Bruk varme arbeider om bord som eksempel, f.eks. sveising på et dekk med en tank under. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+sikker-jobbanalyse,concept,Varme arbeider,Sikker jobbanalyse (SJA) og arbeidstillatelse,"Sikker jobbanalyse (SJA): en systematisk gjennomgang av en bestemt arbeidsoperasjon, gjort av dem som skal utføre den, rett før arbeidet starter: jobben deles i trinn, farene ved hvert trinn kartlegges, og tiltakene avtales og fordeles. SJA brukes når en jobb er ny, uvanlig eller farlig, eller når den ikke dekkes av en prosedyre.
+Arbeidstillatelse: en skriftlig tillatelse som må godkjennes før farlig arbeid, som varme arbeider eller arbeid i tanker, kan starte; den er vanlig offshore, om bord og i prosessindustrien.",risikovurdering,,Knytt arbeidstillatelsen til varme arbeider om bord: tillatelsen godkjennes av den ansvarlige offiseren før arbeidet starter. Dette er repetisjon fra Vg1; gå dypere der målet ber om det.
+brannvern-varmt-arbeid,concept,Varme arbeider,Brannvern ved varmt arbeid,"Varmt arbeid: arbeid med åpen flamme, glør eller gnister, som sveising, skjærebrenning, lodding og sliping, der brannfaren er størst. Brannvern ved varmt arbeid betyr å fjerne eller dekke til brennbart materiale rundt arbeidsstedet, ha riktig slokkeutstyr klart, sikre gassflasker og holde brannvakt under og etter arbeidet. Forsikringsselskapene krever sertifikat for den som utfører varme arbeider; sertifiseringsordningen drives av Norsk brannvernforening.",sveising-lodding,,"Om bord leder stål varmen gjennom skott og dekk, så det kan begynne å brenne i rommet på andre siden. Spør hvem som skal holde brannvakt der. Ikke oppgi hvor lenge brannvakten skal vare; det står i rederiets prosedyre og kursmateriellet for varme arbeider. Dette er repetisjon fra Vg1; gå dypere der målet ber om det."
+sertifisering,concept,Varme arbeider,Sertifisering og kompetansebevis,"Sertifisering: en formell bekreftelse fra en uavhengig instans på at en person, en virksomhet eller et produkt oppfyller en bestemt standard eller et krav. I teknologi- og industrifag gjelder det både personer, som sveisesertifikat, sertifikat for varme arbeider og kompetansebevis for truck og kran, og virksomheter, som sertifisering av kvalitetssystemet etter en standard.",brannvern-varmt-arbeid,,Bruk sertifikat for varme arbeider og sveisesertifikat som eksempler.
+branntrekanten,concept,Varme arbeider,Branntrekanten og slokking,"Branntrekanten: de tre forutsetningene for brann, som er brennbart materiale, tilgang på oksygen og høy nok temperatur. En brann slokker når én av dem fjernes.
+Slokking: brannen slokkes ved å fjerne én av de tre, f.eks. å kjøle med vann, kvele med et brannteppe, skum eller CO₂, eller stenge tilførselen av drivstoff.
+Slokkeutstyr ved varmt arbeid: riktig apparat eller slange klar ved arbeidsstedet før arbeidet starter.",,,"Spør hvilket slokkemiddel som passer til en oljebrann i maskinrommet, og hvorfor vann ikke passer der."
+planlegge-varme-arbeider,skill,Varme arbeider,Planlegge varme arbeider og reflektere over sikkerhetstiltakene,"planlegge varme arbeider på en arbeidsmaskin med tiltak før, under og etter arbeidet, og reflektere over hvorfor hvert tiltak trengs.",sertifisering;sikker-jobbanalyse;branntrekanten,,"Gi en konkret jobb, f.eks. sveising av et feste på et skott med en drivstofftank på andre siden. Be om tiltakene i riktig rekkefølge og hva som kan skje om ett av dem hoppes over. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+avslutte-varmt-arbeid,skill,Varme arbeider,Gjennomføre brannvakt og avslutte et varmt arbeid,"beskrive hva som gjøres under og etter et varmt arbeid om bord: brannvakt ved arbeidsstedet og i rommene på andre siden av skott og dekk, kontroll etter at arbeidet er ferdig, og avslutning av arbeidstillatelsen.",planlegge-varme-arbeider,,"Spør hvorfor brannvakten fortsetter etter at sveisingen er ferdig. Ikke oppgi tider. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+arbeidsplan,concept,"Arbeidsordre, tegninger, kostnader og standarder",Arbeidsplan og arbeidsordre,"Arbeidsplan: en oversikt over arbeidsoperasjonene i riktig rekkefølge, med verktøy, maskiner, deler, materialer, HMS-tiltak og tidsbruk.
+Arbeidsordre: det skriftlige oppdraget fra kunden eller arbeidsgiveren som sier hva som skal gjøres, på hvilken maskin eller hvilket kjøretøy, og som brukes til å registrere tid, deler og utført arbeid.",,,"Bruk en arbeidsordre fra vedlikeholdssystemet om bord, f.eks. bytte av en pakning på en pumpe eller maling av et dekksparti. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+arbeidstegning,concept,"Arbeidsordre, tegninger, kostnader og standarder","Arbeidstegning, projeksjon og målsetting","Arbeidstegning: en nøyaktig teknisk tegning av en del med alle mål, toleranser og opplysninger om materiale og overflate som trengs for å lage den.
+Projeksjonstegning: delen vises fra flere sider (forfra, ovenfra, fra siden) i faste posisjoner; i Norge og Europa brukes europeisk projeksjon.
+Målestokk: forholdet mellom mål på tegningen og virkelig mål; 1:1 er full størrelse, 1:2 halv størrelse og 2:1 dobbel størrelse.",,,"Bruk en enkel tegning av en del som skal lages eller repareres om bord, f.eks. en brakett. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+standard,concept,"Arbeidsordre, tegninger, kostnader og standarder",Standard og standardisering,"Standard: et dokument med felles krav, mål, metoder eller symboler som er avtalt for å gjøre produkter og arbeid like, trygge og mulige å sette sammen, f.eks. standarder for tekniske tegninger, gjenger, sveiseprosedyrer, løfteredskap og kvalitetssystemer. NS står for Norsk Standard, EN for europeisk og ISO for internasjonal standard. Standard Norge utvikler og selger standarder i Norge og er medlem av den europeiske (CEN) og den internasjonale (ISO) standardiseringsorganisasjonen.",,,"Bruk standarder for sveising, løfteredskap og tegninger som eksempler. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+kalkulasjon,concept,"Arbeidsordre, tegninger, kostnader og standarder","Kalkulasjon, faste og variable kostnader","Kalkulasjon (kalkyle): å beregne hva et oppdrag eller et produkt koster og hva det skal selges for: materialer og deler, arbeidstimer ganget med timepris, en andel av de faste kostnadene og fortjeneste, og til slutt merverdiavgift. Faste kostnader endrer seg ikke med hvor mye som produseres på kort sikt, som husleie for verkstedet, forsikring og avskrivning på maskiner; variable kostnader øker med produksjonen, som deler, materialer og drivstoff.
+Selvkost: summen av alle kostnadene ved oppdraget; prisen må ligge over selvkost for at bedriften skal tjene penger.",,,"Bruk kostnadene ved en reparasjon om bord: deler, materialer, arbeidstimer og hva det koster om fartøyet må ligge stille. Ikke oppgi timepriser. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+planlegge-arbeidsoppgave,skill,"Arbeidsordre, tegninger, kostnader og standarder","Planlegge et arbeidsoppdrag med mål, rekkefølge, utstyr og HMS","sette opp en arbeidsplan for et oppdrag med mål, arbeidsoperasjoner i riktig rekkefølge, verktøy, maskiner, materialer, HMS-tiltak og tidsbruk.",arbeidsplan;risikovurdering,,"Bruk en arbeidsordre om bord. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+beregne-pris,skill,"Arbeidsordre, tegninger, kostnader og standarder","Beregne tid, kostnader og pris på et oppdrag","beregne tidsbruk, materialkostnader, arbeidskostnader og pris på et oppdrag, og skille mellom selvkost og pris til kunden.",kalkulasjon,,Bruk oppdiktede priser og timetall og si at det er et øvingseksempel.
+vurdere-arbeid-arbeidsordre,skill,"Arbeidsordre, tegninger, kostnader og standarder","Vurdere eget arbeid mot arbeidsordre, tegning, kostnader og standarder","vurdere og forklare et eget arbeid om bord mot arbeidsordren, tegningen, kostnadsoverslaget og standarden som gjelder, med hva som stemte, hva som avvek og hvorfor.",planlegge-arbeidsoppgave;beregne-pris;arbeidstegning;standard,,"Be eleven bruke en konkret jobb fra praksis og knytte vurderingen til mål, kontroller og tidsbruk, ikke bare til følelsen av at det gikk bra."
+fagterminologi,concept,Engelske maritime begreper,"Fagspråk og fagterminologi, også på engelsk","Fagspråk: den måten et fagmiljø bruker språket på, med faguttrykk (fagterminologi) som har presis og avgrenset betydning, f.eks. «anhuke», «toleranse», «barriere» eller «hjulvinkel». Fagspråket gjør kommunikasjonen med kolleger, leverandører og kunder nøyaktig. Mye teknisk dokumentasjon er på engelsk, og om bord og offshore er engelsk ofte arbeidsspråket, så fagfolk må kunne de viktigste faguttrykkene på begge språk.",,,"Om bord er engelsk ofte arbeidsspråket, og manualer og arbeidsordrer er ofte på engelsk. Spør etter de norske og engelske ordene for utstyret eleven bruker. Dette er repetisjon fra Vg1; gå dypere der målet ber om det."
+engelske-verktoy,fact,Engelske maritime begreper,Engelske ord for verktøy og vedlikeholdsutstyr,"skiftenøkkel: adjustable wrench
+fastnøkkel: spanner (wrench)
+momentnøkkel: torque wrench
+skrutrekker: screwdriver
+tang: pliers
+hammer: hammer
+vinkelsliper: angle grinder
+boremaskin: drill
+skrustikke: vice
+sveiseapparat: welding machine
+høytrykksspyler: pressure washer
+pensel: paint brush
+malerull: paint roller
+stålbørste: wire brush",fagterminologi,,Øv begge veier: norsk til engelsk og engelsk til norsk.
+engelske-skipsord,fact,Engelske maritime begreper,Engelske ord for deler og utstyr om bord,"baug: bow
+hekk (akterende): stern
+babord: port
+styrbord: starboard
+dekk: deck
+bro: bridge
+maskinrom: engine room
+skott: bulkhead
+lasterom: cargo hold
+luke: hatch
+anker: anchor
+ankerspill: windlass
+vinsj: winch
+fortøyning: mooring line
+sjakkel: shackle
+stropp: sling
+livbåt: lifeboat
+redningsflåte: liferaft
+redningsvest: lifejacket",fagterminologi,,"Øv begge veier, og spør etter ordene mens eleven beskriver et fartøy."
+engelske-operasjoner,fact,Engelske maritime begreper,Engelske ord for arbeidsoperasjoner og sikkerhet,"hive inn (tau eller kjetting): heave in
+fire (slakke ut): slack away
+heise: hoist
+låre (senke): lower
+fortøye: moor
+kaste loss: let go
+vedlikehold: maintenance
+arbeidsordre: work order
+arbeidstillatelse: work permit
+varmt arbeid: hot work
+lukket rom: enclosed space
+sikker jobbanalyse: job safety analysis (JSA)
+personlig verneutstyr: personal protective equipment (PPE)",fagterminologi,,"Øv begge veier, og la eleven bruke ordene i korte setninger."
+bruke-engelske-begreper,skill,Engelske maritime begreper,Forklare en arbeidsoperasjon på engelsk,"forklare en enkel arbeidsoperasjon om bord på engelsk med riktige faguttrykk for verktøy, utstyr og operasjoner, og forstå og gjenta en enkel arbeidsinstruks gitt på engelsk.",engelske-verktoy;engelske-skipsord;engelske-operasjoner,,"Gi instruksen på engelsk og la eleven svare på engelsk. Rett fagordene, ikke hver grammatikkfeil."
+sjodyktighet,concept,Sjøklargjøring,Sjødyktighet,"Sjødyktighet: et fartøys evne til å greie seg til sjøs; det er usjødyktig når mangler ved skrog, utrustning, maskineri eller bemanning, overlasting eller mangelfull lasting gjør det farligere å gå til sjøs enn det sjøfart vanligvis er.",,,Spør hvilke av punktene i definisjonen mannskapet selv kan påvirke før avgang.
+luker-vanntett,concept,Sjøklargjøring,Luker og vanntett lukking,"Luke: en åpning i dekket over lasterommet, dekket av lukedeksler av stål med kraftige gummipakninger og låseanordninger rundt.
+Vanntett lukking: luker, dører og andre åpninger i skrog og skott skal være lukket og sikret til sjøs, så vann ikke kommer inn i sjøgang eller ved en skade.",sjodyktighet,,"Spør hvorfor en dør i et vanntett skott som står åpen, kan bli avgjørende ved en kollisjon."
+sjoklargjoring,concept,Sjøklargjøring,Sjøklargjøring,"Sjøklargjøring (sjøklaring): å gjøre fartøyet klart til å gå til sjøs etter lasting eller opphold i havn: last og løse gjenstander sikret, luker og vanntette dører lukket, ankre og fortøyningsutstyr sikret, utstyr på dekk surret, og maskineri, styring og navigasjonsutstyr prøvd; det er en fast oppgave for matroser og skipsmotormekanikere og følger fartøyets sjekkliste.",luker-vanntett,,"Spør hvilke punkter som hører til dekk, og hvilke som hører til maskin."
+forklare-sjoklargjoring,skill,Sjøklargjøring,Forklare hvordan fartøyet gjøres sjøklart,"forklare trinn for trinn hvordan et fartøy gjøres sjøklart etter en sjekkliste, og begrunne hvert punkt med hva som kan skje i sjøgang om det glemmes.",sjoklargjoring;lastsikring;forklare-stabilitetsfaktorer,,"Gi et fartøy som skal ut i dårlig vær etter lossing, og be eleven lage sjekklisten selv. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+stropping-anhuking-signal,concept,"Stropping, anhuking og signalgiving","Stropping, anhuking og signalgiving","Anhuking: å feste lasten til kranen eller løfteinnretningen med riktig løfteredskap, som stropper, kjettinger, sjakler og kroker.
+Stropping: å velge og legge stroppene slik at lasten henger stabilt og ikke kan gli ut, med riktig vinkel og belastning.
+Signalgiving: avtalte håndsignaler eller radiokommunikasjon mellom den som anhuker og kranføreren; bare én person gir signal. Ingen skal oppholde seg under hengende last, og løfteredskapen skal være merket med største tillatte arbeidsbelastning og kontrollert før bruk.",,,"Bruk løft om bord, f.eks. proviant, reservedeler eller en pumpe med fartøyets kran eller taljen i maskinrommet, der sjøgang gjør at lasten kan svinge. Ikke regn ut arbeidsbelastninger med vinkelfaktorer."
+arbeidsutstyr-sikkerhetsopplaering,concept,"Stropping, anhuking og signalgiving",Arbeidsutstyr og dokumentert sikkerhetsopplæring,"Arbeidsutstyr: maskiner, verktøy, kraner, trucker, løfteredskap og annet utstyr som brukes i arbeidet. Forskrift om utførelse av arbeid krever at arbeidsutstyr er egnet og kontrollert, og at den som bruker utstyr som krever forsiktighet, som truck, kran og løfteredskap, har fått dokumentert sikkerhetsopplæring. Opplæringen er delt i klasser etter type utstyr, f.eks. truckklassene T1, T2 og T4 som TT-læreplanen nevner, og avsluttes med et kompetansebevis.",stropping-anhuking-signal,,"Bruk kraner, taljer og løfteredskap om bord som eksempler. Dette er repetisjon fra Vg1; gå dypere der målet ber om det."
+kontroll-arbeidsutstyr,concept,"Stropping, anhuking og signalgiving",Daglig kontroll og sakkyndig kontroll av arbeidsutstyr,"Daglig kontroll (førstegangskontroll før bruk): føreren eller brukeren sjekker maskinen før den tas i bruk, f.eks. lekkasjer, slanger, lys, bremser, nødstopp og sikkerhetsutstyr, etter fabrikantens sjekkliste.
+Periodisk ettersyn: planlagt gjennomgang av maskinen med faste mellomrom, der slitasje og feil oppdages før de gir driftsstans eller ulykker.
+Sakkyndig kontroll: en dokumentert kontroll av løfteinnretninger og andre maskiner som regelverket krever det for, f.eks. kraner, trucker og personløftere, utført av en sakkyndig virksomhet med faste mellomrom.",arbeidsutstyr-sikkerhetsopplaering,,"Bruk kraner, vinsjer, taljer og løfteredskap om bord. Spør hva som skiller kontrollen brukeren gjør før løftet, fra den sakkyndige kontrollen. Ikke oppgi kontrollintervaller."
+vurdere-risiko-loft,skill,"Stropping, anhuking og signalgiving",Vurdere risiko ved et løft og følge rutinene for stropping og signal,"vurdere risikoen ved et konkret løft, med lastens vekt og tyngdepunkt, valg og kontroll av løfteredskap, stroppemetode, signalgiving og hvor folk skal stå, og beskrive rutinene som følges.",arbeidsutstyr-sikkerhetsopplaering;loftehjelpemidler,,"Gi et løft med ord, f.eks. en reservedel som skal løftes fra kaia og ned i maskinrommet. Be eleven gå gjennom løftet trinn for trinn. Ikke regn ut arbeidsbelastninger med vinkelfaktorer. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+utfore-loft-om-bord,skill,"Stropping, anhuking og signalgiving","Planlegge og gjennomføre et løft med stropping, anhuking og signalgiving","beskrive hvordan et løft om bord gjennomføres: velge og kontrollere stropper og sjakler, anhuke lasten så den henger stabilt, avtale signaler med kranføreren, sperre av og styre lasten med styretau uten å gå under den.",vurdere-risiko-loft;kontroll-arbeidsutstyr,,"Spør hvem som gir signal, hva som skjer om lasten begynner å svinge, og når løftet skal stoppes. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+tauverk,concept,Tauverk og vaier,"Tauverk, knuter og spleis","Tau: et langt, sterkt og bøyelig materiale av mange tynne fibre som er slått (tvunnet) eller flettet sammen, laget av naturfiber eller kunstfiber.
+Knute (stikk): en rask og fleksibel måte å feste tau på, f.eks. pålestikk, som lager en fast løkke som holder under belastning og likevel er lett å løse når tauet er uten belastning.
+Spleis: å skjøte et tau eller lage et øye ved å flette tauets egne kordeler inn i hverandre; en spleis er slankere og varigere enn en knute.
+Kaus: en ring med ytterspor som settes inn i et øye for å hindre slitasje der tauet ligger mot en bolt, sjakkel eller krok.",,,Spør hvorfor en spleis ofte brukes i stedet for en knute på fortøyninger og stropper.
+vaier,concept,Tauverk og vaier,Vaier (ståltau),"Vaier: tau spunnet av ståltråd, der trådene tvinnes til kordeler som spinnes rundt en kjerne; trådene er vanligvis galvanisert.
+Bruk: vaier overfører store trekkrefter, f.eks. i kraner, vinsjer og fortøyninger.
+Endeforbindelser: øye i en vaier lages med spleis eller med klemmer eller presshylser; en spleiset vaier skal ikke brukes i løpere på kran.",tauverk,,"Spør hva som skiller en vaier fra et fibertau når den blir skadet, og hvorfor man ikke tar på en vaier med bare hender."
+kontroll-tau-vaier,concept,Tauverk og vaier,Kontroll og kassering av tau og vaier,"Kontroll før bruk: tau og vaier sjekkes for skader som slitasje, kutt, knekk, klemskader, varmeskader, trådbrudd, korrosjon og skadde endeforbindelser.
+Kassering: tau, vaier og stropper med skader som går ut over produsentens kriterier, tas ut av bruk, merkes og kasseres, så ingen bruker dem ved en feil.",vaier,,Spør hva eleven skal gjøre med en fortøyning som har fått et kutt. Ikke oppgi tall for hvor mange trådbrudd som er tillatt.
+farlige-soner-tau,concept,Tauverk og vaier,Farlige soner ved tau og vaier under belastning,"Belastet tau og vaier: et tau eller en vaier under strekk lagrer energi, og ryker det, kan endene slå tilbake med stor kraft.
+Farlig sone: området i retningen tauet går og på innsiden av vinkler der tauet går rundt en pullert, en blokk eller et skjær; der skal ingen stå når tauet er belastet.",tauverk,,"Spør hvor man skal stå når en fortøyning hives inn på vinsjen, og hvorfor."
+slaa-knuter,skill,Tauverk og vaier,Slå knuter og stikk som brukes om bord,"slå pålestikk og andre vanlige knuter og stikk om bord, slik at knuten holder når tauet blir belastet og kan løses igjen etterpå.",tauverk,,Be eleven forklare med ord hvordan knuten slås og hva den brukes til. Modellen kan ikke se knuten: eleven øver med tau og sjekker selv at den holder.
+bruke-tau-sikkert,skill,Tauverk og vaier,"Velge, kontrollere og bruke tauverk og vaier sikkert","velge tau eller vaier til en oppgave om bord, kontrollere det før bruk og forklare hvor man skal stå og hvordan man håndterer det når det er belastet.",kontroll-tau-vaier;farlige-soner-tau;slaa-knuter,,"Gi en oppgave, f.eks. fortøying, sikring av last eller et løft med talje. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+talje-blokk,concept,Fastmontert løfteutstyr og taljer,Talje og blokk,"Blokk: en eller flere skiver som dreier på en aksel i et blokkhus; tauet eller kjettingen ligger i et spor i skiven, og en enkel blokk snur kraftretningen.
+Talje: to blokker, én fast og én festet til lasten, med et tau (løperen) imellom; når lasten henger i flere parter av tauet, blir kraften man må dra med, mindre, men tauet må hales tilsvarende lenger.
+Kjettingtalje: en talje med kjetting og tannhjuls- eller snekkeutveksling, ofte brukt i maskinrommet.",stropping-anhuking-signal,,"Spør hvorfor en firskåren talje gir mindre kraft, men ikke mindre arbeid."
+kraner-vinsjer,concept,Fastmontert løfteutstyr og taljer,"Kraner, vinsjer og fastmontert løfteutstyr om bord","Kran om bord: f.eks. dekkskran for last, proviant og reservedeler og provianteringskran, drevet hydraulisk eller elektrisk.
+Vinsj: en trommel som hiver inn og fierer ut tau eller vaier, brukt til last, fortøyning og fiskeredskap.
+Traverskran og løftebjelker: fastmontert løfteutstyr i maskinrommet til å løfte tunge maskindeler, f.eks. ved overhaling av en motor.
+Merking: løfteutstyret skal være merket med største tillatte arbeidsbelastning og kontrollert.",talje-blokk,,"Spør hvilket løfteutstyr som finnes på fartøyet eleven har vært på, og hvem som har lov til å bruke det."
+beregne-talje,skill,Fastmontert løfteutstyr og taljer,Beregne kraft og tauvei i en talje,"beregne den teoretiske kraften i løperen og hvor langt tauet må hales i en talje med et gitt antall parter, og forklare hvorfor den virkelige kraften blir større på grunn av friksjon.",talje-blokk,,"Gi en last i kilo eller newton og en talje med to, tre eller fire parter."
+gjore-rede-loftutstyr,skill,Fastmontert løfteutstyr og taljer,Gjøre rede for sikker bruk av fastmontert løfteutstyr og taljer,"gjøre rede for hvordan fastmontert løfteutstyr og taljer om bord brukes sikkert: kontroll og merking før bruk, last innenfor største tillatte arbeidsbelastning, riktig festepunkt, signaler, avsperring, sjøgang og at ingen går under hengende last.",kraner-vinsjer;kontroll-arbeidsutstyr;beregne-talje,,"Gi et løft med traverskranen i maskinrommet og et løft med dekkskranen i sjøgang, og be eleven sammenligne. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+lastsikring,concept,"Last: behandling, håndtering og sikring",Lastsikring,"Lastsikring: å sikre lasten slik at den ikke kan forskyve seg, velte eller falle av ved bremsing, i svinger eller i sjøgang. Lasten kan sikres ved låsing, der den står tett mot lasterommets sider og annen last, ved surring med stropper eller kjetting, eller begge deler. Lasten fordeles slik at tyngdepunktet ligger lavt og kjøretøyet eller fartøyet ikke blir overbelastet eller ustabilt.",,,"Bruk last om bord: containere, stykkgods, last på dekk på et offshorefartøy og proviant og reservedeler som må sikres i sjøgang. Ikke oppgi friksjonstall eller krefter."
+lasting-stuing,concept,"Last: behandling, håndtering og sikring","Lasting, stuing og lastbærere","Stuing: å plassere lasten om bord så den ikke kan skades eller skade annet, er tilgjengelig i riktig rekkefølge for lossing, og gir fartøyet riktig trim og stabilitet, med tung last lavt.
+Lastbærer: pall, container, nett, kurv eller annen enhet som lasten fraktes og løftes i; den skal være merket og kontrollert.
+Farlig last: last som kan gi brann, eksplosjon, forgiftning eller forurensning, og som skal stues, merkes og skilles fra annen last etter eget regelverk.",lastsikring,,"Spør hvorfor tung last plasseres lavt, og hvorfor farlig last holdes atskilt fra annen last."
+beskrive-lastbehandling,skill,"Last: behandling, håndtering og sikring","Beskrive metoder for behandling, håndtering og sikring av last","beskrive hvordan en last tas imot, kontrolleres, løftes om bord, stues og sikres med låsing og surring, og begrunne valgene med lastens art, sjøgang og fartøyets stabilitet.",lasting-stuing;forklare-stabilitetsfaktorer;utfore-loft-om-bord,,"Gi en konkret last, f.eks. rør på dekk av et offshorefartøy eller paller med proviant. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+,resource,NDLA,Ballast,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/ballast/fa1e29b204,fri-vaeskeoverflate,,
+,resource,NDLA,Sentrifugalpumpe,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/sentrifugalpumpe/eefdfeae15,pumper-separatorer,,
+,resource,NDLA,"Trykk, kraft og areal",https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/trykk-kraft-og-areal/394bc182f4,trykk,,
+,resource,NDLA,Trykkmålinger,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/trykkmalinger/35d89dc00e,trykk,,
+,resource,NDLA,Hva er hydraulikk?,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/hva-er-hydraulikk/09562c792b,hydraulikk,,
+,resource,NDLA,Hydraulikkanleggets oppbygning,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/hydraulikkanleggets-oppbygning/4fb64a8c9e,hydraulikk,,
+,resource,NDLA,Hydraulikkvæske,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/hydraulikkvaske/c191406c6b,hydraulikk,,
+,resource,NDLA,Sveising,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/sveising/2d3391aeab,sveising-lodding,,
+,resource,NDLA,Buesveising,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/buesveising/37a1e4a5a1,sveising-lodding,,
+,resource,NDLA,Lodding,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/lodding/55c68e7dc4,sveising-lodding,,
+,resource,NDLA,Brenngasskjæring og brenngass,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/brenngasskjaring-og-brenngass/06bc4d8633,beskyttelsesgass,,
+,resource,NDLA,Gassflasker og sikkerhet,https://ndla.no/r/teknologi-tp-pin-vg2/gassflasker-og-sikkerhet/735f78a896,gassutstyr-skjaering,,
+,resource,NDLA,Fargemerking av gassflasker,https://ndla.no/r/teknologi-tp-pin-vg2/fargemerking-av-gassflasker/935c02deec,gassutstyr-skjaering,,
+,resource,NDLA,Sveiseprosedyrer,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/sveiseprosedyrer/191b86b45c,sveiseprosedyre,,
+,resource,NDLA,Sveisefeil,https://ndla.no/r/teknologi-tp-pin-vg2/sveisefeil/41a3642f6c,sveiseprosedyre;vurdere-sveis,,
+,resource,NDLA,Hovedtyper av overflatebehandling,https://ndla.no/r/teknologi-tp-pin-vg2/hovedtyper-av-overflatebehandling/97eb537d4e,overflatebehandling;velge-overflatebehandling,,
+,resource,NDLA,Begroingsbeskyttende maling,https://ndla.no/r/teknologi-tp-pin-vg2/begroingsbeskyttende-maling/2fe8a43c28,skipsmaling,,
+,resource,NDLA,Stål og metaller,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/stal-og-metaller/da29b2ddc5,stal,,
+,resource,NDLA,De ulike ståltypene,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/de-ulike-staltypene/0eca1f9742,stal,,
+,resource,NDLA,Overflatebehandling og korrosjon,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/overflatebehandling-og-korrosjon/fe00163f2b,korrosjon,,
+,resource,NDLA,Korrosjonstyper,https://ndla.no/r/teknologi-tp-pin-vg2/korrosjonstyper/8d508f2bef,korrosjon,,
+,resource,NDLA,Vern mot korrosjon,https://ndla.no/r/teknologi-tp-pin-vg2/vern-mot-korrosjon/adcb7274a5,korrosjon,,
+,resource,NDLA,Offeranoder,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/offeranoder/48d8485b14,offeranode-katodisk,,
+,resource,NDLA,"Orden, ryddighet og renhold",https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/orden-ryddighet-og-renhold/9da6784365,skipsrenhold,,
+,resource,NDLA,Ergonomiske prinsipper,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/ergonomiske-prinsipper/cdaa18ebd1,ergonomi,,
+,resource,NDLA,Ergonomi,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/ergonomi/87205fb94e,ergonomi,,
+,resource,NDLA,Løfteåk,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/lofteak/fa6e8650ff,loftehjelpemidler,,
+,resource,NDLA,Merking og kontroll av løfteutstyr,https://ndla.no/r/teknologi-tp-pin-vg2/merking-og-kontroll-av-lofteutstyr/8c485293aa,loftehjelpemidler;kraner-vinsjer,,
+,resource,NDLA,Risikovurdering og risikoanalyse,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/risikovurdering-og-risikoanalyse/370dd83cee,risikovurdering,,
+,resource,NDLA,Risikovurdering,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/risikovurdering/7980f67173,risikovurdering,,
+,resource,NDLA,Sikker jobb-analyse (SJA),https://ndla.no/r/teknologi-tp-pin-vg2/sikker-jobb-analyse-sja/a1a9425ac0,sikker-jobbanalyse,,
+,resource,NDLA,Sikker jobbanalyse,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/sikker-jobbanalyse/7f30c49f89,sikker-jobbanalyse,,
+,resource,NDLA,Arbeidstillatelse offshore,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/arbeidstillatelse-offshore/058ee258b6,sikker-jobbanalyse,,
+,resource,NDLA,"Før, under og etter varme arbeider",https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/for-under-og-etter-varme-arbeider/2a8507fb47,brannvern-varmt-arbeid,,
+,resource,NDLA,Verdt å vite om slokkemetoder og brannvern,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/verdt-a-vite-om-slokkemetoder-og-brannvern/7be8eb0368,brannvern-varmt-arbeid,,
+,resource,NDLA,Brannteori,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/brannteori/ecd4a5d476,brannvern-varmt-arbeid;branntrekanten,,
+,resource,NDLA,Sertifisering,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/sertifisering/79567bc8d4,sertifisering,,
+,resource,NDLA,Den Europeiske Projeksjonsmetoden,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/den-europeiske-projeksjonsmetoden/22b0e9f3cf,arbeidstegning,,
+,resource,NDLA,Standardisering,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/standardisering/cae5a54566,standard,,
+,resource,NDLA,Produksjonskalkyler,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/produksjonskalkyler/c0624be0df,kalkulasjon,,
+,resource,NDLA,Kalkyler,https://ndla.no/r/bransjelare-tp-tol-vg2---ressurssamling/kalkyler/b074279502,kalkulasjon,,
+,resource,NDLA,Fagspråk i yrkesfagene,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/fagsprak-i-yrkesfagene/f09cf0179c,fagterminologi,,
+,resource,NDLA,Løfteredskaper (klasse G11),https://ndla.no/r/bransjeteknikk-tp-tol-vg2---ressurssamling/lofteredskaper-klasse-g11/00e43b2ded,stropping-anhuking-signal,,
+,resource,NDLA,Traverskran- og stroppekurs,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/traverskran--og-stroppekurs/a5e362dac1,stropping-anhuking-signal;utfore-loft-om-bord,,
+,resource,NDLA,Hvilke klasser finnes for kraner og løfteutstyr?,https://ndla.no/r/teknologi-tp-pin-vg2/hvilke-klasser-finnes-for-kraner-og-lofteutstyr/e93912d995,arbeidsutstyr-sikkerhetsopplaering,,
+,resource,NDLA,Merking og kontroll av løfteutstyr,https://ndla.no/r/bransjeteknikk-tp-tol-vg2---ressurssamling/merking-og-kontroll-av-lofteutstyr/0d8d4f1697,arbeidsutstyr-sikkerhetsopplaering,,
+,resource,NDLA,Begreper i lastsikring,https://ndla.no/r/transport-logistikk-og-lofteoperasjonar-tp-tol-vg2---ressurssamling/begreper-i-lastsikring/373cb41de2,lastsikring,,
+,resource,NDLA,Regler for lastsikring på bil,https://ndla.no/r/transport-logistikk-og-lofteoperasjonar-tp-tol-vg2---ressurssamling/regler-for-lastsikring-pa-bil/7f6e2cc45e,lastsikring,,
+,resource,NDLA,"Pakking, lastsikring og merking",https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/pakking-lastsikring-og-merking/32f790ea82,lastsikring,,
+,resource,NDLA,Lastbærere til transport av last,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/lastbarere-til-transport-av-last/8ca39b3b27,lasting-stuing,,
+,resource,Store norske leksikon,Skrog,https://snl.no/skrog,fartoyets-konstruksjon,,
+,resource,Store norske leksikon,Vanntette skott,https://snl.no/vanntette_skott,fartoyets-konstruksjon,,
+,resource,Store norske leksikon,Dobbeltbunn,https://snl.no/dobbeltbunn,fartoyets-konstruksjon,,
+,resource,Store norske leksikon,Bulkskip,https://snl.no/bulkskip,skipstyper,,
+,resource,Store norske leksikon,Tankskip,https://snl.no/tankskip,skipstyper;metaller-om-bord,,
+,resource,Store norske leksikon,Containerskip,https://snl.no/containerskip,skipstyper,,
+,resource,Store norske leksikon,Skipsklassifikasjon,https://snl.no/skipsklassifikasjon,skipsklassifikasjon,,
+,resource,Store norske leksikon,DNV,https://snl.no/DNV,skipsklassifikasjon,,
+,resource,Store norske leksikon,Deplasement,https://snl.no/deplasement,oppdrift-deplasement,,
+,resource,Store norske leksikon,Oppdriftssenter,https://snl.no/oppdriftssenter,oppdrift-deplasement,,
+,resource,Store norske leksikon,Trim – sjøfart,https://snl.no/trim_-_sj%C3%B8fart,oppdrift-deplasement,,
+,resource,Store norske leksikon,Flytestabilitet,https://snl.no/flytestabilitet,flytestabilitet,,
+,resource,Store norske leksikon,Metasenter,https://snl.no/metasenter,flytestabilitet;metasenterhoyde,,
+,resource,Store norske leksikon,Krenging – skip,https://snl.no/krenging_-_skip,metasenterhoyde,,
+,resource,Store norske leksikon,Fribord,https://snl.no/fribord,fribord-lastelinje,,
+,resource,Store norske leksikon,Lastelinje,https://snl.no/lastelinje,fribord-lastelinje,,
+,resource,Store norske leksikon,Effekt av fri væskeoverflate,https://snl.no/effekt_av_fri_v%C3%A6skeoverflate,fri-vaeskeoverflate,,
+,resource,Store norske leksikon,Ballast – skipsfart,https://snl.no/ballast_-_skipsfart,fri-vaeskeoverflate,,
+,resource,Store norske leksikon,Vektstabilitet – sjøvesen,https://snl.no/vektstabilitet_-_sj%C3%B8vesen,moment-tyngdepunkt,,
+,resource,Store norske leksikon,Tyngdepunkt – fysikk,https://snl.no/tyngdepunkt_-_fysikk,moment-tyngdepunkt,,
+,resource,Store norske leksikon,Hjelpemotor,https://snl.no/hjelpemotor,skipets-tekniske-systemer,,
+,resource,Store norske leksikon,Styremaskin,https://snl.no/styremaskin,skipets-tekniske-systemer,,
+,resource,Store norske leksikon,Dekksmaskineri,https://snl.no/dekksmaskineri,skipets-tekniske-systemer,,
+,resource,Store norske leksikon,Pumpe,https://snl.no/pumpe,pumper-separatorer,,
+,resource,Store norske leksikon,Sentrifuge – skip,https://snl.no/sentrifuge_-_skip,pumper-separatorer,,
+,resource,Store norske leksikon,Marint kjølesystem,https://snl.no/marint_kj%C3%B8lesystem,kjolesystem-marint,,
+,resource,Store norske leksikon,Trykk – fysikk,https://snl.no/trykk_-_fysikk,trykk,,
+,resource,Store norske leksikon,Hydrostatisk trykk,https://snl.no/hydrostatisk_trykk,trykk,,
+,resource,Store norske leksikon,Manometer,https://snl.no/manometer,trykk,,
+,resource,Store norske leksikon,Hydraulikk,https://snl.no/hydraulikk,hydraulikk,,
+,resource,Store norske leksikon,Pascalloven,https://snl.no/Pascalloven,hydraulikk,,
+,resource,Store norske leksikon,Tetthet,https://snl.no/tetthet,volum-volumstrom,,
+,resource,Store norske leksikon,Sveising,https://snl.no/sveising,sveising-lodding,,
+,resource,Store norske leksikon,Buesveising,https://snl.no/buesveising,sveising-lodding,,
+,resource,Store norske leksikon,Hardlodding,https://snl.no/hardlodding,sveising-lodding,,
+,resource,Store norske leksikon,Dekkgassveising,https://snl.no/dekkgassveising,beskyttelsesgass,,
+,resource,Store norske leksikon,Beskyttelsesgass,https://snl.no/beskyttelsesgass,beskyttelsesgass,,
+,resource,Store norske leksikon,Acetylen,https://snl.no/acetylen,beskyttelsesgass;gassutstyr-skjaering,,
+,resource,Store norske leksikon,Oksygenskjæring,https://snl.no/oksygenskj%C3%A6ring,gassutstyr-skjaering,,
+,resource,Store norske leksikon,Påleggssveising,https://snl.no/p%C3%A5leggssveising,sveiseprosedyre,,
+,resource,Store norske leksikon,Overflatebehandling,https://snl.no/overflatebehandling,overflatebehandling,,
+,resource,Store norske leksikon,Lakk,https://snl.no/lakk,overflatebehandling,,
+,resource,Store norske leksikon,Maling – teknikk,https://snl.no/maling_-_teknikk,overflatebehandling,,
+,resource,Store norske leksikon,Grunning,https://snl.no/grunning,belegg-metoder,,
+,resource,Store norske leksikon,Pulverlakk,https://snl.no/pulverlakk,belegg-metoder,,
+,resource,Store norske leksikon,Galvanisering,https://snl.no/galvanisering,belegg-metoder,,
+,resource,Store norske leksikon,Skipsmalinger,https://snl.no/skipsmalinger,skipsmaling,,
+,resource,Store norske leksikon,Grohemmende maling,https://snl.no/grohemmende_maling,skipsmaling,,
+,resource,Store norske leksikon,Groe – på skip,https://snl.no/groe_-_p%C3%A5_skip,skipsmaling,,
+,resource,Store norske leksikon,Stål,https://snl.no/st%C3%A5l,stal,,
+,resource,Store norske leksikon,Rustfritt stål,https://snl.no/rustfritt_st%C3%A5l,stal,,
+,resource,Store norske leksikon,Legering,https://snl.no/legering,stal,,
+,resource,Store norske leksikon,Korrosjon,https://snl.no/korrosjon,korrosjon,,
+,resource,Store norske leksikon,Galvanisk korrosjon,https://snl.no/galvanisk_korrosjon,korrosjon,,
+,resource,Store norske leksikon,Spenningsrekken,https://snl.no/spenningsrekken,korrosjon,,
+,resource,Store norske leksikon,Aluminium,https://snl.no/aluminium,metaller-om-bord,,
+,resource,Store norske leksikon,Manganbronse,https://snl.no/manganbronse,metaller-om-bord,,
+,resource,Store norske leksikon,Offeranode,https://snl.no/offeranode,offeranode-katodisk,,
+,resource,Store norske leksikon,Katodisk beskyttelse,https://snl.no/katodisk_beskyttelse,offeranode-katodisk,,
+,resource,Store norske leksikon,Renhold,https://snl.no/renhold,skipsrenhold,,
+,resource,Store norske leksikon,Jekk,https://snl.no/jekk,loftehjelpemidler,,
+,resource,Store norske leksikon,Risikoanalyse,https://snl.no/risikoanalyse,risikovurdering,,
+,resource,Store norske leksikon,Risiko- og sårbarhetsanalyse,https://snl.no/risiko-_og_s%C3%A5rbarhetsanalyse,risikovurdering,,
+,resource,Store norske leksikon,Brannvern,https://snl.no/brannvern,brannvern-varmt-arbeid,,
+,resource,Store norske leksikon,Norsk brannvernforening,https://snl.no/Norsk_brannvernforening,brannvern-varmt-arbeid,,
+,resource,Store norske leksikon,Sertifisering,https://snl.no/sertifisering,sertifisering,,
+,resource,Store norske leksikon,Brann,https://snl.no/brann,branntrekanten,,
+,resource,Store norske leksikon,Arbeidstegning,https://snl.no/arbeidstegning,arbeidstegning,,
+,resource,Store norske leksikon,Projeksjonstegning,https://snl.no/projeksjonstegning,arbeidstegning,,
+,resource,Store norske leksikon,Standard,https://snl.no/standard,standard,,
+,resource,Store norske leksikon,Standard Norge,https://snl.no/Standard_Norge,standard,,
+,resource,Store norske leksikon,Kalkulasjon,https://snl.no/kalkulasjon,kalkulasjon,,
+,resource,Store norske leksikon,Faste kostnader,https://snl.no/faste_kostnader,kalkulasjon,,
+,resource,Store norske leksikon,Selvkost,https://snl.no/selvkost,kalkulasjon,,
+,resource,Store norske leksikon,Fagspråk,https://snl.no/fagspr%C3%A5k,fagterminologi,,
+,resource,Store norske leksikon,Sjødyktighet,https://snl.no/sj%C3%B8dyktighet,sjodyktighet,,
+,resource,Store norske leksikon,Luke – åpning i skipsdekk,https://snl.no/luke_-_%C3%A5pning_i_skipsdekk,luker-vanntett,,
+,resource,Store norske leksikon,Lukekarm,https://snl.no/lukekarm,luker-vanntett,,
+,resource,Store norske leksikon,Matros,https://snl.no/matros,sjoklargjoring,,
+,resource,Store norske leksikon,Skipsmotormekaniker,https://snl.no/skipsmotormekaniker,sjoklargjoring,,
+,resource,Store norske leksikon,Sjakkel,https://snl.no/sjakkel,stropping-anhuking-signal,,
+,resource,Store norske leksikon,Kran – anleggsteknikk,https://snl.no/kran_-_anleggsteknikk,stropping-anhuking-signal;arbeidsutstyr-sikkerhetsopplaering;kraner-vinsjer,,
+,resource,Store norske leksikon,Forskrift om utførelse av arbeid,https://snl.no/forskrift_om_utf%C3%B8relse_av_arbeid,arbeidsutstyr-sikkerhetsopplaering;kontroll-arbeidsutstyr,,
+,resource,Store norske leksikon,Tau – tauverk,https://snl.no/tau_-_tauverk,tauverk,,
+,resource,Store norske leksikon,Pålestikk,https://snl.no/p%C3%A5lestikk,tauverk,,
+,resource,Store norske leksikon,Spleis – tauverk,https://snl.no/spleis_-_tauverk,tauverk,,
+,resource,Store norske leksikon,Vaier,https://snl.no/vaier,vaier,,
+,resource,Store norske leksikon,Vaierspleis,https://snl.no/vaierspleis,vaier,,
+,resource,Store norske leksikon,Talje,https://snl.no/talje,talje-blokk,,
+,resource,Store norske leksikon,Blokk – teknikk,https://snl.no/blokk_-_teknikk,talje-blokk,,
+,resource,Store norske leksikon,Vinsj,https://snl.no/vinsj,kraner-vinsjer,,
+,resource,Store norske leksikon,Stuer,https://snl.no/stuer,lasting-stuing,,
+,resource,Store norske leksikon,Farlig last,https://snl.no/farlig_last,lasting-stuing,,
+,resource,Store medisinske leksikon,Ergonomi,https://sml.snl.no/ergonomi,ergonomi,,

@@ -1,0 +1,247 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Trevirke og fuktkontroll;Varmetransport;Inneklima og bygningsskader;Isolering og tetting av klimaskallet;Materialegenskaper og bruksområder;Byggeskikk, stilarter og kulturarv;Lyd- og brannkonstruksjoner;Eldre bygningsmasse, fredet og vernet;Helsefremmende inneklima",,,
+,config,,title,"Materialegenskaper, varmeisolering og tetting",,,
+,config,,description,"Trevirke og fuktmåling, varmetransport, inneklima og byggskader, isolering og tetting av klimaskallet, materialvalg, byggeskikk og stilarter, lyd- og brannkonstruksjoner, eldre hus, fredet og vernet, og helsefremmende inneklima i tømrerfaget — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-ba-tomrer-materialer-isolering-tetting-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"materialegenskaper, varmeisolering og tetting, programfag på Vg2 tømrer (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"tror dampsperra skal på den kalde siden, eller blander dampsperre, dampbrems og vindsperre; tror trevirke er tørt nok når det føles tørt; tror virket krymper så snart det begynner å tørke; tror en høy U-verdi betyr god isolasjon; blander varmeledning, konveksjon og stråling; tror tykkere isolasjon hjelper selv om sjiktet er utett; blander muggsopp og hussopp; blander luftlyd og trinnlyd; tror trekonstruksjoner ikke kan ha brannmotstand; blander fredet og vernet; blander rehabilitering og restaurering; eller kaller alt med løvsagarbeid dragestil",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 tømrer og har materialegenskaper, varmeisolering og tetting som ett av tre programfag, ved siden av konstruksjoner og klimaskall og vinduer, dører og innvendig arbeid. Hent eksemplene fra tømrerfaget, gjerne fra elevens egen praksisbedrift (yrkesfaglig fordypning): nybygg, etterisolering, rehabilitering av eldre hus og skader som må utbedres. Faget vurderes med standpunktkarakter, og alle elevene skal opp til en lokal tverrfaglig praktisk eksamen i de tre programfagene, med forberedelsesdel. Praktiske mål, som å måle trefuktighet, isolere og tette klimaskallet og bygge lyd- og brannvegger, kan ikke gjøres i samtalen: la eleven planlegge, velge materialer og metode, beregne, vurdere kvaliteten og dokumentere, og lat aldri som du kan se eleven utføre noe. Krav til U-verdier, brannmotstand, lyd og radon står i TEK17 og veiledningen, og produktdata står i produsentens anvisninger; treet oppgir ingen slike krav, og eleven skal sjekke dem der. Lover, forskrifter og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Direktoratet for byggkvalitet, kommunen, kulturminnemyndighetene og produsentens anvisninger og sikkerhetsdatablader, før de brukes på en ekte arbeidsplass. Noen begreper, som trevirke, materialegenskaper og kulturarv, er repetisjon fra Vg1-faget praktisk yrkesutøvelse, og fukt, klimaskall, varmetransport og lydisolering går igjen i de to andre tømrerfagene: ta utgangspunkt i det eleven kan, og gå dypere der målene i dette faget ber om det. Noen elever kommer fra Vg1 studiespesialisering og har ikke hatt bygg- og anleggsteknikk på Vg1: forklar da grunnbegrepene fra start.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 tømrer",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,TMF2Z03,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,"materialegenskaper, varmeisolering og tetting; tømrer; tømrerfaget; bygg- og anleggsteknikk; BA; programfag Vg2; TMF2Z03; trevirke; årringer; kjerneved; yteved; fibermetningspunkt; trefuktighet; trefuktighetsmåler; varmetransport; U-verdi; varmetap; kuldebro; luftlekkasje; inneklima; ventilasjon; byggskade; muggsopp; hussopp; råte; radon; klimaskall; dampsperre; dampbrems; vindsperre; mineralull; etterisolering; energieffektivisering; limtre; massivtre; OSB; gipsplate; laft; stavverk; sveitserstil; dragestil; funksjonalisme; tradisjonshåndverk; lydisolering; brannmotstand; branntetting; kutterflis; linoljemaling; bygningsvern; fredet; vernet; avgassing; hygroskopisk",,,
+,config,,updated,2026-12-09,,,
+fukt,concept,Trevirke og fuktkontroll,"Relativ fuktighet, duggpunkt og kondens","Relativ fuktighet: hvor mye vanndamp lufta inneholder i forhold til det den maksimalt kan holde ved samme temperatur, oppgitt i prosent.
+Duggpunkt: temperaturen lufta må kjøles ned til for at vanndampen begynner å bli til vann.
+Kondens: vann som dannes når fuktig luft kjøles ned under duggpunktet, for eksempel på en kald flate inne i en vegg eller på et kaldt rør.",,,"Bruk eksempler fra tømrerarbeid: kondens på innsiden av vindsperra, dogg på et kaldt vindu, fuktig luft fra et bad."
+trevirke,concept,Trevirke og fuktkontroll,Trevirke og trefuktighet,"Trevirke: veden i et tre, det vil si alt under barken, bygd opp av celler bundet sammen av lignin.
+Trefuktighet: hvor mye vann trevirket inneholder, oppgitt i prosent av tørrvekten og målt med trefuktighetsmåler.
+Svelling og krymping: trevirke tar opp og avgir fukt etter luftfuktigheten og sveller eller krymper; under fibermetningspunktet, rundt 30 prosent, endrer det dimensjon.",fukt,,"Spør hvorfor et bord som tørker etter montering, får sprekker eller åpne fuger."
+treets-oppbygning,concept,Trevirke og fuktkontroll,"Årringer, kjerneved og yteved","Årring: et vekstlag i stammen fra ett år, med lys vårved fra første del av vekstsesongen og mørkere sommerved fra siste del.
+Kjerneved: den eldre, innerste delen av veden, som ikke lenger leder vann, inneholder mindre vann og er mer holdbar.
+Yteved: den ytre, lysere delen av veden, som leder vann og er mindre holdbar.",trevirke,,"Spør hvorfor kjerneved av furu er bedre til en utvendig konstruksjon enn yteved, og hvorfor det ikke synes forskjell hos gran."
+torking-trelast,concept,Trevirke og fuktkontroll,Tørking av trelast og fibermetningspunktet,"Fritt og bundet vann: i rått virke ligger vannet både fritt i cellehulrommene og bundet i celleveggene; det frie vannet fordamper først.
+Fibermetningspunkt: fuktigheten, rundt 30 prosent av tørrvekten, der cellehulrommene er tomme og celleveggene begynner å tørke; først da krymper virket.
+Tørket trelast: trelast tørkes vanligvis ned til 10–12 prosent fuktighet.",trevirke,,Spør hvorfor rått virke ikke krymper før det har tørket ned til rundt 30 prosent.
+maling-trefuktighet,concept,Trevirke og fuktkontroll,Måling av trefuktighet,"Trefuktighetsmåler: et instrument som måler fuktigheten i trevirke, oftest ved å stikke to elektroder inn i virket og måle den elektriske motstanden, som omregnes til trefuktighet.
+Måleprinsipp uten elektroder: noen målere bruker et elektromagnetisk felt og trevirkets dielektriske egenskaper.",trevirke,,"Spør hvorfor eleven bør måle flere steder og i ulik dybde, og hvorfor måleren må stilles inn på riktig treslag."
+gjore-rede-trevirke,skill,Trevirke og fuktkontroll,Gjøre rede for trevirkets oppbygning,"forklare hvordan trevirket er bygd opp av celler, årringer, kjerneved og yteved, og hvordan oppbygningen påvirker styrke, holdbarhet, svelling og krymping og hvordan virket bør brukes.",treets-oppbygning;torking-trelast,,"Spør hvorfor et bord som tørker, kan krumme seg, og hvordan eleven bruker årringene til å legge bordet riktig vei."
+kontrollere-fukt,skill,Trevirke og fuktkontroll,Kontrollere fuktigheten i en trekonstruksjon,"planlegge og gjennomføre fuktmåling i en trekonstruksjon før den lukkes: velge målepunkter, måle og lese av, sammenligne med kravet i beskrivelsen eller anvisningen, og bestemme om konstruksjonen må tørke mer.",maling-trefuktighet;gjore-rede-trevirke,,"Du kan ikke se målingen. La eleven forklare hvor hen ville målt i et bjelkelag og en yttervegg før plater og dampsperre settes opp, og hvordan resultatet skal dokumenteres. Be eleven finne kravet i beskrivelsen eller produsentens anvisning."
+varmetransport,concept,Varmetransport,Varmetransport,"Varmeledning: varme som går gjennom et materiale fra den varme til den kalde siden.
+Konveksjon: varme som flyttes med strømmende luft eller vann.
+Varmestråling: varme som overføres som infrarød stråling, uten at noe stoff må være i mellom.",,,"Bruk eksempler fra huset: varme som ledes gjennom en stender, kald luft som trekker inn ved en fuge, sol som varmer en vegg."
+varmeisolasjon,concept,Varmetransport,Varmeisolasjon og U-verdi,"Varmeisolasjon: materiale eller sjikt i en bygningsdel som skal hindre at varme slipper gjennom, som mineralull eller trefiberisolasjon.
+U-verdi: hvor mye varme som går gjennom én kvadratmeter av en bygningsdel når temperaturforskjellen er én grad, målt i W/(m²·K); jo lavere U-verdi, jo bedre isolerer bygningsdelen.",varmetransport,,"Spør hvorfor stille luft i mineralull isolerer, og hvorfor våt isolasjon isolerer dårlig."
+kuldebro,concept,Varmetransport,Kuldebro,"Kuldebro: et parti av en isolert bygningsdel eller et anlegg som er vesentlig dårligere isolert enn resten, og som gir varmetap og kan gi kondens.",varmeisolasjon,,"Spør hvor det lett oppstår kuldebroer i en trevegg, for eksempel ved stendere, losholter og overgangen mellom vegg og bjelkelag."
+infiltrasjon,concept,Varmetransport,Luftlekkasje og infiltrasjonstap,"Luftlekkasje: luft som strømmer gjennom utettheter i klimaskallet, som fuger, skjøter og gjennomføringer.
+Infiltrasjonstap: varmetapet fra luftskifte utenom ventilasjonen, altså luftlekkasje gjennom utettheter.",varmetransport,,Spør hvorfor en vegg med tykk isolasjon likevel kan være kald hvis vindsperra har åpne skjøter.
+beregne-varmetap,skill,Varmetransport,Regne ut varmetapet gjennom en bygningsdel,"regne ut varmetapet gjennom en bygningsdel som U-verdi ganger areal ganger temperaturforskjell, og sammenligne to løsninger, for eksempel en vegg før og etter etterisolering.",varmeisolasjon,,"Gi eleven U-verdier fra et produktark eller en oppgave, og la hen regne ut varmetapet i watt for en vegg på 10 m² når det er 20 grader inne og −10 grader ute. Ikke oppgi U-verdikrav fra TEK17; be eleven slå dem opp."
+utforske-varmetransport,skill,Varmetransport,Utforske varmetransporten i materialer og konstruksjoner,"utforske hvordan varme går gjennom ulike materialer og konstruksjoner, for eksempel ved å sammenligne U-verdier, se på bilder fra et termografikamera eller måle overflatetemperaturer, og forklare hva som er ledning, konveksjon og stråling.",kuldebro;infiltrasjon;beregne-varmetap,,Du kan ikke se målingene. La eleven beskrive et forsøk eller et termografibilde og forklare hva de kalde feltene viser.
+inneklima,concept,Inneklima og bygningsskader,Inneklima og ventilasjon,"Inneklima: samlebegrep for blant annet luftkvalitet og temperatur innendørs.
+Ventilasjon: luftfornyelse i oppholdsrom, som fjerner fukt og forurensning; mekanisk ventilasjon bruker vifter, naturlig ventilasjon bruker oppdrift og vind.",,,"Spør hva som skjer med fuktigheten i et tett, nytt hus hvis ventilasjonen er slått av."
+byggskade,concept,Inneklima og bygningsskader,Byggskade og fuktskade,"Byggskade: skade på et byggverk som skyldes feil i prosjektering, utførelse eller materialer, og som oppdages etter overtakelsen; normal slitasje er ikke byggskade.
+Fuktskade: den vanligste byggskaden, der vann eller fukt i konstruksjonen gir mugg, sopp, råte og dårlig inneklima.",fukt,,"Spør hvilke deler av et hus som har hatt flest skader, og hvorfor."
+mugg-sopp,concept,Inneklima og bygningsskader,Muggsopp og hussopp,"Muggsopp: mikroskopiske sopper som vokser ved høy fuktighet på overflater med næring, og som sprer sporer som kan gi allergiske reaksjoner.
+Hussopp: samlebetegnelse på sopper som bryter ned fuktig treverk i bygninger, slik at veden blir sprø, brun og sprekker opp i terninger.",byggskade,,"Spør hva muggsopp og hussopp trenger for å vokse, og hvilken av dem som svekker konstruksjonen."
+rate-korrosjon,concept,Inneklima og bygningsskader,Råte og korrosjon,"Råte: nedbrytning av tre og andre organiske materialer på grunn av soppangrep, som krever fukt over tid.
+Korrosjon: at metall løses opp ved elektrokjemiske reaksjoner; rust er korrosjon på jern og stål.
+Galvanisk korrosjon: korrosjon som oppstår når to ulike metaller er i kontakt med fukt, slik at det uedleste metallet tæres.",fukt,,Spør hva som skjer med spikerslag og bjelkeender som står i fuktig mur over tid.
+radon,concept,Inneklima og bygningsskader,Radon,"Radon: en radioaktiv, usynlig og luktfri gass som dannes i berggrunnen og kan sive inn i hus gjennom utettheter mot grunnen; den øker risikoen for lungekreft.",,,"Spør hvordan tømreren kan bidra til et radonsikkert hus, for eksempel med tett gulv mot grunnen og tette gjennomføringer. Grenseverdier og krav står i TEK17 og hos Direktoratet for strålevern og atomsikkerhet; be eleven sjekke dem der."
+gjore-rede-skader,skill,Inneklima og bygningsskader,Gjøre rede for årsaker til dårlig inneklima og bygningsskader,"forklare typiske årsaker til dårlig inneklima og bygningsskader, som lekkasjer, kondens, byggfukt, manglende lufting, dårlig ventilasjon og radon, og knytte hver årsak til de skadene den gir.",inneklima;mugg-sopp;rate-korrosjon;radon,,"Gi eleven et tilfelle, for eksempel muggflekker i hjørnet av et soverom i en eldre enebolig, og la hen finne mulige årsaker."
+vurdere-tiltak-skade,skill,Inneklima og bygningsskader,Vurdere tiltak mot dårlig inneklima og bygningsskader,"vurdere tiltak som utbedrer eller forebygger en bygningsskade eller et dårlig inneklima, som å finne og stoppe fuktkilden, skifte skadet materiale, bedre luftingen og tettingen, og begrunne hvilket tiltak som bør komme først.",gjore-rede-skader,,Spør hvorfor det ikke hjelper å skifte en muggen plate hvis fuktkilden ikke er funnet. Ved mistanke om helsefarlig mugg eller asbest skal eleven be om hjelp fra fagfolk.
+klimaskall,concept,Isolering og tetting av klimaskallet,"Klimaskall, vindsperre og dampsperre","Klimaskall: de delene av bygget som skiller inneklimaet fra uteklimaet: yttervegger, tak, gulv mot grunn, vinduer og dører.
+Vindsperre: et lufttett sjikt på utsiden av isolasjonen som hindrer kald luft i å blåse inn i den.
+Dampsperre: et sjikt, ofte plastfolie, på den varme siden av isolasjonen som hindrer fuktig inneluft i å trenge inn i konstruksjonen og kondensere.",fukt;varmeisolasjon,,"Spør hvilken side av isolasjonen dampsperra og vindsperra skal på, og hvorfor dampsperra skal på den varme siden."
+dampbrems,concept,Isolering og tetting av klimaskallet,Dampbrems,"Dampbrems: et sjikt med vanndampmotstand som slipper gjennom mer vanndamp enn en dampsperre, men mindre enn en vindsperre; det brukes der konstruksjonen skal kunne tørke innover.",klimaskall,,"Spør når en dampbrems kan være bedre enn en dampsperre, og hvem som bestemmer det i et prosjekt."
+isolasjonsmaterialer,concept,Isolering og tetting av klimaskallet,Isolasjonsmaterialer,"Mineralull: glassull eller steinull, laget ved at glass eller stein smeltes og spinnes til fibre; isolerer mot varmetap og demper lyd, og tyngre plater tåler trykk.
+Ekspandert polystyren (EPS): en celleplast med mange små hulrom som gjør den lett og varmeisolerende.
+Cellegummi: et fleksibelt isolasjonsmateriale med lukkede celler, mye brukt på kalde rør.",materialegenskaper,,"Spør hvilket isolasjonsmateriale tømreren bruker i en vegg i bindingsverk, under et gulv på grunn og i et brannskille, og hvorfor."
+lufttetting,concept,Isolering og tetting av klimaskallet,Lufttetting av klimaskallet,"Lufttett sjikt: et sammenhengende sjikt som hindrer luftlekkasje gjennom klimaskallet; i en trevegg er det oftest dampsperra innvendig og vindsperra utvendig.
+Skjøter og gjennomføringer: overlapp, tape, klemlekter og mansjetter som gjør sjiktet tett der det er skjøtt eller gjennomhullet, for eksempel ved rør, kabler og vinduer.",klimaskall;infiltrasjon,,"Spør hvor det oftest blir hull i dampsperra under byggingen, og hvordan de tettes."
+energieffektivisering,concept,Isolering og tetting av klimaskallet,Energieffektivisering,"Energieffektivisering: å oppnå samme komfort og ytelse med mindre energi, for eksempel ved å etterisolere, tette klimaskallet, isolere rør, regulere varme og ventilasjon bedre eller bytte til en varmekilde med høyere virkningsgrad.
+Investering og drift: et energisparende tiltak koster ofte mer å kjøpe, men mindre å drive; om det lønner seg, avhenger av hvor mye som spares over tid.",varmeisolasjon,,"Spør hvilke energitiltak tømreren selv kan gjøre i en eldre enebolig, og hvilke som må gjøres av andre fag."
+etterisolering,concept,Isolering og tetting av klimaskallet,Etterisolering,"Etterisolering: å forbedre varmeisolasjonen i en eksisterende bygning, utvendig, innvendig eller ved å blåse eller legge isolasjon inn i hulrom; den endrer temperatur- og fuktforholdene i konstruksjonen og kan gi dårligere uttørking.",energieffektivisering;klimaskall,,Spør hvorfor utvendig etterisolering ofte er tryggere for fukt enn innvendig.
+velge-isolering,skill,Isolering og tetting av klimaskallet,Velge løsninger for isolering og tetting av klimaskallet,"velge isolasjonsmateriale, tykkelse, dampsperre eller dampbrems og vindsperre for en bygningsdel, og begrunne valget ut fra varmetap, fukt, brann, lyd og produsentens anvisning.",isolasjonsmaterialer;dampbrems;lufttetting;beregne-varmetap,,La eleven velge løsning for et skrått tak med isolasjon mellom sperrene. Be eleven sjekke kravene i TEK17 og produsentens anvisning før de brukes.
+isolere-tette,skill,Isolering og tetting av klimaskallet,Planlegge isolering og tetting av klimaskallet,"planlegge isolering og tetting av en vegg, et tak eller et gulv: fylle hulrommene uten åpninger og sammenpressing, montere vind- og dampsperre med overlapp og tetting av skjøter og gjennomføringer, og kontrollere før konstruksjonen lukkes.",velge-isolering;etterisolering,,"Du kan ikke se eleven arbeide. La eleven beskrive rekkefølgen for å isolere og tette en yttervegg med et vindu og to stikkontakter, og spør hva hen kontrollerer før platene settes opp."
+materialegenskaper,concept,Materialegenskaper og bruksområder,Byggevarer og materialegenskaper,"Byggevare: et produkt som bygges inn i et byggverk og har betydning for byggverkets egenskaper, som trelast, gipsplater, betong, stål og isolasjon.
+Materialegenskap: hvordan et materiale oppfører seg, for eksempel styrke, vekt, fuktopptak, brannegenskaper, varmeisolasjon og holdbarhet.",,,"Bruk materialer fra tømrerfaget: konstruksjonsvirke, limtre, plater, isolasjon, gips og festemidler."
+konstruksjonsvirke,concept,Materialegenskaper og bruksområder,Konstruksjonsvirke og fasthetsklasser,"Konstruksjonsvirke: trelast som er styrkesortert for bruk i bærende konstruksjoner.
+C-klasse: fasthetsklassen merket på virket; C14 til forskaling og stillas, C18 til mindre bærende konstruksjoner, C24 er standardklassen til bjelkelag, stendere og taksperrer, og C30 brukes ved store spenn.",materialegenskaper,,"Spør hva som kan skje hvis et bjelkelag bygges av C14-virke i stedet for C24, og hvor tømreren ser klassen."
+bygningsplater,concept,Materialegenskaper og bruksområder,Bygningsplater,"Gipsplate: bygningsplate av gips med kartong på begge sider, mye brukt som kledning på vegger og i himlinger og i konstruksjoner med krav til lyd og brann.
+Sponplate: plate av trespon limt og presset sammen.
+OSB-plate: plate av lange, tynne trespon presset sammen med lim; OSB/3 kan brukes bærende i fuktige forhold.
+Kryssfiner: plate av tynne lag finer limt med fibrene på kryss.",materialegenskaper,,"Spør hvilken plate eleven ville valgt bak et kjøkken der det skal henge tunge overskap, og hvorfor."
+limtre-massivtre,concept,Materialegenskaper og bruksområder,Limtre og massivtre,"Limtre: laminert trevirke limt sammen av lameller med fibrene i samme retning, som gir stor styrke og formstabilitet og bjelker i nær sagt alle former og dimensjoner.
+Massivtre: store, prefabrikkerte treelementer som brukes i vegger, etasjeskillere og tak, både bærende og ikke-bærende.",materialegenskaper,,Spør hva som gjør limtre mer formstabilt enn en heltrebjelke med samme mål.
+materialer-bruk,fact,Materialegenskaper og bruksområder,Materialer og typiske bruksområder,"C24 konstruksjonsvirke: bjelkelag, stendere og taksperrer
+C14 konstruksjonsvirke: forskaling, stillas og enkle ikke-bærende skillevegger
+OSB/3: bærende plater i fuktige forhold
+gipsplate: kledning på vegger og i himlinger, og i konstruksjoner med krav til lyd og brann
+mineralull: varmeisolasjon og lydisolasjon i vegger, tak og gulv
+limtre: bjelker og søyler med store spenn
+kjerneved av furu: utvendige konstruksjoner der holdbarhet uten impregnering er ønsket",konstruksjonsvirke;bygningsplater;isolasjonsmaterialer;limtre-massivtre,,"Spør hvorfor C14 ikke brukes i et bjelkelag, og hva som skjer hvis en vanlig gipsplate brukes der det trengs en brannplate."
+utforske-materialer,skill,Materialegenskaper og bruksområder,Utforske egenskapene til byggematerialer,"utforske egenskaper ved byggematerialer, som vekt, fuktopptak, styrke, stivhet, brannegenskaper og isolasjonsevne, med enkle forsøk eller produktark, og sammenligne materialene.",materialegenskaper;trevirke,,"Du kan ikke se forsøkene. La eleven planlegge et enkelt forsøk, for eksempel å veie bitar av gran, OSB og gips før og etter et døgn i fuktig luft, og forklare resultatet."
+vurdere-materialvalg,skill,Materialegenskaper og bruksområder,Vurdere materialer og bruksområder,"vurdere hvilke materialer som passer til en bygningsdel ut fra krav til styrke, fukt, brann, lyd, varme, pris, miljø og holdbarhet, og begrunne valget.",materialer-bruk;utforske-materialer,,Gi eleven to alternative løsninger for et undergulv eller en vindtetting og la hen vurdere dem mot hverandre.
+kulturarv-byggeskikk,concept,"Byggeskikk, stilarter og kulturarv","Byggeskikk, kulturminne, fredet og vernet","Byggeskikk: måten det har vært bygget på over tid på et bestemt sted, med typiske materialer, former og teknikker.
+Kulturminne: spor etter menneskelig virksomhet i fysiske miljøer, som eldre hus og anlegg.
+Fredet: vernet etter kulturminneloven, enten automatisk fordi kulturminnet er eldre enn 1537 (samiske fra 1917 eller eldre), eller ved særskilt vedtak; inngrep krever tillatelse fra kulturminnemyndighetene.
+Vernet (regulert til bevaring): bevart gjennom kommunens planer etter plan- og bygningsloven; vernet er svakere enn fredning.",,,"Bruk eksempler fra trehusbygging: laftede stuer, stavkirker, sveitserhus og funkishus."
+byggemater,concept,"Byggeskikk, stilarter og kulturarv",Byggemåter i tre,"Laft: veggkonstruksjon av liggende tømmer der stokkene legges med rot- og toppenden vekselvis til hver side og holdes sammen ved sammenføyninger i hjørnene; den dominerende byggemåten i Norge gjennom middelalderen og fram til slutten av 1800-tallet.
+Bindingsverk: veggkonstruksjon med et rammeverk av stående stendere eller stolper som står på en svill og bærer en rem, og som må fylles eller kles for å bli tett; lett bindingsverk isolert med mineralull er den vanlige typen i dag.
+Stavverk: den eldste byggeteknikken i tre, en skjelettkonstruksjon med bærende staver og stående planker imellom, best kjent fra stavkirkene.",kulturarv-byggeskikk,,"Spør hvorfor laft ble så utbredt i Norge, og hva setning betyr for et nytt laftehus."
+stilarter-tre,fact,"Byggeskikk, stilarter og kulturarv",Stilarter i norsk trearkitektur,"sveitserstil: samlebegrep for trearkitektur fra omkring 1840–1910, med store takutstikk, synlige konstruksjoner og løvsagarbeid
+dragestil: fra slutten av 1800-tallet, med dyreornamentikk og dragehoder etter forbilde fra stavkirkene
+jugendstil: fra 1890-tallet til 1914, med organiske former
+funksjonalisme: fra 1920 til 1940, der form skal følge funksjon og alt overflødig tas bort",kulturarv-byggeskikk,,"Spør hvilke av stilene eleven kan se i sitt eget nærmiljø, og hvilke detaljer som avslører dem."
+tradisjonshandverk,concept,"Byggeskikk, stilarter og kulturarv",Tradisjonshåndverk,"Tradisjonshåndverk: å lage tradisjonelle produkter hovedsakelig med egne hender, med teknikker, verktøy og materialer som er forankret i en tradisjon.
+Fagets egenart: det som kjennetegner faget, som kunnskap om tre, sammenføyninger og arbeidsmåter, og som bare holdes levende når det brukes.",kulturarv-byggeskikk,,"Knytt fagets egenart til tømrerfaget: tre, sammenføyninger og byggemåter. Spør hvorfor kunnskapen om å lafte eller lage tradisjonelle vinduer forsvinner hvis ingen bruker den."
+tradisjonelle-materialer,concept,"Byggeskikk, stilarter og kulturarv",Tradisjonelle materialer og overflater,"Torvtak: tak tekket med never eller et moderne tettesjikt og torv over, der torva holder tettesjiktet på plass og gir tyngde og isolasjon.
+Tretjære: tjære laget av furuved, brukt til å impregnere tre, f.eks. på stavkirker og takspon.
+Linoljemaling: maling med linolje som bindemiddel, brukt i Norge i flere hundre år på tre, mur og metall.
+Kalkmørtel: mørtel med kalk som eneste bindemiddel, enerådende til mur og puss før sementen kom.",kulturarv-byggeskikk,,Spør hvorfor man ved restaurering av et gammelt trehus ofte bruker linoljemaling og tjære i stedet for moderne produkter.
+identifisere-byggeskikk,skill,"Byggeskikk, stilarter og kulturarv",Identifisere byggeskikker og stilarter,"kjenne igjen byggeskikk og stilart på et hus ut fra byggemåte, materialer, takform, vinduer og detaljer, og plassere det omtrent i tid.",byggemater;stilarter-tre,,"La eleven beskrive et hus hen kjenner, eller gi en beskrivelse i ord, og spør hvilke kjennetegn som peker mot hvilken stil."
+gjore-rede-tradisjon,skill,"Byggeskikk, stilarter og kulturarv",Gjøre rede for hvordan tradisjonelle arbeidsmetoder tar vare på fagets egenart og kulturarv,"forklare hvordan tradisjonelle arbeidsmetoder, verktøy og materialer i faget tar vare på fagets egenart og kulturarven, og hvorfor de brukes ved restaurering.",tradisjonshandverk;tradisjonelle-materialer;identifisere-byggeskikk,,"Bruk eksempler fra tømrerfaget, som lafting og håndhøvlede lister. Spør hva som går tapt om en laftet stue repareres med moderne materialer og metoder."
+lydisolering,concept,Lyd- og brannkonstruksjoner,Lydisolering,"Lydisolering: isolering mot lydforstyrrelser som luftlyd, trinnlyd, strukturlyd og støy fra installasjoner og maskiner.
+Luftlyd: lyd som stemmer og høyttalere sender ut som trykkbølger i lufta, og som går gjennom skillekonstruksjoner, langs flankerende bygningsdeler og gjennom utettheter.
+Trinnlyd: lyd som oppstår når fottrinn og lignende setter bygningskonstruksjonen i svingninger.
+Strukturlyd: lyd som forplanter seg gjennom bygningsdeler, rør og kanaler, f.eks. fra en vifte eller pumpe som står fast i konstruksjonen.",,,"Spør hvorfor en lydvegg mellom to leiligheter må være tett i alle overganger, og hvorfor trinnlyd stoppes best i gulvet."
+lydkonstruksjon,concept,Lyd- og brannkonstruksjoner,Prinsipper for lyddempende konstruksjoner,"Masse: tunge og tette skillekonstruksjoner isolerer bedre mot luftlyd enn lette.
+Brudd i forbindelsen: doble eller forskutte stenderverk og flytende gulv hindrer at lyden går gjennom faste forbindelser.
+Tetthet: små utettheter og lydlekkasjer kan ødelegge mye av lydisoleringen.
+Hulromsdemping: mineralull i hulrommet demper lyden mellom platene.",lydisolering,,Spør hvorfor det hjelper mer å bruke to lag gips på separate stenderverk enn tre lag gips på samme stenderverk.
+brann,concept,Lyd- og brannkonstruksjoner,Brann og branntrekanten,"Brann: en uønsket eller ukontrollert forbrenning, det vil si en kjemisk reaksjon mellom oksygen og et brennbart materiale som avgir varme.
+Branntrekanten: de tre forutsetningene for brann, som er brennbart materiale, tilgang på oksygen og høy nok temperatur. En brann slokker når én av dem fjernes.",,,"Spør hva som er brennbart i en trekonstruksjon, og hva som skjer når brannen får tak i hulrom."
+brannsikring-bygg,concept,Lyd- og brannkonstruksjoner,Brannmotstand og branncelle,"Brannmotstand: hvor mange minutter en bygningsdel tåler brann og fortsatt bærer, holder tett eller isolerer.
+Branncelle: en avgrenset del av bygget der en brann kan utvikle seg uten å spre seg videre i løpet av en fastsatt tid.",brann,,"Spør hvorfor en trevegg kan ha god brannmotstand selv om treet brenner, for eksempel med gipsplater som beskytter konstruksjonen."
+brannhemmende,concept,Lyd- og brannkonstruksjoner,Brannhemmende konstruksjon og branntetting,"Brannhemmende konstruksjon: en konstruksjon som skal tåle brann i et bestemt tidsrom, for eksempel 60 minutter.
+Brannskille: en branntrygg bygningsdel som motstår brann i en viss tid, for eksempel en brannvegg.
+Branntetting: tetting av gjennomføringer for rør, kabler og kanaler i et brannskille med godkjente produkter, slik at skillet holder.",brannsikring-bygg,,Spør hva som skjer med brannmotstanden i en vegg når en elektriker har laget et hull som ikke er tettet. Kravene til brannmotstand står i TEK17 og i produsentenes systembeskrivelser; be eleven sjekke dem der.
+gjore-rede-lyd-brann,skill,Lyd- og brannkonstruksjoner,Gjøre rede for lyddempende og brannhemmende konstruksjoner,"forklare hvordan en vegg eller en etasjeskiller i tre bygges for å dempe lyd og hemme brann, med plater, isolasjon, stenderverk, tetting av overganger og branntetting av gjennomføringer.",lydkonstruksjon;brannhemmende,,"Spør hvorfor lydkrav og brannkrav ofte kan løses med de samme tiltakene, og når de kommer i konflikt."
+bygge-lyd-brann,skill,Lyd- og brannkonstruksjoner,Planlegge bygging av en lyddempende og brannhemmende vegg,"planlegge bygging av en lyd- og brannvegg etter produsentens systembeskrivelse: stenderverk, isolasjon, plater og festemidler, forskjøvne skjøter, tetting mot gulv, tak og vegger og branntetting av gjennomføringer, og kontrollere og dokumentere resultatet.",gjore-rede-lyd-brann,,Du kan ikke se eleven arbeide. La eleven sette opp rekkefølgen for en leilighetsskillevegg og spør hva som kan ødelegge lyd- og brannegenskapene underveis.
+eldre-materialer,concept,"Eldre bygningsmasse, fredet og vernet",Materialer og byggemetoder i eldre hus,"Tømmerhus: laftede hus av liggende tømmer, ofte kledd utvendig med bordkledning.
+Kutterflis: høvelflis som tidligere ble brukt som isolasjon i vegger.
+Linoljemaling: maling med linolje som bindemiddel, brukt i Norge i alle fall fra 1600-tallet og fram til moderne maling tok over på 1900-tallet.
+Kalkmaling: maling med lesket kalk som bindemiddel, som herder ved å reagere med karbondioksid i luften.",byggemater,,"Spør hva eleven kan finne inne i en yttervegg i et hus fra 1920, og hvorfor det er viktig å vite før man river."
+kjemisk-helsefare,concept,"Eldre bygningsmasse, fredet og vernet",Kjemisk helsefare i bygg og anlegg,"Løsemiddelskade: varig skade på hjernen og nervesystemet etter lang tids innånding av organiske løsemidler, for eksempel fra maling, lim og rengjøringsmidler.
+Kontaktallergi: allergisk reaksjon i huden etter kontakt med et stoff, for eksempel epoksy, isocyanater eller sement.
+Asbest: fibrige mineraler som ble brukt i eldre bygningsmaterialer; asbeststøv kan gi kreft og ble forbudt i Norge i 1985.",eldre-materialer,,"Spør hvorfor man må kartlegge asbest og andre miljøgifter før man river eller bygger om i et eldre hus, og hvem som skal gjøre det."
+rehabilitering,concept,"Eldre bygningsmasse, fredet og vernet",Rehabilitering og restaurering,"Rehabilitering: arbeid som setter en eksisterende bygning eller bygningsdel i brukbar stand eller moderniserer den, for eksempel betongrehabilitering og fasaderehabilitering.
+Restaurering: å føre en bygning tilbake til en tidligere tilstand og bevare de opprinnelige eller historiske kvalitetene.",,,"Spør om det er rehabilitering eller restaurering å etterisolere en sveitservilla med ny kledning, og å skifte ett råteskadet bord med et likt bord."
+bygningsvern,concept,"Eldre bygningsmasse, fredet og vernet",Bygningsvern og autentisitet,"Bygningsvern: vern av bygninger med antikvarisk verdi, og pleie og vedlikehold av dem, fra enkle istandsettinger til omfattende restaureringer.
+Autentisitet: at det genuine i bygningen tas vare på, i materialer, teknikker og tradisjoner.",kulturarv-byggeskikk;rehabilitering,,"Spør hvorfor det kan være bedre å reparere et gammelt vindu enn å skifte det ut, sett fra bygningsvernet."
+gjore-rede-eldre,skill,"Eldre bygningsmasse, fredet og vernet",Gjøre rede for materialbruk og byggemetoder i eldre bygningsmasse,"forklare hvilke materialer og byggemetoder som er typiske i eldre hus, hvordan de skiller seg fra dagens, og hva det betyr for reparasjon, etterisolering og helse og sikkerhet når tømreren arbeider i dem.",eldre-materialer;kjemisk-helsefare;gjore-rede-tradisjon,,"Gi eleven et eldre hus i ord, for eksempel et laftet bolighus fra 1880 med kledning og vinduer fra 1950, og spør hva hen må finne ut før arbeidet starter."
+drofte-fredet-vernet,skill,"Eldre bygningsmasse, fredet og vernet",Drøfte forskjellene mellom fredet og vernet kulturminne,"drøfte forskjellen mellom et fredet og et vernet kulturminne, hvem som bestemmer, hva eieren og tømreren kan gjøre med bygningen, og hva det betyr for valg av materialer og metoder.",bygningsvern;gjore-rede-eldre,,"Spør hva tømreren må gjøre før hen skifter vinduer på et hus som er regulert til bevaring, og hva som gjelder hvis huset er fredet. Be eleven sjekke reglene hos kommunen og kulturminnemyndighetene."
+emisjoner,concept,Helsefremmende inneklima,Avgassing fra byggematerialer,"Flyktige organiske forbindelser: kjemiske stoffer, som løsemidler, som fordamper ved romtemperatur og kan avgis fra lim, maling, fugemasse og plater.
+Formaldehyd: en sterkt irriterende gass som brukes i enkelte lim til plater og kan irritere øyne og luftveier.",inneklima,,"Spør hvorfor det lukter i et nytt hus, og hva valg av materialer og god lufting kan gjøre med det."
+hygroskopisk,concept,Helsefremmende inneklima,Hygroskopiske materialer,"Hygroskopisk: at et materiale tar opp fukt fra lufta og avgir den igjen; tre er hygroskopisk og sveller i fuktig luft.
+Fuktbuffring: at hygroskopiske materialer i rommet kan jevne ut svingninger i luftfuktigheten.",trevirke,,Spør hvorfor ubehandlet tre på veggene kan gi jevnere luftfuktighet enn en lakkert eller plastbelagt flate.
+drofte-materialer-inneklima,skill,Helsefremmende inneklima,Drøfte hvordan materialvalg kan gi et helsefremmende inneklima,"drøfte hvilke egenskaper ved materialer som kan gi et helsefremmende inneklima, som lav avgassing, fukttåleevne, fuktbuffring og lett renhold, og veie dem mot pris, holdbarhet og miljø.",emisjoner;hygroskopisk;vurdere-materialvalg;gjore-rede-skader,,"La eleven sammenligne to løsninger for et soverom, for eksempel malt gips og ubehandlet trepanel, og spør hva hen ville anbefalt en kunde med astma. Ikke lov helseeffekter; si at påstander i reklame bør sjekkes."
+,resource,NDLA,Tre som byggemateriale,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tre-som-byggemateriale/6eaa02557e,trevirke,,
+,resource,NDLA,Tørking,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/torking/92ab7b2a6e,torking-trelast,,
+,resource,NDLA,Varmetap,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/varmetap/3db4acce0a,varmetransport,,
+,resource,NDLA,Boliger og energieffektivitet,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/boliger-og-energieffektivitet/2b0bc0b2fb,varmeisolasjon,,
+,resource,NDLA,Klimakonstruksjon,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/klimakonstruksjon/c4820db6d5,klimaskall,,
+,resource,NDLA,Tett bygg,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tett-bygg/3600c451dd,klimaskall,,
+,resource,NDLA,"Isolasjon, EPS",https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/isolasjon-eps/b3a5d60a6b,isolasjonsmaterialer,,
+,resource,NDLA,Isolatøren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/isolatoren/92ed97c432,isolasjonsmaterialer,,
+,resource,NDLA,Tetting av vindsperre,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tetting-av-vindsperre/932a93cbc5,lufttetting,,
+,resource,NDLA,Passivhus,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/passivhus/6b8745eab8,energieffektivisering,,
+,resource,NDLA,Energimerking,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/energimerking/5ed4b249b4,energieffektivisering,,
+,resource,NDLA,Å bygge vegg med isolasjon og tetting,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-bygge-vegg-med-isolasjon-og-tetting/4b32794274,isolere-tette,,
+,resource,NDLA,Kondens og isolasjon,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/kondens-og-isolasjon/1c042ea089,isolere-tette,,
+,resource,NDLA,Trelast,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/trelast/4a26cf68f8,konstruksjonsvirke,,
+,resource,NDLA,Gipsplate,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/gipsplate/8776501ab5,bygningsplater,,
+,resource,NDLA,OSB-plate,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/osb-plate/fcad5a59ab,bygningsplater,,
+,resource,NDLA,Sponplate,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/sponplate/66c36fb581,bygningsplater,,
+,resource,NDLA,Limtrefaget,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/limtrefaget/bf01dd31c6,limtre-massivtre,,
+,resource,NDLA,Kjemisk helsefare,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/kjemisk-helsefare/3a3f4690ba,kjemisk-helsefare,,
+,resource,NDLA,Arbeidsmiljø og kjemikaliebruk,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsmiljo-og-kjemikaliebruk/e08e443dff,kjemisk-helsefare,,
+,resource,Store norske leksikon,Relativ fuktighet,https://snl.no/relativ_fuktighet,fukt,,
+,resource,Store norske leksikon,Duggpunkt,https://snl.no/duggpunkt,fukt,,
+,resource,Store norske leksikon,Kondens,https://snl.no/kondens,fukt,,
+,resource,Store norske leksikon,Trevirke,https://snl.no/trevirke,trevirke;torking-trelast,,
+,resource,Store norske leksikon,Svelling – trevirke,https://snl.no/svelling_-_trevirke,trevirke;torking-trelast;hygroskopisk,,
+,resource,Store norske leksikon,Trefuktighetsmåler,https://snl.no/trefuktighetsm%C3%A5ler,trevirke;maling-trefuktighet,,
+,resource,Store norske leksikon,Årringer,https://snl.no/%C3%A5rringer,treets-oppbygning,,
+,resource,Store norske leksikon,Kjerneved,https://snl.no/kjerneved,treets-oppbygning,,
+,resource,Store norske leksikon,Yteved,https://snl.no/yteved,treets-oppbygning,,
+,resource,Store norske leksikon,Tretørkeanlegg,https://snl.no/tret%C3%B8rkeanlegg,torking-trelast,,
+,resource,Store norske leksikon,Varmeledning,https://snl.no/varmeledning,varmetransport,,
+,resource,Store norske leksikon,Konveksjon – fysikk,https://snl.no/konveksjon_-_fysikk,varmetransport,,
+,resource,Store norske leksikon,Varmestråling,https://snl.no/varmestr%C3%A5ling,varmetransport,,
+,resource,Store norske leksikon,Varmeisolasjon,https://snl.no/varmeisolasjon,varmeisolasjon,,
+,resource,Store norske leksikon,U-verdi,https://snl.no/U-verdi,varmeisolasjon,,
+,resource,Store norske leksikon,Kuldebro – bygningsteknikk,https://snl.no/kuldebro_-_bygningsteknikk,kuldebro,,
+,resource,Store norske leksikon,Infiltrasjonstap,https://snl.no/infiltrasjonstap,infiltrasjon,,
+,resource,Store medisinske leksikon,Inneklima,https://sml.snl.no/inneklima,inneklima,,
+,resource,Store norske leksikon,Ventilasjon,https://snl.no/ventilasjon,inneklima,,
+,resource,Store norske leksikon,Mekanisk ventilasjon,https://snl.no/mekanisk_ventilasjon,inneklima,,
+,resource,Store norske leksikon,Byggskade,https://snl.no/byggskade,byggskade,,
+,resource,Store norske leksikon,Byggfukt,https://snl.no/byggfukt,byggskade,,
+,resource,Store medisinske leksikon,Muggsopp,https://sml.snl.no/muggsopp,mugg-sopp,,
+,resource,Store norske leksikon,Hussopp,https://snl.no/hussopp,mugg-sopp,,
+,resource,Store norske leksikon,Råte,https://snl.no/r%C3%A5te,rate-korrosjon,,
+,resource,Store norske leksikon,Korrosjon,https://snl.no/korrosjon,rate-korrosjon,,
+,resource,Store norske leksikon,Galvanisk korrosjon,https://snl.no/galvanisk_korrosjon,rate-korrosjon,,
+,resource,Store norske leksikon,Radon,https://snl.no/radon,radon,,
+,resource,Store medisinske leksikon,Radon – helsevirkninger,https://sml.snl.no/radon_-_helsevirkninger,radon,,
+,resource,Store norske leksikon,Vindsperre,https://snl.no/vindsperre,klimaskall;lufttetting,,
+,resource,Store norske leksikon,Dampsperre,https://snl.no/dampsperre,klimaskall;lufttetting,,
+,resource,Store norske leksikon,Dampbrems,https://snl.no/dampbrems,dampbrems,,
+,resource,Store norske leksikon,Mineralull,https://snl.no/mineralull,isolasjonsmaterialer;lydkonstruksjon,,
+,resource,Store norske leksikon,Ekspandert plast,https://snl.no/ekspandert_plast,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Isolasjonsmaterialer,https://snl.no/isolasjonsmaterialer,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Energieffektivisering,https://snl.no/energieffektivisering,energieffektivisering,,
+,resource,Store norske leksikon,Energiøkonomisering,https://snl.no/energi%C3%B8konomisering,energieffektivisering,,
+,resource,Store norske leksikon,Etterisolering,https://snl.no/etterisolering,etterisolering,,
+,resource,Store norske leksikon,Byggevarer,https://snl.no/byggevarer,materialegenskaper,,
+,resource,Store norske leksikon,C-merking – konstruksjonsvirke,https://snl.no/C-merking_-_konstruksjonsvirke,konstruksjonsvirke,,
+,resource,Store norske leksikon,Gipsplater,https://snl.no/gipsplater,bygningsplater;brannhemmende,,
+,resource,Store norske leksikon,OSB-plater,https://snl.no/OSB-plater,bygningsplater,,
+,resource,Store norske leksikon,Kryssfinér,https://snl.no/kryssfin%C3%A9r,bygningsplater,,
+,resource,Store norske leksikon,Limtre,https://snl.no/limtre,limtre-massivtre,,
+,resource,Store norske leksikon,Massivtre,https://snl.no/massivtre,limtre-massivtre,,
+,resource,Store norske leksikon,Byggeskikk,https://snl.no/byggeskikk,kulturarv-byggeskikk,,
+,resource,Store norske leksikon,Kulturminner,https://snl.no/kulturminner,kulturarv-byggeskikk,,
+,resource,Store norske leksikon,Bygningsvern,https://snl.no/bygningsvern,kulturarv-byggeskikk;bygningsvern,,
+,resource,Store norske leksikon,Lafting,https://snl.no/lafting,byggemater,,
+,resource,Store norske leksikon,Stavverk,https://snl.no/stavverk,byggemater,,
+,resource,Store norske leksikon,Bindingsverk,https://snl.no/bindingsverk,byggemater,,
+,resource,Store norske leksikon,Sveitserstil,https://snl.no/sveitserstil,stilarter-tre,,
+,resource,Store norske leksikon,Dragestil,https://snl.no/dragestil,stilarter-tre,,
+,resource,Store norske leksikon,Funksjonalisme – arkitektur,https://snl.no/funksjonalisme_-_arkitektur,stilarter-tre,,
+,resource,Store norske leksikon,Tradisjonshåndverk,https://snl.no/tradisjonsh%C3%A5ndverk,tradisjonshandverk,,
+,resource,Store norske leksikon,Torvtak,https://snl.no/torvtak,tradisjonelle-materialer,,
+,resource,Store norske leksikon,Linoljemaling,https://snl.no/linoljemaling,tradisjonelle-materialer;eldre-materialer,,
+,resource,Store norske leksikon,Kalkmørtel,https://snl.no/kalkm%C3%B8rtel,tradisjonelle-materialer,,
+,resource,Store norske leksikon,Lydisolering,https://snl.no/lydisolering,lydisolering;lydkonstruksjon,,
+,resource,Store norske leksikon,Bygningsakustikk,https://snl.no/bygningsakustikk,lydkonstruksjon,,
+,resource,Store norske leksikon,Brann,https://snl.no/brann,brann,,
+,resource,Store norske leksikon,Brannvern,https://snl.no/brannvern,brann,,
+,resource,Store norske leksikon,Brannmotstand,https://snl.no/brannmotstand,brannsikring-bygg,,
+,resource,Store norske leksikon,Branncelle,https://snl.no/branncelle,brannsikring-bygg,,
+,resource,Store norske leksikon,Brannskille,https://snl.no/brannskille,brannhemmende,,
+,resource,Store norske leksikon,Brannklassifisering,https://snl.no/brannklassifisering,brannhemmende,,
+,resource,Store norske leksikon,Kutterflis,https://snl.no/kutterflis,eldre-materialer,,
+,resource,Store norske leksikon,Kalkmaling,https://snl.no/kalkmaling,eldre-materialer,,
+,resource,Store norske leksikon,Asbest,https://snl.no/asbest,kjemisk-helsefare,,
+,resource,Store medisinske leksikon,Løsemiddelskade,https://sml.snl.no/l%C3%B8semiddelskade,kjemisk-helsefare,,
+,resource,Store medisinske leksikon,Kontaktallergi,https://sml.snl.no/kontaktallergi,kjemisk-helsefare,,
+,resource,Store norske leksikon,Rehabilitering – av bygning,https://snl.no/rehabilitering_-_av_bygning,rehabilitering,,
+,resource,Store norske leksikon,Flyktige organiske forbindelser,https://snl.no/flyktige_organiske_forbindelser,emisjoner,,
+,resource,Store medisinske leksikon,Formaldehyd,https://sml.snl.no/formaldehyd,emisjoner,,
+,resource,Store norske leksikon,Sponplater,https://snl.no/sponplater,emisjoner,,
+,resource,Store norske leksikon,Hygroskopisk,https://snl.no/hygroskopisk,hygroskopisk,,
+,resource,Store norske leksikon,Trinnlyd,https://snl.no/trinnlyd,lydisolering,,

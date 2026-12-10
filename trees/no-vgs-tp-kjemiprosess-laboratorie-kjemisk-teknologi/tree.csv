@@ -1,0 +1,242 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,Enhetsoperasjoner og utstyr;Sammenhengen mellom enhetsoperasjonene;Hva styrer kjemiske reaksjoner;Fysikk og kjemi i prosessen;Masse- og energibalanser;Trykktap i rørsystemer;Varme- og energibalanse;Miljøvennlig produksjon og bærekraftig utvikling,,,
+,config,,title,Kjemisk teknologi,,,
+,config,,description,"Enhetsoperasjoner og sammenhengen mellom dem, hva som styrer kjemiske reaksjoner, fysikk og kjemi i prosessen, masse- og energibalanser, trykktap, varmebalanse og miljøvennlig produksjon på Vg2 kjemiprosess og laboratoriefag — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,natural-sciences,,,
+,config,,storageKey,no-vgs-tp-kjemiprosess-laboratorie-kjemisk-teknologi-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"kjemisk teknologi, programfag på Vg2 kjemiprosess og laboratoriefag (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"blander varme og temperatur; blander masse og vekt, og massestrøm og volumstrøm; glemmer enheter eller blander kJ og kW; regner temperatur i celsius der formelen krever kelvin; tror en katalysator forbrukes eller flytter likevekten; blander reaksjonsfart og likevekt; blander eksoterm og endoterm; blander kokepunkt og damptrykk; blander viskositet og massetetthet; tror trykket i et rør er likt overalt; blander laminær og turbulent strømning; blander utbytte og renhet; og tror masse kan forsvinne i en prosess",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 kjemiprosess og laboratoriefag og har kjemisk teknologi som ett av tre programfag; de andre, produksjon og tjenester og analyse, dokumentasjon og kvalitet, handler om å kjøre prosesser, flytskjemaer, måle-, styre- og reguleringsutstyr, start og stopp, regulering, optimalisering, skjermbasert styring, feilkilder, vedlikehold og fagterminologi, og om kjemi, analysemetoder, kalibrering, prøvetaking, støkiometri, usikkerhet, miljøtester, mikrobiologi, datablader og risiko, internkontroll og kvalitet og yrkesfellesskap. Eksemplene skal hentes fra arbeidet til fagoperatører i kjemiprosessfaget og faglaboranter (laboratoriefaget) i prosessindustri som kjemisk industri, metallverk, næringsmiddel- og legemiddelindustri, og i laboratorier, gjerne fra elevens egen praksis. Faget vurderes med standpunktkarakter, og elevene skal opp til en lokal tverrfaglig praktisk eksamen med forberedelsesdel der de felles programfagene på Vg2 kjemiprosess og laboratoriefag inngår. Praktiske mål, som forsøk med trykktap i et rørsystem og varmebalanse i en varmeveksler, kan ikke gjøres i samtalen: la eleven planlegge, forklare, begrunne, beregne, vurdere og dokumentere, og lat aldri som du kan se eleven utføre noe eller se anlegget eller forsøksoppsettet. Treet erstatter ikke opplæring med instruktør: kjemikalier, prosessutstyr og laboratorieutstyr skal læres praktisk under tilsyn, og eleven skal følge bedriftens prosedyrer og fabrikantens dokumentasjon. Lover, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Arbeidstilsynet, DSB, Miljødirektoratet eller Lovdata, før de brukes i en ekte sak. Noen begreper er repetisjon fra Vg1-fagene produksjon og tjenester, konstruksjons- og styringsteknikk og produktivitet og kvalitetsstyring, som trykk, flytskjema, bærekraftig utvikling og varmevekslere: ta utgangspunkt i det eleven kan fra før, og gå dypere der målene i dette faget ber om det.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 kjemiprosess og laboratoriefag",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,KPL2Z02,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,technology-industry,,,
+,config,,keywords,kjemisk teknologi; kjemiprosess og laboratoriefag; teknologi- og industrifag; KPL; programfag Vg2; kjemiprosessfaget; laboratoriefaget; enhetsoperasjon; destillasjon; filtrering; varmeveksler; reaktor; pumpe; kjemisk reaksjon; reaksjonsfart; katalysator; kjemisk likevekt; Le Châteliers prinsipp; massebalanse; energibalanse; utbytte; trykktap; Bernoulliligningen; varmekapasitet; varmeoverføring; virkningsgrad; grønn kjemi; energigjenvinning; bærekraftig utvikling,,,
+,config,,updated,2026-12-09,,,
+enhetsoperasjon,concept,Enhetsoperasjoner og utstyr,Enhetsoperasjoner i prosessanlegg,"Enhetsoperasjon: et grunnleggende fysisk eller kjemisk trinn som går igjen i mange prosessanlegg, f.eks. destillasjon, filtrering, fordamping, tørking, blanding og varmeveksling. Et prosessanlegg settes sammen av slike trinn, og blokk- og flytskjemaet viser hvordan de henger sammen.
+Masse- og energibalanse: det som går inn i et trinn, må komme ut eller hope seg opp, både for stoff og for energi.",,,"Spør hvilke enhetsoperasjoner som finnes i praksisbedriften eller skolens anlegg, og hva hver av dem gjør med stoffene."
+destillasjon,concept,Enhetsoperasjoner og utstyr,Destillasjon og destillasjonskolonne,"Destillasjon: en metode for å skille stoffer i en væskeblanding fra hverandre eller rense en væske, ved at væsken blir til damp som så kondenseres; metoden bygger på at stoffene har ulike kokepunkt.
+Destillasjonskolonne: en høy beholder der damp stiger opp og væske renner ned, slik at stoffene med lavest kokepunkt samles i toppen og stoffene med høyest kokepunkt i bunnen.
+Azeotrop blanding: en blanding som ikke kan skilles fullstendig med vanlig destillasjon.",enhetsoperasjon,,"Bruk eksempler som brennevin, råolje som skilles i fraksjoner og løsemidler som gjenvinnes."
+mekanisk-separasjon,concept,Enhetsoperasjoner og utstyr,Filtrering og annen mekanisk separasjon,"Filtrering: å skille ut faste partikler som er blandet, men ikke oppløst, i en væske eller gass ved å lede blandingen gjennom et porøst filtermedium; partiklene holdes tilbake som filterkake, og det som slipper gjennom, kalles filtratet.
+Sedimentering (bunnfelling): at faste partikler med større tetthet enn væsken synker til bunns; små partikler synker langsommere.
+Sentrifugering: å skille stoffer med ulik tetthet raskere ved å la blandingen rotere fort.
+Gravitativ separasjon: at væsker og gasser med ulik tetthet skiller seg i lag, f.eks. olje, gass og vann i en separator.",enhetsoperasjon,,Spør hvorfor filtrering ikke kan skille ut et stoff som er oppløst.
+fordamping-torking-krystallisasjon,concept,Enhetsoperasjoner og utstyr,"Fordamping, tørking og krystallisasjon","Fordamping (inndamping): at væske går over til gass; i prosessen brukes det til å gjøre en løsning mer konsentrert ved å dampe av løsemiddelet.
+Tørking: å fjerne vann eller en annen flyktig væske fra et fast stoff; industriell tørking krever varme, og varmeforbruket er ofte den største utgiften.
+Krystallisasjon: at et oppløst stoff felles ut som krystaller fra en løsning; krystallene skilles fra restløsningen ved filtrering eller sentrifugering og vaskes, og de er vanligvis renere enn løsningen de ble dannet fra.",enhetsoperasjon,,"Spør hvilke av operasjonene som bruker mest energi, og hvorfor."
+ekstraksjon-absorpsjon,concept,Enhetsoperasjoner og utstyr,Ekstraksjon og absorpsjon,"Ekstraksjon: å trekke ut én eller flere komponenter fra et fast stoff med en væske (utluting, f.eks. å trekke kaffe), eller å overføre et oppløst stoff fra én væske til en annen væske som det løser seg bedre i.
+Absorpsjon: at et stoff, f.eks. en gass, tas opp i et annet stoff, f.eks. når CO₂ fjernes fra en gasstrøm ved at den tas opp i en væske.",enhetsoperasjon,,"Spør hva som skiller absorpsjon fra adsorpsjon, der stoffet bare fester seg til overflaten."
+varmeveksler,concept,Enhetsoperasjoner og utstyr,Varmeveksler og kondensator,"Varmeveksler: utstyr som overfører varme mellom to væske- eller gasstrømmer med ulik temperatur uten at de blandes, f.eks. ved at den ene strømmen går i rør som den andre strømmer rundt; den er det vanligste utstyret for å varme opp og kjøle ned i prosessindustrien.
+Kondensator: en varmeveksler der damp kjøles slik at den går over til væske, f.eks. på toppen av en destillasjonskolonne.",enhetsoperasjon,,"Spør hvorfor varmevekslere brukes for å spare energi, f.eks. når varm produktstrøm varmer opp kald råvare. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra prosessanlegget og laboratoriet."
+reaktor,concept,Enhetsoperasjoner og utstyr,Kjemisk reaktor,"Reaktor: prosessutstyr, oftest en beholder eller et rør, der kjemiske reaksjoner skjer; den har utstyr for god temperaturkontroll og nøyaktig dosering av reaktantene, og ofte omrøring.
+Utformingen bestemmes av reaksjonsfarten, trykket og temperaturen, og av om reaksjonen avgir eller tar opp varme.
+Reaktorer kan drives kontinuerlig eller satsvis, og mange inneholder en katalysator.",enhetsoperasjon,,"Spør hvorfor en reaktor trenger kjøling eller oppvarming, og hva som kan skje hvis temperaturkontrollen svikter."
+pumper,concept,Enhetsoperasjoner og utstyr,Pumper,"Pumpe: en maskin som gir en væske eller gass energi slik at den kan transporteres gjennom rør og få økt trykk.
+Sentrifugalpumpe: pumpetrykket lages av et hurtig roterende skovlhjul i et lukket pumpehus; den er vanligst i prosessindustrien.
+Fortrengningspumpe: pumpen flytter en bestemt mengde for hver omdreining eller hvert slag, f.eks. stempelpumper og tannhjulspumper, og brukes bl.a. til tykke væsker og nøyaktig dosering.",enhetsoperasjon,,"Spør hva slags pumpe som passer til å pumpe vann i store mengder, og hva som passer til nøyaktig dosering av et kjemikalie."
+beskrive-enhetsoperasjon,skill,Enhetsoperasjoner og utstyr,Beskrive en enhetsoperasjon og forklare virkemåten til utstyret,"beskrive en enhetsoperasjon med det tilhørende prosess- og laboratorieutstyret, hva som går inn og ut, og forklare hvordan utstyret virker.",destillasjon;mekanisk-separasjon;fordamping-torking-krystallisasjon;ekstraksjon-absorpsjon;varmeveksler;reaktor;pumper,,"La eleven velge en enhetsoperasjon fra praksis eller skolens laboratorium, f.eks. en destillasjonskolonne, et filter eller en varmeveksler."
+skjema-symboler,concept,Sammenhengen mellom enhetsoperasjonene,Skjemaer og symboler: koblingsskjema og flytskjema,"Koblingsskjema: en tegning som viser hvordan komponentene i et elektrisk, hydraulisk eller pneumatisk anlegg er koblet sammen, med standardiserte symboler for f.eks. brytere, releer, pumper, ventiler og sylindere.
+Flytskjema: en tegning av et prosessanlegg som viser utstyret, rørene og retningen stoffene strømmer, og hvor måle- og reguleringsutstyret sitter; et blokkskjema er en forenklet utgave med én boks per prosesstrinn.",,,"Bruk blokkskjemaer og flytskjemaer for hele prosessanlegg, der hver enhetsoperasjon er en boks eller et utstyrssymbol. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra prosessanlegget og laboratoriet."
+kjemiteknikk,concept,Sammenhengen mellom enhetsoperasjonene,Kjemiteknikk og oppskalering,"Kjemiteknikk: læren om prosessene, lovene og beregningsmetodene som brukes når industrianlegg for kjemisk eller fysisk omdanning av råstoffer planlegges, utvikles og drives; den bygger på fysikk, fysikalsk kjemi og termodynamikk.
+Oppskalering: å gå fra forsøk i laboratoriet via halvtekniske forsøk til full industriell målestokk; modeller og forsøk brukes for å finne de opplysningene som trengs.",enhetsoperasjon,,"Spør hvorfor en reaksjon som går fint i et begerglass, kan oppføre seg annerledes i en stor reaktor, f.eks. med varmeutvikling og omrøring."
+prosesskjede,concept,Sammenhengen mellom enhetsoperasjonene,Prosesskjeden i et anlegg,"Prosesskjede: rekkefølgen av trinn i et prosessanlegg, typisk forbehandling av råstoffene, reaksjon, separasjon og rensing av produktet, og behandling av biprodukter, avfall og utslipp.
+Biprodukt: et stoff som dannes i tillegg til hovedproduktet; det kan selges, brukes i en annen prosess eller må behandles som avfall.
+Resirkulering: uomsatt råstoff eller løsemiddel skilles ut og føres tilbake til et tidligere trinn.
+Varmeintegrasjon: varme fra én strøm brukes til å varme en annen, f.eks. i en varmeveksler mellom produkt og råvare.",kjemiteknikk;skjema-symboler,,"Bruk et anlegg eleven kjenner, og spør hvorfor separasjonen nesten alltid kommer etter reaksjonen."
+forklare-prosesskjede,skill,Sammenhengen mellom enhetsoperasjonene,Forklare den logiske sammenhengen mellom enhetsoperasjonene i et anlegg,"forklare ut fra et blokkskjema eller en beskrivelse hvorfor enhetsoperasjonene i et prosessanlegg kommer i den rekkefølgen de gjør, hva hvert trinn leverer til det neste, og hvor det er resirkulering og varmeintegrasjon.",prosesskjede;beskrive-enhetsoperasjon,,"Bruk et anlegg fra praksis eller et kjent eksempel, f.eks. et vannrenseanlegg eller produksjon av et salt ved reaksjon, filtrering, inndamping, krystallisasjon og tørking."
+vurdere-endring-i-trinn,skill,Sammenhengen mellom enhetsoperasjonene,Vurdere hvordan en endring i ett trinn påvirker resten av anlegget,"vurdere hvordan en endring eller en feil i ett trinn, f.eks. dårligere omsetning i reaktoren eller et tett filter, påvirker trinnene etter, produktet, energibruken og avfallet.",forklare-prosesskjede,,Gi en endring med ord og la eleven følge den gjennom anlegget trinn for trinn.
+kjemisk-reaksjon,concept,Hva styrer kjemiske reaksjoner,Kjemisk reaksjon,"Kjemisk reaksjon: en prosess der ett eller flere stoffer (reaktanter, utgangsstoffer) blir til ett eller flere nye stoffer (produkter), ved at bindinger mellom atomene brytes og nye dannes; produktene har andre egenskaper enn utgangsstoffene.
+Mekanisk blanding: stoffene blandes uten å reagere og beholder egenskapene sine, så de kan skilles igjen med fysiske metoder.
+Reaksjonslikning: en beskrivelse av reaksjonen med kjemiske formler, der det er like mange atomer av hvert slag på begge sider.",,,Spør hva som skiller en kjemisk reaksjon fra en fysisk endring som fordamping eller oppløsning.
+reaksjonsfart,concept,Hva styrer kjemiske reaksjoner,Reaksjonsfart og hva som påvirker den,"Reaksjonsfart: hvor fort en kjemisk reaksjon går, målt som hvor fort mengden eller konsentrasjonen av stoffene endrer seg med tiden.
+Temperatur: for de aller fleste reaksjoner øker farten med temperaturen, ofte til 2–4 ganger så stor fart for hver 10 °C.
+Konsentrasjon og trykk: høyere konsentrasjon av reaktantene, eller høyere trykk for gasser, gir oftest større fart.
+Finfordeling og omrøring: når fast stoff er finfordelt og blandingen røres, møtes stoffene oftere.",kjemisk-reaksjon,,Bruk reaktoren som eksempel. Spør hvorfor temperaturen i en reaktor må holdes innenfor et smalt område.
+katalysator,concept,Hva styrer kjemiske reaksjoner,Katalysator og aktiveringsenergi,"Aktiveringsenergi: energien reaktantene må ha for at reaksjonen skal kunne skje, f.eks. den varmen en fyrstikk gir når et stearinlys tennes.
+Katalysator: et stoff som øker reaksjonsfarten ved å senke aktiveringsenergien, uten selv å bli forbrukt og uten å endre likevekten; i industrien er den ofte et fast stoff som reaktantene strømmer forbi.",reaksjonsfart,,Spør hvorfor en katalysator gjør at en prosess kan kjøres ved lavere temperatur og dermed bruke mindre energi.
+kjemisk-likevekt,concept,Hva styrer kjemiske reaksjoner,Kjemisk likevekt og Le Châteliers prinsipp,"Kjemisk likevekt: tilstanden der en reaksjon ser ut til å ha stoppet fordi reaksjonen fram og reaksjonen tilbake går like fort; likevekten er dynamisk.
+Le Châteliers prinsipp: når en reaksjon i likevekt blir påvirket utenfra, f.eks. ved endret konsentrasjon, trykk eller temperatur, forskyves likevekten slik at virkningen av påvirkningen blir mindre.
+Eksempel: ved industriell framstilling av ammoniakk fra nitrogen og hydrogen gir høyt trykk mer ammoniakk i likevekt.",reaksjonsfart,,Spør hva som skjer med likevekten hvis produktet hele tiden tas ut av reaktoren.
+eksoterm-endoterm,concept,Hva styrer kjemiske reaksjoner,Eksoterme og endoterme reaksjoner,"Eksoterm reaksjon: en reaksjon som avgir varme fordi produktene har lavere energi enn reaktantene, f.eks. forbrenning.
+Endoterm reaksjon: en reaksjon som tar opp varme fordi produktene har høyere energi enn reaktantene, f.eks. fotosyntesen.
+Reaksjonsvarme (ΔH): varmen som avgis eller tas opp; den er negativ for en eksoterm reaksjon.",kjemisk-reaksjon,,"Spør hva det betyr for kjølingen av en reaktor at reaksjonen er eksoterm, og hvorfor temperaturen da kan løpe løpsk hvis kjølingen svikter."
+forklare-reaksjonsforhold,skill,Hva styrer kjemiske reaksjoner,Forklare hvordan forholdene i prosessen påvirker en reaksjon,"forklare hvordan temperatur, trykk, konsentrasjon, omrøring og katalysator påvirker farten og likevekten i en reaksjon i et prosessanlegg, og hva det betyr for hvordan anlegget kjøres.",katalysator;kjemisk-likevekt;eksoterm-endoterm,,"Bruk en reaksjon fra praksis eller et kjent eksempel, f.eks. ammoniakkproduksjon eller en nøytralisering."
+vurdere-driftsbetingelser,skill,Hva styrer kjemiske reaksjoner,Vurdere driftsbetingelsene for en reaksjon i industrien,"vurdere hvilken temperatur, hvilket trykk og hvilken katalysator som gir et godt kompromiss mellom reaksjonsfart, likevekt, sikkerhet og kostnader for en reaksjon i industrien, og begrunne valget.",forklare-reaksjonsforhold,,"Bruk ammoniakk eller en annen eksoterm likevektsreaksjon. Spør hvorfor lav temperatur gir mer produkt i likevekt, men likevel ikke velges. Ikke oppgi driftstall som fasit."
+trykk,concept,Fysikk og kjemi i prosessen,"Trykk, trykkenheter og trykkmåling","Trykk: kraft per areal, p = F / A. SI-enheten er pascal (Pa), som er 1 newton per kvadratmeter; i teknikken brukes ofte bar, og 1 bar = 100 000 Pa. En hydraulisk sylinder gir derfor kraften F = p · A.
+Hydrostatisk trykk: trykket i en væske øker med dybden, p = p₀ + ρ · g · h; derfor stiger trykket nedover i en brønn fylt med boreslam.
+Manometer: instrument som måler trykk; de fleste viser overtrykket i forhold til lufttrykket.",,,"Knytt trykk til prosessanlegget: trykk i tanker, kolonner og rør, overtrykk og absolutt trykk, og hydrostatisk trykk som brukes til nivåmåling. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra prosessanlegget og laboratoriet."
+stoffegenskaper,concept,Fysikk og kjemi i prosessen,"Massetetthet, viskositet, kokepunkt og damptrykk","Massetetthet (densitet): masse delt på volum, ρ = m / V, f.eks. i kg/m³.
+Viskositet: et mål på hvor stor motstand en væske har mot å strømme, hvor «seig» den er; honning har stor viskositet, vann liten.
+Kokepunkt: temperaturen der en væske koker og går over til gass; det avhenger av trykket.
+Damptrykk: trykket fra dampen over en væske i en lukket beholder; det øker med temperaturen, og væsken koker når damptrykket er lik trykket omkring.",trykk,,"Spør hvordan egenskapene brukes i prosessen, f.eks. at destillasjon bygger på ulike kokepunkt og at et stoff kan koke ved lavere temperatur i vakuum."
+faseoverganger,concept,Fysikk og kjemi i prosessen,Faseoverganger og fordampingsvarme,"Fordamping: at en væske går over til gass; det krever energi, fordampingsvarme, uten at temperaturen stiger mens væsken koker.
+Kondensasjon: at damp går over til væske; da avgis den samme varmen igjen, og den må fjernes, f.eks. med kjølevann.
+Smelting og størkning: overgangen mellom fast stoff og væske, med smeltevarme.",stoffegenskaper,,Spør hvorfor damp er et effektivt medium for å varme opp utstyr i prosessindustrien.
+gasslov,concept,Fysikk og kjemi i prosessen,Gassloven,"Tilstandslikningen for ideell gass: p · V = n · R · T, der p er trykket, V volumet, n stoffmengden i mol, R gasskonstanten og T temperaturen i kelvin.
+For en fast mengde gass gir det p₁ · V₁ / T₁ = p₂ · V₂ / T₂.
+Temperaturen i kelvin: T = t + 273,15, der t er temperaturen i celsius.",trykk,,"Spør hva som skjer med trykket i en lukket tank med gass når den varmes opp, og hvorfor det har betydning for sikkerheten."
+bruke-gasslov,skill,Fysikk og kjemi i prosessen,"Beregne trykk, volum eller temperatur for en gass","beregne trykk, volum eller temperatur for en fast mengde gass når de andre størrelsene endres, med temperaturen i kelvin og riktige enheter.",gasslov;enheter-prosess,,"Gi tall i oppgaven, f.eks. en gassflaske eller en tank som varmes opp, og kontroller at eleven regner om til kelvin."
+forklare-utstyr-fysikk,skill,Fysikk og kjemi i prosessen,Forklare en prosess og utstyret med fysikk og kjemi,"forklare hvorfor en prosess eller et utstyr virker som det gjør, ved hjelp av stoffegenskaper, faseoverganger, trykk og kjemiske reaksjoner, f.eks. hvorfor destillasjon skiller stoffer og hvorfor vakuum senker kokepunktet.",stoffegenskaper;faseoverganger;beskrive-enhetsoperasjon;kjemisk-reaksjon,,Bruk utstyr fra skolens anlegg eller praksis.
+forklare-malemetode,skill,Fysikk og kjemi i prosessen,Forklare en målemetode eller analysemetode med fysikk og kjemi,"forklare hvilket fysisk eller kjemisk prinsipp en målemetode eller analysemetode i prosessen bygger på, f.eks. nivåmåling med hydrostatisk trykk, temperaturmåling med motstandstermometer, densitetsmåling og pH-måling.",stoffegenskaper;trykk,,"Spør hva som kan gi feil måling når prinsippet ikke er oppfylt, f.eks. når væsken i tanken får en annen tetthet enn instrumentet er stilt inn for."
+bevaring,concept,Masse- og energibalanser,Bevaring av masse og energi,"Massebevaring: masse kan ikke oppstå eller forsvinne i en kjemisk prosess; den totale massen som går inn, er lik den som går ut, pluss det som hoper seg opp.
+Energibevaring: energi kan ikke oppstå eller forsvinne, bare gå over fra én form til en annen, f.eks. fra kjemisk energi til varme eller fra elektrisk energi til bevegelse.",kjemisk-reaksjon,,"Spør hvor massen tar veien når et stoff «forsvinner» i en prosess, f.eks. når vann dampes av."
+massebalanse,concept,Masse- og energibalanser,Massebalanse,"Massebalanse: en oppstilling for et avgrenset system, f.eks. én enhetsoperasjon eller hele anlegget, som viser at masse inn = masse ut + akkumulert masse.
+Systemgrense: grensen man trekker rundt det som skal regnes på; alle strømmer som krysser den, skal med.
+Stasjonær drift: når ingenting hoper seg opp, er det som går inn, lik det som går ut.
+Komponentbalanse: en balanse for ett stoff; i en reaksjon må det dannede og det forbrukte tas med.",bevaring,,Bruk et blokkskjema og spør hvor systemgrensen skal trekkes for å finne en ukjent strøm.
+massestrom,concept,Masse- og energibalanser,Massestrøm og volumstrøm,"Massestrøm: masse per tid som strømmer gjennom et rør eller inn i et utstyr, f.eks. i kg/h.
+Volumstrøm: volum per tid, f.eks. i m³/h eller L/min.
+Sammenheng: massestrøm = volumstrøm · massetetthet.
+Andel (massefraksjon): hvor stor del av massen i en strøm som er ett bestemt stoff, f.eks. 20 prosent salt.",stoffegenskaper,,"Gi en volumstrøm og en tetthet, og spør om massestrømmen."
+utbytte,concept,Masse- og energibalanser,Utbytte,"Teoretisk utbytte: mengden produkt som kan beregnes fra den balanserte reaksjonslikningen når reaksjonen går fullstendig.
+Virkelig utbytte: mengden produkt man faktisk får; den er nesten alltid mindre.
+Utbytte i prosent: virkelig utbytte delt på teoretisk utbytte, ganget med 100.",kjemisk-reaksjon,,"Spør hvorfor det virkelige utbyttet blir mindre, f.eks. på grunn av likevekt, biprodukter og tap i separasjonen."
+energibalanse,concept,Masse- og energibalanser,Energibalanse,"Energibalanse: en oppstilling for et avgrenset system som viser at energi inn = energi ut + akkumulert energi.
+Energien kan komme inn og gå ut som varme, som arbeid, f.eks. fra en pumpe eller en omrører, og med stoffstrømmene, som er varmere eller kaldere.
+Varmetap til omgivelsene er en del av energien ut, også når den ikke er ønsket.",bevaring,,Spør hvilke energistrømmer som går inn og ut av en oppvarmet reaktor.
+enheter-prosess,fact,Masse- og energibalanser,Enheter og omregninger i prosessberegninger,"1 bar: 100 000 Pa
+1 kPa: 1000 Pa
+1 m³: 1000 L
+1 tonn: 1000 kg
+1 time: 3600 s
+1 W: 1 J/s
+1 kW: 1 kJ/s
+1 Wh: 3600 J
+1 kWh: 3,6 MJ
+temperatur i kelvin: temperaturen i celsius + 273,15
+en temperaturforskjell på 1 °C: 1 K",,,"Øv omregningene i begge retninger, og spør hvorfor en feil enhet tidlig i en beregning gjør hele svaret feil."
+sette-opp-massebalanse,skill,Masse- og energibalanser,Sette opp en massebalanse for et prosesstrinn,"tegne et blokkskjema med systemgrense for et prosesstrinn eller et anlegg, sette navn på alle strømmene inn og ut, og skrive opp massebalansen og komponentbalansene.",massebalanse;massestrom;enheter-prosess,,"Gi et trinn med ord, f.eks. en inndamper der saltvann går inn og vanndamp og konsentrert saltløsning går ut."
+beregne-massebalanse,skill,Masse- og energibalanser,Beregne ukjente strømmer med massebalanse,"beregne ukjente strømmer og sammensetninger i et prosesstrinn eller et enkelt anlegg ut fra massebalansen og komponentbalansene, med riktige enheter, og kontrollere at svaret går opp.",sette-opp-massebalanse,,"Gi tall i oppgaven, f.eks. 1000 kg/h saltløsning med 5 prosent salt som dampes inn til 20 prosent salt; spør hvor mye vann som dampes av."
+beregne-utbytte,skill,Masse- og energibalanser,Beregne utbytte i prosent,"beregne utbyttet i prosent ut fra teoretisk og virkelig mengde produkt, og vurdere hva et lavt utbytte kan skyldes.",utbytte;massebalanse,,"Gi teoretisk og virkelig mengde i oppgaven; støkiometrien selv øves i analyse, dokumentasjon og kvalitet."
+laminar-turbulent,concept,Trykktap i rørsystemer,Laminær og turbulent strømning,"Laminær strømning: væsken eller gassen strømmer jevnt i lag langs nesten rette strømlinjer.
+Turbulent strømning: strømningen har uregelmessige virvler med små variasjoner i trykk og hastighet; den gir god blanding og varmeoverføring, men større trykktap.
+Reynolds tall: et tall uten benevning som brukes til å avgjøre om strømningen er laminær eller turbulent; det øker med hastighet, rørdiameter og tetthet og minker med viskositeten.",stoffegenskaper,,Spør hvorfor en varmeveksler gjerne kjøres med turbulent strømning.
+bernoulli,concept,Trykktap i rørsystemer,Energi i en strømning og Bernoullilikningen,"Bernoullilikningen: for en friksjonsfri væske som ikke kan presses sammen, er p + ½ · ρ · v² + ρ · g · h konstant langs en strømlinje, der p er trykket, ρ massetettheten, v hastigheten og h høyden.
+Det betyr at trykket synker der hastigheten øker, f.eks. i en innsnevring, og at trykket synker når væsken løftes opp.
+Kontinuitet: i et rør uten forgreninger er volumstrømmen lik overalt, så hastigheten er størst der røret er smalest: v = Q / A.",trykk;stoffegenskaper,,Spør hva som skjer med hastigheten og trykket når et rør går fra stor til liten diameter.
+trykktap,concept,Trykktap i rørsystemer,Trykktap,"Trykktap: at trykket i en væske- eller gasstrøm minker langs strømningsretningen på grunn av friksjon og virvler.
+Trykktapet i et rør øker med rørlengden og strømningshastigheten, er større i smale rør og større ved turbulent strømning; bend, ventiler, filtre og innsnevringer gir ekstra trykktap.
+Energien som går tapt, blir til varme, og pumpen må levere den for å holde strømningen i gang.",bernoulli;laminar-turbulent,,Spør hvorfor en tett filter eller en delvis stengt ventil gjør at pumpen må jobbe hardere.
+maleusikkerhet,concept,Trykktap i rørsystemer,"Måleusikkerhet, kalibrering og sporbarhet","Måleusikkerhet: alle målinger har en usikkerhet som avhenger av instrumentet, måleområdet, den som måler og forholdene; resultatet bør oppgis med usikkerheten.
+Kalibrering: å sammenligne et instrument med en kjent referanse og justere det eller notere avviket.
+Sporbarhet: at referansen selv er kalibrert mot en mer nøyaktig referanse, i en ubrutt kjede opp til nasjonale og internasjonale standarder.",,,"Knytt det til forsøk i laboratoriet: avlesning av manometre og strømningsmålere, og hvor mye målt og beregnet trykktap kan avvike før avviket betyr noe. Dette er repetisjon fra Vg1; gå dypere der målet ber om det."
+beregne-stromningshastighet,skill,Trykktap i rørsystemer,Beregne strømningshastighet i et rør,"beregne strømningshastigheten i et rør ut fra volumstrømmen og rørets indre diameter med v = Q / A, og regne om mellom enheter som L/min, m³/h og m³/s.",bernoulli;massestrom;enheter-prosess,,"Gi tall i oppgaven, f.eks. 30 L/min gjennom et rør med indre diameter 20 mm."
+drofte-trykktap,skill,Trykktap i rørsystemer,Drøfte trykktapet og energiomsetningen i et rørsystem,"drøfte hvor i et rørsystem trykket tapes, hva som påvirker trykktapet, hvordan energien fra pumpen omsettes til trykk, bevegelse, høyde og varme, og hvordan rørsystemet kan bygges eller kjøres for å bruke mindre energi.",trykktap;pumper;beregne-stromningshastighet,,"Bruk et rørsystem fra skolens anlegg eller praksis, med pumpe, rør, bend, ventil og varmeveksler."
+sammenligne-trykktap-forsok,skill,Trykktap i rørsystemer,Sammenligne beregnet og målt trykktap i et forsøk,"planlegge et forsøk der trykktapet i et rørsystem måles ved ulike strømninger, sammenligne resultatene med det som er forventet, og drøfte avvikene og feilkildene.",drofte-trykktap;maleusikkerhet,,"Be eleven beskrive oppsettet, hva som måles og hvordan, og gi tenkte måleresultater å vurdere. Modellen kan ikke se eleven, verkstedet eller arbeidsstykket: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+varmekapasitet,concept,Varme- og energibalanse,Varme og spesifikk varmekapasitet,"Varme: energi som overføres fordi det er en temperaturforskjell; den går av seg selv fra varmt til kaldt.
+Spesifikk varmekapasitet (c): varmen som trengs for å varme 1 kg av et stoff 1 kelvin; for vann ved 20 °C er den 4184 J/(kg · K).
+Varmemengde: Q = m · c · ΔT, der m er massen og ΔT temperaturendringen; for en strøm blir varmeeffekten massestrøm · c · ΔT.",energibalanse,,"Spør hvorfor en temperaturforskjell i celsius er like stor i kelvin, og hvorfor vann er godt som kjølemedium."
+varmeoverforing,concept,Varme- og energibalanse,Varmeoverføring og isolasjon,"Varmeoverføring skjer på tre måter: ledning (gjennom et stoff, f.eks. rørveggen), konveksjon (med en væske eller gass som strømmer) og stråling.
+Varmeisolering: et lag av et materiale som leder varme dårlig, f.eks. steinull, rundt rør og utstyr, for å hindre varmetap.",varmekapasitet,,"Spør hvor varmen tapes i et uisolert damprør, og hvordan det kan måles."
+virkningsgrad-varmetap,concept,Varme- og energibalanse,Virkningsgrad og varmetap,"Virkningsgrad: forholdet mellom den nyttige effekten og den tilførte effekten, η = P(nyttig) / P(tilført); den er alltid mindre enn 1.
+Varmetap: varme som går til omgivelsene i stedet for til prosessen, f.eks. fra uisolerte rør og beholdere.
+Spillvarme: varme i luft, vann eller damp som ikke blir brukt og går tapt til omgivelsene.",energibalanse,,Spør hvorfor energibalansen i et forsøk sjelden går helt opp.
+beregne-varmemengde,skill,Varme- og energibalanse,Beregne varmen som trengs for å varme opp eller kjøle ned,"beregne varmemengden eller varmeeffekten som trengs for å varme opp eller kjøle ned et stoff eller en strøm med Q = m · c · ΔT, med riktige enheter, og regne om mellom J, kJ, kWh og kW.",varmekapasitet;massestrom;enheter-prosess,,"Gi tall i oppgaven, f.eks. 500 kg/h vann som skal varmes fra 15 °C til 80 °C, og spør om nødvendig effekt."
+beregne-varmebalanse,skill,Varme- og energibalanse,Sette opp og beregne varmebalansen for en varmeveksler eller et anlegg,"sette opp varmebalansen for en varmeveksler eller en del av et anlegg, der varmen som den varme strømmen avgir, er lik varmen den kalde strømmen tar opp pluss varmetapet, og beregne en ukjent temperatur, strøm eller varmetapet.",beregne-varmemengde;varmeveksler;virkningsgrad-varmetap,,Gi temperaturer og strømmer på begge sider av en varmeveksler.
+sammenligne-varmebalanse-forsok,skill,Varme- og energibalanse,Sammenligne beregnet og målt varmebalanse i et forsøk,"planlegge et forsøk med en varmeveksler eller en oppvarmet tank, beregne varmebalansen fra måleresultatene, sammenligne den med det som er forventet, og drøfte varmetap, måleusikkerhet og andre feilkilder.",beregne-varmebalanse;varmeoverforing;maleusikkerhet,,"Be eleven beskrive hvilke temperaturer og strømmer som måles, og gi tenkte måleresultater å vurdere. Modellen kan ikke se eleven, verkstedet eller arbeidsstykket: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+baerekraftig-utvikling,concept,Miljøvennlig produksjon og bærekraftig utvikling,Bærekraftig utvikling,"Bærekraftig utvikling: utvikling som tilfredsstiller dagens behov uten å ødelegge fremtidige generasjoners muligheter til å tilfredsstille sine behov. Den har tre sider som henger sammen: miljø, økonomi og sosiale forhold. I industri og verksted handler det om energibruk, utslipp, materialvalg, levetid og reparasjon i stedet for å kaste.",,,"Spør hva de tre sidene ved bærekraft betyr for et prosessanlegg, med ett eksempel på hver. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra prosessanlegget og laboratoriet."
+industriutslipp,concept,Miljøvennlig produksjon og bærekraftig utvikling,Utslipp fra industrien,"Industriforurensning: utslipp av forurensende stoffer fra produksjonen, til luft (røyk, gass og støv), til vann (forurenset avløpsvann til avløpsnett, vassdrag eller sjø) og til grunnen (lekkasje og søl), og i tillegg støy og avfall.
+Forurensningsloven: hovedregelen er at forurensning er forbudt, men myndighetene kan gi tillatelse til å forurense og stille vilkår for tillatelsen.",baerekraftig-utvikling,,"Spør hvilke utslipp praksisbedriften har, og hvordan de måles og begrenses. Ikke oppgi utslippsgrenser."
+gronn-kjemi,concept,Miljøvennlig produksjon og bærekraftig utvikling,Grønn kjemi,"Grønn kjemi: kjemisk virksomhet som skal være miljøvennlig og bærekraftig, med hovedvekt på å hindre utslipp av stoffer som skader mennesker og natur gjennom hele livsløpet til et kjemisk produkt.
+Prinsipper: grønn kjemi oppsummeres i tolv prinsipper, blant annet å unngå avfall i stedet for å rense det etterpå, bruke mindre farlige stoffer og løsemidler, bruke katalysatorer og spare energi.",baerekraftig-utvikling;katalysator,,Spør hvordan ett av prinsippene kan brukes i en prosess eleven kjenner.
+energigjenvinning,concept,Miljøvennlig produksjon og bærekraftig utvikling,Energieffektivisering og energigjenvinning,"Energieffektivisering (ENØK): å utnytte energien bedre, f.eks. med bedre isolering, varmepumper og mer effektivt utstyr.
+Energigjenvinning: å utnytte varme som ellers ville gått tapt, f.eks. prosess- og spillvarme fra industrien til oppvarming eller strømproduksjon.",baerekraftig-utvikling;virkningsgrad-varmetap,,"Spør hvor i et prosessanlegg det finnes varme som kan gjenvinnes, og hva den kan brukes til."
+karbonfangst,concept,Miljøvennlig produksjon og bærekraftig utvikling,Karbonfangst og -lagring,"Karbonfangst og -lagring (CCS): et tiltak der karbondioksid skilles ut fra en gasstrøm, f.eks. røykgassen fra en fabrikk, og lagres permanent, slik at mindre CO₂ slippes ut i atmosfæren.",industriutslipp;ekstraksjon-absorpsjon,,Spør hvilke enhetsoperasjoner som kan brukes til å skille CO₂ ut av en gass.
+drofte-miljotiltak,skill,Miljøvennlig produksjon og bærekraftig utvikling,Drøfte tiltak for miljøvennlig produksjon,"drøfte tiltak og metoder som gjør produksjonen i et prosessanlegg mer miljøvennlig, som mindre avfall og utslipp, bedre utbytte, energigjenvinning, mindre farlige stoffer og karbonfangst, og vurdere fordeler, ulemper og kostnader ved tiltakene.",industriutslipp;gronn-kjemi;energigjenvinning;karbonfangst;vurdere-endring-i-trinn,,"Bruk en prosess fra praksis eller et kjent eksempel, og be om tiltak på alle de tre sidene ved bærekraft."
+,resource,NDLA,Prosessanlegg,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/prosessanlegg/6f4f3f7c23,mekanisk-separasjon,,
+,resource,NDLA,Varmevekslere,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/varmevekslere/24d4b2aef2,varmeveksler,,
+,resource,NDLA,Varmeveksler,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/varmeveksler/942b2a1610,varmeveksler,,
+,resource,NDLA,Sentrifugalpumpe,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/sentrifugalpumpe/eefdfeae15,pumper,,
+,resource,NDLA,Fortrengningspumpe,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/fortrengningspumpe/7057d93bf7,pumper,,
+,resource,NDLA,Prinsipp for pumper,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/prinsipp-for-pumper/f77fab37eb,pumper,,
+,resource,NDLA,Flytskjema,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/flytskjema/adca3588cf,skjema-symboler,,
+,resource,NDLA,Symboler i flytskjemaer,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/symboler-i-flytskjemaer/7aa006028d,skjema-symboler,,
+,resource,NDLA,Kjemisk prosessindustri,https://ndla.no/r/produksjon-og-tjenester-tp-tip-vg1/kjemisk-prosessindustri/b0e70fd93e,prosesskjede,,
+,resource,NDLA,Mekanisk blanding og kjemisk reaksjon,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/mekanisk-blanding-og-kjemisk-reaksjon/e194f645ea,kjemisk-reaksjon,,
+,resource,NDLA,Reaksjonsligninger,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/reaksjonsligninger/1a3a6083d1,kjemisk-reaksjon,,
+,resource,NDLA,"Trykk, kraft og areal",https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/trykk-kraft-og-areal/394bc182f4,trykk,,
+,resource,NDLA,Trykkmålinger,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/trykkmalinger/35d89dc00e,trykk,,
+,resource,NDLA,Strømning i rør,https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/stromning-i-ror/b569ac2e75,bernoulli,,
+,resource,NDLA,Kalibrering og kontrollmåling,https://ndla.no/r/teknologi-tp-pin-vg2/kalibrering-og-kontrollmaling/6799cdc6fc,maleusikkerhet,,
+,resource,NDLA,"Sporbarhet, repeterbarhet og dokumentasjon i måleteknikk",https://ndla.no/r/teknologi-tp-pin-vg2/sporbarhet-repeterbarhet-og-dokumentasjon-i-maleteknikk/132f4cacf3,maleusikkerhet,,
+,resource,NDLA,Termisk måling og varmeoverføring,https://ndla.no/r/teknologi-tp-pin-vg2/termisk-maling-og-varmeoverforing/46ae0b5e5c,varmeoverforing,,
+,resource,NDLA,FNs bærekraftsmål – hvor skal jeg starte?,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/fns-barekraftsmal---hvor-skal-jeg-starte/9ef96dd744,baerekraftig-utvikling,,
+,resource,NDLA,"Energi, energikilder og energibruk",https://ndla.no/r/konstruksjons--og-styringsteknikk-tp-tip-vg1/energi-energikilder-og-energibruk/c33a920a96,energigjenvinning,,
+,resource,NDLA,CO2-utslipp og -lagring,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/co2-utslipp-og--lagring/f24706ebfb,karbonfangst,,
+,resource,Store norske leksikon,Enhetsoperasjon,https://snl.no/enhetsoperasjon,enhetsoperasjon,,
+,resource,Store norske leksikon,Støkiometri,https://snl.no/st%C3%B8kiometri,enhetsoperasjon,,
+,resource,Store norske leksikon,Destillasjon,https://snl.no/destillasjon,destillasjon,,
+,resource,Store norske leksikon,Filtrering,https://snl.no/filtrering,mekanisk-separasjon,,
+,resource,Store norske leksikon,Sedimentering,https://snl.no/sedimentering,mekanisk-separasjon,,
+,resource,Store norske leksikon,Separasjon – av stoffer,https://snl.no/separasjon_-_av_stoffer,mekanisk-separasjon,,
+,resource,Store norske leksikon,Fordamping,https://snl.no/fordamping,fordamping-torking-krystallisasjon;faseoverganger,,
+,resource,Store norske leksikon,Tørking,https://snl.no/t%C3%B8rking,fordamping-torking-krystallisasjon,,
+,resource,Store norske leksikon,Krystallisasjon,https://snl.no/krystallisasjon,fordamping-torking-krystallisasjon,,
+,resource,Store norske leksikon,Ekstraksjon – kjemi,https://snl.no/ekstraksjon_-_kjemi,ekstraksjon-absorpsjon,,
+,resource,Store norske leksikon,Absorpsjon,https://snl.no/absorpsjon,ekstraksjon-absorpsjon,,
+,resource,Store norske leksikon,Varmeveksler,https://snl.no/varmeveksler,varmeveksler,,
+,resource,Store norske leksikon,Kondensasjon – teknikk,https://snl.no/kondensasjon_-_teknikk,varmeveksler;faseoverganger,,
+,resource,Store norske leksikon,Reaktor – kjemi,https://snl.no/reaktor_-_kjemi,reaktor,,
+,resource,Store norske leksikon,Pumpe,https://snl.no/pumpe,pumper,,
+,resource,Store norske leksikon,Sentrifugalpumpe,https://snl.no/sentrifugalpumpe,pumper,,
+,resource,Store norske leksikon,Koblingsskjema,https://snl.no/koblingsskjema,skjema-symboler,,
+,resource,Store norske leksikon,Flytskjema – industri,https://snl.no/flytskjema_-_industri,skjema-symboler,,
+,resource,Store norske leksikon,Kjemiteknikk,https://snl.no/kjemiteknikk,kjemiteknikk,,
+,resource,Store norske leksikon,Kjemisk industri,https://snl.no/kjemisk_industri,kjemiteknikk,,
+,resource,Store norske leksikon,Biprodukt,https://snl.no/biprodukt,prosesskjede,,
+,resource,Store norske leksikon,Kjemisk reaksjon,https://snl.no/kjemisk_reaksjon,kjemisk-reaksjon,,
+,resource,Store norske leksikon,Reaksjonsfart,https://snl.no/reaksjonsfart,reaksjonsfart,,
+,resource,Store norske leksikon,Katalysator,https://snl.no/katalysator,katalysator,,
+,resource,Store norske leksikon,Aktiveringsenergi,https://snl.no/aktiveringsenergi,katalysator,,
+,resource,Store norske leksikon,Kjemisk likevekt,https://snl.no/kjemisk_likevekt,kjemisk-likevekt,,
+,resource,Store norske leksikon,Le Châteliers prinsipp,https://snl.no/Le_Ch%C3%A2teliers_prinsipp,kjemisk-likevekt,,
+,resource,Store norske leksikon,Eksoterm reaksjon,https://snl.no/eksoterm_reaksjon,eksoterm-endoterm,,
+,resource,Store norske leksikon,Endoterm reaksjon,https://snl.no/endoterm_reaksjon,eksoterm-endoterm,,
+,resource,Store norske leksikon,Reaksjonsvarme,https://snl.no/reaksjonsvarme,eksoterm-endoterm,,
+,resource,Store norske leksikon,Trykk – fysikk,https://snl.no/trykk_-_fysikk,trykk,,
+,resource,Store norske leksikon,Hydrostatisk trykk,https://snl.no/hydrostatisk_trykk,trykk,,
+,resource,Store norske leksikon,Manometer,https://snl.no/manometer,trykk,,
+,resource,Store norske leksikon,Tetthet,https://snl.no/tetthet,stoffegenskaper,,
+,resource,Store norske leksikon,Viskositet,https://snl.no/viskositet,stoffegenskaper,,
+,resource,Store norske leksikon,Damptrykk,https://snl.no/damptrykk,stoffegenskaper,,
+,resource,Store norske leksikon,Smeltevarme,https://snl.no/smeltevarme,faseoverganger,,
+,resource,Store norske leksikon,Gass-tilstandsligningen,https://snl.no/gass-tilstandsligningen,gasslov,,
+,resource,Store norske leksikon,Kelvin,https://snl.no/kelvin,gasslov,,
+,resource,Store norske leksikon,Bevaringslovene,https://snl.no/bevaringslovene,bevaring;energibalanse,,
+,resource,Store norske leksikon,Kontinuitetsligning,https://snl.no/kontinuitetsligning,bevaring;bernoulli,,
+,resource,Store norske leksikon,Energi,https://snl.no/energi,bevaring;energibalanse,,
+,resource,Store norske leksikon,Utbytte – kjemi,https://snl.no/utbytte_-_kjemi,utbytte,,
+,resource,Store norske leksikon,Bar – enhet for trykk,https://snl.no/bar_-_enhet_for_trykk,enheter-prosess,,
+,resource,Store norske leksikon,Kilowattime,https://snl.no/kilowattime,enheter-prosess,,
+,resource,Store norske leksikon,Watt,https://snl.no/watt,enheter-prosess,,
+,resource,Store norske leksikon,Turbulens,https://snl.no/turbulens,laminar-turbulent,,
+,resource,Store norske leksikon,Reynolds' tall,https://snl.no/Reynolds'_tall,laminar-turbulent,,
+,resource,Store norske leksikon,Laminær strømning,https://snl.no/lamin%C3%A6r_str%C3%B8mning,laminar-turbulent,,
+,resource,Store norske leksikon,Bernoulliligningen,https://snl.no/Bernoulliligningen,bernoulli,,
+,resource,Store norske leksikon,Trykktap,https://snl.no/trykktap,trykktap,,
+,resource,Store norske leksikon,Kalibrering,https://snl.no/kalibrering,maleusikkerhet,,
+,resource,Store norske leksikon,Måleusikkerhet,https://snl.no/m%C3%A5leusikkerhet,maleusikkerhet,,
+,resource,Store norske leksikon,Varmekapasitet,https://snl.no/varmekapasitet,varmekapasitet,,
+,resource,Store norske leksikon,Varme,https://snl.no/varme,varmekapasitet,,
+,resource,Store norske leksikon,Varmeoverføring,https://snl.no/varmeoverf%C3%B8ring,varmeoverforing,,
+,resource,Store norske leksikon,Varmeisolering,https://snl.no/varmeisolering,varmeoverforing,,
+,resource,Store norske leksikon,Virkningsgrad,https://snl.no/virkningsgrad,virkningsgrad-varmetap,,
+,resource,Store norske leksikon,Spillvarme,https://snl.no/spillvarme,virkningsgrad-varmetap,,
+,resource,Store norske leksikon,Bærekraftig utvikling,https://snl.no/b%C3%A6rekraftig_utvikling,baerekraftig-utvikling,,
+,resource,Store norske leksikon,Industriforurensning,https://snl.no/industriforurensning,industriutslipp,,
+,resource,Store norske leksikon,Forurensningsloven,https://snl.no/forurensningsloven,industriutslipp,,
+,resource,Store norske leksikon,Grønn kjemi,https://snl.no/gr%C3%B8nn_kjemi,gronn-kjemi,,
+,resource,Store norske leksikon,Energigjenvinning,https://snl.no/energigjenvinning,energigjenvinning,,
+,resource,Store norske leksikon,Energiøkonomisering,https://snl.no/energi%C3%B8konomisering,energigjenvinning,,
+,resource,Store norske leksikon,Karbonfangst og -lagring,https://snl.no/karbonfangst_og_-lagring,karbonfangst,,

@@ -1,0 +1,133 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,Matematikk for luftfartøy;Fysikk for luftfartøy;Aerodynamikk,,,
+,config,,title,Luftfartøylære,,,
+,config,,description,"Matematikk, fysikk og aerodynamikk anvendt på luftfartøy i Vg2 flyfag — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,natural-sciences,,,
+,config,,storageKey,no-vgs-el-flyfag-luftfartoylaere-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"luftfartøylære, programfag på Vg2 flyfag (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"blander masse og tyngde; blander kraft og trykk; blander kraft og moment; blander arbeid, energi og effekt; regner gasslovene med celsius i stedet for kelvin; blander tetthet og trykk; blander refleksjon og brytning; blander frekvens og bølgelengde; blander angrepsvinkel og innfallsvinkel; tror oppdrift bare skyldes Bernoulli; blander oppdrift og skyvekraft; blander balanseror, høyderor og sideror; blander knop og km/t; blander nautisk mil og vanlig mil; tror machtallet gir samme fart i alle høyder",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 flyfag og har luftfartøylære som ett av tre programfag; de andre er elektrofag og material- og komponentlære. Vg2 flyfag fører videre til Vg3 flytekniske fag og læretid som flymekaniker (flysystem-, flymotor- eller flystrukturmekaniker). Hent eksemplene fra vedlikehold av fly og helikoptre i et godkjent verksted, f.eks. dekktrykk, hydraulikk, tiltrekkingsmomenter, drivstoff og ytelse. Faget vurderes med standpunktkarakter, og eleven skal opp til tre lokalgitte skriftlige eksamener etter EASA Part-66 (modul 1 matematikk, modul 2 fysikk og modul 8 grunnleggende aerodynamikk), gjennomført etter vedlikeholdsforskriften. Bruk norsk og engelsk fagterminologi, siden dokumentasjonen i luftfart er på engelsk, og regn med enhetene som brukes der, som tommer, fot, psi, knop og nautiske mil. Krev mellomregning og enheter, og spør om svaret er rimelig. Regler og tall gjelder i 2026 og kan endres; be eleven sjekke gjeldende regler hos Luftfartstilsynet og EASA og i godkjent vedlikeholdsdokumentasjon. Noen begreper er repetisjon fra matematikk og naturfag på Vg1: ta utgangspunkt i det eleven kan fra før.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 flyfag",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,FLY2Z05,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,electrical-computer,,,
+,config,,keywords,luftfartøylære; flyfag; flymekaniker; EL; programfag Vg2; FLY2Z05; EASA Part-66; modul 1; modul 2; modul 8; matematikk; fysikk; aerodynamikk; enheter; standardform; trigonometri; Newtons lover; moment; trykk; gasslovene; varmeoverføring; optikk; lyd; standardatmosfære; ISA; oppdrift; Bernoulli; angrepsvinkel; steiling; luftmotstand; ror; flaps; mach,,,
+,config,,updated,2026-12-09,,,
+enheter-fly,fact,Matematikk for luftfartøy,SI-enheter og enheter i luftfart,"SI-systemet: det internasjonale enhetssystemet, med grunnenheter som meter (m), kilogram (kg), sekund (s), ampere (A) og kelvin (K)
+tomme (inch): 2,54 cm; brukes i amerikansk og britisk teknisk dokumentasjon
+fot (foot): 12 tommer, ca. 0,305 m; flyhøyde oppgis i fot
+nautisk mil: 1852 m; brukes til avstander i luft- og sjøfart
+knop: én nautisk mil per time, ca. 0,514 m/s; brukes til fart
+trykk: pascal (Pa), hektopascal (hPa), bar og psi (pund per kvadrattomme)",,,"Gi omregningsoppgaver fra vedlikeholdsdokumentasjon, f.eks. et tiltrekkingsmoment i in-lb, et dekktrykk i psi og en fart i knop, og la eleven regne om og vurdere om svaret er rimelig."
+aritmetikk,concept,Matematikk for luftfartøy,"Aritmetikk: brøk, prosent, potenser og standardform","Brøk og prosent: et forhold mellom to tall; prosent er hundredeler, f.eks. at 25 % av en tank på 400 liter er 100 liter.
+Potenser og røtter: et tall ganget med seg selv et visst antall ganger, og det motsatte.
+Standardform: et tall skrevet som et tall mellom 1 og 10 ganget med en tierpotens, f.eks. 3,4 · 10⁵ Pa; brukes for svært store og små tall.",,,"Gi tall fra faget, f.eks. et drivstofforbruk i prosent av full tank eller en resistans på 0,000 25 Ω, og la eleven regne og skrive svaret på standardform."
+algebra,concept,Matematikk for luftfartøy,Algebra: formler og ligninger,"Formel: en sammenheng mellom størrelser skrevet med bokstaver, f.eks. P = U · I eller p = F / A.
+Ligning: en likhet med en ukjent som skal finnes; man gjør det samme på begge sider til den ukjente står alene.
+Omforming av formler: å løse en formel med hensyn på en annen størrelse, f.eks. F = p · A ut fra p = F / A.",aritmetikk,,"La eleven snu formler fra faget, f.eks. finne arealet av et stempel når kraft og trykk er kjent, og sjekke svaret med enheter."
+geometri,concept,Matematikk for luftfartøy,"Geometri: areal, volum og trigonometri","Areal og volum: arealet av flater som rektangel, trekant og sirkel, og volumet av f.eks. en sylinder (grunnflate ganger høyde).
+Pytagoras' setning: i en rettvinklet trekant er kvadratet av hypotenusen lik summen av kvadratene av katetene, a² + b² = c².
+Trigonometri: sinus, cosinus og tangens beskriver forholdet mellom sidene i en rettvinklet trekant og brukes til å finne vinkler og lengder, f.eks. komponenter av en kraft.",algebra,,"Gi praktiske oppgaver, f.eks. volumet av en hydraulisk sylinder, arealet av en vingeflate og lengden av et stag mellom to festepunkter, og la eleven velge metode."
+regne-praktisk,skill,Matematikk for luftfartøy,"Anvende aritmetikk, algebra og geometri i praktiske oppgaver","løse praktiske regneoppgaver knyttet til luftfartøy og systemer med aritmetikk, algebra og geometri, regne om mellom enheter og vurdere om svaret er rimelig.",enheter-fly;geometri,,"Gi en sammensatt oppgave, f.eks. hvor mye hydraulikkvæske som trengs for å fylle en sylinder med oppgitt diameter og slaglengde, eller hvor stor kraft et stempel gir ved et trykk i psi. Krev mellomregning og enheter."
+regne-om-enheter,skill,Matematikk for luftfartøy,Regne om mellom enheter,"regne om mellom SI-enheter og enhetene som brukes i luftfart, som tommer, fot, psi, knop og nautiske mil, og kontrollere at svaret har riktig enhet og størrelsesorden.",enheter-fly;aritmetikk,,"Gi verdier fra engelskspråklig dokumentasjon, f.eks. 32 psi, 250 knop og 10 000 fot, og la eleven regne dem om til bar, km/t og meter. Spør hvordan hen kan sjekke svaret med et overslag."
+graf-tabell,skill,Matematikk for luftfartøy,Lese og bruke tabeller og grafer,"lese av verdier i tabeller og grafer fra vedlikeholdsdokumentasjon, f.eks. tiltrekkingsmomenter og trykk ved ulike temperaturer, og interpolere mellom verdier.",algebra,,Gi en tabell over dekktrykk ved ulike temperaturer og spør hva trykket skal være ved en temperatur mellom to linjer.
+materie,concept,Fysikk for luftfartøy,Materie: aggregattilstander og tetthet,"Aggregattilstand: om et stoff er fast, flytende eller gass; overgangene (smelting, fordamping, kondensasjon, størkning) avhenger av temperatur og trykk.
+Tetthet: masse per volum, ρ = m / V, målt i kg/m³; f.eks. er drivstoff lettere enn vann, og luft blir tynnere med høyden.",enheter-fly,,"Spør hvorfor drivstoff måles i kilo og ikke bare i liter i luftfart, og hva som skjer med tettheten til luft når den blir varmere."
+kraft-newton,concept,Fysikk for luftfartøy,Kraft og Newtons lover,"Kraft: det som kan endre farten eller formen til et legeme, målt i newton (N).
+Newtons første lov: et legeme holder seg i ro eller i jevn fart rett fram hvis summen av kreftene på det er null.
+Newtons andre lov: summen av kreftene er lik masse ganger akselerasjon, ΣF = m · a.
+Newtons tredje lov: når et legeme virker på et annet med en kraft, virker det andre tilbake med en like stor og motsatt rettet kraft, f.eks. at en jetmotor skyver luft bakover og selv blir skjøvet framover.",materie;algebra,,"Spør hvilke krefter som virker på et fly i jevn horisontal flyging, og hvordan Newtons tredje lov forklarer skyvekraften fra en propell eller jetmotor."
+moment-arbeid-energi,concept,Fysikk for luftfartøy,"Moment, arbeid, energi og effekt","Kraftmoment (dreiemoment): kraften ganget med armen, τ = r · F, målt i newtonmeter (Nm); det er dette en momentnøkkel måler.
+Arbeid: kraft ganget med strekningen i kraftens retning, W = F · s, målt i joule (J).
+Energi: evnen til å utføre arbeid, f.eks. bevegelsesenergi og stillingsenergi.
+Effekt: arbeid per tid, P = W / t, målt i watt (W).",kraft-newton,,"Spør hvorfor en lengre arm på momentnøkkelen gir samme moment med mindre kraft, og hvorfor man ikke kan bruke en forlenger uten å regne om."
+trykk-gass,concept,Fysikk for luftfartøy,Trykk og gasslovene,"Trykk: kraft per flate, p = F / A, målt i pascal (Pa); i hydraulikk forplanter trykket seg likt i hele væsken, så en liten kraft på et lite stempel kan gi stor kraft på et stort stempel.
+Boyle-Mariottes lov: ved konstant temperatur er trykk ganget med volum konstant for en gass, p · V = konstant.
+Gassenes tilstandsligning: p · V = n · R · T, der T er den absolutte temperaturen i kelvin; f.eks. stiger trykket i et dekk når temperaturen stiger.",kraft-newton;materie,,"Gi en oppgave, f.eks. trykket i et dekk som fylles kaldt og varmes opp under landing, eller kraften fra et hydraulisk stempel, og la eleven regne og forklare."
+termodynamikk,concept,Fysikk for luftfartøy,Temperatur og varmeoverføring,"Temperatur: et mål for hvor varmt noe er, i grader celsius (°C) eller kelvin (K); 0 K er det absolutte nullpunktet, −273,15 °C.
+Varmeoverføring: varme går fra varmt til kaldt ved ledning (konduksjon) gjennom et materiale, ved strømning (konveksjon) med en væske eller gass, og ved stråling.
+Varmeutvidelse: de fleste materialer utvider seg når de blir varmere, noe som må tas hensyn til i motorer og konstruksjoner.",trykk-gass,,"Spør hvordan varmen fra en motor føres bort, og hvilke former for varmeoverføring som er i spill. Spør hvorfor temperaturen må være i kelvin i gassloven."
+optikk,concept,Fysikk for luftfartøy,"Lys, refleksjon og brytning","Refleksjon: lys som treffer en flate, kastes tilbake med samme vinkel som det kom inn med.
+Brytning: lys endrer retning når det går fra ett stoff til et annet, f.eks. fra luft til glass, fordi farten endres.
+Bruk i luftfart: speil og linser i inspeksjonsutstyr som boroskop, lys i optisk fiber, og skjermer og lys i cockpit.",,,"Spør hvordan et boroskop kan vise innsiden av en motor, og hvorfor lyset holder seg inne i en optisk fiber."
+bolger-lyd,concept,Fysikk for luftfartøy,Bølger og lyd,"Bølge: en svingning som brer seg og fører med seg energi; den har bølgelengde, frekvens og amplitude, og v = f · λ.
+Lyd: trykkbølger i lufta eller andre stoffer; mennesker hører ca. 20–20 000 Hz, og lydens fart i luft avhenger av temperaturen.
+Støy fra fly og motorer kan skade hørselen, og lydnivået måles i desibel.",,,"Spør hvorfor flyteknikere må bruke hørselvern på oppstillingsplassen, og hvordan frekvens, bølgelengde og fart henger sammen."
+beregne-trykk-moment,skill,Fysikk for luftfartøy,"Beregne kraft, trykk og moment","beregne kraft, trykk, moment og endringer i gasstrykk med formlene p = F / A, τ = r · F og p · V = n · R · T, med riktige enheter.",moment-arbeid-energi;trykk-gass;regne-om-enheter,,"Gi oppgaver som et hydraulisk stempel med oppgitt diameter og trykk, en momentnøkkel med forlenger og et dekk som varmes opp, og krev mellomregning og enheter. Pass på at temperaturen regnes i kelvin."
+anvende-fysikk,skill,Fysikk for luftfartøy,Anvende fysiske lover i praktiske sammenhenger,"bruke lover fra mekanikk, termodynamikk, materie, optikk og bølger og lyd til å forklare og beregne praktiske situasjoner knyttet til luftfartøy og utstyr.",beregne-trykk-moment;termodynamikk;optikk;bolger-lyd;regne-praktisk,,"Gi praktiske situasjoner, f.eks. et hydraulisk løftesystem, et dekk som varmes opp, et boroskop og støy fra en motor, og la eleven velge riktig lov, regne og forklare."
+atmosfaeren,fact,Aerodynamikk,Standardatmosfæren (ISA),"Den internasjonale standardatmosfæren (ISA) er en standardisert modell av hvordan trykk, temperatur og tetthet varierer med høyden, brukt som felles referanse i luftfart
+ved havnivå: trykk 1013,25 hPa og temperatur 15 °C
+temperaturen synker med ca. 0,65 °C per 100 m opp til ca. 11 km, og er deretter ca. −56,5 °C
+trykket og tettheten synker med høyden",materie;trykk-gass,,"Spør hva temperaturen er i 3000 m høyde etter ISA, og hvorfor et fly trenger lengre rullebane på en varm dag eller en høyt liggende flyplass."
+luftfartoy,concept,Aerodynamikk,Luftfartøy og aerodynamikk,"Luftfartøy: en innretning som holdes oppe i lufta av statisk eller dynamisk oppdrift.
+Aerodynamikk: læren om hvordan luft strømmer rundt et legeme; vingens form og innfallsvinkel gir oppdrift, og luftmotstanden må overvinnes av motoren.",atmosfaeren,,"Spør hva som holder et fly, et helikopter og en ballong oppe, og hva som skiller statisk og dynamisk oppdrift."
+bernoulli,concept,Aerodynamikk,Bernoullis prinsipp og oppdrift,"Bernoullis prinsipp: når farten til en strømmende gass eller væske øker, synker trykket.
+Oppdrift (løft): vingens form og angrepsvinkel gjør at lufta får høyere fart og lavere trykk over vingen enn under, og at lufta bøyes nedover bak vingen; trykkforskjellen gir en kraft oppover. Oppdriften øker med farten, luftens tetthet, vingearealet og angrepsvinkelen.",luftfartoy;kraft-newton,,"Spør hvorfor oppdriften er mindre på en varm dag eller i stor høyde, og hvordan Newtons tredje lov også kan forklare oppdrift."
+angrepsvinkel,concept,Aerodynamikk,Angrepsvinkel og innfallsvinkel,"Angrepsvinkel (angle of attack): vinkelen mellom vingens korde og retningen på den uforstyrrede luftstrømmen; den styrer hvor mye oppdrift vingen gir.
+Innfallsvinkel (angle of incidence): vinkelen mellom flyets lengdeakse og vingens korde; den er bestemt av konstruksjonen og endres ikke under flyging. De to forveksles ofte.",bernoulli,,Test begge veier: «hvilken vinkel endrer piloten når hen trekker i stikka?» og «hvilken vinkel er bestemt når flyet bygges?».
+steiling,concept,Aerodynamikk,Steiling,"Steiling (stall): når angrepsvinkelen blir for stor, ofte rundt 15–20 grader, slipper luftstrømmen taket i oversiden av vingen og danner virvler; oppdriften faller brått og motstanden øker, og rorene virker dårligere. Flyet har steilevarsling som varsler piloten før det skjer.",angrepsvinkel,,"Spør hvorfor et fly kan steile ved lav fart, og hvorfor flaps senker steilehastigheten."
+luftmotstand,concept,Aerodynamikk,Luftmotstand (drag),"Luftmotstand (drag): kraften fra lufta som virker mot flyets bevegelse og må overvinnes av motorens skyvekraft. Den består av flere deler, bl.a. friksjonsmotstand, formmotstand og indusert motstand; indusert motstand oppstår når vingen gir oppdrift, særlig fra virvlene bak vingetuppene, og reduseres med winglets.",bernoulli,,"Spør hvorfor indusert motstand er størst ved lav fart og stor angrepsvinkel, og hva winglets gjør."
+fire-krefter,concept,Aerodynamikk,De fire kreftene på et fly,"Oppdrift (løft): virker oppover og holder flyet i lufta.
+Tyngde: virker nedover mot jordens sentrum.
+Skyvekraft (thrust): fra propell eller jetmotor, virker framover.
+Luftmotstand (drag): virker bakover mot bevegelsen.
+I jevn horisontal flyging er oppdriften lik tyngden og skyvekraften lik motstanden.",bernoulli;luftmotstand;kraft-newton,,"Spør hva som må endres for at flyet skal stige, og hva som skjer hvis skyvekraften blir mindre enn motstanden."
+ror-flaps,concept,Aerodynamikk,"Ror, flaps og flyets akser","Flyets tre akser: lengdeaksen (rull), tverraksen (stamp) og høyaksen (gir).
+Balanseror: bevegelige flater ytterst på vingene som går motsatt vei og får flyet til å rulle om lengdeaksen.
+Høyderor: på haleflaten, styrer flyet rundt tverraksen, opp og ned.
+Sideror: på halefinnen, styrer flyet rundt høyaksen.
+Flaps: klaffer på bakkanten av vingen som øker oppdriften og motstanden ved lav fart, slik at start- og landingsfarten blir lavere.",fire-krefter;angrepsvinkel,,"Spør hvilke ror som beveger seg når flyet svinger, og hvorfor flaps brukes ved landing, men trekkes inn i marsjfart."
+mach,concept,Aerodynamikk,Lydhastighet og machtall,"Machtall: forholdet mellom flyets fart og lydens fart ved samme temperatur og trykk; mach 1 er lydens fart. Under mach 1 er farten subsonisk, over er den supersonisk.
+Lydmuren: sjokkbølgen som oppstår når et fly når og passerer lydens fart; lydens fart i lufta er ca. 340 m/s nær bakken og lavere i stor høyde, der det er kaldere.",luftmotstand;bolger-lyd;atmosfaeren,,"Spør hvorfor samme machtall gir lavere fart i km/t i stor høyde, og hva bølgemotstand er."
+beskrive-aerodynamikk,skill,Aerodynamikk,Beskrive aerodynamiske lover og hvordan de virker inn på luftfartøyets egenskaper,"beskrive hvordan oppdrift, motstand, angrepsvinkel, steiling, ror og flaps og lydhastigheten virker inn på et luftfartøys egenskaper og ytelse, og bruke riktige norske og engelske faguttrykk.",fire-krefter;steiling;ror-flaps;mach,,"La eleven forklare hva som skjer aerodynamisk fra et fly ruller ut til det har tatt av og trukket inn flaps, med begreper på norsk og engelsk. Spør hva som kan gjøre at flyet steiler under innflyging."
+,resource,Store norske leksikon,SI-systemet,https://snl.no/SI-systemet,enheter-fly,,
+,resource,Store norske leksikon,Tomme,https://snl.no/tomme,enheter-fly,,
+,resource,Store norske leksikon,Nautisk mil,https://snl.no/nautisk_mil,enheter-fly,,
+,resource,Store norske leksikon,Standardform,https://snl.no/standardform,aritmetikk,,
+,resource,Store norske leksikon,Ligning,https://snl.no/ligning,algebra,,
+,resource,Store norske leksikon,Pytagoras' setning,https://snl.no/Pytagoras'_setning,geometri,,
+,resource,Store norske leksikon,Trigonometri,https://snl.no/trigonometri,geometri,,
+,resource,Store norske leksikon,Aggregattilstand,https://snl.no/aggregattilstand,materie,,
+,resource,Store norske leksikon,Tetthet,https://snl.no/tetthet,materie,,
+,resource,Store norske leksikon,Newtons lover,https://snl.no/Newtons_lover,kraft-newton,,
+,resource,Store norske leksikon,Kraft – fysikk,https://snl.no/kraft_-_fysikk,kraft-newton,,
+,resource,Store norske leksikon,Kraftmoment,https://snl.no/kraftmoment,moment-arbeid-energi,,
+,resource,Store norske leksikon,Arbeid – fysikk,https://snl.no/arbeid_-_fysikk,moment-arbeid-energi,,
+,resource,Store norske leksikon,Energi,https://snl.no/energi,moment-arbeid-energi,,
+,resource,Store norske leksikon,Trykk – fysikk,https://snl.no/trykk_-_fysikk,trykk-gass,,
+,resource,Store norske leksikon,Boyle-Mariottes lov,https://snl.no/Boyle-Mariottes_lov,trykk-gass,,
+,resource,Store norske leksikon,Gass-tilstandsligningen,https://snl.no/gass-tilstandsligningen,trykk-gass,,
+,resource,Store norske leksikon,Temperatur,https://snl.no/temperatur,termodynamikk,,
+,resource,Store norske leksikon,Varmeoverføring,https://snl.no/varmeoverf%C3%B8ring,termodynamikk,,
+,resource,Store norske leksikon,Refleksjon – fysikk,https://snl.no/refleksjon_-_fysikk,optikk,,
+,resource,Store norske leksikon,Brytning – optikk,https://snl.no/brytning_-_optikk,optikk,,
+,resource,Store norske leksikon,Bølge,https://snl.no/b%C3%B8lge,bolger-lyd,,
+,resource,Store norske leksikon,Lyd,https://snl.no/lyd,bolger-lyd,,
+,resource,Store norske leksikon,Luftfartøy,https://snl.no/luftfart%C3%B8y,luftfartoy,,
+,resource,Store norske leksikon,Aerodynamikk,https://snl.no/aerodynamikk,luftfartoy,,
+,resource,Store norske leksikon,Standardatmosfære – atmosfærisk modell,https://snl.no/standardatmosf%C3%A6re_-_atmosf%C3%A6risk_modell,atmosfaeren,,
+,resource,Store norske leksikon,ISA – Den internasjonale standardatmosfæren,https://snl.no/ISA_-_Den_internasjonale_standardatmosf%C3%A6ren,atmosfaeren,,
+,resource,Store norske leksikon,Bernoulli-effekten,https://snl.no/Bernoulli-effekten,bernoulli,,
+,resource,Store norske leksikon,Bernoulliligningen,https://snl.no/Bernoulliligningen,bernoulli,,
+,resource,Store norske leksikon,Angrepsvinkel,https://snl.no/angrepsvinkel,angrepsvinkel,,
+,resource,Store norske leksikon,Innfallsvinkel – flyteknikk,https://snl.no/innfallsvinkel_-_flyteknikk,angrepsvinkel,,
+,resource,Store norske leksikon,Steiling,https://snl.no/steiling,steiling,,
+,resource,Store norske leksikon,Drag – flyteknisk,https://snl.no/drag_-_flyteknisk,luftmotstand,,
+,resource,Store norske leksikon,Indusert motstand,https://snl.no/indusert_motstand,luftmotstand,,
+,resource,Store norske leksikon,Luftmotstand,https://snl.no/luftmotstand,luftmotstand,,
+,resource,Store norske leksikon,Balanseror,https://snl.no/balanseror,ror-flaps,,
+,resource,Store norske leksikon,Høyderor,https://snl.no/h%C3%B8yderor,ror-flaps,,
+,resource,Store norske leksikon,Flaps,https://snl.no/flaps,ror-flaps,,
+,resource,Store norske leksikon,Mach,https://snl.no/mach,mach,,
+,resource,Store norske leksikon,Lydmuren,https://snl.no/lydmuren,mach,,
+,resource,Store norske leksikon,Fly,https://snl.no/fly,fire-krefter,,

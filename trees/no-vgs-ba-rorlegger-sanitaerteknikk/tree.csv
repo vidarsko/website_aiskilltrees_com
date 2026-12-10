@@ -1,0 +1,269 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Lodding og sammenføyning av rør;Rørtegning og dimensjonering;Utvendige stikkledninger;Private vann- og avløpsanlegg;Bygge og trykkprøve sanitæranlegg;Sanitærutstyr, ekspansjon og sikkerhet;Isolering og kondens;Sprinkleranlegg",,,
+,config,,title,Sanitærteknikk,,,
+,config,,description,"Lodding og sammenføyning, rørtegning og dimensjonering, stikkledninger og tilkobling til kommunale rør, private vann- og avløpsanlegg, bygging og trykkprøving av sanitæranlegg, sanitærutstyr og sikkerhet, isolering og kondens og sprinkleranlegg — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-ba-rorlegger-sanitaerteknikk-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"sanitærteknikk, programfag på Vg2 rørlegger (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"blander bløtlodding og hardlodding, eller tror loddet bare skal legge seg utenpå skjøten; tror pressing og lodding er like brannfarlige; tror større rør alltid er bedre, eller summerer alle tappestedene uten å tenke på samtidighet; blander fall i prosent og forhold; blander spillvann og overvann, eller fellessystem og separatsystem; tror kommunen eier stikkledningen helt inn til huset; tror vannlåsen er der for å fange gjenstander; glemmer lufting av avløpet; tror trykkprøving bare er å se etter vann på gulvet; blander sikkerhetsventil og tilbakeslagsventil; tror varmtvannsberederen bør stå på lav temperatur for å spare strøm uten å tenke på legionella; tror isolasjonen på et kaldtvannsrør bare skal spare energi; blander kondens og lekkasje; eller tror alle sprinklerhodene åpner samtidig når det begynner å brenne",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 rørlegger og har sanitærteknikk som ett av tre programfag, ved siden av bransjelære og varmeteknikk. Hent eksemplene fra yrket programområdet fører til, rørleggerfaget, gjerne fra elevens egen praksisbedrift (yrkesfaglig fordypning): bad i nybygg og rehabilitering, bunnledninger og stikkledninger, hytter med egen brønn og eget avløp, service hos private kunder og sprinkleranlegg i større bygg. Faget vurderes med standpunktkarakter, og alle elevene skal opp til en lokal tverrfaglig praktisk eksamen i de tre programfagene, med forberedelsesdel. Praktiske mål, som å lodde og føye sammen rør, bygge og trykkprøve sanitæranlegg, montere sanitærutstyr og isolere rør, kan ikke gjøres i samtalen: la eleven planlegge, velge materialer og metode, tegne, dimensjonere, beregne, vurdere kvaliteten og dokumentere, og lat aldri som du kan se eleven utføre noe. Dimensjonering gjøres med en forenklet metode og tabellene skolen eller bransjen bruker: ikke oppgi tabellverdier fra hukommelsen, men be eleven bruke sin egen tabell, og følg utregningen. Lover, forskrifter, normer, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som TEK17 med veiledning fra Direktoratet for byggkvalitet, kommunens abonnementsvilkår for vann og avløp, drikkevannsforskriften, våtromsnormen og produsentens monteringsanvisninger og sikkerhetsdatablader, før de brukes på en ekte arbeidsplass. Noen begreper, som tegninger, fall, varme arbeider og rørmaterialer, er repetisjon fra Vg1-fagene og går igjen i bransjelære og varmeteknikk: ta utgangspunkt i det eleven kan, og gå dypere der målene i dette faget ber om det. Noen elever kommer fra Vg1 studiespesialisering og har ikke hatt bygg- og anleggsteknikk på Vg1: forklar da grunnbegrepene fra start. Treet erstatter ikke den praktiske opplæringen, og heller ikke sertifikatet for varme arbeider som kreves før eleven lodder på en byggeplass.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 rørlegger",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,RLF2Z02,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,sanitærteknikk; rørlegger; rørleggerfaget; bygg- og anleggsteknikk; BA; programfag Vg2; RLF2Z02; lodding; sammenføyning; pressing; rørtegning; isometrisk tegning; dimensjonering; fall; stikkledning; spillvann; overvann; separatsystem; kum; abonnementsvilkår; private vann- og avløpsanlegg; brønn; hydrofor; slamavskiller; infiltrasjonsanlegg; sanitæranlegg; vannlås; lufting; trykkprøving; rør-i-rør; vannskadesikring; våtrom; sanitærutstyr; varmtvannsbereder; legionella; ekspansjon; sikkerhetsventil; kondens; rørisolering; frostsikring; sprinkleranlegg; TEK17,,,
+,config,,updated,2026-12-09,,,
+rormaterialer,fact,Lodding og sammenføyning av rør,Rørmaterialer og bruksområder,"kobberrør: tappevann og varmeanlegg; ruster ikke, gir ikke smak til vannet og skjøtes med lodding eller pressing
+PEX-rør (tverrbundet polyetylen): tappevann og gulvvarme, ofte lagt som rør-i-rør; tåler varmt vann, men utvider seg mye ved oppvarming
+PE-rør (polyetylen): vannledninger og avløpsledninger i bakken; leveres i kveiler og skjøtes ved sveising
+PP-rør (polypropylen): avløpsrør inne i bygg
+PVC-rør (polyvinylklorid): avløpsledninger i bakken
+støpejernsrør (MA-rør): avløpsrør inne der det stilles krav til brann og lyd; mer brannsikre og stillere enn plastrør, men tyngre
+rustfritt stål: rør i næringsmiddelindustri, sykehus og anlegg med krav til hygiene eller korrosjon
+gjengede stålrør: sprinkleranlegg og større varmeanlegg",,,"Spør hvilket rørmateriale eleven ville valgt til vannrørene i et nytt bad, til en bunnledning og til avløpet i en bygård der det er krav til lyd og brann, og hvorfor."
+ror-sammenfoyning,concept,Lodding og sammenføyning av rør,Sammenføyning av rør,"Lodding: sammenføyning med et loddemetall som har lavere smeltepunkt enn rørene, slik at rørene ikke smelter; brukes mest på kobberrør.
+Pressing: en presskobling med O-ring klemmes fast rundt røret med et pressverktøy; krever ikke varme.
+Klemringskobling: en ring klemmes rundt røret når mutteren skrus til, og kan tas fra hverandre igjen.
+Gjenging: gjenger skjæres i enden av stålrøret, og røret skrus inn i en rørdel med tetting i gjengene.
+Sveising: rørene smeltes sammen, for metallrør med en flamme eller en lysbue, for plastrør som PE med et varmeelement eller en elektromuffe.
+Muffeskjøt med gummiring: avløpsrør av plast skyves inn i en muffe der en gummiring tetter.",rormaterialer,,"Spør hvilke sammenføyningsmetoder som passer til kobberrør, PEX, PE-rør i bakken og avløpsrør av PP, og hvilke av dem som krever varme."
+lodding,concept,Lodding og sammenføyning av rør,Lodding og kapillarvirkning,"Bløtlodding (myklodding): lodding med et loddemetall som smelter under 450 °C, som tinnlodd; forbindelsen blir vanligvis svakere enn ved hardlodding.
+Hardlodding: lodding med et loddemetall som smelter over 450 °C, varmet med en gassbrenner; gir en sterkere forbindelse.
+Kapillarvirkning: at smeltet loddemetall trekkes inn i en trang spalte mellom røret og rørdelen, slik at loddet fyller hele skjøten.
+Flussmiddel: et middel som løser opp oksidbelegg og hjelper loddet med å flyte ut og feste seg til metallet.",ror-sammenfoyning,,Spør hvorfor røret og rørdelen må være rene og passe tett sammen for at loddet skal trekkes inn i hele skjøten.
+brann,concept,Lodding og sammenføyning av rør,Brann og branntrekanten,"Brann: en uønsket eller ukontrollert forbrenning, det vil si en kjemisk reaksjon mellom oksygen og et brennbart materiale som avgir varme.
+Branntrekanten: de tre forutsetningene for brann, som er brennbart materiale, tilgang på oksygen og høy nok temperatur. En brann slokker når én av dem fjernes.",,,"Spør hvilken del av branntrekanten rørleggeren tilfører når hen lodder, og hvilke deler som allerede finnes inne i en vegg."
+varme-arbeider,concept,Lodding og sammenføyning av rør,Varme arbeider,"Varme arbeider: arbeid med åpen flamme eller verktøy som gir høy temperatur eller gnister, som sveising, skjærebrenning, lodding, sliping og bruk av varmluftspistol, utenfor et fast, brannsikkert område.
+Brannvakt: en person som følger med under varme arbeider og i minst én time etter at arbeidet er avsluttet, med slokkeutstyr klart.",brann,,Lodding med gassbrenner er varme arbeider. Spør hva som skal være på plass før rørleggeren tenner brenneren i et bad i et eldre trehus.
+lodde-ror,skill,Lodding og sammenføyning av rør,Lodde en rørskjøt,"planlegge og beskrive lodding av en skjøt på kobberrør trinn for trinn: kappe røret rett, avgrade og rengjøre rørenden og rørdelen, påføre flussmiddel, varme jevnt, tilføre loddet slik at det trekkes inn i spalten, la skjøten kjøles, rengjøre den og kontrollere at loddet er synlig hele veien rundt.",lodding;varme-arbeider,,"Du kan ikke se eleven lodde. La hen forklare hvert trinn og hva som går galt hvis trinnet hoppes over, for eksempel når røret ikke er rengjort eller når loddet bare legger seg utenpå. Spør hvordan hen kontrollerer skjøten etterpå."
+drofte-sammenfoyning,skill,Lodding og sammenføyning av rør,Drøfte konsekvensene av valg av sammenføyningsmetode,"drøfte hva valget av sammenføyningsmetode betyr for sluttresultatet: om skjøten blir tett og sterk, om den tåler trykk og temperatur, om den kan ligge skjult i en vegg, om den kan tas fra hverandre, brannfaren under arbeidet, tidsbruk og kostnad, og om metoden er godkjent i produsentens system.",ror-sammenfoyning;lodding,,"Gi eleven et konkret valg, for eksempel lodding eller pressing av kobberrør i et bad som skal rehabiliteres i et trehus, eller klemring eller pressing på PEX i et fordelerskap. Spør hva som blir bedre og hva som blir dårligere med hvert valg."
+tegningstyper,concept,Rørtegning og dimensjonering,"Plan, snitt, fasade og detalj","Plantegning: viser bygget ovenfra som et vannrett snitt, med vegger, åpninger og mål.
+Snitt: viser bygget som om det er skåret loddrett gjennom, slik at lagene i konstruksjonen synes.
+Fasade: viser bygget utenfra rett forfra, uten perspektiv.
+Detaljtegning: viser en liten del, som en sammenføyning, i stor målestokk.",,,"Spør hvilken tegning rørleggeren bruker for å se hvor sluket står, og hvilken for å se høyden på et rør gjennom en vegg."
+rortegning,concept,Rørtegning og dimensjonering,Rørtegning og symboler,"Rørtegning: en tegning av et rørsystem der rør, ventiler og utstyr vises med faste symboler, med dimensjon, fall og strømningsretning.
+Isometrisk tegning: en tegning der rørsystemet vises i tre dimensjoner, med de tre aksene i 120 graders vinkel til hverandre, slik at rør i alle retninger synes på samme tegning.
+Strangskjema: en forenklet tegning av en rørstreng, for eksempel en stigeledning, som viser hvilke utstyr og grener som er koblet til den.",tegningstyper,,Beskriv en enkel isometrisk tegning av rørene til et bad og la eleven fortelle hvor hvert rør går og hvilken vei vannet renner.
+digital-modell,concept,Rørtegning og dimensjonering,"Digital tegning, 3D-modell og BIM","Dataassistert tegning (DAK/CAD): tegning og konstruksjon med dataprogram.
+3D-modell: en digital modell som viser en gjenstand eller et bygg i tre dimensjoner.
+BIM (bygningsinformasjonsmodell): en digital 3D-modell av et bygg der hver bygningsdel også har informasjon om materialer, mål og egenskaper, som alle aktørene i prosjektet bruker.",,,"Spør hvilke tegneprogram eller BIM-verktøy praksisbedriften bruker, og hva rørleggeren får ut av å se rørene sine i samme modell som konstruksjonen og ventilasjonen."
+tegne-rorsystem,skill,Rørtegning og dimensjonering,Tegne et rørsystem,"tegne vann- og avløpsrørene til et bad eller en bolig, både for hånd og med et digitalt tegneverktøy, med riktige symboler, dimensjoner, fall, strømningsretning og plassering av utstyr.",rortegning;digital-modell,,"Du kan ikke se tegningen. Be eleven beskrive hva den viser, eller lime inn en liste over rør og utstyr med dimensjoner, og sjekk om noe mangler: fall på avløpet, lufting, stengeventiler, dimensjon på hvert rør."
+trykk,concept,Rørtegning og dimensjonering,Trykk og trykkenheter,"Trykk: kraft per flateenhet; SI-enheten er pascal (Pa), og i rørfaget brukes ofte bar, der 1 bar = 100 000 Pa = 100 kPa.
+Vannsøyle: en vannsøyle på 10 meter gir et trykk på omtrent 1 bar i bunnen; derfor faller trykket jo høyere opp i bygget tappestedet ligger.
+Driftstrykk: trykket anlegget har når det er i vanlig bruk.",,,"Spør hvorfor trykket i vannrøret er lavere i fjerde etasje enn i kjelleren, og regn sammen: hvor mye lavere er det 12 meter høyere opp?"
+dimensjonering-ror,concept,Rørtegning og dimensjonering,Dimensjonering av rør,"Dimensjonering: å bestemme hvor stor innvendig diameter et rør må ha for å føre den vannmengden det skal; for lite rør gir for lavt trykk ved tappestedet eller avløp som går tett, for stort rør koster mer og kan gi dårlig selvrensing.
+Forenklet metode: hvert tappested eller utstyr får en tabellverdi for hvor mye vann det trenger eller slipper ut, verdiene summeres for den delen av ledningen som skal dimensjoneres, og dimensjonen leses av en tabell i bransjens dimensjoneringsregler.
+Samtidighet: at ikke alle tappesteder og alt utstyr brukes på én gang; tabellene tar hensyn til det, så ledningen dimensjoneres for mindre enn summen av alt.",trykk,,"Ikke oppgi tabellverdier fra hukommelsen. Spør hvilken tabell skolen eller praksisbedriften bruker, og la eleven lese verdiene derfra. Spør hvorfor dimensjonen øker jo nærmere hovedledningen man kommer."
+fall,concept,Rørtegning og dimensjonering,Fall,"Fall: hvor mye en flate eller et rør heller, oppgitt i prosent, promille eller som forhold; 2 % fall betyr 2 cm høydeforskjell per meter, det samme som 1:50.",,,"Spør hvorfor et avløpsrør trenger fall, og hva som skjer hvis fallet er for lite eller røret har et lavpunkt."
+beregne-fall,skill,Rørtegning og dimensjonering,Beregne fall og høydeforskjell,"regne om mellom fall i prosent, promille og forhold, og beregne høydeforskjellen over en lengde, f.eks. at 2 % fall over 6 m gir 12 cm.",fall,,"La eleven regne med rørlengder fra et bad eller en bunnledning, for eksempel hvor mye lavere enden ligger på en 8 meter lang ledning med fall 1:50."
+dimensjonere-ror,skill,Rørtegning og dimensjonering,Dimensjonere rør med en forenklet metode,"dimensjonere vann- og avløpsrørene til et bad eller en bolig med en forenklet metode: liste opp tappestedene og utstyret, finne tabellverdiene for hvert, summere dem for hver del av ledningen, lese av dimensjonen, kontrollere minste tillatte dimensjon og fall og føre dimensjonene inn på tegningen.",dimensjonering-ror;beregne-fall;tegne-rorsystem,,"La eleven bruke skolens eller bedriftens tabell. Følg utregningen trinn for trinn, og spør hvordan hen vet at dimensjonen holder også når flere tapper vann samtidig."
+va-anlegg,concept,Utvendige stikkledninger,Vann- og avløpsanlegg (VA),"VA: vann og avløp, fellesbetegnelse på vannforsyning og avløpshåndtering; ledningene ligger normalt side om side i samme grøft.
+Spillvann: avløpsvann fra toalett, bad, vaskerom og kjøkken og fra industri, som skal til renseanlegg.
+Stikkledning: ledningen fra en bygning til det offentlige ledningsnettet, som eieren av eiendommen har ansvaret for.
+Hovedledning: ledning langs offentlige arealer, som eies av kommunen.",,,"Spør hvor grensen går mellom det kommunen eier og det huseieren eier, og hvem som betaler hvis stikkledningen sprekker under hagen."
+overvann,concept,Utvendige stikkledninger,Overvann og tretrinnsstrategien,"Overvann: vann fra regn og snøsmelting som renner av tak, veier og andre flater.
+Tretrinnsstrategien: små nedbørsmengder skal infiltreres i grunnen der de faller, større mengder skal forsinkes og fordrøyes, og de største skal ledes trygt bort i åpne flomveier.",,,"Spør hvor regnvannet fra taket på en enebolig går i dag, og hva som skjer i kjelleren hvis det ledes inn på en spillvannsledning som blir overfylt."
+fellessystem-separatsystem,concept,Utvendige stikkledninger,Fellessystem og separatsystem,"Fellessystem: avløpssystem der spillvann og overvann går i samme ledning, vanlig før rundt 1970.
+Separatsystem: avløpssystem der spillvann og overvann går i hver sin ledning, ofte i samme grøft; det brukes ved all nybygging i dag.
+Overløp: et sted i et fellessystem der avløpsvann slippes urenset ut i bekk eller sjø når ledningene blir overfylt ved store regnskyll.",overvann;va-anlegg,,"Spør hvorfor kommunen ikke vil ha overvann inn på spillvannsledningen, og hva rørleggeren gjør når en ny bolig skal kobles til et område med fellessystem."
+kum,concept,Utvendige stikkledninger,Kum,"Kum: adkomst fra overflaten ned til ledninger for vann og avløp under bakken, dekket av et kumlokk; kummer kan være merket V for vann, S for spillvann og O for overvann.",va-anlegg,,"Spør hva som finnes i en vannkum og i en spillvannskum, og hva bokstavene på kumlokkene betyr."
+selvfall-trykk,concept,Utvendige stikkledninger,Selvfallsledning og trykkledning,"Selvfallsledning: ledning der vannet renner med fall mot et lavere punkt uten pumpe, som de fleste avløpsledninger.
+Trykkledning: ledning der vannet drives fram av trykk, som vannledninger og pumpeledninger for avløp.",va-anlegg;fall,,"Spør hvorfor vannledningen kan legges opp og ned i terrenget, mens spillvannsledningen må ha jevnt fall hele veien."
+regelverk-ror,concept,Utvendige stikkledninger,Regelverk for rørinstallasjoner,"Byggteknisk forskrift (TEK17), kapittel 15: krav til installasjoner og anlegg i bygg, blant annet vannforsyning, sanitærinstallasjoner, avløp og varme.
+Abonnementsvilkår for vann og avløp: kommunens vilkår for å koble seg til det offentlige vann- og avløpsnettet, med tekniske krav til stikkledninger og tilkobling.
+Våtromsnormen: bransjenormen for hvordan vannskadesikre våtrom skal planlegges og bygges.
+Produsentens monteringsanvisning: beskrivelsen av hvordan produktet skal monteres; den er en del av kravene arbeidet kontrolleres mot.",,,"Lovene, forskriftene og normene kan endres; be eleven sjekke gjeldende versjon. Spør hvor rørleggeren finner kravene til en stikkledning i akkurat den kommunen arbeidet skal gjøres."
+tilkobling-kommunal,concept,Utvendige stikkledninger,Tilkobling til kommunale ledninger,"Tilkoblingspunkt: stedet der stikkledningen kobles til den kommunale ledningen, ofte i en kum; fra dette punktet og inn til bygget eier og har huseieren ansvaret for ledningen.
+Anboring: å koble en stikkledning til en kommunal vannledning mens den står under fullt vanntrykk, med en anboringsklammer og et hull som bores i ledningen.
+Hovedstengeventil: stikkledningen for vann skal ha en utvendig hovedstengeventil, og det skal også være en innvendig hovedstengeventil der ledningen kommer inn i bygget.
+Frostfri dybde: ledningene må ligge så dypt at de ikke fryser, ofte mer enn 1,5 meter avhengig av klima og grunnforhold, eller isoleres; avløpsledningen legges som regel dypere enn vannledningen.",va-anlegg;kum;regelverk-ror,,"Spør hvorfor frostfri dybde er forskjellig i Bergen og på Røros, og hvorfor avløpsledningen legges under vannledningen i grøfta."
+avrenning,concept,Utvendige stikkledninger,Avrenning og avrenningsfaktor,"Avrenning: den vannmengden som renner av en flate når det regner; den regnes forenklet ut som nedbørintensitet ganger areal ganger avrenningsfaktor (den rasjonelle formelen).
+Avrenningsfaktor: hvor stor del av regnet som renner av flaten i stedet for å trenge ned i grunnen; tette flater som tak og asfalt har høy faktor, nær 1, mens plen og skog har lav.
+Dimensjonerende nedbør: den regnintensiteten ledningen skal tåle, som kommunen oppgir i sin VA-norm; i tillegg krever TEK17 at overvannet fra et klimajustert regnskyll som i snitt kommer én gang hvert 100. år ikke skal skade bygget.",overvann,,"Spør hvorfor avrenningen fra en tomt øker når plenen blir til asfalt og tak, og hva det betyr for overvannsledningen."
+dimensjonere-stikkledning,skill,Utvendige stikkledninger,Dimensjonere utvendige stikkledninger,"dimensjonere stikkledningene for vann, spillvann og overvann til en bolig med en forenklet metode: finne vannmengden fra tappestedene, spillvannsmengden fra utstyret og avrenningen fra tak og tette flater, lese av dimensjonen i tabell og velge fall, dybde og rørmateriale.",dimensjonering-ror;avrenning;selvfall-trykk;tilkobling-kommunal;beregne-fall,,"Bruk en enebolig med kjent takareal og antall bad. La eleven bruke skolens tabeller og kommunens verdier for nedbør, og spør hvordan hen vet at fallet er nok til at spillvannsledningen renser seg selv."
+tilkobling-regler,fact,Utvendige stikkledninger,Regler for tilkobling til kommunale ledninger,"hvor de tekniske kravene står: i kommunens abonnementsvilkår for vann og avløp, som kan være forskjellige fra kommune til kommune
+før arbeidet starter: kommunen må gi tillatelse til tilkoblingen
+hvem som eier og vedlikeholder stikkledningen: huseieren, fra tilkoblingspunktet og inn til bygget
+spillvann og overvann: skal ikke blandes der kommunen har separatsystem, og mange kommuner krever at overvannet håndteres på egen tomt så langt det går
+før grøfta fylles igjen: kommunen krever ofte kontroll, tetthetsprøving og innmåling av ledningene, og at plasseringen dokumenteres",tilkobling-kommunal;fellessystem-separatsystem,,Reglene varierer mellom kommuner og kan endres. Be eleven finne abonnementsvilkårene i sin egen kommune og sammenligne med det som står her.
+gjore-rede-tilkobling,skill,Utvendige stikkledninger,Gjøre rede for reglene for tilkobling til kommunale rør,"gjøre rede for hva som skal til for å koble stikkledningene til en ny bolig til kommunale ledninger: tillatelse, hvem som eier hva, hvor og hvordan tilkoblingen gjøres, stengeventiler, separering av spillvann og overvann, frostfri dybde og kontroll og dokumentasjon før grøfta fylles igjen.",tilkobling-regler,,La eleven bruke abonnementsvilkårene fra sin egen kommune. Spør hva som skjer hvis rørleggeren kobler overvannet fra taket inn på spillvannsledningen.
+drikkevann,concept,Private vann- og avløpsanlegg,Drikkevann og vannkvalitet,"Drikkevann: vann som kan drikkes og brukes til matlaging og andre husholdningsformål, enten ubehandlet eller etter behandling; kravene til kvaliteten står i drikkevannsforskriften.
+Grunnvann: den delen av nedbøren som siger ned i bakken og fyller porer og sprekker; private vannforsyninger henter som regel grunnvann.
+Vannanalyse: en prøve av vannet som sendes til et laboratorium for å kontrollere bakterier, kjemiske stoffer og radon; en privat brønn bør analyseres jevnlig.",,,"Spør hvorfor vannet fra en brønn bør analyseres før det brukes som drikkevann, også når det ser klart ut."
+privat-vannforsyning,concept,Private vann- og avløpsanlegg,Privat vannforsyning,"Privat vannforsyning: vann fra en egen brønn eller kilde når bygget ikke er koblet til et kommunalt vannverk, for eksempel på en hytte eller et gårdsbruk.
+Borebrønn: en brønn boret ned i fast fjell, der grunnvannet kommer fra sprekker i berget og pumpes opp.
+Gravd brønn og rørbrønn: brønner i løsmasser som sand og grus, gravd eller med et rør drevet ned under grunnvannsspeilet; de ligger grunnere og er lettere å forurense.
+Hydrofor: en trykkbeholder i et pumpeanlegg der pumpen starter og stopper automatisk ved innstilt nedre og øvre trykk, slik at vannet kommer ut av kranene under trykk.
+Vannbehandling: filter, UV-anlegg eller annen behandling når vannet inneholder bakterier, jern, mangan eller andre stoffer.",drikkevann,,"Spør hvorfor anlegget med pumpe og hydrofor gir vann under trykk uten en tank høyt oppe, og hva som skjer når strømmen går."
+privat-avlop,concept,Private vann- og avløpsanlegg,Privat avløpsanlegg,"Privat avløpsanlegg: et avløpsanlegg for bygg som ikke er koblet til kommunalt avløpsnett, som hytter og spredt bebyggelse.
+Slamavskiller: en tank der slam synker til bunns og fett og annet flyter opp, slik at bare det mer klare vannet går videre; slammet tømmes jevnlig.
+Infiltrasjonsanlegg: et anlegg der avløpsvannet etter slamavskilleren siger ned i løsmasser i grunnen og renses der; det krever masser som slipper vannet passe raskt gjennom.
+Minirenseanlegg: et lite renseanlegg for én eller noen få boliger, som renser avløpsvannet før det slippes ut.
+Tett tank: en tank som samler opp avløpsvannet til det hentes, brukt der vannet ikke kan slippes ut.
+Utslippstillatelse: kommunen må gi tillatelse før et privat avløpsanlegg bygges og avløpsvannet slippes ut.",va-anlegg,,"Spør hvorfor et infiltrasjonsanlegg ikke fungerer i tett leire eller på bart fjell, og hva man velger da."
+beskrive-privat-va,skill,Private vann- og avløpsanlegg,Beskrive oppbyggingen av private vann- og avløpsanlegg,"beskrive hvordan et privat vann- og avløpsanlegg for en hytte eller enebolig er bygd opp, fra vannkilden med pumpe, hydrofor og vannbehandling til tappestedene, og fra sanitærutstyret gjennom slamavskiller til infiltrasjonsanlegg, minirenseanlegg eller tett tank, og forklare hva hver del gjør.",privat-vannforsyning;privat-avlop,,"La eleven tegne eller beskrive anlegget til en konkret hytte eller et gårdsbruk eleven kjenner. Spør hvor vannkilden må ligge i forhold til infiltrasjonsanlegget, og hvorfor."
+sanitaeranlegg,concept,Bygge og trykkprøve sanitæranlegg,Oppbyggingen av et sanitæranlegg,"Sanitæranlegg: rørledningene for vann og avløp i et bygg, med utstyret som er fast koblet til dem; varmeanlegg og sprinkleranlegg regnes ikke med.
+Fordelingsledning, stigeledning og koblingsledning: vannet fordeles fra hovedstengeventilen i fordelingsledninger, går opp gjennom etasjene i stigeledninger og fram til hvert tappested i koblingsledninger.
+Bunnledning: vann- og avløpsledningene som ligger under gulvet innenfor grunnmuren.
+Nedfallsledning: den loddrette avløpsledningen som fører avløpsvannet fra etasjene ned til bunnledningen.
+Skjult og åpent anlegg: i et skjult anlegg ligger rørene inne i vegger, gulv eller sjakter; i et åpent anlegg ligger de synlig på veggen.",,,"Spør eleven om å følge vannet fra stikkledningen til dusjen i andre etasje og avløpsvannet tilbake ut av huset, og navngi ledningene på veien."
+avlop-innvendig,concept,Bygge og trykkprøve sanitæranlegg,"Vannlås, lufting og rensepunkt","Vannlås: en bøy på avløpet fra sanitærutstyr og sluk som alltid står fylt med vann, slik at gass og lukt fra avløpsrørene ikke kommer inn i rommet.
+Lufting: en lufteledning fra avløpet til friluft over taket, som hindrer at vannlåsene suges tomme når vann renner gjennom ledningen, og lufter ut gasser fra avløpet.
+Rensepunkt (stakeluke): en åpning på avløpsledningen der den kan stakes eller spyles hvis den går tett.",sanitaeranlegg,,"Spør hvorfor det kan lukte kloakk fra et sluk i et bad som ikke har vært brukt på lenge, og hva som skjer med vannlåsen i servanten når toalettet ved siden av skylles ned uten lufting."
+krav-vanninstallasjon,fact,Bygge og trykkprøve sanitæranlegg,Krav til vann- og avløpsinstallasjoner i TEK17,"vanninstallasjon, helse (§ 15-5): skal hindre vekst av bakterier som legionella, og varmtvann skal ikke kunne gi skålding
+vanninstallasjon, tilbakestrømning (§ 15-5): forurenset vann skal ikke kunne strømme tilbake til drikkevannet
+vanninstallasjon, frost (§ 15-5): skal sikres mot frost
+vanninstallasjon, lekkasje (§ 15-5): lekkasjer skal være lette å oppdage og ikke gi skade på bygget, og installasjonen skal kunne vedlikeholdes
+stoppekran (§ 15-5): skal være merket og lett tilgjengelig
+avløpsanlegg (§ 15-6): skal føre bort avløpsvannet i takt med tilførselen, ha vannlås og minst én lufteledning til friluft, ha rensepunkter og være selvrensende",sanitaeranlegg;avlop-innvendig;regelverk-ror,,"Kravene står i TEK17 kapittel 15, og veiledningen fra Direktoratet for byggkvalitet sier hvordan de kan oppfylles. Be eleven sjekke gjeldende tekst. Spør hvilket krav et rør-i-rør-system med fordelerskap og sluk hjelper med å oppfylle."
+vatrom,concept,Bygge og trykkprøve sanitæranlegg,Våtrom og våtromsnormen,"Våtrom: bad, dusjrom og vaskerom, som må bygges slik at vann- og fuktskader unngås.
+Våtromsnormen: bransjenormen for hvordan vannskadesikre våtrom skal planlegges og bygges.
+Membran: et vanntett sjikt under flisene på gulv og vegger i våtrom, som skal være tett mot sluk og rørgjennomføringer.",regelverk-ror,,Spør hvordan rørleggeren og membranleggeren må samarbeide rundt sluket og rørgjennomføringene i et bad.
+vannskadesikring,concept,Bygge og trykkprøve sanitæranlegg,Vannskadesikre sanitæranlegg,"Rør-i-rør-system: vannrørene, oftest PEX, legges inne i et varerør, slik at en lekkasje ledes fram til et sted der den synes, og røret kan skiftes uten å rive veggen.
+Fordelerskap: et skap der rør-i-rør-ledningene kobles til fordeleren, med drenering til sluk eller synlig sted, slik at alle skjulte koblinger samles på ett tilgjengelig sted.
+Lekkasjestopp: en automatisk ventil som stenger vannet når en føler merker vann på gulvet, for eksempel under oppvaskmaskinen eller ved berederen.
+Skjulte skjøter: en skjøt som ligger inne i vegg eller gulv kan lekke lenge uten at noen merker det; derfor skal skjulte skjøter unngås eller være tilgjengelige.",sanitaeranlegg;vatrom,,Spør hvorfor et rør-i-rør-system med fordelerskap gir mindre vannskade enn kobberrør med loddede skjøter inne i en trevegg.
+trykkprove,concept,Bygge og trykkprøve sanitæranlegg,Trykkprøving,"Trykkprøving: kontroll av at et rørsystem er tett, ved at det fylles og settes under et prøvetrykk høyere enn driftstrykket i en fastsatt tid, mens man ser om trykket faller og om det lekker noe sted.
+Trykkprøvingsprotokoll: dokumentasjonen av prøven, med anlegg, prøvetrykk, tid, resultat, dato og hvem som utførte den; prøvetrykk og tid tas fra produsentens anvisning og gjeldende norm.",trykk,,"Spør hvorfor et skjult anlegg må trykkprøves og dokumenteres før veggene lukkes, og hvordan man viser det etterpå."
+trykkprove-anlegg,skill,Bygge og trykkprøve sanitæranlegg,Trykkprøve et røranlegg,"trykkprøve et røranlegg etter produsentens anvisning: stenge av og fylle anlegget, lufte det, sette på prøvetrykket, holde det i fastsatt tid, kontrollere alle skjøter og føre resultatet i en trykkprøvingsprotokoll.",trykkprove,,"Du kan ikke se trykkprøven. La eleven beskrive hvordan hen gjør den, fylle ut en trykkprøvingsprotokoll for et tenkt eller ekte anlegg og forklare hva hen gjør hvis trykket faller."
+bygge-sanitaeranlegg,skill,Bygge og trykkprøve sanitæranlegg,Bygge et skjult og et åpent sanitæranlegg,"planlegge og beskrive byggingen av et skjult og et åpent sanitæranlegg i et bad: rørføring etter tegning, festing, rekkefølge sammen med andre fag, gjennomføringer i membranen, sluk og fall, vannlås og lufting, og dokumentasjon med bilder og trykkprøvingsprotokoll før veggene lukkes.",krav-vanninstallasjon;vannskadesikring;trykkprove-anlegg;dimensjonere-ror,,"Du kan ikke se arbeidet. La eleven lage en arbeidsplan og en sjekkliste for et bad, eller beskrive et anlegg fra praksisbedriften. Spør hva som er forskjellen på arbeidet når anlegget skal være skjult og når det skal være åpent."
+reflektere-vannskadesikkerhet,skill,Bygge og trykkprøve sanitæranlegg,Reflektere over vannskadesikkerheten i ulike sanitæranlegg,"reflektere over hvordan ulike sanitæranlegg, som skjulte rør med skjøter, rør-i-rør-system med fordelerskap og åpent anlegg, påvirker risikoen for vannskade, hvor raskt en lekkasje oppdages, hvor stor skaden blir og hvor lett anlegget er å reparere.",vannskadesikring,,"Spør hvilket anlegg eleven ville valgt i sitt eget bad, og hvilket i en leilighet over en annen leilighet. Spør hvem som betaler når en skjult lekkasje oppdages etter et år."
+sanitaerutstyr,concept,"Sanitærutstyr, ekspansjon og sikkerhet",Sanitærutstyr og armaturer,"Sanitærutstyr: utstyr som er koblet til vann og avløp, som servant, toalett, dusj, badekar, kjøkkenbenk og vaskemaskin.
+Blandebatteri: en armatur som blander kaldt og varmt vann; et termostatisk blandebatteri holder temperaturen jevn selv om trykket endrer seg.
+Vegghengt toalett: et toalett som festes til en innbyggingsramme i veggen, med sisternen skjult bak veggen og tilgang gjennom trykkplata.",sanitaeranlegg,,"Spør hva som må være på plass i veggen før et vegghengt toalett kan monteres, og hvorfor monteringsanvisningen må følges."
+varmtvannsbereder,concept,"Sanitærutstyr, ekspansjon og sikkerhet",Varmtvannsbereder og legionella,"Varmtvannsbereder: en isolert tank der vannet varmes opp, oftest med et elektrisk element som styres av en termostat; kaldt vann kommer inn nederst og varmt vann tas ut øverst.
+Legionella: bakterier som kan vokse i lunkent vann som står stille i rør og beredere, og gi alvorlig lungebetennelse når små vanndråper pustes inn, for eksempel i en dusj; vannet i berederen bør derfor holde minst 60 °C.
+Termostatisk blandeventil: en ventil ved berederen som blander inn kaldt vann, slik at vannet ut til tappestedene ikke blir så varmt at noen skålder seg; vanlig grense er 55 °C ved tappestedet.",sanitaerutstyr,,"Spør hvorfor berederen skal være varm nok til å drepe legionella samtidig som vannet i kranen ikke skal være så varmt, og hvordan blandeventilen løser begge deler."
+ekspansjon,concept,"Sanitærutstyr, ekspansjon og sikkerhet",Volumutvidelse og lengdeutvidelse,"Volumutvidelse: vann tar større plass når det varmes opp; i et lukket system må utvidelsen tas opp i et ekspansjonskar, ellers stiger trykket til sikkerhetsventilen åpner.
+Ekspansjonskar: en lukket beholder med en luft- eller gassfylt belg som presses sammen når vannet utvider seg, slik at trykket ikke blir for høyt.
+Lengdeutvidelse: et rør blir lengre når det varmes opp og kortere når det kjøles ned; plastrør utvider seg mye mer enn metallrør, og røret må monteres slik at det kan bevege seg uten å skade seg selv eller bygget.",varmtvannsbereder,,Spør hvor det ekstra vannet tar veien når 200 liter i en bereder varmes opp og ingen tapper vann.
+sikkerhetsventil,concept,"Sanitærutstyr, ekspansjon og sikkerhet",Sikkerhetsventil og tilbakeslagsventil,"Sikkerhetsventil: en fjærbelastet ventil som åpner og slipper ut vann når trykket i en varmtvannsbereder eller et varmeanlegg blir høyere enn det anlegget tåler, slik at det ikke sprenges; utløpet skal føres til sluk.
+Tilbakeslagsventil: en ventil som bare lar vannet strømme én vei; på tappevann hindrer den at vann fra berederen eller anlegget renner tilbake til drikkevannsnettet.",ekspansjon,,"Spør hvorfor det kan dryppe fra sikkerhetsventilen på en bereder når den varmes opp, og hvorfor utløpet ikke skal tettes."
+rorfeste,concept,"Sanitærutstyr, ekspansjon og sikkerhet","Rørfeste, fastpunkt og glidepunkt","Rørklammer: en holder som fester røret til veggen, taket eller gulvet, ofte med gummiinnlegg som demper lyd fra røret.
+Fastpunkt: et feste som holder røret helt fast, slik at det ikke kan bevege seg på det stedet.
+Glidepunkt: et feste som holder røret på plass sideveis, men lar det bevege seg i lengderetningen når det utvider seg med temperaturen.",,,"Spør hvordan rørene til en servant og et vegghengt toalett festes, og hvorfor festene ofte har gummiinnlegg."
+montere-sanitaerutstyr,skill,"Sanitærutstyr, ekspansjon og sikkerhet",Montere sanitærutstyr,"planlegge og beskrive monteringen av sanitærutstyr som servant, vegghengt toalett, dusjbatteri og varmtvannsbereder etter produsentens anvisning: feste utstyret, koble til vann og avløp med vannlås, tette mot membranen, montere sikkerhetsventil og blandeventil på berederen og kontrollere at alt virker og er tett.",sanitaerutstyr;avlop-innvendig;rorfeste;sikkerhetsventil,,Du kan ikke se monteringen. La eleven gå gjennom monteringsanvisningen for et produkt og lage en sjekkliste. Spør hva som må kontrolleres før kunden får nøkkelen.
+gjore-rede-sikkerhet-anlegg,skill,"Sanitærutstyr, ekspansjon og sikkerhet",Gjøre rede for ekspansjon og sikkerhet i et tappevannsanlegg,"gjøre rede for hvordan volumutvidelsen i et tappevannsanlegg med varmtvannsbereder tas opp, og hvordan sikkerhetsventil, tilbakeslagsventil og blandeventil hindrer for høyt trykk, at vann renner tilbake til drikkevannet, og at noen skålder seg.",ekspansjon;sikkerhetsventil;varmtvannsbereder,,"Spør hva som kunne skjedd hvis hver av ventilene manglet, én om gangen."
+varmetransport,concept,Isolering og kondens,Varmetransport,"Varmeledning: varme som går gjennom et materiale fra den varme til den kalde siden.
+Konveksjon: varme som flyttes med strømmende luft eller vann.
+Varmestråling: varme som overføres som infrarød stråling, uten at noe stoff må være i mellom.",,,
+varmeisolasjon,concept,Isolering og kondens,Varmeisolasjon og U-verdi,"Varmeisolasjon: materiale eller sjikt i en bygningsdel som skal hindre at varme slipper gjennom, som mineralull eller trefiberisolasjon.
+U-verdi: hvor mye varme som går gjennom én kvadratmeter av en bygningsdel når temperaturforskjellen er én grad, målt i W/(m²·K); jo lavere U-verdi, jo bedre isolerer bygningsdelen.",varmetransport,,
+fukt,concept,Isolering og kondens,"Relativ fuktighet, duggpunkt og kondens","Relativ fuktighet: hvor mye vanndamp lufta inneholder i forhold til det den maksimalt kan holde ved samme temperatur, oppgitt i prosent.
+Duggpunkt: temperaturen lufta må kjøles ned til for at vanndampen begynner å bli til vann.
+Kondens: vann som dannes når fuktig luft kjøles ned under duggpunktet, for eksempel på en kald flate inne i en vegg eller på et kaldt rør.",,,Spør hvorfor det kan renne vann av et kaldtvannsrør i en kjeller en varm sommerdag.
+kondensisolering,concept,Isolering og kondens,Rørisolasjon og kondensisolering,"Rørisolasjon: varme- eller kuldeisolasjon av rør, for eksempel med mineralull eller skumplast.
+Kondensisolering: isolering av kalde rør og kanaler med et tett sjikt helt ut til overflaten, slik at fuktig luft ikke når den kalde flaten og kondenserer.",varmeisolasjon;fukt,,"Spør hvorfor isolasjonen på et kaldtvannsrør må være tett helt ut og i alle skjøter, mens isolasjonen på et varmtvannsrør ikke trenger å være det."
+isolasjonsmaterialer,concept,Isolering og kondens,Isolasjonsmaterialer,"Mineralull: glassull eller steinull, laget ved at glass eller stein smeltes og spinnes til fibre; isolerer mot varmetap og demper lyd, og tyngre plater tåler trykk.
+Ekspandert polystyren (EPS): en celleplast med mange små hulrom som gjør den lett og varmeisolerende.
+Cellegummi: et fleksibelt isolasjonsmateriale med lukkede celler, mye brukt på kalde rør.",,,"Spør hvilket materiale eleven ville valgt til kaldtvannsrør i en kjeller og til varmtvannsrør i et kaldt loft, og hvorfor cellegummi passer på kalde rør."
+rate-korrosjon,concept,Isolering og kondens,Råte og korrosjon,"Råte: nedbrytning av tre og andre organiske materialer på grunn av soppangrep, som krever fukt over tid.
+Korrosjon: at metall løses opp ved elektrokjemiske reaksjoner; rust er korrosjon på jern og stål.
+Galvanisk korrosjon: korrosjon som oppstår når to ulike metaller er i kontakt med fukt, slik at det uedleste metallet tæres.",fukt,,Spør hva som skjer med treverk og stålbjelker rundt et kaldtvannsrør som har dryppet kondens inn i en vegg i flere år.
+frostsikring,concept,Isolering og kondens,Frostsikring av rør,"Frostsikring: vannrør skal ikke fryse; rør i kalde rom, yttervegger, kryprom og i bakken må legges frostfritt, isoleres eller ha varmekabel.
+Frostsprengning: vann utvider seg når det fryser til is, slik at et fullt rør kan sprekke; lekkasjen viser seg ofte først når isen tiner.",varmeisolasjon,,"Spør hvor i en enebolig rørene er mest utsatt for frost, og hvorfor det er bedre å legge dem på den varme siden av isolasjonen."
+isolere-sanitaeranlegg,skill,Isolering og kondens,Isolere et sanitæranlegg,"planlegge enkel isolering av et sanitæranlegg: velge isolasjon med tett overflate til kaldtvannsrør, tette skjøter og avslutninger, isolere varmtvannsrør mot varmetap og rør i kalde rom mot frost, og følge produsentens anvisning.",kondensisolering;isolasjonsmaterialer;frostsikring,,"Du kan ikke se arbeidet. La eleven lage en plan for isolering av rørene i en kjeller, og spør hva som skjer hvis det blir en åpning i isolasjonen rundt en ventil på et kaldtvannsrør."
+drofte-kondens,skill,Isolering og kondens,Drøfte hvordan kondens påvirker byggkonstruksjonen,"drøfte hvordan kondens på kalde rør kan skade byggkonstruksjonen, gjennom fukt i isolasjon og treverk, mugg, råte, korrosjon og flekker i tak og vegger, og vurdere hvilke tiltak som hindrer det.",kondensisolering;rate-korrosjon,,"Spør hvorfor kondensskader ofte forveksles med lekkasje, og hvordan man kan finne ut hva det er."
+brannsikring-bygg,concept,Sprinkleranlegg,Brannmotstand og branncelle,"Brannmotstand: hvor mange minutter en bygningsdel tåler brann og fortsatt bærer, holder tett eller isolerer.
+Branncelle: en avgrenset del av bygget der en brann kan utvikle seg uten å spre seg videre i løpet av en fastsatt tid.",brann,,"Spør hvorfor et sprinkleranlegg kan gjøre at et bygg får være større eller ha flere etasjer, og hva rørleggeren må gjøre når et sprinklerrør går gjennom en branncellevegg."
+sprinkleranlegg,concept,Sprinkleranlegg,Sprinkleranlegg,"Sprinkleranlegg: et fast, automatisk slokkeanlegg som slokker eller demper en brann med vann, bygd opp av en sprinklersentral, et rørnett og sprinklerhoder.
+Sprinklerhode: en dyse som sprer vannet; den holdes stengt av en glassampulle eller et smelteledd som brister når det blir varmt nok, ofte rundt 70 °C, og bare hodene over brannen åpner.
+Sprinklersentral: stedet der vannet kommer inn til anlegget, med ventiler og trykkmålere; når vann begynner å strømme, går det alarm, og anlegget er ofte koblet til brannvesenet.",brannsikring-bygg,,"Spør hvorfor ikke alle sprinklerhodene i bygget åpner når ett av dem utløses, og hva det betyr for vannskaden."
+sprinklertyper,concept,Sprinkleranlegg,Typer sprinkleranlegg,"Våtrørsanlegg: rørnettet er fylt med vann hele tiden, slik at vannet kommer straks et hode åpner; det vanligste anlegget, brukt der det ikke er fare for frost.
+Tørrørsanlegg: rørnettet er fylt med luft eller gass under trykk, og vannet slippes inn når et hode åpner og trykket faller; brukt der rørene kan fryse, som i parkeringshus og på kalde loft.
+Fasadesprinkler: et anlegg som skal hindre at brann sprer seg fra et nabobygg eller fra én etasje til en annen utvendig.
+Punktsprinkler: ett eller noen få sprinklerhoder som dekker et særlig utsatt sted.
+Boligsprinkler: et anlegg for boliger, som sykehjem og omsorgsboliger, ofte koblet til den vanlige vannforsyningen.",sprinkleranlegg,,"Spør hvilken type anlegg eleven ville valgt i et oppvarmet kontorbygg og i en uoppvarmet parkeringskjeller, og hvorfor."
+beskrive-sprinkler,skill,Sprinkleranlegg,Beskrive hvordan et sprinkleranlegg fungerer,"beskrive hvordan et sprinkleranlegg fungerer fra sprinklersentralen gjennom rørnettet til sprinklerhodene, hva som skjer når et hode utløses, forskjellen på våtrørs- og tørrørsanlegg, og hvorfor anlegget må prosjekteres og kontrolleres av fagfolk etter gjeldende norm.",sprinklertyper,,La eleven forklare det for en kunde som er redd for at hele leiligheten blir oversvømt hvis noen tenner et stearinlys. Spør hva som er riktig og hva som er en myte.
+,resource,NDLA,Rør og rørdeler,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/ror-og-rordeler/f8b02f8e69,rormaterialer;ror-sammenfoyning,,
+,resource,NDLA,Kobberrør,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/kobberror/50f7fe7b7f,rormaterialer;lodding,,
+,resource,NDLA,Slik lodder du,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/slik-lodder-du/0c6c14425e,lodding;lodde-ror,,
+,resource,NDLA,Lodderamme av kobberrør,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/lodderamme-av-kobberror/5322f4e53d,lodde-ror,,
+,resource,NDLA,HMS for rørleggeren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-rorleggeren/ade6cc4657,varme-arbeider,,
+,resource,NDLA,Trykk i vannrør,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/trykk-i-vannror/dcebb92040,trykk,,
+,resource,NDLA,Utvendig sanitær,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/utvendig-sanitar/272fb19229,va-anlegg;fellessystem-separatsystem;kum,,
+,resource,NDLA,Innvendig sanitær,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/innvendig-sanitar/f103138be9,sanitaeranlegg;dimensjonering-ror,,
+,resource,NDLA,Legg bunnledninger,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/legg-bunnledninger/20793ed5cd,sanitaeranlegg;bygge-sanitaeranlegg,,
+,resource,NDLA,Vannlås,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/vannlas/9e8d268a35,avlop-innvendig,,
+,resource,NDLA,Avløp,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/avlop/20173fe04c,avlop-innvendig,,
+,resource,NDLA,Servant,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/servant/4409faf7ee,sanitaerutstyr;montere-sanitaerutstyr,,
+,resource,NDLA,Toalett,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/toalett/3fbaeecb74,sanitaerutstyr;montere-sanitaerutstyr,,
+,resource,NDLA,Varmtvannsbereder,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/varmtvannsbereder/765c5336c5,varmtvannsbereder;sikkerhetsventil,,
+,resource,NDLA,Sprinkleranlegg,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/sprinkleranlegg/0b9142284d,sprinkleranlegg;sprinklertyper;beskrive-sprinkler,,
+,resource,Store norske leksikon,Kobber,https://snl.no/kobber,rormaterialer,,
+,resource,Store norske leksikon,Polyetylen,https://snl.no/polyetylen,rormaterialer,,
+,resource,Store norske leksikon,Polypropylen,https://snl.no/polypropylen,rormaterialer,,
+,resource,Store norske leksikon,Lodding,https://snl.no/lodding,ror-sammenfoyning;lodding;lodde-ror,,
+,resource,Store norske leksikon,Kapillaritet,https://snl.no/kapillaritet,lodding,,
+,resource,Store norske leksikon,Sveising,https://snl.no/sveising,ror-sammenfoyning,,
+,resource,Store norske leksikon,Brann,https://snl.no/brann,brann,,
+,resource,Store norske leksikon,Brannvern,https://snl.no/brannvern,brann,,
+,resource,Store norske leksikon,Tegning – arkitektur,https://snl.no/tegning_-_arkitektur,tegningstyper,,
+,resource,Store norske leksikon,Isometrisk tegning,https://snl.no/isometrisk_tegning,rortegning,,
+,resource,NDLA,Hva er BIM?,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hva-er-bim/76f6732085,digital-modell,,
+,resource,Store norske leksikon,Trykk – fysikk,https://snl.no/trykk_-_fysikk,trykk,,
+,resource,Store norske leksikon,Bar – enhet for trykk,https://snl.no/bar_-_enhet_for_trykk,trykk,,
+,resource,Store norske leksikon,Vannledning,https://snl.no/vannledning,dimensjonering-ror;selvfall-trykk,,
+,resource,Store norske leksikon,Avløpsledninger,https://snl.no/avl%C3%B8psledninger,va-anlegg;tilkobling-kommunal,,
+,resource,Store norske leksikon,Avløpsvann,https://snl.no/avl%C3%B8psvann,fellessystem-separatsystem,,
+,resource,Store norske leksikon,Overvann,https://snl.no/overvann,overvann,,
+,resource,Store norske leksikon,Overvannshåndtering,https://snl.no/overvannsh%C3%A5ndtering,overvann;fellessystem-separatsystem;avrenning,,
+,resource,Store norske leksikon,Kum,https://snl.no/kum,kum,,
+,resource,Store norske leksikon,Anboring,https://snl.no/anboring,tilkobling-kommunal,,
+,resource,Store norske leksikon,Stoppekran,https://snl.no/stoppekran,tilkobling-kommunal,,
+,resource,Store norske leksikon,Byggteknisk forskrift (TEK),https://snl.no/Byggteknisk_forskrift_(TEK),regelverk-ror;krav-vanninstallasjon,,
+,resource,Store norske leksikon,Drikkevann,https://snl.no/drikkevann,drikkevann,,
+,resource,Store norske leksikon,Grunnvann,https://snl.no/grunnvann,drikkevann,,
+,resource,Store norske leksikon,Brønn,https://snl.no/br%C3%B8nn,privat-vannforsyning,,
+,resource,Store norske leksikon,Hydrofor,https://snl.no/hydrofor,privat-vannforsyning,,
+,resource,Store norske leksikon,Vannforsyning,https://snl.no/vannforsyning,privat-vannforsyning,,
+,resource,Store norske leksikon,Slamavskiller,https://snl.no/slamavskiller,privat-avlop,,
+,resource,Store norske leksikon,Infiltrasjonsanlegg,https://snl.no/infiltrasjonsanlegg,privat-avlop,,
+,resource,Store norske leksikon,Synkekum,https://snl.no/synkekum,privat-avlop,,
+,resource,Store norske leksikon,Sanitæranlegg,https://snl.no/sanit%C3%A6ranlegg,sanitaeranlegg;avlop-innvendig;beskrive-privat-va;regelverk-ror,,
+,resource,Store norske leksikon,Vannlås,https://snl.no/vannl%C3%A5s,avlop-innvendig,,
+,resource,Store norske leksikon,Kloakkgass,https://snl.no/kloakkgass,avlop-innvendig,,
+,resource,Store norske leksikon,Våtrom,https://snl.no/v%C3%A5trom,vatrom,,
+,resource,Store norske leksikon,Våtromsnormen,https://snl.no/v%C3%A5tromsnormen,vatrom;regelverk-ror;vannskadesikring,,
+,resource,Store norske leksikon,Sanitærarmatur,https://snl.no/sanit%C3%A6rarmatur,sanitaerutstyr,,
+,resource,Store norske leksikon,Servant,https://snl.no/servant,sanitaerutstyr,,
+,resource,Store norske leksikon,Vannklosett,https://snl.no/vannklosett,sanitaerutstyr,,
+,resource,Store norske leksikon,Varmtvannsbereder,https://snl.no/varmtvannsbereder,varmtvannsbereder,,
+,resource,Store medisinske leksikon,Legionella,https://sml.snl.no/legionella,varmtvannsbereder,,
+,resource,Store medisinske leksikon,Legionellose,https://sml.snl.no/legionellose,varmtvannsbereder,,
+,resource,Store norske leksikon,Ekspansjonsanlegg,https://snl.no/ekspansjonsanlegg,ekspansjon,,
+,resource,Store norske leksikon,Tilbakeslagsventil,https://snl.no/tilbakeslagsventil,sikkerhetsventil,,
+,resource,Store norske leksikon,Varmeisolasjon,https://snl.no/varmeisolasjon,varmeisolasjon,,
+,resource,Store norske leksikon,Varmeledning,https://snl.no/varmeledning,varmetransport,,
+,resource,Store norske leksikon,Konveksjon – fysikk,https://snl.no/konveksjon_-_fysikk,varmetransport,,
+,resource,Store norske leksikon,Duggpunkt,https://snl.no/duggpunkt,fukt,,
+,resource,Store norske leksikon,Relativ fuktighet,https://snl.no/relativ_fuktighet,fukt,,
+,resource,Store norske leksikon,Korrosjon,https://snl.no/korrosjon,rate-korrosjon,,
+,resource,Store norske leksikon,Råte,https://snl.no/r%C3%A5te,rate-korrosjon,,
+,resource,Store norske leksikon,Frost,https://snl.no/frost,frostsikring,,
+,resource,Store norske leksikon,Brannmotstand,https://snl.no/brannmotstand,brannsikring-bygg,,
+,resource,Store norske leksikon,Branncelle,https://snl.no/branncelle,brannsikring-bygg,,
+,resource,Store norske leksikon,Sprinkleranlegg,https://snl.no/sprinkleranlegg,sprinkleranlegg;sprinklertyper;beskrive-sprinkler,,
+,resource,Store norske leksikon,Overrislingsanlegg,https://snl.no/overrislingsanlegg,sprinklertyper,,
+,resource,Store norske leksikon,DAK – IT,https://snl.no/DAK_-_IT,digital-modell,,
+,resource,Store norske leksikon,Kondens,https://snl.no/kondens,fukt;kondensisolering,,
+,resource,Store norske leksikon,Ekspandert plast,https://snl.no/ekspandert_plast,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Isolasjonsmaterialer,https://snl.no/isolasjonsmaterialer,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Mineralull,https://snl.no/mineralull,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Rørisolasjon,https://snl.no/r%C3%B8risolasjon,kondensisolering,,
+,resource,Store norske leksikon,Galvanisk korrosjon,https://snl.no/galvanisk_korrosjon,rate-korrosjon,,
+,resource,Store norske leksikon,Projeksjonstegning,https://snl.no/projeksjonstegning,tegningstyper,,
+,resource,Store norske leksikon,Avløp,https://snl.no/avl%C3%B8p,va-anlegg,,
+,resource,Store norske leksikon,Spillvann,https://snl.no/spillvann,va-anlegg,,
+,resource,Store norske leksikon,U-verdi,https://snl.no/U-verdi,varmeisolasjon,,
+,resource,Store norske leksikon,Varmestråling,https://snl.no/varmestr%C3%A5ling,varmetransport,,

@@ -1,0 +1,329 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Prosjekt, kostnader og lønnsomhet;Materialtyper og tykkelser;Fagterminologi, miljø og kundens kostnader;Entrepriseformer;Materialer og utstyr etter tegning;Yrkesfellesskap, plikter og rettigheter;Avfall og gjenbruk;Kvalitetssikring og dokumentasjon;Verne- og sikkerhetsutstyr;Arbeid i høyden;Orden og ordensplan;Varme arbeider og brann;Produktdatablader og anvisninger;Risikovurdering og tiltak",,,
+,config,,title,Arbeidsmiljø og dokumentasjon,,,
+,config,,description,"Prosjekt og kostnader, materialvalg, fagterminologi og miljø, entrepriseformer, arbeidsliv, avfall, kvalitetssikring, verneutstyr, arbeid i høyden, orden, varme arbeider, datablader og risikovurdering i klima, energi og miljøteknikk — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,social-sciences,,,
+,config,,storageKey,no-vgs-ba-klima-energi-miljo-arbeidsmiljo-dokumentasjon-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"arbeidsmiljø og dokumentasjon, programfag på Vg2 klima, energi og miljøteknikk (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"forveksler fare og risiko, eller kaller en liste over farer en risikovurdering selv om sannsynlighet og konsekvens ikke er vurdert; tror personlig verneutstyr er det første tiltaket, når kollektive tiltak som rekkverk og stillas skal velges først; tror verneombudet har ansvaret for arbeidsmiljøet, som ligger hos arbeidsgiveren; blander sikkerhetsdatablad og produktdatablad; blander totalentreprise og generalentreprise; blander faste og variable kostnader, eller tror omsetning er det samme som fortjeneste; tror byggavfall bare skal kastes i én container, eller at farlig avfall kan blandes med restavfall; tror brannfaren er over når de varme arbeidene er ferdige; eller tror tykkere isolasjon alltid lønner seg like mye per centimeter",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 klima, energi og miljøteknikk og har arbeidsmiljø og dokumentasjon som ett av to programfag, ved siden av praktisk yrkesutøvelse. Hent eksemplene fra yrkene programområdet fører til, isolatør-, rørlegger-, tak- og membrantekker- og ventilasjons- og blikkenslagerfaget, gjerne fra elevens egen praksisbedrift (yrkesfaglig fordypning). Faget vurderes med standpunktkarakter, og alle elevene skal opp til en lokal tverrfaglig praktisk eksamen i de to programfagene, med forberedelsesdel. Praktiske mål, som å bruke verneutstyr og arbeidsplattformer, følge en ordensplan, kildesortere avfall og iverksette tiltak, kan ikke gjøres i samtalen: la eleven planlegge, velge materialer og metode, beregne, risikovurdere, vurdere kvaliteten og dokumentere, og lat aldri som du kan se eleven utføre noe. Lover, forskrifter, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Arbeidstilsynet, DSB, Direktoratet for byggkvalitet, kommunen, Norsk brannvernforening for varme arbeider og produsentens anvisninger og sikkerhetsdatablader, før de brukes på en ekte arbeidsplass. Noen begreper, som risikovurdering, HMS, verneutstyr, kildesortering, tegninger og fagterminologi, er repetisjon fra Vg1-fagene arbeidsmiljø og dokumentasjon og praktisk yrkesutøvelse: ta utgangspunkt i det eleven kan, og gå dypere der målene i dette faget ber om det. Noen elever kommer fra Vg1 studiespesialisering og har ikke hatt bygg- og anleggsteknikk på Vg1: forklar da grunnbegrepene fra start. Treet erstatter ikke den praktiske opplæringen og den dokumenterte sikkerhetsopplæringen som kreves før eleven bruker stillas, lift eller utstyr til varme arbeider.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 klima, energi og miljøteknikk",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,KEM2Z04,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,"arbeidsmiljø og dokumentasjon; klima, energi og miljøteknikk; KEM; bygg- og anleggsteknikk; BA; programfag Vg2; KEM2Z04; prosjekt; kalkyle; lønnsomhet; materialtykkelse; fagterminologi; miljøavtrykk; entrepriseformer; materialberegning; svinn; tariffavtale; inkluderende yrkesfellesskap; kildesortering; farlig avfall; gjenbruk; kvalitetssikring; egenkontroll; verneutstyr; åndedrettsvern; arbeid i høyden; stillas; ordensplan; varme arbeider; brannvakt; produktdatablad; sikkerhetsdatablad; risikovurdering; SJA",,,
+,config,,updated,2026-12-09,,,
+prosjekt,concept,"Prosjekt, kostnader og lønnsomhet",Prosjekt og fremdriftsplan,"Prosjekt: et tiltak med avgrenset omfang som gjennomføres én gang for å nå et mål innenfor en gitt tid og et gitt budsjett, f.eks. å bygge et hus, en vei eller et uteanlegg.
+Fremdriftsplan: en tidsplan som viser rekkefølgen og varigheten av aktivitetene i prosjektet.
+Gantt-diagram: en fremdriftsplan der aktivitetene står nedover og tiden bortover, og hver aktivitet er en stolpe som viser når den starter og slutter.
+Milepæl: et delmål i prosjektet som skal være nådd på en bestemt dato, f.eks. at grunnarbeidet er ferdig.",,,"Bruk et oppdrag fra programområdet, f.eks. nye takrenner og beslag på en enebolig eller isolering av ventilasjonsanlegget i en skole, og spør hva som gjør det til et prosjekt og ikke bare en arbeidsdag."
+prosjektverktoy,concept,"Prosjekt, kostnader og lønnsomhet",Prosjektverktøy,"Prosjektverktøy: hjelpemidler for å planlegge, følge opp og dokumentere et prosjekt, som fremdriftsplan, sjekklister, tegneprogram, regneark og apper for timeføring, bilder og avvik.
+Byggemøte: et fast møte der partene i prosjektet går gjennom fremdrift, endringer og problemer, og der det skrives referat.",prosjekt,,"Spør hvilke digitale verktøy praksisbedriften bruker for timer, sjekklister, bilder og bestillinger, og hva prosjektlederen får ut av dem."
+planlegge-prosjekt,skill,"Prosjekt, kostnader og lønnsomhet",Lage en fremdriftsplan for et prosjekt,"lage en enkel fremdriftsplan for et prosjekt med aktiviteter, rekkefølge, tidsbruk, mannskap og maskiner eller utstyr.",prosjekt,,"La eleven sette opp en fremdriftsplan for et tekkeoppdrag eller en isoleringsjobb, med faser, mannskap og leveranser. Spør hva som skjer med planen hvis det regner i tre dager, eller hvis ventilasjonskanalene ikke er montert når isolatøren kommer."
+kostnader,concept,"Prosjekt, kostnader og lønnsomhet",Faste og variable kostnader,"Faste kostnader: kostnader som på kort sikt ikke endrer seg med hvor mye som produseres, som husleie, lønn til faste ansatte og avskrivning på maskiner.
+Variable kostnader: kostnader som øker og minker med aktiviteten, som materialer, drivstoff og leie av utstyr til et oppdrag.",,,"Spør hvilke kostnader en blikkenslagerbedrift har som ikke forsvinner selv om den ikke har oppdrag en uke, og hvilke som følger antall oppdrag."
+kalkyle,concept,"Prosjekt, kostnader og lønnsomhet",Kostnadskalkyle,"Kalkyle: en beregning av hva et oppdrag vil koste, med materialer, arbeidstimer ganger timepris, leie av maskiner og utstyr og påslag for andre kostnader og fortjeneste.
+Merverdiavgift: avgift som legges på prisen til kunden, normalt 25 prosent.",kostnader,,"Spør hvilke poster som må være med i et tilbud på tekking av et garasjetak: takfolie, isolasjon, festemidler, timer, lift eller stillas, transport, avfall og påslag."
+lage-kostnadskalkyle,skill,"Prosjekt, kostnader og lønnsomhet",Lage en kostnadskalkyle for et oppdrag,"sette opp materialmengder, timeforbruk og utstyr for et oppdrag, regne ut kostnaden og legge på påslag og merverdiavgift.",kalkyle,,"Gi eleven et lite oppdrag med mål og priser, f.eks. 40 m takrenne med nedløp, eller rørisolasjon på 25 m kaldtvannsrør. La eleven regne ut kalkylen selv og vise hvilke tall som er anslag. Spør om merverdiavgiften skal med når kunden er en privatperson."
+lonnsomhet,concept,"Prosjekt, kostnader og lønnsomhet",Lønnsomhet og dekningsbidrag,"Lønnsomhet: at inntektene fra et oppdrag eller en bedrift er større enn alle kostnadene.
+Dekningsbidrag: omsetning minus variable kostnader, altså det som er igjen til å dekke de faste kostnadene og gi overskudd.",kostnader,,Spør hvorfor et oppdrag kan gi stor omsetning og likevel tap.
+drofte-lonnsomhet,skill,"Prosjekt, kostnader og lønnsomhet",Drøfte faktorer som påvirker lønnsomheten,"drøfte hvordan tidsbruk, svinn, feil og omarbeid, maskinbruk, pris og HMS påvirker lønnsomheten i et konkret prosjekt.",lonnsomhet;kalkyle,,"La eleven drøfte faktorer som påvirker lønnsomheten i et anlegg eller oppdrag i faget: svinn av dyrt metall eller membran, ventetid på andre fag, reklamasjoner, vær, reisetid og om timene i kalkylen holdt. Be eleven foreslå tiltak og si hva de koster."
+materialegenskaper,concept,Materialtyper og tykkelser,Byggevarer og materialegenskaper,"Byggevare: et produkt som bygges inn i et byggverk og har betydning for byggverkets egenskaper, som trelast, gipsplater, betong, stål og isolasjon.
+Materialegenskap: hvordan et materiale oppfører seg, for eksempel styrke, vekt, fuktopptak, brannegenskaper, varmeisolasjon og holdbarhet.",,,"Repetisjon fra Vg1. Spør hvilke egenskaper som teller mest for et beslag ute, for en takmembran og for isolasjon rundt et kaldt rør."
+metaller-plate,concept,Materialtyper og tykkelser,Metaller i tak og fasade,"Varmforsinket stålplate: stålplate med et belegg av sink som beskytter stålet mot korrosjon, ofte i tillegg lakkert eller plastbelagt.
+Kobber: et bestandig metall som er lett å bearbeide, og som i fuktig luft får et grønt belegg som kalles irr.
+Sink: falses dårligere enn stål og kobber og blir skjør i kulde, og brukes derfor mest til takrenner og nedløp, der skjøtene loddes.
+Aluminium: et lett metall som beskyttes av et tynt og tett lag av aluminiumoksid på overflaten.",materialegenskaper,,"Spør hvorfor blikkenslageren velger sink til et verneverdig hus, og stål med belegg til et industribygg. Ta med hva valget betyr for pris og levetid."
+isolasjonsmaterialer,concept,Materialtyper og tykkelser,Isolasjonsmaterialer,"Mineralull: glassull eller steinull, laget ved at glass eller stein smeltes og spinnes til fibre; isolerer mot varmetap og demper lyd, og tyngre plater tåler trykk.
+Ekspandert polystyren (EPS): en celleplast med mange små hulrom som gjør den lett og varmeisolerende.
+Cellegummi: et fleksibelt isolasjonsmateriale med lukkede celler, mye brukt på kalde rør.",materialegenskaper,,"Spør hvilket isolasjonsmateriale som passer på et kaldtvannsrør, i et brannskille og på et flatt tak som skal tåle å bli gått på."
+varmeisolasjon,concept,Materialtyper og tykkelser,Varmeisolasjon og U-verdi,"Varmeisolasjon: materiale eller sjikt i en bygningsdel som skal hindre at varme slipper gjennom, som mineralull eller trefiberisolasjon.
+U-verdi: hvor mye varme som går gjennom én kvadratmeter av en bygningsdel når temperaturforskjellen er én grad, målt i W/(m²·K); jo lavere U-verdi, jo bedre isolerer bygningsdelen.",,,"Spør hva som skjer med U-verdien når isolasjonen blir tykkere, og hvorfor gevinsten av hver ny centimeter blir mindre."
+materialtykkelse,concept,Materialtyper og tykkelser,Materialtykkelse,"Platetykkelse: tykkelsen på en metallplate, vanligvis oppgitt i millimeter; tykkere plate er stivere og tåler mer, men er dyrere, tyngre og vanskeligere å bukke.
+Isolasjonstykkelse: tykkelsen på isolasjonslaget; den bestemmer sammen med materialets varmeledningsevne hvor godt laget isolerer, og velges etter krav i forskrift, beskrivelse eller produsentens tabeller.
+Membrantykkelse: tykkelsen på et takbelegg eller en takfolie; tykkere belegg tåler mer slitasje og ferdsel.",materialegenskaper,,"Spør hvilke krav som bestemmer tykkelsen i et konkret valg, f.eks. tykkelsen på isolasjonen rundt et ventilasjonsrør som går gjennom et kaldt loft. Ikke oppgi faste mål: be eleven finne dem i beskrivelsen eller produsentens tabell."
+velge-materialtype,skill,Materialtyper og tykkelser,Velge materialtype og tykkelse til et formål,"velge materialtype og tykkelse til et formål i faget, og gjøre rede for hva valget betyr for kvalitet, funksjon, miljø og økonomi.",materialegenskaper;metaller-plate;isolasjonsmaterialer;materialtykkelse,,"Gi eleven et konkret formål, f.eks. beslag på et kystnært hus, isolasjon av et kanalnett på et kaldt loft eller tekking av en terrasse over et oppvarmet rom. La eleven velge og begrunne, og spør hva som blir dårligere hvis man velger det billigste alternativet."
+kommunikasjon,concept,"Fagterminologi, miljø og kundens kostnader",Kommunikasjon og målgruppe,"Kommunikasjon: å formidle og dele informasjon og ideer med andre, muntlig, skriftlig, med tegninger eller med kroppsspråk.
+Målgruppe: de personene et budskap er rettet mot, for eksempel en kunde, en kollega, en byggherre eller en leverandør.",,,"Spør hvordan en taktekker forklarer en lekkasje for en huseier, og hvordan den samme lekkasjen beskrives i en melding til byggeledelsen."
+fagterminologi,concept,"Fagterminologi, miljø og kundens kostnader",Fagterminologi,"Fagterminologi: ordene et fag bruker om sine ting og arbeidsoperasjoner, der hvert ord har en presis og avgrenset betydning, til forskjell fra dagligspråk.",,,"Spør etter faguttrykk fra programområdet som en kunde ikke kjenner, f.eks. fals, overlapp, heltekking, kondensisolering og kuldebro, og la eleven forklare dem med vanlige ord."
+tilpasse-budskap,skill,"Fagterminologi, miljø og kundens kostnader",Forklare en arbeidsoperasjon tilpasset mottakeren,"forklare den samme arbeidsoperasjonen eller løsningen både til en kollega med fagterminologi og til en kunde uten fagbakgrunn, og velge ord, tegning eller bilde etter mottakeren.",kommunikasjon;fagterminologi,,La eleven forklare valget av takmembran eller rørisolasjon to ganger: til en kollega fra ventilasjonsfaget og til kunden.
+baerekraft,concept,"Fagterminologi, miljø og kundens kostnader",Bærekraftig utvikling,"Bærekraftig utvikling: utvikling som tilfredsstiller dagens behov uten å ødelegge fremtidige generasjoners muligheter til å tilfredsstille sine behov. Den har tre sider som henger sammen: miljø, økonomi og sosiale forhold.",,,Spør hvordan godt isolerte rør og kanaler og tette tak henger sammen med bærekraft.
+miljoavtrykk,concept,"Fagterminologi, miljø og kundens kostnader",Miljøavtrykk og klimagassutslipp,"Miljøavtrykk: den samlede belastningen et produkt eller et arbeid gir på miljøet gjennom hele livsløpet, fra produksjon og transport av materialene til bruk og avfall.
+Klimagassutslipp: utslipp av gasser som CO2 som forsterker drivhuseffekten; i bygg og anlegg kommer mye fra produksjon av materialer som sement og stål, og fra maskiner og transport.",baerekraft,,"Spør hvilke valg i faget som påvirker miljøavtrykket mest: materialvalg, levetid, svinn, transport eller energitapet i bygget etterpå."
+drofte-miljoavtrykk,skill,"Fagterminologi, miljø og kundens kostnader",Drøfte løsninger som minimerer miljøavtrykket,"drøfte to eller flere løsninger for samme oppdrag ut fra materialvalg, transport, svinn, energibruk og avfall, og begrunne hvilken som gir minst miljøavtrykk og best ressursutnyttelse.",miljoavtrykk;fagterminologi,,"La eleven drøfte løsninger med fagtermer, f.eks. reparere eller skifte et tak, isolere rør bedre, velge et materiale som tåler lengre tid. Spør hvem som tjener på løsningen, og når."
+drofte-losninger-kunde,skill,"Fagterminologi, miljø og kundens kostnader",Drøfte løsninger som reduserer kostnader for kunden,"drøfte med fagterminologi ulike løsninger på et oppdrag som reduserer kostnadene for kunden, både nå og over byggets levetid, og vise hva løsningene betyr for kvalitet og miljø.",tilpasse-budskap;drofte-miljoavtrykk,,"La eleven sammenligne to løsninger for samme kunde, f.eks. billig takbelegg nå mot et belegg med lengre levetid, eller tykkere isolasjon som koster mer nå og sparer energi senere. Be eleven skrive en kort forklaring til kunden og en til en kollega, og spør hva som skiller dem."
+byggherre-sha,concept,Entrepriseformer,Byggherre og SHA-plan,"Byggherre: den som et bygge- eller anleggsarbeid utføres for, og som bestiller og betaler arbeidet; i plan- og bygningsloven kalt tiltakshaver.
+SHA-plan: byggherrens skriftlige plan for sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplassen, laget før arbeidet starter og bygd på risikovurderinger (byggherreforskriften).",,,"Spør hvem som er byggherre når en borettslag får nytt tak, og hva SHA-planen må si om arbeid på taket."
+entreprise,concept,Entrepriseformer,"Byggherre, entreprenør og underentreprenør","Entreprise: en avtale om å utføre et større bygge- eller anleggsarbeid for en byggherre.
+Entreprenør: firmaet som påtar seg å utføre arbeidet.
+Underentreprenør: et firma som utfører en del av arbeidet etter kontrakt med en annen entreprenør, ikke med byggherren.
+Anbud: et bindende tilbud om å utføre et arbeid på bestemte betingelser.",byggherre-sha,,Spør hvilken rolle en blikkenslagerbedrift eller en isolatørbedrift oftest har i et stort byggeprosjekt.
+entrepriseformer,concept,Entrepriseformer,Entrepriseformer,"Totalentreprise: én entreprenør har ansvaret for både prosjekteringen og utførelsen.
+Generalentreprise: byggherren har prosjektert, og én entreprenør utfører hele arbeidet på én kontrakt.
+Delte entrepriser: byggherren har egne kontrakter med flere entreprenører for hver sin del av arbeidet.
+Utførelsesentreprise: fellesnavn på generalentreprise og delte entrepriser, der prosjekteringen ligger i egne kontrakter.",entreprise,,"Spør hvem taktekkeren har kontrakt med i en totalentreprise, og hvem i en delt entreprise."
+drofte-entrepriseformer,skill,Entrepriseformer,Reflektere over fordeler og ulemper ved entrepriseformer,"reflektere over fordeler og ulemper ved totalentreprise, generalentreprise og delte entrepriser, sett fra både byggherren og entreprenøren, med vekt på ansvar, risiko, pris og samordning.",entrepriseformer,,"La eleven reflektere over fordeler og ulemper for byggherren og for en underentreprenør i faget, f.eks. når det gjelder risiko, koordinering mellom fag og hvem som har ansvaret for feil."
+tegninger-beskrivelser,concept,Materialer og utstyr etter tegning,Arbeidstegning og arbeidsbeskrivelse,"Arbeidstegning: tegning med alle mål som trengs for å utføre arbeidet, vanligvis plan, snitt og fasade i målestokk 1:50.
+Arbeidsbeskrivelse: tekst som sier hvilke materialer som skal brukes, hvordan arbeidet skal utføres og hvilke krav resultatet skal oppfylle.",,,"Repetisjon fra Vg1. Spør hvor eleven finner antall meter takrenne, isolasjonstykkelse og membrantype i tegning og beskrivelse."
+malestokk,concept,Materialer og utstyr etter tegning,Målestokk på tegninger,Målestokk: forholdet mellom en lengde på tegningen og den virkelige lengden; 1:50 betyr at 1 cm på tegningen er 50 cm i virkeligheten.,,,Gi eleven en lengde målt på en tegning i 1:100 og la eleven regne den om til virkelig lengde før mengdene beregnes.
+beregne-materialer,skill,Materialer og utstyr etter tegning,Beregne materialmengder fra tegning,"beregne lengder, areal og volum fra en tegning, legge til svinn og sette opp en materialliste med mengder.",tegninger-beskrivelser;malestokk,,"La eleven beregne mengder for faget: m² takbelegg med overlapp, løpemeter rørisolasjon, antall platelengder til beslag. Spør hvordan overlapp og bend påvirker mengden."
+svinn,concept,Materialer og utstyr etter tegning,Svinn og kappliste,"Svinn: den delen av materialet som går tapt underveis, f.eks. kapp, skader og feilkutt, og som legges til når man bestiller.
+Kappliste (materialliste): en liste over delene som skal kappes, med antall, lengde, dimensjon og materiale.",materialegenskaper,,"Spør hvorfor svinnet er større på et tak med mange gjennomføringer enn på et enkelt rektangulært tak, og hvordan en god kappliste reduserer svinn av dyrt metall."
+vurdere-utstyrsbruk,skill,Materialer og utstyr etter tegning,"Vurdere materialer og utstyr ut fra kostnad, tid og forbruk","vurdere valg av materialer og utstyr til et oppdrag i faget ut fra kostnader, tidsbruk og materialforbruk, for eksempel ferdige beslag mot beslag bukket på stedet, eller lift mot stillas.",beregne-materialer;svinn,,"La eleven sammenligne to måter å løse samme oppdrag på og regne grovt på tid og materialer. Spør hvilket valg som blir billigst totalt, og om det også er det tryggeste."
+hms,concept,"Yrkesfellesskap, plikter og rettigheter",HMS,"HMS: virksomhetens systematiske arbeid for å fremme helse, miljø og sikkerhet og forebygge skader, sykdom og andre belastninger i arbeidet. Arbeidsgiveren har hovedansvaret, arbeidstakerne skal medvirke, og myndighetene lager regler og fører tilsyn.",,,Repetisjon fra Vg1. Spør hva HMS betyr for et tekkelag som jobber på et tak sammen med andre fag.
+arbeidsmiljoloven,concept,"Yrkesfellesskap, plikter og rettigheter",Arbeidsmiljøloven,"Arbeidsmiljøloven: den grunnleggende loven for arbeidslivet, som blant annet krever et fullt forsvarlig fysisk og psykososialt arbeidsmiljø. Den har også regler om arbeidstid, ansettelse, oppsigelse og stillingsvern, og Arbeidstilsynet fører tilsyn med at den følges.",,,"Spør hvilke deler av loven eleven har merket i praksisbedriften: arbeidstid, verneombud, opplæring."
+plikter-hms,concept,"Yrkesfellesskap, plikter og rettigheter",Arbeidsgivers og arbeidstakers plikter i HMS-arbeidet,"Arbeidsgivers HMS-plikt: arbeidsgiveren har hovedansvaret for at HMS-reglene følges og for at det drives systematisk HMS-arbeid i virksomheten (arbeidsmiljøloven §§ 2-1 og 3-1).
+Arbeidstakers medvirkningsplikt: arbeidstakeren skal delta i HMS-arbeidet, bruke påbudt verneutstyr, vise aktsomhet og melde fra om feil, mangler og skader (arbeidsmiljøloven § 2-3).",hms;arbeidsmiljoloven,,"Spør hvem som har ansvaret hvis rekkverket på taket mangler, og hva arbeidstakeren skal gjøre."
+partene-arbeidslivet,concept,"Yrkesfellesskap, plikter og rettigheter",Partene i arbeidslivet,"Partene i arbeidslivet: arbeidstakernes organisasjoner, fagforeningene, og arbeidsgivernes organisasjoner, arbeidsgiverforeningene, som forhandler om lønn og arbeidsvilkår.
+Fagforening: en sammenslutning av arbeidstakere som skal ivareta medlemmenes interesser overfor arbeidsgiverne.
+Trepartssamarbeid: samarbeid mellom arbeidsgiverorganisasjonene, arbeidstakerorganisasjonene (partene) og staten om arbeidslivet og deler av den økonomiske politikken. Det gjelder f.eks. lønnsoppgjør, fagopplæring og sykefravær.",,,"Spør hvilke organisasjoner som representerer arbeidstakerne og bedriftene i blikkenslager-, tekke-, isolatør- og rørleggerfaget."
+tariffavtale,concept,"Yrkesfellesskap, plikter og rettigheter",Tariffavtale og hovedavtale,"Tariffavtale: en skriftlig avtale mellom en fagforening og en arbeidsgiverforening eller en enkelt arbeidsgiver om lønn og arbeidsvilkår, som arbeidstid, overtid, ferie og pensjon.
+Hovedavtale: en overordnet tariffavtale mellom hovedorganisasjonene om spillereglene for forhandlinger og samarbeid. Hovedavtalen mellom LO og NHO kalles ofte «arbeidslivets grunnlov». Den gir blant annet de tillitsvalgte rettigheter.",partene-arbeidslivet,,Spør hva en tariffavtale kan si om lønn for lærlinger og om akkord.
+arbeidsavtale,concept,"Yrkesfellesskap, plikter og rettigheter",Arbeidsavtale og prøvetid,"Arbeidsavtale: en skriftlig avtale mellom arbeidsgiver og arbeidstaker om blant annet arbeidsoppgaver, lønn, arbeidstid, ferie og oppsigelsesfrister. Varer arbeidsforholdet mer enn én måned, skal den inngås snarest mulig og senest sju dager etter oppstart. Varer det kortere, skal den inngås med en gang, og en eventuell prøvetid skal stå i avtalen.
+Prøvetid: en periode i starten av en ansettelse, normalt høyst seks måneder og avtalt skriftlig, der arbeidsgiveren kan prøve om arbeidstakeren passer til stillingen, og der oppsigelsesfristen er kortere. I prøvetiden kan arbeidstakeren sies opp på grunn av manglende tilpasning, faglig dyktighet eller pålitelighet.",,,Spør hva som skal stå i lærekontrakten og arbeidsavtalen eleven får når læretiden starter.
+rettigheter-plikter,concept,"Yrkesfellesskap, plikter og rettigheter",Rettigheter og plikter i arbeidsforholdet,"Arbeidstakers rettigheter: blant annet lønn etter avtale, arbeidstid og ferie etter loven, et fullt forsvarlig arbeidsmiljø og vern mot usaklig oppsigelse.
+Arbeidstakers plikter: blant annet å utføre arbeidet etter avtale og instruks, være lojal mot arbeidsgiveren og medvirke i HMS-arbeidet.
+Styringsrett: arbeidsgiverens rett til å lede, organisere, fordele og kontrollere arbeidet, innenfor lov, tariffavtale og arbeidsavtale.",arbeidsavtale;plikter-hms,,
+beskrive-plikter-rettigheter,skill,"Yrkesfellesskap, plikter og rettigheter",Beskrive plikter og rettigheter i et arbeidsforhold,"beskrive de viktigste pliktene og rettighetene arbeidsgiver og arbeidstaker har i et arbeidsforhold, og vise hvor i lov, tariffavtale eller arbeidsavtale de står.",rettigheter-plikter,,"La eleven beskrive pliktene og rettighetene til en lærling i en tekkebedrift: arbeidstid, opplæring, verneutstyr, lojalitet og å si fra om feil."
+inkluderende-fellesskap,concept,"Yrkesfellesskap, plikter og rettigheter",Diskriminering og trakassering,"Diskriminering: usaklig forskjellsbehandling. Likestillings- og diskrimineringsloven forbyr diskriminering på grunn av blant annet kjønn, graviditet, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet, kjønnsuttrykk og alder.
+Trakassering: handlinger, unnlatelser eller ytringer som virker eller er ment å virke krenkende, skremmende, fiendtlige, nedverdigende eller ydmykende.
+Likeverdig og inkluderende yrkesfellesskap: et arbeidsmiljø der alle blir behandlet med respekt og får like muligheter, uavhengig av hvem de er.",,,Spør hva som skal til for at en ny kollega med annet morsmål eller en jente i et mannsdominert fag blir en del av laget.
+drofte-yrkesfellesskap,skill,"Yrkesfellesskap, plikter og rettigheter",Drøfte krav og forventninger til et likeverdig og inkluderende yrkesfellesskap,"drøfte hvilke krav og forventninger som stilles til et likeverdig og inkluderende yrkesfellesskap på en byggeplass eller i et verksted, med eksempler på hva som bryter med det og hva både arbeidstaker og arbeidsgiver kan gjøre.",inkluderende-fellesskap;rettigheter-plikter,,"La eleven drøfte krav og forventninger til et likeverdig og inkluderende yrkesfellesskap med eksempler fra byggeplassen, f.eks. jargong, fordeling av arbeidsoppgaver og hvem som blir lyttet til."
+kildesortering,concept,Avfall og gjenbruk,Kildesortering og byggavfall,"Kildesortering: å sortere avfallet etter type der det oppstår, slik at mest mulig kan gjenvinnes.
+Byggavfall: avfall fra bygging, rehabilitering og riving, som trevirke, gips, metall, betong, plast, isolasjon og farlig avfall.",,,"Spør hvilke avfallstyper et tekkeoppdrag eller en isoleringsjobb gir: metallkapp, membranrester, isolasjonsrester, emballasje."
+farlig-avfall,concept,Avfall og gjenbruk,Farlig avfall,"Farlig avfall: avfall som inneholder helse- eller miljøfarlige stoffer og kan gi alvorlig forurensning eller skade på mennesker og dyr. Det skal ikke blandes med annet avfall, men samles, merkes og leveres til godkjent mottak, og reglene står i avfallsforskriften. Eksempler er rester av maling, lim og løsemidler, trykkimpregnert trevirke og asbest.",kildesortering,,"Spør hvilket avfall i faget som kan være farlig: rester av lim, primer og fugemasse, spraybokser, gammelt takbelegg med tjære, og isolasjon i eldre bygg."
+avfallsplan,concept,Avfall og gjenbruk,Avfallsplan,"Avfallsplan: en plan for et byggetiltak som viser hvilke typer og mengder avfall som vil oppstå, og hvordan de skal håndteres; større tiltak må ha en slik plan og en sluttrapport etter byggteknisk forskrift.",kildesortering,,
+avfallshierarki,concept,Avfall og gjenbruk,Avfallshierarkiet: ombruk og gjenvinning,"Avfallshierarkiet: rekkefølgen avfall bør behandles i, fra best til dårligst: avfallsreduksjon, ombruk, materialgjenvinning, energiutnyttelse og deponering.
+Ombruk (gjenbruk): at produkter eller materialer brukes på nytt, for eksempel dører, tegl eller bjelker fra riving.
+Gjenvinning: at avfall bearbeides til nye materialer eller brukes til energi.",kildesortering,,"Spør hvordan metallkapp og plateavfall kan gå til materialgjenvinning, og hva som må til for at overskuddsisolasjon kan brukes om igjen."
+regler-avfall,fact,Avfall og gjenbruk,Regler for avfall fra byggetiltak,"sortering: minst 70 vektprosent av avfallet fra et byggetiltak skal sorteres i rene avfallstyper (TEK17 § 9-8)
+avfallsplan: kreves ved nybygg og tilbygg over 300 m² BRA, vesentlig endring eller reparasjon over 100 m² BRA, riving over 100 m² BRA, eller over 10 tonn bygg- og rivningsavfall (TEK17 § 9-6)
+levering: alt avfall skal leveres til godkjent mottak, ombruk eller gjenvinning
+sluttrapport: viser hvordan avfallet faktisk ble disponert (TEK17 § 9-9)
+kartlegging av farlig avfall: før tiltak i eksisterende bygg (TEK17 § 9-7)",kildesortering,,
+kildesortere-avfall,skill,Avfall og gjenbruk,Kildesortere avfall fra et arbeidsoppdrag,"sortere avfallet fra et konkret arbeidsoppdrag i riktige avfallstyper, skille ut farlig avfall, forklare hvor hver type skal leveres og hva feilhåndtering fører til (spredning av miljøgifter, tapt gjenvinning, bot og ekstra kostnader).",kildesortering;farlig-avfall,,"La eleven lage en sorteringsplan for et oppdrag med nytt takbelegg og beslag, og forklare hvor hver fraksjon skal."
+vurdere-gjenbruk-avfall,skill,Avfall og gjenbruk,Vurdere muligheter for gjenbruk,"vurdere om materialer og rester fra et oppdrag kan brukes om igjen eller gjenvinnes, og hva som må til for at det er trygt, lovlig og lønnsomt.",avfallshierarki;kildesortere-avfall,,"Bruk eksempler fra faget: rene isolasjonsrester, metallkapp, demonterte beslag og ventilasjonskanaler. Spør hva som hindrer gjenbruk, f.eks. fukt, forurensning eller ukjent innhold."
+konsekvenser-feil-avfall,skill,Avfall og gjenbruk,Reflektere over konsekvensene av feilhåndtert avfall,"reflektere over hva det fører til for miljøet, helsa, bedriften og byggherren når avfall blandes, brennes eller dumpes, med eksempler fra bygg og anlegg.",kildesortere-avfall,,"Spør hva som skjer når rester av primer og lim havner i restavfallet, eller når metallkapp ikke blir sortert ut."
+internkontroll,concept,Kvalitetssikring og dokumentasjon,Internkontroll,"Internkontroll: systematiske tiltak som virksomheten selv setter i verk for å sikre at arbeidet planlegges, organiseres, utføres og vedlikeholdes i samsvar med kravene i HMS-regelverket. Kravene står i internkontrollforskriften, og arbeidet omfatter blant annet mål, ansvarsfordeling, kartlegging av farer, risikovurdering, tiltak, rutiner for å rette opp avvik og en jevnlig gjennomgang, og deler av det skal dokumenteres skriftlig.
+Internkontrollforskriften: forskriften om systematisk helse-, miljø- og sikkerhetsarbeid i virksomheter, som krever at alle virksomheter har et slikt system.",hms,,
+kvalitetssikring,concept,Kvalitetssikring og dokumentasjon,Kvalitet og kvalitetssikringssystem,"Kvalitetssikring: planlagte og systematiske aktiviteter som skal sikre at et produkt eller en tjeneste oppfyller kravene til kvalitet.
+Kvalitetssikringssystem: bedriftens rutiner, sjekklister og skjemaer som sikrer at arbeidet blir gjort riktig, og at det dokumenteres.",internkontroll,,"Spør hvilke sjekklister praksisbedriften bruker, f.eks. ved tetthetskontroll av membran eller ved overlevering av et isolert anlegg."
+egenkontroll,concept,Kvalitetssikring og dokumentasjon,Egenkontroll og dokumentasjon av eget arbeid,"Egenkontroll: fagarbeiderens egen kontroll av at arbeidet er utført etter tegning, beskrivelse og krav, ofte med sjekkliste, før det overleveres.
+Dokumentasjon av arbeid: skriftlige notater, sjekklister, målinger og bilder som viser hva som er gjort, hvordan og med hvilke materialer, slik at kvaliteten kan etterprøves.",,,"Spør hva en taktekker kontrollerer før taket overleveres: skjøter, overlapp, fall mot sluk, avslutninger og gjennomføringer."
+redegjore-kvalitetssystem,skill,Kvalitetssikring og dokumentasjon,Gjøre rede for et kvalitetssikringssystem,"gjøre rede for hvordan et kvalitetssikringssystem i en bedrift i faget er bygd opp, med rutiner, sjekklister, kontrollpunkter og avviksbehandling, og hvordan det henger sammen med HMS-arbeidet og internkontrollen.",internkontroll;kvalitetssikring,,La eleven beskrive systemet i egen praksisbedrift eller i et eksempel du gir. Spør hva som skjer med et avvik fra det blir oppdaget til det er lukket.
+dokumentere-arbeid,skill,Kvalitetssikring og dokumentasjon,Dokumentere eget arbeid,"dokumentere eget arbeid med sjekkliste, bilder, målinger og avvik, slik at kunden eller bedriften kan etterprøve kvaliteten.",egenkontroll;kvalitetssikring,,"La eleven lage dokumentasjonen for et tenkt oppdrag, f.eks. tekking av en balkong eller isolering av et rørnett. Spør hvorfor bilder av det som skjules, som underlag og skjøter, er viktigere enn bilder av det ferdige."
+risiko,concept,Verne- og sikkerhetsutstyr,"Fare, risiko, sannsynlighet og konsekvens","Fare: noe som kan føre til skade på mennesker, miljø eller materiell, for eksempel et fallsted, en kjemikalie eller en roterende maskin.
+Risiko: at uønskede hendelser kan inntreffe og få negative konsekvenser, f.eks. for liv og helse, miljø eller økonomiske verdier. Risikoen vurderes ut fra hvor sannsynlig hendelsen er og hvor alvorlige konsekvensene kan bli.
+Sannsynlighet: hvor trolig det er at hendelsen skjer.
+Konsekvens: hva hendelsen fører til, og hvor alvorlig det blir.",,,
+tiltak-forebygge,concept,Verne- og sikkerhetsutstyr,Forebyggende og skadebegrensende tiltak,"Forebyggende tiltak: tiltak som gjør det mindre sannsynlig at en uønsket hendelse skjer, som rekkverk, sikring av last eller opplæring.
+Skadebegrensende tiltak: tiltak som gjør konsekvensen mindre hvis hendelsen skjer, som personlig verneutstyr, slokkeutstyr og førstehjelpsutstyr.
+Kollektiv sikring foran personlig: tiltak som beskytter alle, som rekkverk og stillas, skal velges før personlig verneutstyr, som sele (forskrift om utførelse av arbeid § 17-6).",risiko,,Spør hvorfor kollektive tiltak som avsug og rekkverk kommer før personlig verneutstyr.
+personlig-verneutstyr,concept,Verne- og sikkerhetsutstyr,Personlig verneutstyr,"Personlig verneutstyr: utstyr som bæres eller holdes av en person for å beskytte mot farer. Det er det siste tiltaket, når farene ikke kan fjernes eller reduseres nok på andre måter. Arbeidsgiveren skal stille det til rådighet og gi opplæring, og det skal være CE-merket og ha bruksanvisning på norsk. Eksempler er hjelm, vernesko, hansker, vernebriller, hørselvern, åndedrettsvern, verneklær og fallsikringsutstyr.
+Hørselvern: propper eller klokker som hindrer sterk lyd i å nå det indre øret.",tiltak-forebygge,,"Spør hvilket verneutstyr en isolatør trenger ved arbeid med mineralull over hodehøyde, og hvilket en blikkenslager trenger ved klipping av plater."
+stoy-vibrasjon-stov,concept,Verne- og sikkerhetsutstyr,"Støy, vibrasjon og støv","Støy: uønsket lyd eller lyd som kan gi helseskade; langvarig sterk støy gir varig hørselsskade.
+Vibrasjon: risting som overføres til hender og armer fra håndholdt verktøy, eller til hele kroppen fra maskiner, og som kan gi helseskader.
+Støv: finfordelte faste partikler i lufta; i bygg og anlegg er særlig kvartsstøv fra betong og stein, trestøv og asbest helsefarlig å puste inn.",personlig-verneutstyr,,
+andedrettsvern,concept,Verne- og sikkerhetsutstyr,Åndedrettsvern,"Åndedrettsvern: verneutstyr som beskytter mot å puste inn støv, gass eller damp.
+Filtrerende åndedrettsvern: masker som renser lufta gjennom et filter; filtertypen må passe til det man skal beskyttes mot, og filteret har begrenset levetid.
+Tilpasning: masken beskytter bare hvis den slutter tett til ansiktet; skjegg kan gi lekkasje.",personlig-verneutstyr,,"Spør hvilket åndedrettsvern som passer mot fiberstøv fra isolasjon, og hvilket mot damp fra løsemiddelbasert lim."
+velge-verneutstyr,skill,Verne- og sikkerhetsutstyr,Velge personlig verneutstyr til et arbeidsoppdrag,"velge personlig verneutstyr til et arbeidsoppdrag ut fra farene i risikovurderingen, sikkerhetsdatabladet og bruksanvisningen, og kontrollere at utstyret passer og er helt.",personlig-verneutstyr;stoy-vibrasjon-stov,,"La eleven velge verneutstyr til et oppdrag i faget ut fra risikovurderingen og datablader, og forklare valget."
+konsekvenser-feilbruk,skill,Verne- og sikkerhetsutstyr,Vurdere konsekvenser av feilbruk av verneutstyr,"vurdere hva som kan skje når verneutstyr mangler, er feil type, sitter dårlig eller er utslitt, f.eks. hørselvern som tas av i korte perioder eller hansker som tas inn i en roterende maskin.",velge-verneutstyr,,"Spør hva som kan skje hvis en taktekker bruker feil hansker med lim eller løsemidler, eller fjerner fallsikringen for å nå en kant."
+arbeid-i-hoyden,concept,Arbeid i høyden,Arbeid i høyden og fallsikring,"Arbeid i høyden: arbeid der det er fare for at personer eller gjenstander faller ned, og som krever risikovurdering før start (forskrift om utførelse av arbeid § 17-1).
+Kollektiv fallsikring: sikring som beskytter alle som arbeider på stedet, som rekkverk, stillas og arbeidsplattform; den skal prioriteres foran personlig fallsikringsutstyr som sele og line.",tiltak-forebygge,,"Spør hvilke situasjoner i faget som er arbeid i høyden: takarbeid, montering av takrenner fra stige eller lift, isolering i himlinger."
+stillas-plattform,concept,Arbeid i høyden,"Stillas, arbeidsplattform og stige","Stillas: en midlertidig konstruksjon som brukes som arbeidsplattform og tilkomst ved arbeid i høyden; vanligst er systemstillas og rør- og koplingsstillas, i tillegg rullestillas.
+Arbeidsplattform: et sikkert arbeidsgulv for arbeid i høyden, for eksempel stillas, rullestillas eller lift.
+Stige: brukes til tilkomst og kortvarig arbeid, og skal stå stødig på fast underlag slik at man har sikkert grep hele tiden.",arbeid-i-hoyden,,
+regler-stillas,fact,Arbeid i høyden,Regler for stillas,"opplæring: egne krav for montering, demontering, endring og kontroll av stillas med øverste gulv fra 2 m til 5 m, fra 5 m til 9 m og fra 9 m, og brukerne skal ha opplæring i bruken
+kontroll: før stillaset tas i bruk, jevnlig under bruk, etter uvær og etter at det har stått ubrukt en uke eller mer
+skilt på stillaset: eier, stillasbygger, tillatte laster, kontaktperson og siste kontroll
+fallsikring: kollektiv fallsikring skal prioriteres foran personlig fallsikringsutstyr
+læreplanene: arbeidsplattformer opp til 5 m på Vg1, og opptil 9 m på Vg2 betong og mur og Vg2 tømrer",stillas-plattform,,
+kontrollere-plattform,skill,Arbeid i høyden,Kontrollere en arbeidsplattform før bruk,"kontrollere et rullestillas eller en annen arbeidsplattform før bruk: underlag, låste hjul, avstivning, rekkverk, fotlist, adkomst og skilt, og avgjøre om den kan tas i bruk.",regler-stillas,,
+risikotiltak-hoyden,skill,Arbeid i høyden,Gjennomføre risikotiltak ved arbeid i høyden,"risikovurdere et arbeid i høyden og velge tiltak: kollektiv sikring først, sikring av verktøy og materialer, sperring av området under og personlig fallsikring der det trengs.",arbeid-i-hoyden;tiltak-forebygge;kontrollere-plattform,,"La eleven sette opp tiltakene for et oppdrag på et skrått tak uten rekkverk, med takfotsikring, sikring av materialer og sperring av området under. Spør hva som er risikoutsatt ved takkant, lysåpninger og glatte flater."
+orden-byggeplass,concept,Orden og ordensplan,Orden på bygge- og anleggsplassen,"Orden på byggeplassen: at materialer, verktøy, avfall og ledninger har faste plasser, at ferdselsveier og rømningsveier er frie, og at det ryddes fortløpende, slik at fall, snubling, brann og skader på materialer unngås.
+Ordensplan: en plan for et bestemt arbeidssted som viser hvor materialer, avfall, verktøy og ferdselsveier skal være, og hvem som har ansvaret for ryddingen.",,,
+romningsvei,concept,Orden og ordensplan,Rømningsvei,"Rømningsvei: en sikker vei fra der folk oppholder seg og ut i det fri eller til et annet sikkert sted, som skal holdes fri for hindringer.",orden-byggeplass,,
+begrunne-orden,skill,Orden og ordensplan,Forklare hvorfor orden har betydning på en byggeplass,"forklare med eksempler hvordan god orden forebygger ulykker, brann og skader på materialer, og hvordan den sparer tid og penger.",orden-byggeplass,,"Spør hvorfor orden på et tak er særlig viktig: løse plater i vind, verktøy som kan falle ned og membranrester som gjør flaten glatt."
+lage-ordensplan,skill,Orden og ordensplan,Lage en ordensplan,"lage en ordensplan for et arbeidssted, med faste plasser for materialer, verktøy og avfall, frie ferdsels- og rømningsveier, ansvar for rydding og når det skal ryddes.",orden-byggeplass;romningsvei,,"La eleven lage planen for et konkret arbeidssted, f.eks. et flatt tak under tekking, eller et loft der det skal isoleres kanaler. Spør hvordan planen må endres når vinden øker."
+folge-ordensrutiner,skill,Orden og ordensplan,Følge rutinene for orden på et arbeidssted,"holde orden på et arbeidssted etter fastsatte rutiner: legge materialer og verktøy på faste plasser, holde ferdsels- og rømningsveier frie, rydde fortløpende og sortere avfallet der det oppstår.",orden-byggeplass;romningsvei;lage-ordensplan,,"Spør hvordan eleven viser at ordensplanen er fulgt, f.eks. med bilder ved dagens slutt."
+brann,concept,Varme arbeider og brann,Brann og branntrekanten,"Brann: en uønsket eller ukontrollert forbrenning, det vil si en kjemisk reaksjon mellom oksygen og et brennbart materiale som avgir varme.
+Branntrekanten: de tre forutsetningene for brann, som er brennbart materiale, tilgang på oksygen og høy nok temperatur. En brann slokker når én av dem fjernes.",,,
+varme-arbeider,concept,Varme arbeider og brann,Varme arbeider,"Varme arbeider: arbeid med åpen flamme eller verktøy som gir høy temperatur eller gnister, som sveising, skjærebrenning, lodding, sliping og bruk av varmluftspistol, utenfor et fast, brannsikkert område.
+Brannvakt: en person som følger med under varme arbeider og i minst én time etter at arbeidet er avsluttet, med slokkeutstyr klart.",brann,,"Spør hvilke varme arbeider som er vanlige i faget: sveising av asfalt-takbelegg med takbrenner, lodding av beslag og takrenner, sliping og varmluftsveising."
+slokkeutstyr,concept,Varme arbeider og brann,Slokkeutstyr,"Brannslukkingsapparat: en bærbar beholder med vann, pulver, skum eller gass, oftest CO₂, til å slokke en begynnende brann.
+Pulverapparat: blåser ut et finfordelt pulver som slokker ved å kvele brannen, kjøle og hindre oksygentilgang.
+Brannteppe: et ubrennbart teppe som kveler en liten brann ved å stenge oksygenet ute.",brann,,
+tiltak-varme-arbeider,fact,Varme arbeider og brann,Sikkerhetstiltak ved varme arbeider,"brannvakt: til stede hele tiden under arbeidet og i minst én time etter at det er avsluttet
+slokkeutstyr: klart til bruk på arbeidsstedet før arbeidet starter
+brennbart materiale: fjernes eller dekkes til med ubrennbart materiale
+risikovurdering: gjøres før arbeidet starter
+sertifikat for varme arbeider: kreves av forsikringsselskapene, og kurset holdes av Norsk brannvernforening",varme-arbeider,,
+situasjoner-varme-arbeider,skill,Varme arbeider og brann,Gjøre rede for situasjoner der varme arbeider kan gi brann,"gjøre rede for situasjoner i faget der varme arbeider kan forårsake brann, og forklare hvordan brannen kan starte og spre seg.",varme-arbeider;brann,,"Bruk situasjoner fra faget: takbrenner nær brennbar isolasjon eller trekledning, glør som faller inn i hulrom og ulmer i timevis, lodding ved en takfot med fuglerede. Spør hvorfor mange branner starter lenge etter at arbeidet er ferdig."
+planlegge-varme-arbeider,skill,Varme arbeider og brann,Planlegge sikkerhetstiltakene for varme arbeider,"planlegge en varm arbeidsoperasjon på en byggeplass, med risikovurdering, fjerning av brennbart materiale, slokkeutstyr, brannvakt og etterkontroll.",tiltak-varme-arbeider;slokkeutstyr;situasjoner-varme-arbeider,,"La eleven drøfte og planlegge tiltakene for tekking med takbrenner på et tak med brennbar isolasjon, og vurdere om en metode uten åpen flamme er bedre."
+datablad,concept,Produktdatablader og anvisninger,Sikkerhetsdatablad og produktdatablad,"Sikkerhetsdatablad: et dokument fra leverandøren, på norsk og med 16 faste punkter, som forteller hvilke farer produktet har, hvordan det skal brukes, lagres og kastes, hvilket verneutstyr som trengs, og hva man gjør ved uhell. Det skal være tilgjengelig på arbeidsplassen.
+Produktdatablad: leverandørens tekniske opplysninger om hvordan et produkt skal brukes, som forbruk, underlag, blandingsforhold og tørketid.
+Stoffkartotek: virksomhetens samling av sikkerhetsdatabladene for alle farlige kjemikalier den bruker.",,,"Spør hvilke opplysninger eleven finner i produktdatabladet for en takfolie, og hvilke i sikkerhetsdatabladet for limet som hører til."
+faresymboler,fact,Produktdatablader og anvisninger,Farepiktogrammer,"flamme: brannfarlig
+eksploderende bombe: eksplosjonsfarlig
+flamme over sirkel: oksiderende
+gassflaske: gass under trykk
+etsende (dråper på hånd og metall): etsende
+dødningehode: giftig (akutt giftig)
+utropstegn: helsefare (irriterende, allergifremkallende eller skadelig)
+figur med stjerne i brystet: kronisk (alvorlig) helsefare
+død fisk og tre: miljøfare",,,
+kjemisk-helsefare,concept,Produktdatablader og anvisninger,Kjemisk helsefare i bygg og anlegg,"Løsemiddelskade: varig skade på hjernen og nervesystemet etter lang tids innånding av organiske løsemidler, for eksempel fra maling, lim og rengjøringsmidler.
+Kontaktallergi: allergisk reaksjon i huden etter kontakt med et stoff, for eksempel epoksy, isocyanater eller sement.
+Asbest: fibrige mineraler som ble brukt i eldre bygningsmaterialer; asbeststøv kan gi kreft og ble forbudt i Norge i 1985.",datablad,,"Spør hvilke produkter i faget som kan gi slike skader: løsemiddelbasert lim og primer, fugemasser, isocyanater i PUR-skum."
+lese-datablad,skill,Produktdatablader og anvisninger,Finne opplysninger i et sikkerhetsdatablad,"finne faremomentene, påbudt verneutstyr, førstehjelpstiltak, krav til lagring og hvordan avfallet skal behandles, i sikkerhetsdatabladet for et produkt.",datablad;faresymboler,,
+folge-produktanvisning,skill,Produktdatablader og anvisninger,Følge produktdatabladet og anvisningene for et produkt,"finne kravene til underlag, temperatur, overlapp, herdetid og verktøy i produktdatabladet og monteringsanvisningen for et produkt, og planlegge arbeidet slik at anvisningen følges.",datablad,,"Gi eleven et produkt fra faget, f.eks. en takfolie, en rørskål eller et lim til membran. Spør hva som skjer med garantien hvis anvisningen ikke følges."
+bruke-kjemikalie,skill,Produktdatablader og anvisninger,Følge anvisningene ved bruk av et kjemisk produkt,"planlegge bruken av et kjemisk produkt etter sikkerhetsdatabladet, med verneutstyr, ventilasjon, lagring og avfall, og forklare hva som kan skje hvis anvisningene ikke følges.",lese-datablad;kjemisk-helsefare;personlig-verneutstyr,,
+risikovurdering,concept,Risikovurdering og tiltak,Risikovurdering,"Risikovurdering: risikoanalyse og risikoevaluering til sammen, altså en gjennomgang av hva som kan skje, hvorfor, hvor sannsynlig og alvorlig det er, og om risikoen er så høy at det trengs tiltak som forebygger hendelsen eller begrenser skadene. I dagligtale brukes ordene risikoanalyse og risikovurdering ofte om hverandre.",risiko,,
+risikomatrise,concept,Risikovurdering og tiltak,Risikomatrise,"Risikomatrise: et skjema med sannsynlighet på den ene aksen og konsekvens på den andre, der hver fare plasseres i grønt, gult eller rødt felt etter hvor stor risikoen er.",risiko,,
+sja,concept,Risikovurdering og tiltak,Sikker jobbanalyse (SJA),"Sikker jobbanalyse (SJA): en systematisk gjennomgang av en arbeidsoppgave, trinn for trinn, som de som skal gjøre jobben tar sammen før de starter, for å finne farer og bestemme tiltak; brukes særlig ved risikofylt arbeid og arbeid som ikke er rutine.",risikovurdering,,"Spør når en SJA er nødvendig i faget, f.eks. ved arbeid nær en takkant uten rekkverk eller ved varme arbeider i et bygg i drift."
+gjennomfore-risikovurdering,skill,Risikovurdering og tiltak,Gjennomføre en risikovurdering av et arbeidsoppdrag,"kartlegge farene i et konkret arbeidsoppdrag, vurdere sannsynlighet og konsekvens for hver fare i en risikomatrise og foreslå forebyggende og skadebegrensende tiltak.",risikovurdering;risikomatrise;tiltak-forebygge,,"La eleven risikovurdere et arbeidsoppdrag fra faget, f.eks. tekking med takbrenner på et flatt tak, eller isolering av kanaler i et trangt himlingsrom."
+iverksette-tiltak,skill,Risikovurdering og tiltak,Iverksette og følge opp tiltak etter en risikovurdering,"gjøre tiltakene fra en risikovurdering om til konkrete handlinger med ansvarlig person og tidspunkt, sette dem i verk før arbeidet starter, og kontrollere at de virker.",gjennomfore-risikovurdering,,"La eleven skrive en tiltaksliste med ansvar og frist for oppdraget fra risikovurderingen, og spør hvordan eleven vil sjekke at tiltakene faktisk er på plass når laget kommer på jobb."
+,resource,NDLA,Metallplater,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/metallplater/8f09fd5609,metaller-plate,,
+,resource,NDLA,Mineralull,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/mineralull/48e3685676,isolasjonsmaterialer,,
+,resource,NDLA,U-verdi,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/u-verdi/721410a993,varmeisolasjon;materialtykkelse,,
+,resource,NDLA,Isolatøren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/isolatoren/92ed97c432,velge-materialtype,,
+,resource,NDLA,Varme arbeider,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/varme-arbeider/c318a1d64e,varme-arbeider;situasjoner-varme-arbeider;tiltak-varme-arbeider;planlegge-varme-arbeider,,
+,resource,NDLA,HMS for taktekkeren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-taktekkeren/0477f9190c,arbeid-i-hoyden;risikotiltak-hoyden,,
+,resource,NDLA,Avviksrapportering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/avviksrapportering/170e708e10,redegjore-kvalitetssystem,,
+,resource,NDLA,Kobber,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/kobber/2817983138,metaller-plate,,
+,resource,NDLA,"Isolasjon, EPS",https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/isolasjon-eps/b3a5d60a6b,isolasjonsmaterialer,,
+,resource,NDLA,God kommunikasjon med kunder og brukere,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/god-kommunikasjon-med-kunder-og-brukere/5ee0a75d61,kommunikasjon;tilpasse-budskap,,
+,resource,NDLA,Former for kommunikasjon,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/former-for-kommunikasjon/48eb8d6d4a,kommunikasjon,,
+,resource,NDLA,Fagspråk i yrkesfagene,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/fagsprak-i-yrkesfagene/521a585af2,fagterminologi;tilpasse-budskap,,
+,resource,NDLA,Forklar et yrkesfaglig emne,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/forklar-et-yrkesfaglig-emne/300c044630,tilpasse-budskap,,
+,resource,NDLA,Bærekraftige materialer og produkter,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/barekraftige-materialer-og-produkter/a9cba44cc4,baerekraft;miljoavtrykk;drofte-miljoavtrykk,,
+,resource,NDLA,Tegningsforståelse,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegningsforstaelse/b2ac32b5d0,tegninger-beskrivelser,,
+,resource,NDLA,Byggetegning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/byggetegning/6aef9693d8,tegninger-beskrivelser,,
+,resource,NDLA,Målestokk,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/malestokk/0b99238192,malestokk,,
+,resource,NDLA,Grunnleggende HMS,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/grunnleggende-hms/557cfda59d,hms,,
+,resource,NDLA,HMS-arbeid,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-arbeid/41fa04818e,hms,,
+,resource,NDLA,HMS for rørleggeren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-rorleggeren/ade6cc4657,hms;personlig-verneutstyr;varme-arbeider,,
+,resource,NDLA,Arbeidsmiljøloven,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsmiljoloven/4bc61b4137,arbeidsmiljoloven;plikter-hms,,
+,resource,NDLA,Ulike roller i HMS-arbeidet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ulike-roller-i-hms-arbeidet/a71b941242,plikter-hms,,
+,resource,NDLA,"Ansvar, roller og oppgaver",https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ansvar-roller-og-oppgaver/8423d3c158,plikter-hms,,
+,resource,NDLA,Organisasjoner i arbeidslivet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/organisasjoner-i-arbeidslivet/96806004e4,partene-arbeidslivet,,
+,resource,NDLA,Trepartssamarbeidet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/trepartssamarbeidet/6e01f5339a,partene-arbeidslivet,,
+,resource,NDLA,Hovedavtalen i arbeidslivet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hovedavtalen-i-arbeidslivet/9ba11670a8,tariffavtale,,
+,resource,NDLA,Arbeidsforhold,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsforhold/8da12556d3,arbeidsavtale;rettigheter-plikter;beskrive-plikter-rettigheter,,
+,resource,NDLA,Ferie og feriepenger,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ferie-og-feriepenger/353a553dfb,rettigheter-plikter,,
+,resource,NDLA,Mobbing og trakassering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/mobbing-og-trakassering/0725939e86,inkluderende-fellesskap;drofte-yrkesfellesskap,,
+,resource,NDLA,Konsekvenser av miljøgifter,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/konsekvenser-av-miljogifter/1629bebae8,farlig-avfall;kildesortere-avfall;konsekvenser-feil-avfall,,
+,resource,NDLA,Internkontroll,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/internkontroll/773eed8a62,internkontroll,,
+,resource,NDLA,Internkontrollforskriften,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/internkontrollforskriften/070b22f77e,internkontroll,,
+,resource,NDLA,HMS-system og avvikshåndtering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-system-og-avvikshandtering/c48c6ced48,internkontroll,,
+,resource,NDLA,Å dokumentere i bygg- og anleggsbransjen,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-dokumentere-i-bygg--og-anleggsbransjen/04556fda8e,egenkontroll,,
+,resource,NDLA,Risikovurdering og risikoanalyse,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/risikovurdering-og-risikoanalyse/646f047eb6,risiko;risikovurdering;risikomatrise,,
+,resource,NDLA,Vern mot skader,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/vern-mot-skader/6ff1aad48a,tiltak-forebygge;personlig-verneutstyr,,
+,resource,NDLA,Personlig verneutstyr,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/personlig-verneutstyr/6e601bad4b,personlig-verneutstyr;velge-verneutstyr,,
+,resource,NDLA,Industristøvsuger,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/industristovsuger/0f8fdd62c1,stoy-vibrasjon-stov,,
+,resource,NDLA,HMS for blikkenslageren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-blikkenslageren/76156d92c5,stoy-vibrasjon-stov,,
+,resource,NDLA,Åndedrettsvern,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/andedrettsvern/8a18f29a62,andedrettsvern,,
+,resource,NDLA,"Personlig verneutstyr, kan du det?",https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/personlig-verneutstyr-kan-du-det/b20983f802,velge-verneutstyr,,
+,resource,NDLA,HMS for stillasarbeideren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-stillasarbeideren/449ac0c57c,arbeid-i-hoyden;risikotiltak-hoyden,,
+,resource,NDLA,Stillasbyggeren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/stillasbyggeren/ebe9d17c19,stillas-plattform,,
+,resource,NDLA,Montering av stillas,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/montering-av-stillas/c054dea2d7,stillas-plattform,,
+,resource,NDLA,Belastningsklasser for stillas,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/belastningsklasser-for-stillas/efb533b326,regler-stillas;kontrollere-plattform,,
+,resource,NDLA,Arbeidsvettregler,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsvettregler/8c424b964c,orden-byggeplass;folge-ordensrutiner,,
+,resource,NDLA,HMS ved sveising,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-ved-sveising/89fa921a1c,varme-arbeider,,
+,resource,NDLA,Brannslukningsapparater,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/brannslukningsapparater/a9e5c6a8fd,slokkeutstyr,,
+,resource,NDLA,HMS-datablad,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-datablad/a8835fcb05,datablad;lese-datablad,,
+,resource,NDLA,Sikkerhetsdatablad – e-forelesning,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/sikkerhetsdatablad---e-forelesning/6397f3bb7d,datablad;lese-datablad,,
+,resource,NDLA,Faresymboler på kjemiske stoff og stoffblandinger,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/faresymboler-pa-kjemiske-stoff-og-stoffblandinger/500d5354ff,faresymboler,,
+,resource,NDLA,Kjemisk helsefare,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/kjemisk-helsefare/3a3f4690ba,kjemisk-helsefare,,
+,resource,NDLA,Arbeidsmiljø og kjemikaliebruk,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsmiljo-og-kjemikaliebruk/e08e443dff,kjemisk-helsefare;bruke-kjemikalie,,
+,resource,NDLA,Sikkerhet og datablad i bedrift,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/sikkerhet-og-datablad-i-bedrift/4980f12716,bruke-kjemikalie,,
+,resource,NDLA,Risikovurdering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/risikovurdering/fd6b2501c7,risikovurdering;gjennomfore-risikovurdering,,
+,resource,NDLA,Sikker jobb-analyse (SJA),https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/sikker-jobb-analyse-sja/988b8ed406,sja,,
+,resource,Store norske leksikon,Prosjekt,https://snl.no/prosjekt,prosjekt,,
+,resource,Store norske leksikon,Faste kostnader,https://snl.no/faste_kostnader,kostnader,,
+,resource,Store norske leksikon,Variable kostnader,https://snl.no/variable_kostnader,kostnader,,
+,resource,Store norske leksikon,Kalkulasjon,https://snl.no/kalkulasjon,kalkyle,,
+,resource,Store norske leksikon,Merverdiavgift,https://snl.no/merverdiavgift,kalkyle,,
+,resource,Store norske leksikon,Dekningsbidrag,https://snl.no/dekningsbidrag,lonnsomhet,,
+,resource,Store norske leksikon,Byggevarer,https://snl.no/byggevarer,materialegenskaper,,
+,resource,Store norske leksikon,Sink – arkitektur,https://snl.no/sink_-_arkitektur,metaller-plate,,
+,resource,Store norske leksikon,Kobber,https://snl.no/kobber,metaller-plate,,
+,resource,Store norske leksikon,Aluminium,https://snl.no/aluminium,metaller-plate,,
+,resource,Store norske leksikon,Mineralull,https://snl.no/mineralull,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Ekspandert plast,https://snl.no/ekspandert_plast,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Isolasjonsmaterialer,https://snl.no/isolasjonsmaterialer,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Varmeisolasjon,https://snl.no/varmeisolasjon,varmeisolasjon,,
+,resource,Store norske leksikon,U-verdi,https://snl.no/U-verdi,varmeisolasjon,,
+,resource,Store norske leksikon,Kommunikasjon,https://snl.no/kommunikasjon,kommunikasjon,,
+,resource,Store norske leksikon,Målgruppe,https://snl.no/m%C3%A5lgruppe,kommunikasjon,,
+,resource,Store norske leksikon,Fagspråk,https://snl.no/fagspr%C3%A5k,fagterminologi,,
+,resource,Store norske leksikon,Bærekraftig utvikling,https://snl.no/b%C3%A6rekraftig_utvikling,baerekraft,,
+,resource,Store norske leksikon,Klimagassutslipp,https://snl.no/klimagassutslipp,miljoavtrykk,,
+,resource,Store norske leksikon,Byggherre,https://snl.no/byggherre,byggherre-sha,,
+,resource,Store norske leksikon,Byggherreforskriften,https://snl.no/byggherreforskriften,byggherre-sha;orden-byggeplass,,
+,resource,Store norske leksikon,Tiltakshaver,https://snl.no/tiltakshaver,byggherre-sha,,
+,resource,Store norske leksikon,Entreprise,https://snl.no/entreprise,entreprise,,
+,resource,Store norske leksikon,Anbud,https://snl.no/anbud,entreprise,,
+,resource,Store norske leksikon,Kontrakt – bygg og anlegg,https://snl.no/kontrakt_-_bygg_og_anlegg,entrepriseformer,,
+,resource,Store norske leksikon,Totalentreprise,https://snl.no/totalentreprise,entrepriseformer,,
+,resource,Store norske leksikon,Arbeidstegning – arkitektur,https://snl.no/arbeidstegning_-_arkitektur,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Arbeidstegning,https://snl.no/arbeidstegning,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Målestokk – kartografi,https://snl.no/m%C3%A5lestokk_-_kartografi,malestokk,,
+,resource,Store norske leksikon,Svinn,https://snl.no/svinn,svinn,,
+,resource,Store norske leksikon,HMS,https://snl.no/HMS,hms,,
+,resource,Store norske leksikon,Arbeidsmiljøloven,https://snl.no/arbeidsmilj%C3%B8loven,arbeidsmiljoloven;rettigheter-plikter,,
+,resource,Store norske leksikon,Arbeidsgiver,https://snl.no/arbeidsgiver,plikter-hms,,
+,resource,Store norske leksikon,Arbeidstaker,https://snl.no/arbeidstaker,plikter-hms,,
+,resource,Store norske leksikon,Fagforening,https://snl.no/fagforening,partene-arbeidslivet,,
+,resource,Store norske leksikon,Trepartssamarbeid,https://snl.no/trepartssamarbeid,partene-arbeidslivet,,
+,resource,Store norske leksikon,Tariffavtale,https://snl.no/tariffavtale,tariffavtale,,
+,resource,Store norske leksikon,Hovedavtale,https://snl.no/hovedavtale,tariffavtale,,
+,resource,Store norske leksikon,Arbeidsavtale,https://snl.no/arbeidsavtale,arbeidsavtale,,
+,resource,Store norske leksikon,Styringsrett,https://snl.no/styringsrett,rettigheter-plikter,,
+,resource,Store norske leksikon,Diskriminering,https://snl.no/diskriminering,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Trakassering,https://snl.no/trakassering,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Likestillings- og diskrimineringsloven,https://snl.no/likestillings-_og_diskrimineringsloven,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Kildesortering,https://snl.no/kildesortering,kildesortering,,
+,resource,Store norske leksikon,Avfall,https://snl.no/avfall,kildesortering,,
+,resource,Store norske leksikon,Farlig avfall,https://snl.no/farlig_avfall,farlig-avfall,,
+,resource,Store norske leksikon,Byggteknisk forskrift (TEK),https://snl.no/Byggteknisk_forskrift_(TEK),avfallsplan,,
+,resource,Store norske leksikon,Avfallshierarki,https://snl.no/avfallshierarki,avfallshierarki,,
+,resource,Store norske leksikon,Gjenbruk,https://snl.no/gjenbruk,avfallshierarki,,
+,resource,Store norske leksikon,Internkontroll,https://snl.no/internkontroll,internkontroll,,
+,resource,Store norske leksikon,Internkontrollforskriften,https://snl.no/internkontrollforskriften,internkontroll,,
+,resource,Store norske leksikon,Kvalitetssikring,https://snl.no/kvalitetssikring,kvalitetssikring,,
+,resource,Store norske leksikon,Risiko,https://snl.no/risiko,risiko,,
+,resource,Store norske leksikon,Verneutstyr,https://snl.no/verneutstyr,tiltak-forebygge;personlig-verneutstyr,,
+,resource,Store medisinske leksikon,Hørselvern,https://sml.snl.no/h%C3%B8rselvern,personlig-verneutstyr,,
+,resource,Store norske leksikon,Støy,https://snl.no/st%C3%B8y,stoy-vibrasjon-stov,,
+,resource,Store medisinske leksikon,Vibrasjonsskader,https://sml.snl.no/vibrasjonsskader,stoy-vibrasjon-stov,,
+,resource,Store norske leksikon,Støv,https://snl.no/st%C3%B8v,stoy-vibrasjon-stov,,
+,resource,Store norske leksikon,Forskrift om utførelse av arbeid,https://snl.no/forskrift_om_utf%C3%B8relse_av_arbeid,arbeid-i-hoyden;regler-stillas,,
+,resource,Store norske leksikon,Stillas,https://snl.no/stillas,stillas-plattform,,
+,resource,Store norske leksikon,Rømningsvei,https://snl.no/r%C3%B8mningsvei,romningsvei,,
+,resource,Store norske leksikon,Brann,https://snl.no/brann,brann,,
+,resource,Store norske leksikon,Brannvern,https://snl.no/brannvern,brann,,
+,resource,Store norske leksikon,Brannslukkingsapparat,https://snl.no/brannslukkingsapparat,slokkeutstyr,,
+,resource,Store norske leksikon,Pulverslokker,https://snl.no/pulverslokker,slokkeutstyr,,
+,resource,Store norske leksikon,Kjemikalier,https://snl.no/kjemikalier,datablad,,
+,resource,Store norske leksikon,REACH,https://snl.no/REACH,datablad,,
+,resource,Store medisinske leksikon,Faresymboler,https://sml.snl.no/faresymboler,faresymboler,,
+,resource,Store medisinske leksikon,Løsemiddelskade,https://sml.snl.no/l%C3%B8semiddelskade,kjemisk-helsefare,,
+,resource,Store medisinske leksikon,Kontaktallergi,https://sml.snl.no/kontaktallergi,kjemisk-helsefare,,
+,resource,Store norske leksikon,Asbest,https://snl.no/asbest,kjemisk-helsefare,,
+,resource,Store norske leksikon,Risikoanalyse,https://snl.no/risikoanalyse,risikovurdering,,
+,resource,Store norske leksikon,Risikovurdering,https://snl.no/Risikovurdering,risikovurdering,,
+,resource,Store norske leksikon,CLP,https://snl.no/CLP,faresymboler,,
+,resource,Store norske leksikon,Gantt-diagram,https://snl.no/Gantt-diagram,prosjekt,,
+,resource,Store norske leksikon,Milepæl – prosjektledelse,https://snl.no/milep%C3%A6l_-_prosjektledelse,prosjekt,,

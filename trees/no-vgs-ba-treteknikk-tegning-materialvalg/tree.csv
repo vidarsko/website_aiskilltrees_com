@@ -1,0 +1,249 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Trematerialer og materialvalg;Trefuktighet og tørking;Lim og påføring;Tilstand og levetid;Idé, design og produksjon;3D-modell og CNC;Sammensetning og produksjonsstyring;Skogen som ressurs",,,
+,config,,title,Tegning og materialvalg,,,
+,config,,description,"Trematerialer og materialvalg, trefuktighet og tørking, lim og påføring, tilstand og levetid, idé og design, 3D-modell og CNC, sammensetning og produksjonsstyring og skogen som ressurs i treteknikk — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-ba-treteknikk-tegning-materialvalg-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"tegning og materialvalg, programfag på Vg2 treteknikk (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"tror trevirke er tørt nok når det føles tørt, uten å måle trefuktigheten; tror virket krymper så snart det begynner å tørke, og ikke først under fibermetningspunktet; blander bartre og løvtre, eller finér, MDF og sponplate; tror alt lim er likt, eller at vanlig hvitlim tåler å stå ute; blander sikkerhetsdatablad og produktdatablad; blander design og pynt, og glemmer funksjonen; blander DAK-modellen og CNC-programmet; tror en CNC-maskin ikke trenger kontroll av de første delene; blander stykkliste og kappliste; tror kostnadseffektivt betyr dårligst mulig kvalitet; eller tror all hogst er flatehogst",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 treteknikk og har tegning og materialvalg som ett av to programfag, ved siden av produksjon. Hent eksemplene fra yrkene programområdet fører til, snekkerfaget og trelast- og limtreproduksjonsfaget, gjerne fra elevens egen praksisbedrift (yrkesfaglig fordypning): møbler, innredning, kjøkken, trapper, vinduer og dører, trelast og limtre. Faget vurderes med standpunktkarakter, og alle elevene skal opp til en lokal tverrfaglig praktisk eksamen i de to programfagene, med forberedelsesdel. Praktiske mål, som å måle trefuktighet, lime, designe og produsere produkter og kjøre en CNC-maskin, kan ikke gjøres i samtalen: la eleven planlegge, velge materialer og metode, beregne, vurdere kvaliteten og dokumentere, og lat aldri som du kan se eleven utføre noe. Fuktkrav, åpen tid, presstid og andre produktdata står i produsentens anvisninger og datablader; treet oppgir ingen slike tall, og eleven skal sjekke dem der. Maskiner, også CNC-maskiner, skal bare brukes etter opplæring på den bestemte maskinen. Lover, forskrifter og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Arbeidstilsynet, Miljødirektoratet og produsentens anvisninger og sikkerhetsdatablader, før de brukes på en ekte arbeidsplass. Noen begreper, som trevirke, materialegenskaper, tegninger, målestokk, 3D-modell og sikkerhetsdatablad, er repetisjon fra Vg1-fagene arbeidsmiljø og dokumentasjon og praktisk yrkesutøvelse, og trevirke, lim, sammenføyninger og CNC går igjen i programfaget produksjon: ta utgangspunkt i det eleven kan, og gå dypere der målene i dette faget ber om det. Noen elever kommer fra Vg1 studiespesialisering eller Vg1 håndverk, design og produktutvikling og har ikke hatt bygg- og anleggsteknikk på Vg1: forklar da grunnbegrepene fra start.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 treteknikk",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,TRT2Z03,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,tegning og materialvalg; treteknikk; snekker; snekkerfaget; trelast- og limtreproduksjonsfaget; limtre; bygg- og anleggsteknikk; BA; programfag Vg2; TRT2Z03; treslag; bartre; løvtre; heltre; finér; MDF; trefuktighet; likevektsfuktighet; tørking; tørkesprekk; lim; snekkerlim; PVAc; urealim; epoksy; limfuge; sikkerhetsdatablad; substitusjonsplikt; råte; stripet borebille; design; formgiving; prototyp; stykkproduksjon; 3D-modell; DAK; CAM; CNC; verktøybane; sammenføyning; tapp og slisse; sinking; sentrumstapp; fingerskjøt; stykkliste; ERP; kostnadseffektivitet; skogbruk; hogst; flatehogst; lukket hogst; PEFC; karbonsluk,,,
+,config,,updated,2026-12-09,,,
+fukt,concept,Trematerialer og materialvalg,"Relativ fuktighet, duggpunkt og kondens","Relativ fuktighet: hvor mye vanndamp lufta inneholder i forhold til det den maksimalt kan holde ved samme temperatur, oppgitt i prosent.
+Duggpunkt: temperaturen lufta må kjøles ned til for at vanndampen begynner å bli til vann.
+Kondens: vann som dannes når fuktig luft kjøles ned under duggpunktet, for eksempel på en kald flate inne i en vegg eller på et kaldt rør.",,,"Bruk eksempler fra snekkerverkstedet: et bord som slår seg når det flyttes fra et kaldt lager inn i et varmt verksted, dogg på kalde materialer."
+trevirke,concept,Trematerialer og materialvalg,Trevirke og trefuktighet,"Trevirke: veden i et tre, det vil si alt under barken, bygd opp av celler bundet sammen av lignin.
+Trefuktighet: hvor mye vann trevirket inneholder, oppgitt i prosent av tørrvekten og målt med trefuktighetsmåler.
+Svelling og krymping: trevirke tar opp og avgir fukt etter luftfuktigheten og sveller eller krymper; under fibermetningspunktet, rundt 30 prosent, endrer det dimensjon.",fukt,,"Spør hvorfor en bordplate i heltre må få bevege seg, og hva som skjer om den skrus fast i alle kanter."
+materialegenskaper,concept,Trematerialer og materialvalg,Byggevarer og materialegenskaper,"Byggevare: et produkt som bygges inn i et byggverk og har betydning for byggverkets egenskaper, som trelast, gipsplater, betong, stål og isolasjon.
+Materialegenskap: hvordan et materiale oppfører seg, for eksempel styrke, vekt, fuktopptak, brannegenskaper, varmeisolasjon og holdbarhet.",,,"Bruk materialer fra snekker- og limtrefaget: heltre av ulike treslag, limtre, finér, MDF, sponplater og kryssfinér."
+treets-oppbygning,concept,Trematerialer og materialvalg,"Årringer, kjerneved og yteved","Årring: et vekstlag i stammen fra ett år, med lys vårved fra første del av vekstsesongen og mørkere sommerved fra siste del.
+Kjerneved: den eldre, innerste delen av veden, som ikke lenger leder vann, inneholder mindre vann og er mer holdbar.
+Yteved: den ytre, lysere delen av veden, som leder vann og er mindre holdbar.",trevirke,,"Spør hvordan eleven kan se på endeveden om et bord er skåret nær margen, og hva det betyr for hvordan bordet slår seg."
+treslag,concept,Trematerialer og materialvalg,Bartre og løvtre,"Treslag: hvilken tresort trevirket kommer fra.
+Bartre: treslag med nåler, som gran og furu; de viktigste treslagene til bygningsformål i Norge og mest brukt som konstruksjonsvirke.
+Løvtre: treslag med flate blad, som bjørk, ask, eik og bøk; brukes lite som konstruksjonsvirke, men mye i gulv, panel, innredning og møbler.",trevirke,,Spør hvorfor en kjøkkenbenk ofte lages av eik eller bjørk og ikke av gran.
+treslag-bruk,fact,Trematerialer og materialvalg,Vanlige treslag og hva de brukes til,"gran: lyst og jevnt virke med mange små kvister; trelast og konstruksjonsvirke
+furu: yteveden er lett å trykkimpregnere, og kjerneveden har naturlig god motstand mot råtesopp
+lerk: kjerneved med god naturlig bestandighet; utvendig kledning og terrasser
+bjørk, ask og eik: norske løvtrær som særlig brukes til parkett og innvendige overflater
+bøk, lønn, valnøtt og teak: importerte løvtrær til innredning og overflater der utseende og slitestyrke betyr mye
+tropiske treslag: bør være miljøsertifiserte",treslag,,"Spør hvilket treslag eleven ville valgt til en utvendig benk uten impregnering, og hvorfor."
+treplater,concept,Trematerialer og materialvalg,"Heltre, finér og MDF","Heltre: massivt tre gjennom hele tverrsnittet, som et bord, en planke eller en limt heltreplate.
+Finér: et tynt ark av tre, vanligvis 0,2–2,0 millimeter tykt, som brukes i kryssfinér og som overflate på møbler, innredninger og gulv.
+Fiberplate: plate av trevirke der fiberstrukturen er løst opp; MDF er den vanlige typen i møbel- og innredningsindustrien.",trevirke,,"Spør hvorfor en malt kjøkkenfront ofte lages av MDF, mens en oljet front ofte er av heltre eller finér."
+bygningsplater,concept,Trematerialer og materialvalg,Bygningsplater,"Gipsplate: bygningsplate av gips med kartong på begge sider, mye brukt som kledning på vegger og i himlinger og i konstruksjoner med krav til lyd og brann.
+Sponplate: plate av trespon limt og presset sammen.
+OSB-plate: plate av lange, tynne trespon presset sammen med lim; OSB/3 kan brukes bærende i fuktige forhold.
+Kryssfiner: plate av tynne lag finer limt med fibrene på kryss.",materialegenskaper,,"Spør hvilken plate eleven ville brukt som bunn i en skuff, som korpus i et skap og som underlag for finér, og hvorfor."
+utforske-trematerialer,skill,Trematerialer og materialvalg,Utforske egenskapene til ulike trematerialer,"sammenligne treslag og plater ut fra hardhet, vekt, utseende, bearbeidbarhet, formstabilitet og bestandighet, med prøvestykker, enkle forsøk og produktdatablader, og beskrive forskjellene.",treslag-bruk;treplater;bygningsplater;treets-oppbygning;materialegenskaper,,"Du kan ikke se forsøkene. La eleven planlegge en sammenligning av for eksempel furu, eik og MDF, og spør hva hen vil måle eller se etter og hvorfor."
+velge-trematerial,skill,Trematerialer og materialvalg,Velge trematerialer ut fra ønsket sluttprodukt,"velge treslag eller plate til et bestemt produkt, som et utemøbel, en kjøkkenfront eller en trapp, ut fra bruk, utseende, styrke, bestandighet, bearbeiding, pris og miljø, og begrunne valget.",utforske-trematerialer,,"Gi eleven en bestilling fra en kunde, for eksempel en spisebordplate til et hus med gulvvarme, og la hen velge materiale og forklare valget."
+torking-trelast,concept,Trefuktighet og tørking,Tørking av trelast og fibermetningspunktet,"Fritt og bundet vann: i rått virke ligger vannet både fritt i cellehulrommene og bundet i celleveggene; det frie vannet fordamper først.
+Fibermetningspunkt: fuktigheten, rundt 30 prosent av tørrvekten, der cellehulrommene er tomme og celleveggene begynner å tørke; først da krymper virket.
+Tørket trelast: trelast tørkes vanligvis ned til 10–12 prosent fuktighet.",trevirke,,"Spør hvorfor trelast til møbler og innredning må tørkes lenger ned enn konstruksjonsvirke, og hva som skjer om fuktig virke limes."
+likevektsfuktighet,concept,Trefuktighet og tørking,Likevektsfuktighet,"Likevektsfuktighet: fuktigheten trevirke etter hvert innstiller seg på i et gitt klima, bestemt av luftfuktighet og temperatur; når den relative luftfuktigheten i et oppholdsrom svinger mellom 30 og 80 prosent, svinger trefuktigheten beregningsmessig mellom omtrent 6 og 16 prosent.",torking-trelast,,"Spør hvorfor en heltreplate som blir laget om sommeren, kan få sprekker når den står i en stue med tørr luft om vinteren."
+maling-trefuktighet,concept,Trefuktighet og tørking,Måling av trefuktighet,"Trefuktighetsmåler: et instrument som måler fuktigheten i trevirke, oftest ved å stikke to elektroder inn i virket og måle den elektriske motstanden, som omregnes til trefuktighet.
+Måleprinsipp uten elektroder: noen målere bruker et elektromagnetisk felt og trevirkets dielektriske egenskaper.",trevirke,,"Spør hvorfor eleven bør måle flere bord i et parti, og hvorfor måleren må stilles inn på treslaget."
+torkefeil,concept,Trefuktighet og tørking,Tørkefeil,"Tørkesprekk: en sprekk som oppstår under tørking, oftest fordi trevirket krymper ulikt i radiell og tangentiell retning.
+Krumning og vridning: at virket slår seg når det tørker ujevnt eller har skjev fiberretning.
+Tørkespenninger: spenninger i virket når overflaten tørker raskere enn kjernen; de kan vise seg som sprekker, eller som at virket slår seg når det kløyves eller høvles.",torking-trelast,,Spør hva eleven ser etter når hen sorterer et parti tørket trelast før det brukes til møbler.
+male-trefuktighet,skill,Trefuktighet og tørking,Måle trefuktighet,"måle trefuktigheten i et parti materialer med trefuktighetsmåler, stille inn treslag og temperatur, måle flere steder og i dybden, og vurdere om virket er tørt nok til produktet det skal brukes til.",maling-trefuktighet;likevektsfuktighet,,"Du kan ikke se målingen. Spør hvilke verdier eleven ville godtatt til en innvendig møbeldel og til en utvendig benk, og hvor kravene står; be eleven sjekke produsentens anvisning og beskrivelsen, siden treet ikke oppgir grenseverdier."
+gjore-rede-torking,skill,Trefuktighet og tørking,Gjøre rede for hvordan tørkeprosessen påvirker materialenes egenskaper,"forklare hvordan tørking ned mot riktig fuktighet gjør virket lettere, mer formstabilt og mindre utsatt for råte, hvorfor virket ikke krymper før det er under fibermetningspunktet, og hvordan for rask eller ujevn tørking gir sprekker, spenninger og vridning.",torking-trelast;torkefeil;likevektsfuktighet,,"Spør hvorfor et tørkeanlegg styrer både temperatur og luftfuktighet underveis, og ikke bare blåser inn så varm luft som mulig."
+lim,concept,Lim og påføring,"Lim, avbinding og limfuge","Lim: et bindemiddel som påføres som et tynt lag og fester sammen to eller flere deler.
+Avbinding: at limet går fra flytende til fast og får styrken som holder delene sammen, ved at vann eller løsemiddel fordamper, ved kjemisk herding eller ved at det størkner når det avkjøles.
+Limfuge: laget av lim mellom de to delene; limet må fukte begge flatene godt og fylle de små ujevnhetene.",,,"Spør hvorfor en limfuge mellom to høvlede flater blir sterkere enn en mellom to ru, skitne flater."
+limtyper,concept,Lim og påføring,Limtyper i trearbeid,"PVAc-lim (snekkerlim, hvitlim): den mest brukte trelimen, en melkehvit dispersjon som binder når vannet fordamper.
+Urealim: herdende lim som brukes i sponplater, kryssfinér og som monteringslim; ubehandlede plater limt med urealim kan avgi små mengder formaldehyd.
+Resorsinollim: vannfast herdelim som særlig brukes til limtre og produkter som utsettes for høy fuktighet.
+Epoksylim og polyuretanlim: reaksjonslim med to komponenter som herder når de blandes; epoksy er svært sterkt og egner seg for tette materialer som metall, glass og plast.
+Smeltelim: lim som varmes til det smelter og binder når det størkner, for eksempel i kantlimere.",lim,,"Spør hvilket lim eleven ville brukt til en innvendig skuff, en utvendig benk og en kant på en sponplate, og hvorfor."
+limpaforing,concept,Lim og påføring,Påføringsmetoder og pressing,"Forbehandling: flatene som skal limes, må være rene, tørre og passe sammen, og glatte flater kan rues, slik at limet fukter godt.
+Påføringsmetode: limet påføres med pensel, tannet sparkel, rulle, sprøytepistol, limpistol eller valse (limspreder), på én eller begge flatene.
+Pressing: delene holdes sammen med tvinger eller presse til limet har bundet, slik at det blir tett kontakt i hele limfugen.",lim,,"Spør hvorfor for lite lim og for mye press begge kan gi en svak fuge, og hvor eleven finner åpen tid og presstid for limet."
+datablad,concept,Lim og påføring,Sikkerhetsdatablad og produktdatablad,"Sikkerhetsdatablad: et dokument fra leverandøren, på norsk og med 16 faste punkter, som forteller hvilke farer produktet har, hvordan det skal brukes, lagres og kastes, hvilket verneutstyr som trengs, og hva man gjør ved uhell. Det skal være tilgjengelig på arbeidsplassen.
+Produktdatablad: leverandørens tekniske opplysninger om hvordan et produkt skal brukes, som forbruk, underlag, blandingsforhold og tørketid.
+Stoffkartotek: virksomhetens samling av sikkerhetsdatabladene for alle farlige kjemikalier den bruker.",,,"Spør hvor i sikkerhetsdatabladet for et lim eleven finner verneutstyr, ventilasjon og avfallshåndtering, og hvor i produktdatabladet hen finner åpen tid og presstid. NDLA kaller sikkerhetsdatabladet «HMS-datablad»; bruk sikkerhetsdatablad."
+kjemisk-helsefare,concept,Lim og påføring,Kjemisk helsefare i bygg og anlegg,"Løsemiddelskade: varig skade på hjernen og nervesystemet etter lang tids innånding av organiske løsemidler, for eksempel fra maling, lim og rengjøringsmidler.
+Kontaktallergi: allergisk reaksjon i huden etter kontakt med et stoff, for eksempel epoksy, isocyanater eller sement.
+Asbest: fibrige mineraler som ble brukt i eldre bygningsmaterialer; asbeststøv kan gi kreft og ble forbudt i Norge i 1985.",datablad,,"Bruk eksempler fra liming: epoksy og isocyanater i polyuretanlim kan gi kontaktallergi, og løsemiddelbaserte kontaktlim avgir damper."
+substitusjonsplikt,concept,Lim og påføring,Substitusjonsplikt,Substitusjonsplikt: plikten til å bytte ut helse- og miljøfarlige stoffer med ufarlige eller mindre farlige alternativer når det kan skje uten urimelig kostnad eller ulempe (produktkontrolloven).,datablad,,Spør hvordan substitusjonsplikten kan påvirke valget mellom et løsemiddelbasert og et vannbasert lim.
+velge-lim,skill,Lim og påføring,Velge lim og påføringsmetode,"velge limtype og påføringsmetode til en liming ut fra materialene, belastningen, om produktet skal stå inne eller ute, åpen tid og presstid, og ut fra sikkerhetsdatabladet, slik at det minst farlige produktet som gjør jobben, blir brukt.",limtyper;limpaforing;substitusjonsplikt,,"Gi eleven tre limoppgaver, for eksempel en heltreplate til et spisebord, en utvendig dør og en kant på en sponplate, og la hen velge lim og metode for hver."
+planlegge-liming,skill,Lim og påføring,Planlegge en liming etter HMS-reglene,"planlegge en liming: forbehandle flatene, påføre riktig mengde lim, sette delene sammen innen åpen tid, presse med tvinger eller presse og fjerne limrester, med verneutstyr, ventilasjon og avfallshåndtering etter sikkerhetsdatabladet.",velge-lim;kjemisk-helsefare,,"Du kan ikke se eleven arbeide. La eleven sette opp rekkefølgen for å lime en heltreplate av flere bord, og spør hva hen gjør hvis limet har begynt å binde før alle tvingene er på plass."
+klimapakjenning,concept,Tilstand og levetid,Klimapåkjenning på utvendig tre,"Slagregn: regn som drives inn mot veggen av vind.
+Fuktveksling: at utvendig tre vekselvis blir vått og tørker, slik at det sveller og krymper og kan sprekke.
+Klimapåkjenning: påvirkningen fra regn, sol, frost og vind på konstruksjonen, som er størst ved kysten og på værutsatte steder.",trevirke,,Spør hvorfor en hagebenk på en brygge ved kysten trenger andre valg enn en benk i et overbygd tun i innlandet.
+rate-korrosjon,concept,Tilstand og levetid,Råte og korrosjon,"Råte: nedbrytning av tre og andre organiske materialer på grunn av soppangrep, som krever fukt over tid.
+Korrosjon: at metall løses opp ved elektrokjemiske reaksjoner; rust er korrosjon på jern og stål.
+Galvanisk korrosjon: korrosjon som oppstår når to ulike metaller er i kontakt med fukt, slik at det uedleste metallet tæres.",fukt,,"Bruk eksempler fra treprodukter: råte i en vinduskarm der vann blir stående, rust og svarte flekker rundt skruer av vanlig stål i eik."
+skadeinsekter,concept,Tilstand og levetid,Treskadeinsekter,"Stripet borebille: en liten brun bille der larvene gnager i ved av bartre, i mindre grad løvtre, og kan pulverisere den innvendig; angrepene gir de typiske 1–2 millimeter brede hullene i tregjenstander.
+Vilkår: billen går i tørr ved, men luftfuktigheten bør være over 65 prosent, så de sterkeste angrepene er i kjøkkener, kjellere og uthus i kyststrøk; moderne, sentralfyrte hus angripes lite.",trevirke,,Spør hva eleven ser etter på et gammelt møbel for å avgjøre om et borebilleangrep er aktivt.
+miljo-treprodukt,concept,Tilstand og levetid,Ytre og indre miljø for treprodukter,"Ytre miljø: påkjenningene treprodukter ute utsettes for, som regn, sol, frost, vind, sopp og insekter.
+Indre miljø: forholdene innendørs, som luftfuktighet, temperatur, sollys gjennom vinduer og slitasje fra bruk; tørr luft om vinteren får tre til å krympe, og fuktig luft om sommeren får det til å svelle.",klimapakjenning;likevektsfuktighet,,Spør hvorfor den samme døra kan fungere godt i et rekkehus og slå seg i et fritidshus som står kaldt om vinteren.
+konstruktiv-trebeskyttelse,concept,Tilstand og levetid,Konstruktiv trebeskyttelse,"Konstruktiv trebeskyttelse: å utforme konstruksjonen slik at vann renner av og treet tørker raskt, for eksempel med avstand til bakken, lufting, beslag og skrå kapp, og ved å unngå at endeved står i vann.",klimapakjenning;rate-korrosjon,,"La eleven finne tre steder på en utvendig dør, en benk eller en blomsterkasse der vann blir liggende, og foreslå en endring i utformingen."
+vurdere-tilstand,skill,Tilstand og levetid,Vurdere tilstanden til et treprodukt,"undersøke et treprodukt, som en dør, et vindu, et møbel eller en trapp, for sprekker, løse sammenføyninger, råte, insektangrep, fuktskader og slitt overflate, og beskrive tilstanden og hva som bør utbedres.",rate-korrosjon;skadeinsekter;miljo-treprodukt,,"Gi eleven en beskrivelse i ord av et produkt, for eksempel en 30 år gammel ytterdør med flassende maling og myk nedre del, og la hen vurdere tilstanden."
+vurdere-levetid,skill,Tilstand og levetid,Vurdere hvordan ytre og indre miljø påvirker sluttresultat og levetid,"vurdere hvordan klima, fukt, sol, temperatur og bruk påvirker et treprodukt over tid, og hvordan valg av treslag, fuktighet ved produksjon, sammenføyning, utforming, overflatebehandling og vedlikehold kan gi et bedre sluttresultat og lengre levetid.",vurdere-tilstand;konstruktiv-trebeskyttelse;velge-trematerial,,Spør hva eleven ville endret i valg av materiale og utforming hvis en kunde ville ha en utebenk som skulle vare i 30 år.
+design,concept,"Idé, design og produksjon",Design og formgiving,"Design: prosessen der man bestemmer hvordan et produkt skal se ut og fungere, og resultatet av den prosessen.
+Formgiving: helhetlig gjennomarbeiding av et produkt, med analyse av brukere og funksjon, valg av konstruksjon og materiale, overflatebehandling og ytre form, og tilrettelegging av produksjonen.
+Form følger funksjon: prinsippet om at bruken skal bestemme formen.",,,"Spør hva som er funksjonen og hva som er formen på en stol eleven kjenner, og om de henger sammen."
+designprosess,concept,"Idé, design og produksjon",Fra idé til produkt,"Behov og idé: hva produktet skal løse, og for hvem.
+Skisse og arbeidstegning: idéene tegnes, og den valgte løsningen målsettes.
+Prototyp: et prøveeksemplar som lages for å teste og vise produktet før det settes i produksjon.
+Evaluering: produktet testes mot behovet, og løsningen forbedres.",design,,Spør hva en prototyp av et skap kan avsløre som tegningen ikke viser.
+produksjonsformer,concept,"Idé, design og produksjon","Stykkproduksjon, partiproduksjon og masseproduksjon","Stykkproduksjon: ett og ett produkt, unikt og tilpasset en bestemt kunde, for eksempel en spesialtilpasset trapp.
+Partiproduksjon: et bestemt antall like produkter, gjerne standardprodukter til lager, for eksempel vinduer i standardmål.
+Masseproduksjon: store volumer av samme produkt i en produksjonslinje, med maskiner som lager standardiserte deler.",,,"Spør hvilken produksjonsform en snekkerbedrift som lager kjøkken på bestilling, og en fabrikk som lager limtrebjelker, bruker."
+tegningstyper,concept,"Idé, design og produksjon","Plan, snitt, fasade og detalj","Plantegning: viser bygget ovenfra som et vannrett snitt, med vegger, åpninger og mål.
+Snitt: viser bygget som om det er skåret loddrett gjennom, slik at lagene i konstruksjonen synes.
+Fasade: viser bygget utenfra rett forfra, uten perspektiv.
+Detaljtegning: viser en liten del, som en sammenføyning, i stor målestokk.",,,"Bruk tegninger av treprodukter: et skap sett forfra, fra siden og ovenfra, og en detalj av en sammenføyning."
+malestokk,concept,"Idé, design og produksjon",Målestokk på tegninger,Målestokk: forholdet mellom en lengde på tegningen og den virkelige lengden; 1:50 betyr at 1 cm på tegningen er 50 cm i virkeligheten.,,,Spør hvilken målestokk eleven ville brukt for et helt kjøkken og for en detalj av en skuffeforbindelse.
+tegne-malsatt-skisse,skill,"Idé, design og produksjon",Tegne en målsatt skisse,"tegne en skisse for hånd eller digitalt av en konstruksjon eller arbeidsoperasjon, med alle nødvendige mål og riktig målsetting.",tegningstyper;malestokk,,"Bruk treprodukter som eksempel, som en kommode, et skap eller en trapp. Du kan ikke se skissen. La eleven beskrive hvilke riss hen tegner av en enkel kommode, og hvilke mål som må stå på."
+drofte-ide-design,skill,"Idé, design og produksjon","Drøfte sammenhengen mellom idé, design og produksjonsteknikk","drøfte hvordan valg i designet, som form, mål, materiale og sammenføyninger, avgjør hvilke maskiner og produksjonsteknikker som kan brukes, hva produktet koster og hvor godt det fungerer, og hvordan produksjonen kan begrense eller åpne for nye idéer.",design;designprosess;produksjonsformer,,"Spør hvorfor en stol med mange buede deler kan være lett å lage på en CNC-maskin, men dyr å lage for hånd."
+designe-produkt,skill,"Idé, design og produksjon",Designe og produsere et treprodukt,"utvikle et eget treprodukt fra idé via skisser og arbeidstegning til prototyp eller ferdig produkt, med valg av materiale og produksjonsteknikk, og vurdere resultatet mot behovet.",drofte-ide-design;tegne-malsatt-skisse;velge-trematerial,,"Du kan ikke se produktet. La eleven beskrive idéen, valgene og hva som ble endret underveis, og spør hva hen ville gjort annerledes neste gang."
+digital-modell,concept,3D-modell og CNC,"Digital tegning, 3D-modell og BIM","Dataassistert tegning (DAK/CAD): tegning og konstruksjon med dataprogram.
+3D-modell: en digital modell som viser en gjenstand eller et bygg i tre dimensjoner.
+BIM (bygningsinformasjonsmodell): en digital 3D-modell av et bygg der hver bygningsdel også har informasjon om materialer, mål og egenskaper, som alle aktørene i prosjektet bruker.",,,"Bruk eksempler fra snekker- og limtrefaget: en 3D-modell av et skap, en trapp eller en limtrebjelke som sendes direkte til maskinen."
+modellere-grunnbegreper,concept,3D-modell og CNC,Grunnbegreper i 3D-modellering,"Skisse i modellering: en 2D-tegning i et plan, f.eks. et rektangel, som er utgangspunktet for en 3D-form.
+Ekstrudering: å trekke en 2D-skisse ut til et 3D-legeme med en bestemt lengde, f.eks. et rektangel til en planke.
+Komponent: en del av modellen som kan kopieres og flyttes som én enhet, f.eks. en stender som brukes mange ganger i en vegg.",digital-modell,,"Bruk det programmet eleven har på skolen. Spør hvordan eleven ville modellert en sideplate i et skap, og så hele skapet med like hyller."
+cnc,concept,3D-modell og CNC,Datastyrt maskin (CNC),"CNC (Computer Numerical Control): datastyring av en maskins bevegelser, med hastigheter, posisjoner og retninger, gjennom et dataprogram.
+CNC-maskin: en fres, sag, boremaskin eller dreiebenk som styres av et slikt program; i trevareindustrien brukes særlig CNC-freser og maskineringssentre.",,,"Spør hva en CNC-maskin gjør bedre enn en snekker med håndmaskiner, og hva den ikke kan gjøre."
+cad-cam,concept,3D-modell og CNC,Fra 3D-modell til maskinprogram,"DAK (dataassistert konstruksjon): teknisk tegning og modellering med datamaskin.
+CAM-program: et program som gjør om modellen til verktøybaner og maskinkode for CNC-maskinen.
+Verktøybane: veien verktøyet skal følge gjennom materialet.
+Nullpunkt og oppspenning: referansepunktet alle mål i programmet regnes fra, og hvordan emnet festes på bordet så det ikke flytter seg.",digital-modell;cnc,,"Spør hva som skjer med delen hvis nullpunktet er satt 5 millimeter feil, og hvorfor eleven bør simulere programmet før det kjøres."
+tegne-3d,skill,3D-modell og CNC,Tegne en 3D-modell av et treprodukt,"tegne en 3D-modell av et treprodukt i et dataassistert tegneprogram, med riktige mål, deler og sammenføyninger, og lage arbeidstegninger og en stykkliste fra modellen.",modellere-grunnbegreper;tegningstyper,,"Du kan ikke se modellen. La eleven beskrive rekkefølgen hen bygger modellen i, og spør hvordan hen kontrollerer at delene passer sammen."
+produsere-cnc,skill,3D-modell og CNC,Planlegge produksjon med en CNC-maskin,"gjøre en 3D-modell klar for produksjon på en CNC-maskin: velge verktøy, sette nullpunkt og planlegge oppspenningen, kontrollere verktøybanene i simulering, og kontrollere de første delene mot tegningen.",tegne-3d;cad-cam,,"Du kan ikke se maskinen eller eleven. Spør hva eleven sjekker før hen starter programmet, og hvorfor ingen skal være innenfor vernet mens maskinen går. Maskinen skal bare brukes etter opplæring på den bestemte maskinen."
+sammenfoyninger,concept,Sammensetning og produksjonsstyring,Sammenføyninger i trearbeid,"Tapp og slisse: en tapp på det ene stykket som føres inn i en spalte (slisse) eller et hull i det andre, mye brukt i rammer til dører.
+Sinking: vinklet sammenføyning med svalehaleformede tapper som griper inn i hverandre, brukt i skuffer og kasser.
+Sentrumstapp: en rund tretapp som limes i borede hull i begge delene; i moderne møbler har den i stor grad erstattet sinking.
+Fingerskjøt: en endeskjøt der fingrer freses ut i begge ender og limes, for å få lengre virke og kappe bort feil.
+Skruer og beslag: mekaniske forbindelser som kan tas fra hverandre.",,,"Spør hvilken sammenføyning eleven ville brukt i en skuff som skal tåle å bli dratt ut tusenvis av ganger, og i en reol som skal kunne flyttes."
+svinn,concept,Sammensetning og produksjonsstyring,Svinn og kappliste,"Svinn: den delen av materialet som går tapt underveis, f.eks. kapp, skader og feilkutt, og som legges til når man bestiller.
+Kappliste (materialliste): en liste over delene som skal kappes, med antall, lengde, dimensjon og materiale.",materialegenskaper,,Spør hvordan en god kappliste og plassering av delene på platen kan redusere svinnet når et skap skal skjæres ut av plater.
+material-styring,concept,Sammensetning og produksjonsstyring,Material- og produksjonsstyringssystem,"Stykkliste: en liste over alle deler og delmontasjer i et produkt, med delenummer, navn og antall, og gjerne materiale og dimensjoner.
+ERP-system: et datasystem for ressursplanlegging, med blant annet lagerstyring, innkjøp, produksjon, ordre og økonomi i ett system.
+Produksjonsstyring: å planlegge og følge opp hva som skal produseres når, med hvilke materialer, maskiner og folk.",,,Spør hva som kan gå galt i en verkstedproduksjon hvis lagerbeholdningen i systemet ikke stemmer med det som står på lageret.
+kostnadseffektivitet,concept,Sammensetning og produksjonsstyring,Kostnadseffektivitet i produksjon,"Kostnadseffektivitet: å lage et produkt med den kvaliteten kunden krever, til lavest mulig kostnad.
+Det som påvirker kostnaden: materialutnyttelse og svinn, antall arbeidsoperasjoner og omstillinger av maskinene, maskintid og arbeidstid, standardiserte deler og feil som må rettes.",svinn,,Spør hvorfor det kan lønne seg å lage 20 like skapdører samtidig i stedet for én om gangen.
+velge-sammensetning,skill,Sammensetning og produksjonsstyring,Velge sammensetningsmetode for et produkt,"velge sammenføyning for delene i et produkt ut fra styrke, utseende, materiale, om produktet skal kunne tas fra hverandre og hvor mange som skal lages, og begrunne valget.",sammenfoyninger;limtyper,,"Gi eleven et produkt, for eksempel en kommode med tre skuffer, og la hen velge sammenføyning for korpus, skuffer og bakvegg."
+bruke-styringssystem,skill,Sammensetning og produksjonsstyring,Bruke et material- og produksjonsstyringssystem,"bruke stykklisten og bedriftens material- og produksjonsstyringssystem til å finne materialene til et produkt, sjekke lager, bestille det som mangler og planlegge rekkefølgen i produksjonen.",material-styring,,"Bruk systemet eleven kjenner fra skolen eller praksisbedriften, eller et regneark. Du kan ikke se skjermen; la eleven forklare hva hen legger inn og hvorfor."
+vurdere-kostnadseffektivitet,skill,Sammensetning og produksjonsstyring,Vurdere hvilke faktorer som gjør produksjonen kostnadseffektiv,"vurdere hvordan materialvalg, svinn, sammenføyning, produksjonsform, maskinbruk og planlegging påvirker kostnaden for et produkt, og foreslå endringer som gjør produksjonen billigere uten at kvaliteten blir for dårlig.",kostnadseffektivitet;velge-sammensetning;bruke-styringssystem;produksjonsformer,,"Gi eleven to måter å lage det samme skapet på, for eksempel heltre med tapp og slisse og MDF med sentrumstapper, og la hen vurdere kostnad og kvalitet."
+skog-ressurs,concept,Skogen som ressurs,Skogbruk og avvirkning,"Skogbruk: pleie og hogst av skog for å utnytte den økonomisk, og næringen som gjør det.
+Avvirkning: hogst av skog for produksjon av tømmer, både selve arbeidet og hvor mye som hogges.
+Tilvekst: hvor mye volumet av den stående skogen øker per år; i Norge har kubikkmassen av trær omtrent tredoblet seg fra 1925 til 2020.",,,"Spør hvilke produkter fra skogen eleven har brukt i dag, fra trelast og møbler til papir og ved."
+hogstformer,concept,Skogen som ressurs,Hogstformer og foryngelse,"Flatehogst: nær alle trær på et areal større enn 2 dekar hogges, og arealet plantes vanligvis til; den vanligste hogstformen i granskog.
+Lukket hogst: hogst der kronetaket forblir mer eller mindre lukket, med flere enn 15 trær per dekar igjen eller hogståpninger på høyst 2 dekar.
+Foryngelse: at det kommer ny skog etter hogst, ved planting eller naturlig fra frø fra trær som står igjen.",skog-ressurs,,"Spør hva en turgåer, en skogeier og en som er opptatt av naturmangfold kan mene om en flatehogst."
+skogsertifisering,concept,Skogen som ressurs,Sertifisering av skog,"Sertifisering av skog: en godkjenningsordning for bærekraftig skogbruk som skal sikre skogens økonomiske, miljømessige og sosiale verdier; i Norge brukes PEFC og FSC.
+PEFC: Norsk PEFC skogstandard, som praktisk talt alle norske skogeiendommer med drift etter år 2000 er omfattet av.",skog-ressurs,,Spør hvorfor en møbelprodusent kan kreve dokumentasjon på at trevirket kommer fra sertifisert skog.
+karbon-skog,concept,Skogen som ressurs,Skog og karbon,"Karbonlager: skogen og jordsmonnet den står i lagrer store mengder karbon.
+Karbonsluk: et reservoar som tar opp og lagrer mer karbon fra atmosfæren enn det slipper ut; skog kan virke som karbonsluk, for eksempel når skogarealet øker.
+Karbon i treprodukter: karbonet i veden blir værende i produktet så lenge det varer, og slippes ut når treet brennes eller råtner.",skog-ressurs,,"Spør hvorfor et møbel som varer i 50 år, er bedre for klimaet enn et som kastes etter fem."
+baerekraft,concept,Skogen som ressurs,Bærekraftig utvikling,"Bærekraftig utvikling: utvikling som tilfredsstiller dagens behov uten å ødelegge fremtidige generasjoners muligheter til å tilfredsstille sine behov. Den har tre sider som henger sammen: miljø, økonomi og sosiale forhold.",,,"Bruk skogen og treproduktene som eksempel på de tre sidene: miljø, arbeidsplasser og lokalsamfunn, og økonomi."
+drofte-skog,skill,Skogen som ressurs,Drøfte skogens betydning som ressurs og råstoffkilde,"drøfte hva skogen betyr som råstoff for trelast, trevarer, papir og bioenergi, for arbeidsplasser og for klima, friluftsliv og naturmangfold, og hvordan hensynene kan veies mot hverandre.",skog-ressurs;karbon-skog;baerekraft,,"La eleven argumentere både for å hogge mer for å erstatte betong og stål med tre, og for å la mer skog stå, og spør hvilket syn hen selv lander på og hvorfor."
+reflektere-hogst,skill,Skogen som ressurs,Reflektere over miljøkonsekvenser av hogst,"reflektere over hvilke miljøkonsekvenser ulike hogstformer har for naturmangfold, karbonlager, jordsmonn, vann og landskap, og hva sertifisering og valg av sertifisert trevirke kan bety.",hogstformer;skogsertifisering;drofte-skog,,"Spør hva eleven som snekker eller limtreoperatør selv kan gjøre, for eksempel å etterspørre sertifisert trevirke og utnytte materialene godt."
+,resource,NDLA,Tre som byggemateriale,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tre-som-byggemateriale/6eaa02557e,trevirke,,
+,resource,NDLA,Gipsplate,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/gipsplate/8776501ab5,bygningsplater,,
+,resource,NDLA,OSB-plate,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/osb-plate/fcad5a59ab,bygningsplater,,
+,resource,NDLA,Sponplate,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/sponplate/66c36fb581,bygningsplater,,
+,resource,NDLA,Trelast,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/trelast/4a26cf68f8,utforske-trematerialer,,
+,resource,NDLA,Tørking,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/torking/92ab7b2a6e,torking-trelast;gjore-rede-torking,,
+,resource,NDLA,Trelastproduksjon – del 2: tørking og justering,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/trelastproduksjon---del-2-torking-og-justering/041c80613b,gjore-rede-torking,,
+,resource,NDLA,Limspreder,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/limspreder/c328d27f29,limpaforing,,
+,resource,NDLA,Skrutvinge,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/skrutvinge/4e250f8f3f,limpaforing,,
+,resource,NDLA,Limknekt,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/limknekt/5da59b608a,limpaforing,,
+,resource,NDLA,HMS-datablad,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-datablad/a8835fcb05,datablad,,
+,resource,NDLA,Sikkerhetsdatablad – e-forelesning,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/sikkerhetsdatablad---e-forelesning/6397f3bb7d,datablad,,
+,resource,NDLA,Kjemisk helsefare,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/kjemisk-helsefare/3a3f4690ba,kjemisk-helsefare,,
+,resource,NDLA,Tegningstyper,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegningstyper/4b74c20265,tegningstyper,,
+,resource,NDLA,Målestokk,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/malestokk/0b99238192,malestokk,,
+,resource,NDLA,Tegneoppgave,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegneoppgave/2ecd500d41,tegne-malsatt-skisse,,
+,resource,NDLA,Hva er BIM?,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hva-er-bim/76f6732085,digital-modell,,
+,resource,NDLA,Fra håndtegninger til BIM,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/fra-handtegninger-til-bim/00e91a7776,digital-modell,,
+,resource,NDLA,Digital byggtegning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/digital-byggtegning/82ea8a2d16,tegne-3d,,
+,resource,NDLA,Trelastarbeideren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/trelastarbeideren/bcf0c64b84,skog-ressurs,,
+,resource,NDLA,Å produsere trelast,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-produsere-trelast/cfb3f4b55e,skog-ressurs,,
+,resource,NDLA,Bærekraftige materialer og produkter,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/barekraftige-materialer-og-produkter/a9cba44cc4,baerekraft,,
+,resource,Store norske leksikon,Relativ fuktighet,https://snl.no/relativ_fuktighet,fukt,,
+,resource,Store norske leksikon,Duggpunkt,https://snl.no/duggpunkt,fukt,,
+,resource,Store norske leksikon,Kondens,https://snl.no/kondens,fukt,,
+,resource,Store norske leksikon,Trevirke,https://snl.no/trevirke,trevirke;torking-trelast,,
+,resource,Store norske leksikon,Svelling – trevirke,https://snl.no/svelling_-_trevirke,trevirke;torking-trelast,,
+,resource,Store norske leksikon,Trefuktighetsmåler,https://snl.no/trefuktighetsm%C3%A5ler,trevirke;maling-trefuktighet,,
+,resource,Store norske leksikon,Byggevarer,https://snl.no/byggevarer,materialegenskaper,,
+,resource,Store norske leksikon,Årringer,https://snl.no/%C3%A5rringer,treets-oppbygning,,
+,resource,Store norske leksikon,Kjerneved,https://snl.no/kjerneved,treets-oppbygning,,
+,resource,Store norske leksikon,Yteved,https://snl.no/yteved,treets-oppbygning,,
+,resource,Store norske leksikon,Treslag,https://snl.no/treslag,treslag;treslag-bruk,,
+,resource,Store norske leksikon,Bartre,https://snl.no/bartre,treslag,,
+,resource,Store norske leksikon,Løvtrær,https://snl.no/l%C3%B8vtr%C3%A6r,treslag,,
+,resource,Store norske leksikon,Finér,https://snl.no/fin%C3%A9r,treplater,,
+,resource,Store norske leksikon,Fiberplate,https://snl.no/fiberplate,treplater,,
+,resource,Store norske leksikon,Gipsplater,https://snl.no/gipsplater,bygningsplater,,
+,resource,Store norske leksikon,OSB-plater,https://snl.no/OSB-plater,bygningsplater,,
+,resource,Store norske leksikon,Kryssfinér,https://snl.no/kryssfin%C3%A9r,bygningsplater,,
+,resource,Store norske leksikon,Tretørkeanlegg,https://snl.no/tret%C3%B8rkeanlegg,torking-trelast,,
+,resource,Store norske leksikon,Likevektsfuktighet,https://snl.no/likevektsfuktighet,likevektsfuktighet,,
+,resource,Store norske leksikon,Tørkesprekk,https://snl.no/t%C3%B8rkesprekk,torkefeil,,
+,resource,Store norske leksikon,Lim,https://snl.no/lim,lim;limpaforing,,
+,resource,Store norske leksikon,Snekkerlim,https://snl.no/snekkerlim,limtyper,,
+,resource,Store norske leksikon,Urealim,https://snl.no/urealim,limtyper,,
+,resource,Store norske leksikon,Resorsinollim,https://snl.no/resorsinollim,limtyper,,
+,resource,Store norske leksikon,Kjemikalier,https://snl.no/kjemikalier,datablad,,
+,resource,Store norske leksikon,REACH,https://snl.no/REACH,datablad,,
+,resource,Store medisinske leksikon,Løsemiddelskade,https://sml.snl.no/l%C3%B8semiddelskade,kjemisk-helsefare,,
+,resource,Store medisinske leksikon,Kontaktallergi,https://sml.snl.no/kontaktallergi,kjemisk-helsefare,,
+,resource,Store norske leksikon,Asbest,https://snl.no/asbest,kjemisk-helsefare,,
+,resource,Store norske leksikon,Substitusjonsprinsippet,https://snl.no/substitusjonsprinsippet,substitusjonsplikt,,
+,resource,Store norske leksikon,Produktkontrolloven,https://snl.no/produktkontrolloven,substitusjonsplikt,,
+,resource,Store norske leksikon,Ventilert kledning,https://snl.no/ventilert_kledning,klimapakjenning,,
+,resource,Store norske leksikon,Råte,https://snl.no/r%C3%A5te,rate-korrosjon,,
+,resource,Store norske leksikon,Korrosjon,https://snl.no/korrosjon,rate-korrosjon,,
+,resource,Store norske leksikon,Galvanisk korrosjon,https://snl.no/galvanisk_korrosjon,rate-korrosjon,,
+,resource,Store norske leksikon,Stripet borebille,https://snl.no/stripet_borebille,skadeinsekter,,
+,resource,Store norske leksikon,Borebiller,https://snl.no/borebiller,skadeinsekter,,
+,resource,Store norske leksikon,Design,https://snl.no/design,design,,
+,resource,Store norske leksikon,Formgiving,https://snl.no/formgiving,design,,
+,resource,Store norske leksikon,Prototyp,https://snl.no/prototyp,designprosess,,
+,resource,Store norske leksikon,Industridesign,https://snl.no/industridesign,designprosess,,
+,resource,Store norske leksikon,Produksjonsform,https://snl.no/produksjonsform,produksjonsformer,,
+,resource,Store norske leksikon,Masseproduksjon,https://snl.no/masseproduksjon,produksjonsformer,,
+,resource,Store norske leksikon,Tegning – arkitektur,https://snl.no/tegning_-_arkitektur,tegningstyper,,
+,resource,Store norske leksikon,Projeksjonstegning,https://snl.no/projeksjonstegning,tegningstyper,,
+,resource,Store norske leksikon,Målestokk – kartografi,https://snl.no/m%C3%A5lestokk_-_kartografi,malestokk,,
+,resource,Store norske leksikon,3D-grafikk,https://snl.no/3D-grafikk,modellere-grunnbegreper,,
+,resource,Store norske leksikon,Numerisk styring,https://snl.no/numerisk_styring,cnc,,
+,resource,Store norske leksikon,CNC-operatør,https://snl.no/CNC-operat%C3%B8r,cnc,,
+,resource,Store norske leksikon,Fresemaskin,https://snl.no/fresemaskin,cnc,,
+,resource,Store norske leksikon,DAK – IT,https://snl.no/DAK_-_IT,cad-cam;digital-modell,,
+,resource,Store norske leksikon,Slissing,https://snl.no/slissing,sammenfoyninger,,
+,resource,Store norske leksikon,Sinking – snekkerfag,https://snl.no/sinking_-_snekkerfag,sammenfoyninger,,
+,resource,Store norske leksikon,Fingerskjøt,https://snl.no/fingerskj%C3%B8t,sammenfoyninger,,
+,resource,Store norske leksikon,Svinn,https://snl.no/svinn,svinn,,
+,resource,Store norske leksikon,Stykkliste – produksjonsteknikk,https://snl.no/stykkliste_-_produksjonsteknikk,material-styring,,
+,resource,Store norske leksikon,Enterprise resource planning,https://snl.no/Enterprise_resource_planning,material-styring,,
+,resource,Store norske leksikon,Skogbruk,https://snl.no/skogbruk,skog-ressurs,,
+,resource,Store norske leksikon,Avvirkning,https://snl.no/avvirkning,skog-ressurs,,
+,resource,Store norske leksikon,Hogst,https://snl.no/hogst,skog-ressurs,,
+,resource,Store norske leksikon,Foryngelseshogst,https://snl.no/foryngelseshogst,hogstformer,,
+,resource,Store norske leksikon,Lukka hogst,https://snl.no/lukka_hogst,hogstformer,,
+,resource,Store norske leksikon,Naturlig foryngelse – skogbruk,https://snl.no/naturlig_foryngelse_-_skogbruk,hogstformer,,
+,resource,Store norske leksikon,Sertifisering av skog,https://snl.no/sertifisering_av_skog,skogsertifisering,,
+,resource,Store norske leksikon,Karbonsluk,https://snl.no/karbonsluk,karbon-skog,,
+,resource,Store norske leksikon,Bærekraftig utvikling,https://snl.no/b%C3%A6rekraftig_utvikling,baerekraft,,
+,resource,Store norske leksikon,Skisse,https://snl.no/skisse,tegne-malsatt-skisse,,

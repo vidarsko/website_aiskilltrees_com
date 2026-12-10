@@ -1,0 +1,236 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Tegninger og beskrivelser;Skisser i målestokk;Maskiner og verktøy;Arbeidsplattformer og arbeid i høyden;Personlig verneutstyr;Materialer, bærekraft og byggetradisjoner;Oppbevaring og beregning av materialer;Digital oppmåling og merking;Tredimensjonal modellering;Kulturarv og byggeskikk;Planlegge og bygge en konstruksjon;Profesjonell yrkesutøver",,,
+,config,,title,Praktisk yrkesutøvelse,,,
+,config,,description,"Tegninger, skisser i målestokk, maskiner og verktøy, arbeidsplattformer, verneutstyr, materialer og bærekraft, digital oppmåling, 3D-modellering, kulturarv, bygging av en konstruksjon og krav til en profesjonell yrkesutøver i bygg og anlegg — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-ba-praktisk-yrkesutovelse-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"praktisk yrkesutøvelse, programfag på Vg1 bygg- og anleggsteknikk (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"blander målestokk 1:50 og 1:5, eller glemmer å regne om mål fra tegningen; blander lodd og vater; tror personlig verneutstyr er det første tiltaket, når kollektive tiltak som rekkverk og stillas skal velges først; tror et stillas kan brukes uten kontroll fordi det sto der i går; tror trevirke er ferdig tørt når det føles tørt; tror tegningen viser alt, og glemmer arbeidsbeskrivelsen; regner materialmengder uten svinn; blander laft, bindingsverk og stavverk; eller blander fredet og vernet",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg1 bygg- og anleggsteknikk og har praktisk yrkesutøvelse som ett av to programfag, ved siden av arbeidsmiljø og dokumentasjon, som gir begrepene om HMS, dokumentasjon og kommunikasjon som brukes her. Hent eksemplene fra yrkene programmet fører til: tømrer, betongfagarbeider, murer, rørlegger, maler, anleggsgartner, anleggsmaskinfører, taktekker, blikkenslager, isolatør, snekker og stillasbygger, gjerne fra skolens verksted og fra utplassering i bedrift, slik NDLA gjør. Faget vurderes med standpunktkarakter. Det er ingen eksamen for elever på Vg1. Praktiske mål, som å bruke maskiner, montere en arbeidsplattform, måle opp og merke ut og bygge en konstruksjon, kan ikke gjøres i samtalen: la eleven planlegge, velge, forklare, vurdere og dokumentere, og lat aldri som du kan se eleven utføre noe. Lover, forskrifter, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Arbeidstilsynet, DSB eller Direktoratet for byggkvalitet, og leverandørens sikkerhetsdatablad og bruksanvisning, før de brukes på en ekte arbeidsplass. Treet erstatter ikke den praktiske opplæringen og den dokumenterte sikkerhetsopplæringen som kreves før eleven bruker maskiner, stillas eller løfteutstyr.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg1 bygg- og anleggsteknikk",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,BAT1Z04,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg1,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,praktisk yrkesutøvelse; bygg- og anleggsteknikk; BA; programfag Vg1; BAT1Z04; arbeidstegning; plantegning; snitt; fasade; målestokk; skisse; projeksjonstegning; håndverktøy; elektroverktøy; vern; arbeidsplattform; rullestillas; arbeid i høyden; personlig verneutstyr; åndedrettsvern; materialer; trevirke; betong; mørtel; laft; bindingsverk; bærekraft; sirkulær økonomi; svinn; kappliste; vater; lodd; laser; 3-4-5; BIM; 3D-modell; byggeskikk; kulturminne; fagbrev; lærling; HMS-kort,,,
+,config,,updated,2026-12-09,,,
+tegninger-beskrivelser,concept,Tegninger og beskrivelser,Arbeidstegning og arbeidsbeskrivelse,"Arbeidstegning: tegning med alle mål som trengs for å utføre arbeidet, vanligvis plan, snitt og fasade i målestokk 1:50.
+Arbeidsbeskrivelse: tekst som sier hvilke materialer som skal brukes, hvordan arbeidet skal utføres og hvilke krav resultatet skal oppfylle.",,,"Bruk tegninger eleven møter i verkstedet, f.eks. av en bod, en lettvegg eller en liten mur. Spør hva som står på tegningen, og hva som bare står i beskrivelsen."
+tegningstyper,concept,Tegninger og beskrivelser,"Plan, snitt, fasade og detalj","Plantegning: viser bygget ovenfra som et vannrett snitt, med vegger, åpninger og mål.
+Snitt: viser bygget som om det er skåret loddrett gjennom, slik at lagene i konstruksjonen synes.
+Fasade: viser bygget utenfra rett forfra, uten perspektiv.
+Detaljtegning: viser en liten del, som en sammenføyning, i stor målestokk.",,,"Spør hvilken tegning eleven trenger for å finne høyden på et vindu, plasseringen av en vegg og oppbygningen av en yttervegg."
+malestokk,concept,Tegninger og beskrivelser,Målestokk på tegninger,Målestokk: forholdet mellom en lengde på tegningen og den virkelige lengden; 1:50 betyr at 1 cm på tegningen er 50 cm i virkeligheten.,,,"Spør hvor lang en vegg er i virkeligheten når den måler 8 cm på en tegning i 1:50, og hvorfor 1:5 gir en større tegning enn 1:50."
+malsetting,concept,Tegninger og beskrivelser,Målsetting og symboler på tegninger,"Målsetting: å sette mål på en tegning eller skisse med mållinjer, målhjelpelinjer og måltall, vanligvis i millimeter på byggetegninger, slik at alle mål som trengs kan leses av uten å måle på tegningen.
+Målsatt skisse: en skisse som ikke trenger å være i nøyaktig målestokk, men der alle nødvendige mål er skrevet på.
+Kotemål: mål som angir høyden til et punkt, f.eks. et gulv, i forhold til et fast nullnivå.
+Tegnsymboler: standardiserte tegn og linjetyper for dører, vinduer, trapper, skjulte kanter og midtlinjer, slik at alle leser tegningen likt.",tegningstyper,,"Spør hvordan eleven vet om et mål på tegningen er i millimeter eller centimeter, og hva en stiplet linje betyr."
+lese-arbeidstegning,skill,Tegninger og beskrivelser,Lese mål og opplysninger fra en arbeidstegning,"finne lengder, høyder, plassering av åpninger og materialer på en arbeidstegning, og regne ut mål som ikke står direkte.",tegninger-beskrivelser;malsetting;malestokk,,"Gi eleven en enkel plan og et snitt i ord, eller la eleven bruke en tegning fra verkstedet, og spør etter mål som må regnes ut fra andre mål."
+arbeide-etter-beskrivelse,skill,Tegninger og beskrivelser,Planlegge arbeidet etter tegning og beskrivelse,"sette sammen opplysningene fra tegning og arbeidsbeskrivelse til en liste over hva som skal gjøres, med hvilke materialer og hvilke krav resultatet må oppfylle.",lese-arbeidstegning,,"Spør hva eleven gjør når tegningen og beskrivelsen sier ulike ting, og hvem som skal avgjøre det."
+projeksjon,concept,Skisser i målestokk,Projeksjonstegning og isometri,"Projeksjonstegning: en tegning der en gjenstand vises rett forfra, ovenfra og fra siden i hver sin visning, slik at alle mål kan settes på uten forvrengning.
+Isometrisk tegning: en tegning som viser gjenstanden i tre dimensjoner med de tre hovedretningene i 120 graders vinkel til hverandre, slik at den er lett å forstå, men vanskeligere å målsette.",tegningstyper,,"Spør når en håndverker heller vil ha en isometrisk skisse enn tre projeksjoner, f.eks. for å vise en kunde hvordan en hylle blir."
+velge-malestokk,skill,Skisser i målestokk,Velge målestokk til en tegning,"velge en målestokk som får tegningen til å passe på arket og samtidig vise detaljene som trengs, og regne om mål til tegningen.",malestokk,,"Gi eleven gjenstander i ulike størrelser, f.eks. en krakk, en bod og en tomt, og et A4-ark. Spør hvilken målestokk som passer, og hvorfor."
+tegne-malsatt-skisse,skill,Skisser i målestokk,Tegne en målsatt skisse,"tegne en skisse for hånd eller digitalt av en konstruksjon eller arbeidsoperasjon, med alle nødvendige mål og riktig målsetting.",tegningstyper;malestokk;malsetting,,"Du kan ikke se skissen. La eleven beskrive hvilke visninger hen tegner, hvilke mål som står på, og spør hvordan en kollega kan bygge etter den uten å spørre."
+tegne-konstruksjon-malestokk,skill,Skisser i målestokk,Tegne en konstruksjon i målestokk,"tegne en enkel konstruksjon, f.eks. en vegg i bindingsverk eller en liten mur, i projeksjoner i valgt målestokk med alle mål som trengs for å bygge den.",tegne-malsatt-skisse;velge-malestokk;projeksjon,,La eleven tegne for hånd eller digitalt og fortelle hvordan hen kontrollerer at målene på arket stemmer med målestokken.
+risiko,concept,Maskiner og verktøy,"Fare, risiko, sannsynlighet og konsekvens","Fare: noe som kan føre til skade på mennesker, miljø eller materiell, for eksempel et fallsted, en kjemikalie eller en roterende maskin.
+Risiko: at uønskede hendelser kan inntreffe og få negative konsekvenser, f.eks. for liv og helse, miljø eller økonomiske verdier. Risikoen vurderes ut fra hvor sannsynlig hendelsen er og hvor alvorlige konsekvensene kan bli.
+Sannsynlighet: hvor trolig det er at hendelsen skjer.
+Konsekvens: hva hendelsen fører til, og hvor alvorlig det blir.",,,"Bruk farer ved maskiner: tilbakeslag fra sirkelsag, kappskive som sprekker i vinkelsliperen, spikerpistol som utløses feil vei."
+maskintyper,concept,Maskiner og verktøy,"Håndverktøy, elektroverktøy og stasjonære maskiner","Håndverktøy: verktøy som drives med muskelkraft, f.eks. hammer, håndsag, murskje og vater.
+Elektroverktøy (håndmaskin): motorisert verktøy som holdes i hånden og drives av strøm fra kabel eller batteri, f.eks. drill, vinkelsliper, stikksag og håndsirkelsag.
+Stasjonær maskin: en større maskin som står fast, f.eks. bordsag, kapp- og gjærsag eller betongblander.",,,"Spør hvilke verktøy eleven har brukt i verkstedet, og la eleven sortere dem i de tre gruppene."
+maskinvern,concept,Maskiner og verktøy,Vern og bruksanvisning,"Vern: en innretning på maskinen som hindrer kontakt med farlige deler, f.eks. sagbladvern, spaltekniv og skjerm på vinkelsliperen; det skal aldri fjernes eller kobles ut.
+Bruksanvisning: produsentens anvisning for sikker bruk og vedlikehold, som skal følge med maskinen og følges.
+CE-merke: merket som viser at produsenten bekrefter at maskinen oppfyller EUs krav til produktsikkerhet da den ble laget.",maskintyper;risiko,,"Spør hvorfor det er livsfarlig å kile fast vernet på en håndsirkelsag i åpen stilling, og hva CE-merket ikke sier noe om."
+vedlikehold-utstyr,concept,Maskiner og verktøy,Vedlikehold av maskiner og verktøy,"Vedlikehold: rengjøring, smøring, sliping, kontroll og utskifting av slitedeler, gjort etter produsentens bruksanvisning, slik at maskiner og verktøy er sikre og gir god kvalitet.
+Bruksanvisning: produsentens anvisning for sikker bruk og vedlikehold, som skal følge med maskinen og følges.",maskintyper,,Spør hva et sløvt sagblad eller en slitt kappskive gjør med kvaliteten og sikkerheten.
+velge-maskin-verktoy,skill,Maskiner og verktøy,Velge maskin og verktøy til et arbeidsoppdrag,"velge maskiner og verktøy til et arbeidsoppdrag ut fra materialet, nøyaktigheten som trengs og sikkerheten, og begrunne valget.",maskintyper,,"Gi eleven oppdrag fra ulike yrker, f.eks. kappe trelast til en vegg, lage hull i en betongvegg eller klippe tynnplater, og spør etter valget og begrunnelsen."
+bruke-handmaskin,skill,Maskiner og verktøy,Bruke en håndmaskin etter bruksanvisningen,"planlegge og gjennomføre bruken av en håndmaskin etter bruksanvisningen, med kontroll før bruk, riktig arbeidsstilling, vern og verneutstyr, og sjekke at resultatet blir som planlagt.",maskinvern;velge-maskin-verktoy;vedlikehold-utstyr,,"Du kan ikke se eleven bruke maskinen, og maskiner skal bare brukes etter opplæring fra læreren. La eleven forklare trinnene for en maskin hen har fått opplæring på."
+tiltak-forebygge,concept,Arbeidsplattformer og arbeid i høyden,Forebyggende og skadebegrensende tiltak,"Forebyggende tiltak: tiltak som gjør det mindre sannsynlig at en uønsket hendelse skjer, som rekkverk, sikring av last eller opplæring.
+Skadebegrensende tiltak: tiltak som gjør konsekvensen mindre hvis hendelsen skjer, som personlig verneutstyr, slokkeutstyr og førstehjelpsutstyr.
+Kollektiv sikring foran personlig: tiltak som beskytter alle, som rekkverk og stillas, skal velges før personlig verneutstyr, som sele (forskrift om utførelse av arbeid § 17-6).",risiko,,"Bruk arbeid i høyden som eksempel: rekkverk, fotlist, sperring under stillaset, opplæring og sele. Spør hvilke tiltak som beskytter alle, og hvilke bare én person."
+arbeid-i-hoyden,concept,Arbeidsplattformer og arbeid i høyden,Arbeid i høyden og fallsikring,"Arbeid i høyden: arbeid der det er fare for at personer eller gjenstander faller ned, og som krever risikovurdering før start (forskrift om utførelse av arbeid § 17-1).
+Kollektiv fallsikring: sikring som beskytter alle som arbeider på stedet, som rekkverk, stillas og arbeidsplattform; den skal prioriteres foran personlig fallsikringsutstyr som sele og line.",tiltak-forebygge,,"Spør hvorfor fall fra lav høyde, som 2–3 meter fra en stige eller et stillas, også kan gi alvorlige skader, og hvorfor fallende verktøy er en fare for dem som står under."
+stillas-plattform,concept,Arbeidsplattformer og arbeid i høyden,"Stillas, arbeidsplattform og stige","Stillas: en midlertidig konstruksjon som brukes som arbeidsplattform og tilkomst ved arbeid i høyden; vanligst er systemstillas og rør- og koplingsstillas, i tillegg rullestillas.
+Arbeidsplattform: et sikkert arbeidsgulv for arbeid i høyden, for eksempel stillas, rullestillas eller lift.
+Stige: brukes til tilkomst og kortvarig arbeid, og skal stå stødig på fast underlag slik at man har sikkert grep hele tiden.",arbeid-i-hoyden,,"Spør hva som er forskjellen på et rullestillas og et systemstillas, og når en stige ikke er godt nok til jobben."
+regler-stillas,fact,Arbeidsplattformer og arbeid i høyden,Regler for stillas,"opplæring: egne krav for montering, demontering, endring og kontroll av stillas med øverste gulv fra 2 m til 5 m, fra 5 m til 9 m og fra 9 m, og brukerne skal ha opplæring i bruken
+kontroll: før stillaset tas i bruk, jevnlig under bruk, etter uvær og etter at det har stått ubrukt en uke eller mer
+skilt på stillaset: eier, stillasbygger, tillatte laster, kontaktperson og siste kontroll
+fallsikring: kollektiv fallsikring skal prioriteres foran personlig fallsikringsutstyr
+læreplanene: arbeidsplattformer opp til 5 m på Vg1, og opptil 9 m på Vg2 betong og mur og Vg2 tømrer",stillas-plattform,,"Reglene står i forskrift om utførelse av arbeid, og gjelder Norge i 2026. Si at de kan endres og må sjekkes hos Arbeidstilsynet."
+kontrollere-plattform,skill,Arbeidsplattformer og arbeid i høyden,Kontrollere en arbeidsplattform før bruk,"kontrollere et rullestillas eller en annen arbeidsplattform før bruk: underlag, låste hjul, avstivning, rekkverk, fotlist, adkomst og skilt, og avgjøre om den kan tas i bruk.",regler-stillas,,"Gi eleven en beskrivelse av et stillas med en eller to feil, f.eks. manglende fotlist eller ulåste hjul, og la eleven finne dem."
+montere-plattform,skill,Arbeidsplattformer og arbeid i høyden,Montere en arbeidsplattform opp til 5 meter,"planlegge monteringen av et rullestillas eller en annen arbeidsplattform opp til 5 meter etter produsentens monteringsanvisning, med underlag, rekkefølge, avstivning og rekkverk, og kontrollere den før bruk.",kontrollere-plattform;stillas-plattform,,"Du kan ikke se monteringen, og den skal gjøres med lærer til stede. La eleven beskrive rekkefølgen og spør hva hen gjør hvis en del mangler."
+risikotiltak-hoyden,skill,Arbeidsplattformer og arbeid i høyden,Gjennomføre risikotiltak ved arbeid i høyden,"risikovurdere et arbeid i høyden og velge tiltak: kollektiv sikring først, sikring av verktøy og materialer, sperring av området under og personlig fallsikring der det trengs.",arbeid-i-hoyden;tiltak-forebygge;kontrollere-plattform,,"La eleven velge et oppdrag, f.eks. maling av en gavlvegg, montering av takrenne eller skifte av et vindu i andre etasje."
+personlig-verneutstyr,concept,Personlig verneutstyr,Personlig verneutstyr,"Personlig verneutstyr: utstyr som bæres eller holdes av en person for å beskytte mot farer. Det er det siste tiltaket, når farene ikke kan fjernes eller reduseres nok på andre måter. Arbeidsgiveren skal stille det til rådighet og gi opplæring, og det skal være CE-merket og ha bruksanvisning på norsk. Eksempler er hjelm, vernesko, hansker, vernebriller, hørselvern, åndedrettsvern, verneklær og fallsikringsutstyr.
+Hørselvern: propper eller klokker som hindrer sterk lyd i å nå det indre øret.",tiltak-forebygge,,"Spør hvilket verneutstyr eleven har brukt i verkstedet, og hvilket hen ville trengt på en byggeplass."
+andedrettsvern,concept,Personlig verneutstyr,Åndedrettsvern,"Åndedrettsvern: verneutstyr som beskytter mot å puste inn støv, gass eller damp.
+Filtrerende åndedrettsvern: masker som renser lufta gjennom et filter; filtertypen må passe til det man skal beskyttes mot, og filteret har begrenset levetid.
+Tilpasning: masken beskytter bare hvis den slutter tett til ansiktet; skjegg kan gi lekkasje.",personlig-verneutstyr,,"Spør hvorfor en vanlig støvmaske ikke beskytter mot løsemiddeldamp fra maling, og hva man må se etter i sikkerhetsdatabladet."
+velge-verneutstyr,skill,Personlig verneutstyr,Velge personlig verneutstyr til et arbeidsoppdrag,"velge personlig verneutstyr til et arbeidsoppdrag ut fra farene i risikovurderingen, sikkerhetsdatabladet og bruksanvisningen, og kontrollere at utstyret passer og er helt.",personlig-verneutstyr;andedrettsvern,,"Gi eleven oppdrag som kapping av betongstein, sparkling og sliping inne, montering av takstein og bruk av motorsag. Spør etter verneutstyret og begrunnelsen."
+konsekvenser-feilbruk,skill,Personlig verneutstyr,Vurdere konsekvenser av feilbruk av verneutstyr,"vurdere hva som kan skje når verneutstyr mangler, er feil type, sitter dårlig eller er utslitt, f.eks. hørselvern som tas av i korte perioder eller hansker som tas inn i en roterende maskin.",velge-verneutstyr,,"Spør hvorfor man ikke bruker hansker ved boremaskin og andre maskiner med roterende deler, og hvorfor hørselvern som tas av noen minutter om gangen, beskytter langt dårligere enn man tror."
+materialegenskaper,concept,"Materialer, bærekraft og byggetradisjoner",Byggevarer og materialegenskaper,"Byggevare: et produkt som bygges inn i et byggverk og har betydning for byggverkets egenskaper, som trelast, gipsplater, betong, stål og isolasjon.
+Materialegenskap: hvordan et materiale oppfører seg, for eksempel styrke, vekt, fuktopptak, brannegenskaper, varmeisolasjon og holdbarhet.",,,"Spør hvilke egenskaper som betyr mest for en bjelke, en takstein, en gipsplate og isolasjon i en yttervegg."
+trevirke,concept,"Materialer, bærekraft og byggetradisjoner",Trevirke og trefuktighet,"Trevirke: veden i et tre, det vil si alt under barken, bygd opp av celler bundet sammen av lignin.
+Trefuktighet: hvor mye vann trevirket inneholder, oppgitt i prosent av tørrvekten og målt med trefuktighetsmåler.
+Svelling og krymping: trevirke tar opp og avgir fukt etter luftfuktigheten og sveller eller krymper; under fibermetningspunktet, rundt 30 prosent, endrer det dimensjon.",materialegenskaper,,"Vg1-nivå: tre som materiale. Spør hvorfor trelast lagres tørt og luftig, og hva som skjer med et bord som tørker etter at det er montert."
+betong-mortel,concept,"Materialer, bærekraft og byggetradisjoner","Betong, mørtel og armering","Betong: et byggemateriale av sement, vann og tilslag av sand og stein, som herder når sementen reagerer med vannet.
+Mørtel: en blanding av bindemiddel, tilslag og vann som brukes til muring, pussing, flislegging og reparasjon.
+Armering: stål, oftest kamstål, som støpes inn i betong eller mures inn for at konstruksjonen skal tåle strekkrefter.",materialegenskaper,,"Spør hva som er forskjellen på betong og mørtel, og hvorfor betong trenger armering i en bjelke."
+byggemater,concept,"Materialer, bærekraft og byggetradisjoner",Byggemåter i tre,"Laft: veggkonstruksjon av liggende tømmer der stokkene legges med rot- og toppenden vekselvis til hver side og holdes sammen ved sammenføyninger i hjørnene; den dominerende byggemåten i Norge gjennom middelalderen og fram til slutten av 1800-tallet.
+Bindingsverk: veggkonstruksjon med et rammeverk av stående stendere eller stolper som står på en svill og bærer en rem, og som må fylles eller kles for å bli tett; lett bindingsverk isolert med mineralull er den vanlige typen i dag.
+Stavverk: den eldste byggeteknikken i tre, en skjelettkonstruksjon med bærende staver og stående planker imellom, best kjent fra stavkirkene.",materialegenskaper,,"Spør hva som skiller en laftet hytte fra et nytt hus i bindingsverk, og hvilken av dem som bruker mest tømmer."
+baerekraft,concept,"Materialer, bærekraft og byggetradisjoner",Bærekraftig utvikling,"Bærekraftig utvikling: utvikling som tilfredsstiller dagens behov uten å ødelegge fremtidige generasjoners muligheter til å tilfredsstille sine behov. Den har tre sider som henger sammen: miljø, økonomi og sosiale forhold.",,,"Knytt de tre sidene til materialvalg: miljø (utslipp, gjenvinning), sosialt (helse for dem som bruker materialet) og økonomi (pris og levetid)."
+sirkular-okonomi,concept,"Materialer, bærekraft og byggetradisjoner",Sirkulær økonomi,"Sirkulær økonomi: et økonomisk system der ressursene holdes i bruk så lenge som mulig gjennom ombruk, reparasjon, utleie og gjenvinning, slik at det blir minst mulig avfall. Det er motsatsen til den lineære modellen «produser, bruk, kast».
+Ombruk: at produkter eller materialer brukes på nytt, f.eks. dører, tegl eller bjelker fra riving.",baerekraft,,"Spør hvilke materialer fra en riving som kan brukes på nytt, og hva som må sjekkes før de bygges inn igjen."
+velge-materiale,skill,"Materialer, bærekraft og byggetradisjoner",Velge materialer til et arbeidsoppdrag,"velge materialer til et arbeidsoppdrag ut fra egenskaper, bruksområde, pris og bærekraft, og begrunne valget for en kunde.",materialegenskaper;sirkular-okonomi;trevirke;betong-mortel,,"Gi eleven et oppdrag, f.eks. en terrasse, en lettvegg i en kjeller eller en mur i en hage, og spør etter minst to alternativer og begrunnelsen for valget."
+sammenligne-byggetradisjoner,skill,"Materialer, bærekraft og byggetradisjoner",Sammenligne byggetradisjoner,"sammenligne to byggetradisjoner, f.eks. laft og bindingsverk eller tre og mur, med materialbruk, arbeidsmetode og hvorfor de ble brukt der de ble brukt.",byggemater,,"Spør hvorfor det ble bygget mer i stein og tegl i byene enn på landet, og hva klima og tilgang på materialer hadde å si."
+lagring-materialer,concept,Oppbevaring og beregning av materialer,Lagring av materialer,"Lagring av trelast: tørt, luftig og under tak, på et plant underlag over bakken med strø mellom lagene, slik at materialene ikke slår seg, får muggsopp eller råte.
+Lagring av sement og tørrmørtel: tørt og opphøyd, fordi sementen reagerer med fukt og blir ubrukelig.
+Lagring av plater og isolasjon: plant og tørt, beskyttet mot regn og skader på kantene.",trevirke;betong-mortel,,"Spør hva som skjer med en pakke gipsplater som blir stående ute i regnet over helgen, og hvem som betaler."
+svinn,concept,Oppbevaring og beregning av materialer,Svinn og kappliste,"Svinn: den delen av materialet som går tapt underveis, f.eks. kapp, skader og feilkutt, og som legges til når man bestiller.
+Kappliste (materialliste): en liste over delene som skal kappes, med antall, lengde, dimensjon og materiale.",materialegenskaper,,"Spør hvorfor man bestiller mer enn tegningen viser, og hvordan en god kappliste kan gjøre svinnet mindre."
+beregne-materialer,skill,Oppbevaring og beregning av materialer,Beregne materialmengder fra tegning,"beregne lengder, areal og volum fra en tegning, legge til svinn og sette opp en materialliste med mengder.",tegninger-beskrivelser;malestokk;svinn,,"Gi eleven en enkel tegning i ord, f.eks. en vegg på 3,6 × 2,4 m med stendere for hver 60 cm, og la eleven beregne stendere, plater og skruer. Spør hvor mye svinn eleven legger til, og hvorfor."
+planlegge-kapping,skill,Oppbevaring og beregning av materialer,Planlegge kapping for minst mulig svinn,"planlegge hvordan delene i en kappliste skal kappes ut av standardlengder slik at svinnet blir minst mulig, og regne ut hvor mange lengder som trengs.",svinn;beregne-materialer,,"Gi eleven en kappliste og standardlengder, f.eks. 4,8 m og 5,4 m, og la eleven finne den beste fordelingen."
+oppbevare-materialer,skill,Oppbevaring og beregning av materialer,Oppbevare og behandle materialer riktig,"planlegge hvordan materialene til et oppdrag tas imot, kontrolleres, lagres og håndteres på arbeidsstedet, slik at de ikke tar skade og rester kan brukes eller sorteres.",lagring-materialer,,"Spør hva eleven kontrollerer når en lastebil med materialer kommer, og hvordan restene tas vare på eller sorteres etterpå."
+lodd-vater,concept,Digital oppmåling og merking,"Lodd, vater og laser","Vater: vannrett, uten helning; også navnet på instrumentet med libelle som brukes til å kontrollere det.
+Lodd: loddrett, altså rett opp og ned; også et lodd i en snor som viser loddlinjen.
+Laser: et instrument som sender ut en lysstråle eller et lysplan, brukt til å sette ut vannrette og loddrette linjer og høyder over lange avstander, f.eks. linjelaser og roterende laser.",,,"Spør hvordan eleven sjekker at et vater viser riktig, f.eks. ved å snu det 180 grader, og når en laser er bedre enn et vater."
+rett-vinkel,concept,Digital oppmåling og merking,Rett vinkel og 3-4-5-regelen,"Rett vinkel: en vinkel på 90 grader, f.eks. i hjørnet mellom to vegger.
+3-4-5-regelen: hvis to sider i en trekant er 3 og 4 enheter og den tredje er 5, er vinkelen mellom de to første rett; den bygger på Pytagoras’ setning, a² + b² = c².
+Diagonalkontroll: et rektangel er rettvinklet når de to diagonalene er like lange.",,,"Spør hvordan eleven setter ut et rettvinklet hjørne til en bod med målebånd alene, og hvorfor det er lurt å bruke 0,6–0,8–1,0 m eller 3–4–5 m i stedet for små mål."
+digitale-maleverktoy,concept,Digital oppmåling og merking,Digitale måle- og beregningsverktøy,"Digitale måleverktøy: laseravstandsmåler, digitalt vater og laser som måler eller viser lengder, vinkler og høyder.
+Digitale beregningsverktøy: regneark, apper og tegneprogrammer som regner ut areal, volum, materialmengder og vinkler fra målene man legger inn.",lodd-vater,,"Spør hvorfor man fortsatt må kunne regne og kontrollere for hånd, selv om appen regner, f.eks. når en verdi er tastet feil."
+beregne-digitalt,skill,Digital oppmåling og merking,Beregne mengder med digitale verktøy,"bruke et regneark eller en app til å regne ut areal, volum og materialmengder fra mål på en tegning, og kontrollere svaret med et overslag.",digitale-maleverktoy;beregne-materialer,,"La eleven sette opp et regneark for f.eks. betong til et fundament eller plater til en vegg, og spør hvordan hen oppdager en tastefeil."
+male-opp-merke,skill,Digital oppmåling og merking,Måle opp og merke ut etter tegning,"måle opp og merke ut plassering, høyder og rette vinkler etter en tegning med målebånd, vater, laser eller laseravstandsmåler, og kontrollere utsettingen etterpå.",lodd-vater;rett-vinkel;lese-arbeidstegning,,"Du kan ikke se utsettingen. La eleven beskrive hvordan hen merker ut en vegg eller et fundament, og hvordan hen kontrollerer at hjørnene er rette og at høydene stemmer."
+digital-modell,concept,Tredimensjonal modellering,"Digital tegning, 3D-modell og BIM","Dataassistert tegning (DAK/CAD): tegning og konstruksjon med dataprogram.
+3D-modell: en digital modell som viser en gjenstand eller et bygg i tre dimensjoner.
+BIM (bygningsinformasjonsmodell): en digital 3D-modell av et bygg der hver bygningsdel også har informasjon om materialer, mål og egenskaper, som alle aktørene i prosjektet bruker.",,,"Spør hva som er forskjellen på en 3D-modell og en BIM-modell, og hva en tømrer, en rørlegger og en elektriker kan hente ut av den samme BIM-modellen."
+modellere-grunnbegreper,concept,Tredimensjonal modellering,Grunnbegreper i 3D-modellering,"Skisse i modellering: en 2D-tegning i et plan, f.eks. et rektangel, som er utgangspunktet for en 3D-form.
+Ekstrudering: å trekke en 2D-skisse ut til et 3D-legeme med en bestemt lengde, f.eks. et rektangel til en planke.
+Komponent: en del av modellen som kan kopieres og flyttes som én enhet, f.eks. en stender som brukes mange ganger i en vegg.",digital-modell,,Bruk det programmet eleven har på skolen. Spør hvordan eleven ville modellert en stender og så en hel vegg.
+lage-3d-modell,skill,Tredimensjonal modellering,Lage en enkel 3D-modell av en konstruksjon,"lage en enkel 3D-modell av en konstruksjon fra et arbeidsoppdrag, f.eks. en bod, en vegg eller en trapp, med riktige mål og dimensjoner.",modellere-grunnbegreper;lese-arbeidstegning,,"Du kan ikke se modellen. La eleven beskrive hvordan hen bygger den opp, og spør hvordan hen kontrollerer målene."
+bruke-3d-i-oppdrag,skill,Tredimensjonal modellering,Bruke en 3D-modell i et arbeidsoppdrag,"hente ut mål, materiallister og visninger fra en 3D-modell og bruke dem til å planlegge et arbeidsoppdrag eller forklare det for en kunde.",lage-3d-modell,,"Spør hva en 3D-modell kan vise kunden som en plantegning ikke viser, og hva eleven må sjekke før hen kapper etter mål fra modellen."
+kulturarv-byggeskikk,concept,Kulturarv og byggeskikk,"Byggeskikk, kulturminne, fredet og vernet","Byggeskikk: måten det har vært bygget på over tid på et bestemt sted, med typiske materialer, former og teknikker.
+Kulturminne: spor etter menneskelig virksomhet i fysiske miljøer, som eldre hus og anlegg.
+Fredet: vernet etter kulturminneloven, enten automatisk fordi kulturminnet er eldre enn 1537 (samiske fra 1917 eller eldre), eller ved særskilt vedtak; inngrep krever tillatelse fra kulturminnemyndighetene.
+Vernet (regulert til bevaring): bevart gjennom kommunens planer etter plan- og bygningsloven; vernet er svakere enn fredning.",,,"Spør hvilke eldre bygninger eleven kjenner fra sitt eget nærmiljø, og om de er fredet, vernet eller ingen av delene."
+tradisjonelle-materialer,concept,Kulturarv og byggeskikk,Tradisjonelle materialer og overflater,"Torvtak: tak tekket med never eller et moderne tettesjikt og torv over, der torva holder tettesjiktet på plass og gir tyngde og isolasjon.
+Tretjære: tjære laget av furuved, brukt til å impregnere tre, f.eks. på stavkirker og takspon.
+Linoljemaling: maling med linolje som bindemiddel, brukt i Norge i flere hundre år på tre, mur og metall.
+Kalkmørtel: mørtel med kalk som eneste bindemiddel, enerådende til mur og puss før sementen kom.",kulturarv-byggeskikk;byggemater,,"Spør hvorfor man ved restaurering av et gammelt hus ofte bruker de samme materialene som da det ble bygget, f.eks. kalkmørtel i en gammel murvegg."
+utforske-byggeskikk,skill,Kulturarv og byggeskikk,Utforske kjennetegn ved byggeskikken på et sted,"undersøke kjennetegn ved byggeskikken i et område eller ved et bestemt bygg: byggemåte, materialer, form og detaljer, og forklare hvordan klima og tilgang på materialer har påvirket dem.",kulturarv-byggeskikk;tradisjonelle-materialer,,"La eleven velge et bygg eller et område eleven kan besøke eller finne bilder av. Spør hvor eleven fant opplysningene, og hvordan de kan kontrolleres."
+presentere-kulturarv,skill,Kulturarv og byggeskikk,Presentere et kulturminne eller en byggeskikk,"presentere et kulturminne eller en byggeskikk for andre med bilder, fagbegreper og hva en håndverker må ta hensyn til ved vedlikehold og restaurering.",utforske-byggeskikk,,Du kan ikke se presentasjonen. La eleven lage en disposisjon og spør hvilke faguttrykk tilhørerne må få forklart.
+egenkontroll,concept,Planlegge og bygge en konstruksjon,Egenkontroll og dokumentasjon av eget arbeid,"Egenkontroll: fagarbeiderens egen kontroll av at arbeidet er utført etter tegning, beskrivelse og krav, ofte med sjekkliste, før det overleveres.
+Dokumentasjon av arbeid: skriftlige notater, sjekklister, målinger og bilder som viser hva som er gjort, hvordan og med hvilke materialer, slik at kvaliteten kan etterprøves.",,,"Spør hvilke mål eleven kontrollerer underveis når hen bygger, og hvilke bilder som må tas før noe blir skjult."
+planlegge-dokumentere-arbeid,skill,Planlegge og bygge en konstruksjon,"Planlegge, gjennomføre, vurdere og dokumentere eget arbeid","lage en arbeidsplan med rekkefølge, materialer, verktøy og sikkerhetstiltak, gjennomføre etter planen, vurdere resultatet mot kravene og dokumentere arbeidet i logg med bilder.",egenkontroll;arbeide-etter-beskrivelse;velge-maskin-verktoy;beregne-materialer,,"La eleven bruke konstruksjonen fra verkstedet. Hvis arbeidsplanen er laget i arbeidsmiljø og dokumentasjon, bygg videre på den."
+bygge-konstruksjon,skill,Planlegge og bygge en konstruksjon,Bygge en konstruksjon etter tegning,"bygge en konstruksjon etter tegning og arbeidsplan, f.eks. en vegg i bindingsverk, en forskaling eller en liten mur, med riktig rekkefølge, verktøy og sikkerhetstiltak.",planlegge-dokumentere-arbeid;male-opp-merke;bruke-handmaskin,,"Du kan ikke se byggingen. La eleven fortelle hva hen gjør i hvert trinn og hvorfor, og spør hva hen gjør når noe ikke stemmer med tegningen."
+kontrollere-konstruksjon,skill,Planlegge og bygge en konstruksjon,Kontrollere den ferdige konstruksjonen,"kontrollere en ferdig konstruksjon mot tegningen: lengder, høyder, rette vinkler, lodd og vater, og skrive ned avvikene og hvordan de kan rettes.",bygge-konstruksjon;lodd-vater;rett-vinkel,,"Spør hvor store avvik eleven mener kan godtas, og hvem som bestemmer det."
+fagbrev-laerling,concept,Profesjonell yrkesutøver,"Fagbrev, svennebrev og lærling","Fagbrev: beviset på bestått fagprøve; den som har fagbrev, er fagarbeider. I håndverksfag heter det svennebrev, og læreplanen for faget avgjør hvilken betegnelse som brukes.
+Lærling: en person som har skrevet lærekontrakt med en godkjent lærebedrift for å ta fag- eller svenneprøve.
+2+2-modellen: to år i skole og deretter to år som lærling i bedrift.",,,"Spør hvilke lærefag eleven kan velge etter Vg1 bygg- og anleggsteknikk, og hva som skjer i de to årene i bedrift."
+hms-kort,concept,Profesjonell yrkesutøver,HMS-kort,"HMS-kort: et personlig ID-kort med bilde som er påbudt for alle som utfører bygge-, anleggs- og monteringsarbeid, også hjemme hos private kunder, og som skal bæres synlig på arbeidsplassen.",,,"Spør hvorfor kortet er påbudt, f.eks. for å vise hvem som har lov til å være på plassen og motvirke svart arbeid. Si at reglene forvaltes av Arbeidstilsynet og bør sjekkes der."
+inkluderende-fellesskap,concept,Profesjonell yrkesutøver,Diskriminering og trakassering,"Diskriminering: usaklig forskjellsbehandling. Likestillings- og diskrimineringsloven forbyr diskriminering på grunn av blant annet kjønn, graviditet, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet, kjønnsuttrykk og alder.
+Trakassering: handlinger, unnlatelser eller ytringer som virker eller er ment å virke krenkende, skremmende, fiendtlige, nedverdigende eller ydmykende.
+Likeverdig og inkluderende yrkesfellesskap: et arbeidsmiljø der alle blir behandlet med respekt og får like muligheter, uavhengig av hvem de er.",,,"Vg1-nivå: knytt det til hvordan en ny lærling blir tatt imot på en byggeplass, og hva det betyr at alle skal behandles med respekt."
+profesjonell-yrkesutover,concept,Profesjonell yrkesutøver,Profesjonell yrkesutøver,"Profesjonell yrkesutøver: en fagarbeider som gjør arbeidet etter faglige krav, lover og regler, tar ansvar for kvalitet og sikkerhet, holder avtaler og behandler kunder og kolleger med respekt.
+Seriøsitet i bransjen: å følge reglene for skatt, lønn, HMS og dokumentasjon, i motsetning til svart arbeid og sosial dumping.",fagbrev-laerling;hms-kort,,"Spør hva en kunde forventer av en håndverker som kommer hjem til dem, og hva samfunnet forventer, f.eks. at bygget er trygt i mange tiår."
+beskrive-krav-yrkesutover,skill,Profesjonell yrkesutøver,Beskrive kravene til en profesjonell yrkesutøver,"beskrive hvilke krav og forventninger kunder, arbeidsgivere, kolleger og samfunnet stiller til en fagarbeider i bygg og anlegg, med eksempler fra et yrke eleven kjenner.",profesjonell-yrkesutover;inkluderende-fellesskap,,"La eleven velge yrket hen sikter mot. Spør hvilke krav som står i lover og regler, og hvilke som handler om holdninger."
+reflektere-egen-praksis,skill,Profesjonell yrkesutøver,Reflektere over egen praksis,"reflektere over egen praksis i verkstedet eller i utplasseringen: hva eleven gjorde bra, hva som ikke holdt mål, og hva hen vil gjøre annerledes for å arbeide mer profesjonelt.",beskrive-krav-yrkesutover,,"Still åpne spørsmål og la eleven finne svarene. Be om konkrete eksempler, ikke bare «jeg kan bli bedre»."
+,resource,NDLA,Tegningsforståelse,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegningsforstaelse/b2ac32b5d0,tegninger-beskrivelser;lese-arbeidstegning,,
+,resource,NDLA,Byggetegning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/byggetegning/6aef9693d8,tegninger-beskrivelser;malsetting,,
+,resource,NDLA,Tegningstyper,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegningstyper/4b74c20265,tegningstyper,,
+,resource,NDLA,Målestokk,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/malestokk/0b99238192,malestokk,,
+,resource,NDLA,Tegneoppgave,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegneoppgave/2ecd500d41,tegne-malsatt-skisse;tegne-konstruksjon-malestokk,,
+,resource,NDLA,AutoCad 2D projeksjonstegning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/autocad-2d-projeksjonstegning/6524f299bb,projeksjon;tegne-konstruksjon-malestokk,,
+,resource,NDLA,Håndsirkelsag,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/handsirkelsag/0ca992986a,maskintyper;bruke-handmaskin,,
+,resource,NDLA,Kapp- og gjærsag,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/kapp--og-gjarsag/6f32ef3cda,maskintyper;velge-maskin-verktoy,,
+,resource,NDLA,Vinkelsliper,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/vinkelsliper/7307a8e16b,maskinvern;bruke-handmaskin,,
+,resource,NDLA,Verktøy i betongfaget,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/verktoy-i-betongfaget/ade1bf2a3a,velge-maskin-verktoy,,
+,resource,NDLA,Murerverktøy,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/murerverktoy/5d14e91c36,maskintyper;velge-maskin-verktoy,,
+,resource,NDLA,Stillasbyggeren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/stillasbyggeren/ebe9d17c19,stillas-plattform,,
+,resource,NDLA,Montering av stillas,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/montering-av-stillas/c054dea2d7,montere-plattform;stillas-plattform,,
+,resource,NDLA,Belastningsklasser for stillas,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/belastningsklasser-for-stillas/efb533b326,regler-stillas;kontrollere-plattform,,
+,resource,NDLA,HMS for stillasarbeideren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-stillasarbeideren/449ac0c57c,arbeid-i-hoyden;risikotiltak-hoyden,,
+,resource,NDLA,Vern mot skader,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/vern-mot-skader/6ff1aad48a,tiltak-forebygge,,
+,resource,NDLA,Personlig verneutstyr,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/personlig-verneutstyr/6e601bad4b,personlig-verneutstyr;velge-verneutstyr,,
+,resource,NDLA,Åndedrettsvern,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/andedrettsvern/8a18f29a62,andedrettsvern,,
+,resource,NDLA,"Personlig verneutstyr, kan du det?",https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/personlig-verneutstyr-kan-du-det/b20983f802,velge-verneutstyr,,
+,resource,NDLA,Tre som byggemateriale,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tre-som-byggemateriale/6eaa02557e,trevirke;materialegenskaper,,
+,resource,NDLA,Hva er betong?,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hva-er-betong/49ecbe0327,betong-mortel,,
+,resource,NDLA,Mørtel,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/mortel/4faeed8d0a,betong-mortel,,
+,resource,NDLA,Bærekraftige materialer og produkter,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/barekraftige-materialer-og-produkter/a9cba44cc4,baerekraft;velge-materiale,,
+,resource,NDLA,Forbrukermakt,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/forbrukermakt/00f52c2727,sirkular-okonomi,,
+,resource,NDLA,Vegg i bindingsverk,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/vegg-i-bindingsverk/66d45a63cd,byggemater,,
+,resource,NDLA,Trelast,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/trelast/4a26cf68f8,lagring-materialer;svinn,,
+,resource,NDLA,Vater,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/vater/ca7272019f,lodd-vater,,
+,resource,NDLA,Linjelaser,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/linjelaser/bc27f0d887,lodd-vater;digitale-maleverktoy,,
+,resource,NDLA,Roterende laser,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/roterende-laser/0392850bae,lodd-vater;male-opp-merke,,
+,resource,NDLA,Lodd og retningssnor,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/lodd-og-retningssnor/79f56a8b52,male-opp-merke,,
+,resource,NDLA,Målebånd,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/maleband/687d02a754,male-opp-merke,,
+,resource,NDLA,Hva er BIM?,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hva-er-bim/76f6732085,digital-modell,,
+,resource,NDLA,Fra håndtegninger til BIM,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/fra-handtegninger-til-bim/00e91a7776,digital-modell,,
+,resource,NDLA,Tegnefiler hus – bod,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegnefiler-hus---bod/01df180d14,lage-3d-modell;bruke-3d-i-oppdrag,,
+,resource,NDLA,Å bygge vegg i bindingsverk,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-bygge-vegg-i-bindingsverk/d5ea2fcc77,bygge-konstruksjon,,
+,resource,NDLA,Lag fundamentforskaling,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/lag-fundamentforskaling/bed7434405,bygge-konstruksjon,,
+,resource,NDLA,Å dokumentere i bygg- og anleggsbransjen,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-dokumentere-i-bygg--og-anleggsbransjen/04556fda8e,egenkontroll;planlegge-dokumentere-arbeid,,
+,resource,NDLA,Tømreren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tomreren/96fe69eba0,beskrive-krav-yrkesutover,,
+,resource,NDLA,Samarbeid på byggeplassen,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/samarbeid-pa-byggeplassen/efad9c7c04,profesjonell-yrkesutover,,
+,resource,Store norske leksikon,Arbeidstegning – arkitektur,https://snl.no/arbeidstegning_-_arkitektur,tegninger-beskrivelser;malsetting,,
+,resource,Store norske leksikon,Arbeidstegning,https://snl.no/arbeidstegning,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Tegning – arkitektur,https://snl.no/tegning_-_arkitektur,tegningstyper,,
+,resource,Store norske leksikon,Projeksjonstegning,https://snl.no/projeksjonstegning,tegningstyper;projeksjon,,
+,resource,Store norske leksikon,Målestokk – kartografi,https://snl.no/m%C3%A5lestokk_-_kartografi,malestokk,,
+,resource,Store norske leksikon,Skisse,https://snl.no/skisse,tegne-malsatt-skisse,,
+,resource,Store norske leksikon,Isometrisk tegning,https://snl.no/isometrisk_tegning,projeksjon,,
+,resource,Store norske leksikon,Risiko,https://snl.no/risiko,risiko,,
+,resource,Store norske leksikon,Elektroverktøy,https://snl.no/elektroverkt%C3%B8y,maskintyper,,
+,resource,Store norske leksikon,CE – merke,https://snl.no/CE_-_merke,maskinvern,,
+,resource,Store norske leksikon,Vinkelsliper,https://snl.no/vinkelsliper,maskinvern,,
+,resource,Store norske leksikon,Verneutstyr,https://snl.no/verneutstyr,tiltak-forebygge;personlig-verneutstyr,,
+,resource,Store norske leksikon,Forskrift om utførelse av arbeid,https://snl.no/forskrift_om_utf%C3%B8relse_av_arbeid,arbeid-i-hoyden;regler-stillas,,
+,resource,Store norske leksikon,Stillas,https://snl.no/stillas,stillas-plattform,,
+,resource,Store norske leksikon,Byggevarer,https://snl.no/byggevarer,materialegenskaper,,
+,resource,Store norske leksikon,Trevirke,https://snl.no/trevirke,trevirke,,
+,resource,Store norske leksikon,Svelling – trevirke,https://snl.no/svelling_-_trevirke,trevirke,,
+,resource,Store norske leksikon,Trefuktighetsmåler,https://snl.no/trefuktighetsm%C3%A5ler,trevirke,,
+,resource,Store norske leksikon,Betong,https://snl.no/betong,betong-mortel,,
+,resource,Store norske leksikon,Mørtel,https://snl.no/m%C3%B8rtel,betong-mortel,,
+,resource,Store norske leksikon,Armering,https://snl.no/armering,betong-mortel,,
+,resource,Store norske leksikon,Bærekraftig utvikling,https://snl.no/b%C3%A6rekraftig_utvikling,baerekraft,,
+,resource,Store norske leksikon,Sirkulær økonomi,https://snl.no/sirkul%C3%A6r_%C3%B8konomi,sirkular-okonomi,,
+,resource,Store norske leksikon,Lafting,https://snl.no/lafting,byggemater,,
+,resource,Store norske leksikon,Bindingsverk,https://snl.no/bindingsverk,byggemater,,
+,resource,Store norske leksikon,Stavverk,https://snl.no/stavverk,byggemater,,
+,resource,Store norske leksikon,Strø – bygg,https://snl.no/str%C3%B8_-_bygg,lagring-materialer,,
+,resource,Store norske leksikon,Trelast,https://snl.no/trelast,lagring-materialer,,
+,resource,Store norske leksikon,Svinn,https://snl.no/svinn,svinn,,
+,resource,Store norske leksikon,Vater,https://snl.no/vater,lodd-vater,,
+,resource,Store norske leksikon,Lodd – byggeteknikk,https://snl.no/lodd_-_byggeteknikk,lodd-vater,,
+,resource,Store norske leksikon,Laser,https://snl.no/laser,lodd-vater,,
+,resource,Store norske leksikon,Pytagoras' setning,https://snl.no/Pytagoras'_setning,rett-vinkel,,
+,resource,Store norske leksikon,3D-grafikk,https://snl.no/3D-grafikk,modellere-grunnbegreper,,
+,resource,Store norske leksikon,DAK – IT,https://snl.no/DAK_-_IT,digital-modell,,
+,resource,Store norske leksikon,Byggeskikk,https://snl.no/byggeskikk,kulturarv-byggeskikk,,
+,resource,Store norske leksikon,Kulturminner,https://snl.no/kulturminner,kulturarv-byggeskikk,,
+,resource,Store norske leksikon,Bygningsvern,https://snl.no/bygningsvern,kulturarv-byggeskikk,,
+,resource,Store norske leksikon,Torvtak,https://snl.no/torvtak,tradisjonelle-materialer,,
+,resource,Store norske leksikon,Linoljemaling,https://snl.no/linoljemaling,tradisjonelle-materialer,,
+,resource,Store norske leksikon,Kalkmørtel,https://snl.no/kalkm%C3%B8rtel,tradisjonelle-materialer,,
+,resource,Store norske leksikon,Fagbrev,https://snl.no/fagbrev,fagbrev-laerling,,
+,resource,Store norske leksikon,Lærling,https://snl.no/l%C3%A6rling,fagbrev-laerling,,
+,resource,Store norske leksikon,Svennebrev,https://snl.no/svennebrev,fagbrev-laerling,,
+,resource,Store norske leksikon,Diskriminering,https://snl.no/diskriminering,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Trakassering,https://snl.no/trakassering,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Likestillings- og diskrimineringsloven,https://snl.no/likestillings-_og_diskrimineringsloven,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Sosial dumping,https://snl.no/sosial_dumping,profesjonell-yrkesutover,,
+,resource,Store medisinske leksikon,Hørselvern,https://sml.snl.no/h%C3%B8rselvern,personlig-verneutstyr,,

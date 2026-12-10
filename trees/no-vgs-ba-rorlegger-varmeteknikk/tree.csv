@@ -1,0 +1,251 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Vannbårne energisystemer;Sveising, sammenføyning og brannsikkerhet;Tegne varmeanlegg og beregne varmebehov;Bygge, trykkprøve og regulere varmeanlegg;Fylle og starte varmeanlegg;Isolering av varmeanlegg;Automatikk og styring",,,
+,config,,title,Varmeteknikk,,,
+,config,,description,"Vannbårne energisystemer og fornybare varmekilder, sveising og brannsikkerhet, tegning og varmebehov, bygging, trykkprøving og innregulering, fylling og vannkvalitet, isolering og automatikk på varmeanlegg — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-ba-rorlegger-varmeteknikk-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"varmeteknikk, programfag på Vg2 rørlegger (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"blander effekt og energi, eller watt og kilowattimer; tror varmefaktoren er den samme hele året; tror varmepumpa lager varmen av strømmen alene; blander tur og retur; tror sirkulasjonspumpa løfter vannet opp i etasjene; tror en kald radiator alltid betyr at kjelen er for svak, og glemmer luft og innregulering; blander shuntventil og radiatorventil, eller regulering av temperatur og mengde; tror ekspansjonskaret bare trengs i store anlegg; tror sikkerhetsventilen kan stenges når den drypper; tror nytt vann på anlegget alltid er bra; tror glykol bare er bra; tror isolering av varme rør bare handler om kondens; blander MIG, MAG og TIG; tror pressing er like brannfarlig som lodding; eller tror utekompensering betyr at anlegget stopper når det er varmt ute",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 rørlegger og har varmeteknikk som ett av tre programfag, ved siden av bransjelære og sanitærteknikk. Hent eksemplene fra yrket programområdet fører til, rørleggerfaget, gjerne fra elevens egen praksisbedrift (yrkesfaglig fordypning): radiatoranlegg og gulvvarme i boliger, utskifting av oljekjeler med varmepumpe eller fjernvarme, tekniske rom i større bygg og service på anlegg som ikke blir varme. Faget vurderes med standpunktkarakter, og alle elevene skal opp til en lokal tverrfaglig praktisk eksamen i de tre programfagene, med forberedelsesdel. Praktiske mål, som å sveise og føye sammen rør, bygge, trykkprøve, fylle, starte og innregulere et varmeanlegg og isolere det, kan ikke gjøres i samtalen: la eleven planlegge, velge materialer og metode, tegne, beregne, risikovurdere, vurdere kvaliteten og dokumentere, og lat aldri som du kan se eleven utføre noe. Beregningen av varmebehovet er forenklet: følg skolens metode og elevens egne tall, og ikke oppgi tabellverdier for tillegg, dimensjonerende utetemperatur eller ventilinnstillinger fra hukommelsen. Lover, forskrifter, normer, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som TEK17 med veiledning fra Direktoratet for byggkvalitet, Enova, Norsk brannvernforening for varme arbeider og produsentens monterings- og driftsanvisninger og sikkerhetsdatablader, før de brukes på en ekte arbeidsplass. Noen begreper, som varme arbeider, rørmaterialer, sammenføyning, trykk og trykkprøving, går igjen i bransjelære og sanitærteknikk, og varmetransport, isolasjon og kondens er kjent fra Vg1: ta utgangspunkt i det eleven kan, og gå dypere der målene i dette faget ber om det. Noen elever kommer fra Vg1 studiespesialisering og har ikke hatt bygg- og anleggsteknikk på Vg1: forklar da grunnbegrepene fra start. Treet erstatter ikke den praktiske opplæringen, og heller ikke sertifikatet for varme arbeider som kreves før eleven sveiser eller lodder på en byggeplass.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 rørlegger",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,RLF2Z03,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,varmeteknikk; rørlegger; rørleggerfaget; bygg- og anleggsteknikk; BA; programfag Vg2; RLF2Z03; vannbåren varme; varmekilder; varmepumpe; varmefaktor; fjernvarme; bioenergi; solfanger; akkumulatortank; energieffektivisering; energimerking; sveising; lodding; varme arbeider; brannsikkerhet; varmebehov; U-verdi; effekt; radiator; gulvvarme; sirkulasjonspumpe; ekspansjonskar; sikkerhetsventil; shuntventil; trykkprøving; innregulering; avlufting; vannkvalitet; glykol; korrosjon; rørisolering; kondens; automatikk; termostat; utekompensering; SD-anlegg,,,
+,config,,updated,2026-12-09,,,
+vannbaren-varme,concept,Vannbårne energisystemer,Vannbåren varme,"Vannbåren varme: oppvarming der vann varmes opp i en varmekilde og føres i rør til varmeavgivere som radiatorer, gulvvarme eller varmebatterier i ventilasjonen, før det kjølte vannet går tilbake for å varmes opp igjen.
+Lukket system: vannet i varmeanlegget sirkulerer i et lukket kretsløp og kommer aldri i kontakt med drikkevannet, selv om anlegget fylles fra tappevannet.
+Tur og retur: turledningen fører varmt vann fra varmekilden til varmeavgiverne, returledningen fører det kjølte vannet tilbake.
+Fleksibilitet: samme anlegg kan få varme fra ulike varmekilder, og varmekilden kan byttes eller kombineres uten at resten av anlegget endres.",,,"Spør hvorfor en huseier som har vannbåren varme, kan bytte fra oljekjel til varmepumpe uten å bytte radiatorene, mens en som har panelovner ikke har det valget."
+varmekilder,concept,Vannbårne energisystemer,Varmekilder i vannbårne anlegg,"Varmepumpe: henter varme fra fjell, jord, sjø eller uteluft og løfter den til en høyere temperatur ved hjelp av strøm.
+Fjernvarme: varmt vann fra en fjernvarmesentral føres i isolerte rør til bygget, der en kundesentral med varmeveksler overfører varmen til byggets eget anlegg.
+Biokjel: en kjel som fyres med ved, flis eller pellets.
+Elektrokjel: en kjel der vannet varmes med strøm; ofte brukt sammen med andre varmekilder, for eksempel til topping på kalde dager.
+Solfanger: en innretning som samler varme fra sola og overfører den til vannet i anlegget.
+Fossilt brensel: det er forbudt å bruke fossil olje og gass til oppvarming av de fleste bygninger i Norge, så gamle oljekjeler skiftes ut eller bygges om.",vannbaren-varme,,"Spør hvilke varmekilder som finnes i bygg eleven kjenner, og hvorfor mange anlegg har to varmekilder."
+varmepumpe,concept,Vannbårne energisystemer,Varmepumpe og varmefaktor,"Varmepumpe: en maskin som flytter varme fra et lavere til et høyere temperaturnivå ved hjelp av et kuldemedium som fordamper og kondenserer i en lukket krets, drevet av en kompressor.
+Varmefaktor (COP): hvor mye varme varmepumpa avgir i forhold til strømmen den bruker; varmepumper til romoppvarming har i praksis en varmefaktor på rundt 3–4, og den blir lavere jo større temperaturløftet er.
+Væske-til-vann og luft-til-vann: varmepumper som leverer varme til et vannbårent anlegg, med varme hentet fra en energibrønn eller sjø, eller fra uteluften.",varmekilder,,"Spør hvorfor varmefaktoren til en luft-til-vann-varmepumpe synker en kald vinterdag, og hvorfor gulvvarme med lav turtemperatur passer godt sammen med varmepumpe."
+fornybare-varmekilder,concept,Vannbårne energisystemer,Fornybare varmekilder,"Fornybar energi: energi fra kilder som fornyes i naturens eget kretsløp, som sol, vind, vannkraft, bioenergi og varme i omgivelsene.
+Bioenergi: energi fra biomasse som ved, flis og pellets, som er dannet i vår tid, til forskjell fra fossilt brensel.
+Omgivelsesvarme: varme som varmepumpa henter fra fjell, jord, sjø eller luft.
+Solvarme: varme fra sola som fanges i solfangere og kan lagres i vann.",varmekilder;varmepumpe,,"Spør om strøm fra en elektrokjel er fornybar i Norge, og hva svaret avhenger av."
+akkumulatortank,concept,Vannbårne energisystemer,Akkumulatortank,"Akkumulatortank: en stor, isolert tank med vann som lagrer varme, slik at varme fra for eksempel en vedkjel eller solfangere kan produseres når den er tilgjengelig og brukes senere.
+Varmelagring: vann kan lagre mye varme per liter, så overskuddsvarme fra dagen kan brukes om natten.",vannbaren-varme;fornybare-varmekilder,,"Spør hvorfor et anlegg med vedkjel og solfanger nesten alltid har en akkumulatortank, mens et anlegg med fjernvarme ikke trenger det."
+energieffektivisering,concept,Vannbårne energisystemer,Energieffektivisering,"Energieffektivisering: å oppnå samme komfort og ytelse med mindre energi, for eksempel ved å etterisolere, tette klimaskallet, isolere rør, regulere varme og ventilasjon bedre eller bytte til en varmekilde med høyere virkningsgrad.
+Investering og drift: et energisparende tiltak koster ofte mer å kjøpe, men mindre å drive; om det lønner seg, avhenger av hvor mye som spares over tid.",vannbaren-varme,,"Spør hvilke tiltak i et varmeanlegg rørleggeren selv kan gjøre for å spare energi, og hvilke som må gjøres av andre fag."
+energimerking,concept,Vannbårne energisystemer,Energimerking av bygninger,"Energimerking: boliger og yrkesbygg skal som hovedregel ha energiattest ved salg og utleie, og nye bygg ved ferdigstillelse.
+Energikarakter: en karakter fra A (best) til G (dårligst) for hvor mye energi bygget beregnes å trenge per kvadratmeter.",energieffektivisering,,"Spør hva som kan heve energikarakteren til en enebolig fra 1970-tallet, og hvilken rolle varmeanlegget spiller."
+gjore-rede-energisystem,skill,Vannbårne energisystemer,Gjøre rede for vannbårne energisystemer,"gjøre rede for hvordan et vannbårent energisystem er bygd opp, fra varmekilden gjennom tur- og returledninger til varmeavgiverne, og sammenligne varmepumpe, fjernvarme, biokjel, elektrokjel og solfanger som varmekilde.",varmekilder;varmepumpe;akkumulatortank,,"La eleven velge et bygg hen kjenner, som skolen, en blokk eller praksisbedriftens siste prosjekt, og forklare hvordan varmen kommer fra kilden og ut i rommene."
+drofte-energitiltak,skill,Vannbårne energisystemer,Drøfte energisparende tiltak og fornybare energikilder,"drøfte energisparende tiltak i et vannbårent varmeanlegg og bruk av alternative fornybare energikilder, med fordeler og ulemper for energibruk, miljø, kostnad og driftssikkerhet.",energieffektivisering;fornybare-varmekilder;energimerking,,"Gi eleven en enebolig med gammel oljekjel og radiatorer. Spør hva hen ville anbefalt kunden og hvorfor, og hva som avgjør om en luft-til-vann-varmepumpe, en bergvarmepumpe eller en pelletskjel er best."
+rormaterialer,fact,"Sveising, sammenføyning og brannsikkerhet",Rørmaterialer og bruksområder,"kobberrør: tappevann og varmeanlegg; ruster ikke, gir ikke smak til vannet og skjøtes med lodding eller pressing
+PEX-rør (tverrbundet polyetylen): tappevann og gulvvarme, ofte lagt som rør-i-rør; tåler varmt vann, men utvider seg mye ved oppvarming
+PE-rør (polyetylen): vannledninger og avløpsledninger i bakken; leveres i kveiler og skjøtes ved sveising
+PP-rør (polypropylen): avløpsrør inne i bygg
+PVC-rør (polyvinylklorid): avløpsledninger i bakken
+støpejernsrør (MA-rør): avløpsrør inne der det stilles krav til brann og lyd; mer brannsikre og stillere enn plastrør, men tyngre
+rustfritt stål: rør i næringsmiddelindustri, sykehus og anlegg med krav til hygiene eller korrosjon
+gjengede stålrør: sprinkleranlegg og større varmeanlegg",,,"Spør hvilke rørmaterialer som brukes i varmeanlegg: kobber, stål, PEX til gulvvarme og flerlagsrør, og hvorfor stålrør er vanlige i større anlegg."
+ror-sammenfoyning,concept,"Sveising, sammenføyning og brannsikkerhet",Sammenføyning av rør,"Lodding: sammenføyning med et loddemetall som har lavere smeltepunkt enn rørene, slik at rørene ikke smelter; brukes mest på kobberrør.
+Pressing: en presskobling med O-ring klemmes fast rundt røret med et pressverktøy; krever ikke varme.
+Klemringskobling: en ring klemmes rundt røret når mutteren skrus til, og kan tas fra hverandre igjen.
+Gjenging: gjenger skjæres i enden av stålrøret, og røret skrus inn i en rørdel med tetting i gjengene.
+Sveising: rørene smeltes sammen, for metallrør med en flamme eller en lysbue, for plastrør som PE med et varmeelement eller en elektromuffe.
+Muffeskjøt med gummiring: avløpsrør av plast skyves inn i en muffe der en gummiring tetter.",rormaterialer,,"Spør hvilke sammenføyningsmetoder som passer på et stålrør i et stort varmeanlegg, på kobberrør til radiatorer og på PEX til gulvvarme."
+lodding,concept,"Sveising, sammenføyning og brannsikkerhet",Lodding og kapillarvirkning,"Bløtlodding (myklodding): lodding med et loddemetall som smelter under 450 °C, som tinnlodd; forbindelsen blir vanligvis svakere enn ved hardlodding.
+Hardlodding: lodding med et loddemetall som smelter over 450 °C, varmet med en gassbrenner; gir en sterkere forbindelse.
+Kapillarvirkning: at smeltet loddemetall trekkes inn i en trang spalte mellom røret og rørdelen, slik at loddet fyller hele skjøten.
+Flussmiddel: et middel som løser opp oksidbelegg og hjelper loddet med å flyte ut og feste seg til metallet.",ror-sammenfoyning,,"Spør hvorfor hardlodding gir en sterkere skjøt enn bløtlodding, og hva det betyr når røret skal tåle høy temperatur."
+sveising,concept,"Sveising, sammenføyning og brannsikkerhet",Sveising av metall- og plastrør,"Gass-sveising: delene smeltes sammen med en flamme av acetylen og oksygen, og en tilsatstråd smeltes inn i fugen.
+Buesveising: delene smeltes med varmen fra en elektrisk lysbue mellom en elektrode og arbeidsstykket.
+MIG/MAG-sveising: buesveising med en tråd som mates fram og smelter, beskyttet av en dekkgass; MIG bruker inert gass som argon, MAG en aktiv gass som karbondioksid.
+TIG-sveising: buesveising med en elektrode av wolfram som ikke smelter, og argon som dekkgass; krever stor ferdighet, men gir få sveisefeil.
+Sveising av plast: plastrør som PE smeltes i endene mot et varmeelement og presses sammen, eller skjøtes med en elektromuffe som har innebygd varmetråd.",ror-sammenfoyning,,"Spør hvilke av metodene som er varme arbeider, og hvilken metode som brukes til PE-rør i bakken."
+brann,concept,"Sveising, sammenføyning og brannsikkerhet",Brann og branntrekanten,"Brann: en uønsket eller ukontrollert forbrenning, det vil si en kjemisk reaksjon mellom oksygen og et brennbart materiale som avgir varme.
+Branntrekanten: de tre forutsetningene for brann, som er brennbart materiale, tilgang på oksygen og høy nok temperatur. En brann slokker når én av dem fjernes.",,,"Spør hvilken del av branntrekanten rørleggeren tilfører når hen sveiser eller lodder, og hvilke deler som allerede finnes i et fyrrom eller en vegg."
+varme-arbeider,concept,"Sveising, sammenføyning og brannsikkerhet",Varme arbeider,"Varme arbeider: arbeid med åpen flamme eller verktøy som gir høy temperatur eller gnister, som sveising, skjærebrenning, lodding, sliping og bruk av varmluftspistol, utenfor et fast, brannsikkert område.
+Brannvakt: en person som følger med under varme arbeider og i minst én time etter at arbeidet er avsluttet, med slokkeutstyr klart.",brann,,"Spør hvilke av rørleggerens arbeidsoperasjoner i et varmeanlegg som er varme arbeider: sveising, lodding, kapping med vinkelsliper og sliping."
+tiltak-varme-arbeider,fact,"Sveising, sammenføyning og brannsikkerhet",Sikkerhetstiltak ved varme arbeider,"brannvakt: til stede hele tiden under arbeidet og i minst én time etter at det er avsluttet
+slokkeutstyr: klart til bruk på arbeidsstedet før arbeidet starter
+brennbart materiale: fjernes eller dekkes til med ubrennbart materiale
+risikovurdering: gjøres før arbeidet starter
+sertifikat for varme arbeider: kreves av forsikringsselskapene, og kurset holdes av Norsk brannvernforening",varme-arbeider,,
+slokkeutstyr,concept,"Sveising, sammenføyning og brannsikkerhet",Slokkeutstyr,"Brannslukkingsapparat: en bærbar beholder med vann, pulver, skum eller gass, oftest CO₂, til å slokke en begynnende brann.
+Pulverapparat: blåser ut et finfordelt pulver som slokker ved å kvele brannen, kjøle og hindre oksygentilgang.
+Brannteppe: et ubrennbart teppe som kveler en liten brann ved å stenge oksygenet ute.",brann,,Spør hvilket slokkeutstyr som skal være klart når rørleggeren sveiser et stålrør i et fyrrom eller lodder et rør inne i en trevegg.
+planlegge-varme-arbeider,skill,"Sveising, sammenføyning og brannsikkerhet",Planlegge sikkerhetstiltakene for varme arbeider,"planlegge en varm arbeidsoperasjon på en byggeplass, med risikovurdering, fjerning av brennbart materiale, slokkeutstyr, brannvakt og etterkontroll.",tiltak-varme-arbeider;slokkeutstyr,,"La eleven planlegge sveising av et stålrør i et fyrrom med trekledning og isolasjon. Spør om en kald metode som pressing kunne vært brukt i stedet, og hva som skal skje i timen etter at arbeidet er ferdig."
+sveise-ror,skill,"Sveising, sammenføyning og brannsikkerhet",Sveise og føye sammen rør,"planlegge og beskrive sammenføyningen av rør i et varmeanlegg med sveising, lodding eller pressing: velge metode og tilsatsmateriale ut fra rørmateriale og dimensjon, forberede rørendene, gjennomføre skjøten og kontrollere den.",sveising;lodding;varme-arbeider,,Du kan ikke se eleven sveise. La hen beskrive arbeidet trinn for trinn og forklare hvordan hen kontrollerer at sveisen eller loddet er godt. Spør hva hen gjør hvis skjøten lekker under trykkprøven.
+vurdere-branntrygghet,skill,"Sveising, sammenføyning og brannsikkerhet",Vurdere brannsikkerheten og gjennomføre tiltak,"vurdere brannrisikoen ved sveising og lodding på et konkret arbeidssted, velge tiltak som fjerning eller tildekking av brennbart materiale, slokkeutstyr, brannvakt og etterkontroll, og vurdere om en metode uten åpen flamme kan brukes i stedet.",planlegge-varme-arbeider;ror-sammenfoyning,,"Bruk et sted der brannfaren er høy, som en vegg med trekledning og isolasjon eller et loft. Spør hva som gjør stedet farlig, og hvordan eleven dokumenterer at tiltakene er gjennomført."
+tegningstyper,concept,Tegne varmeanlegg og beregne varmebehov,"Plan, snitt, fasade og detalj","Plantegning: viser bygget ovenfra som et vannrett snitt, med vegger, åpninger og mål.
+Snitt: viser bygget som om det er skåret loddrett gjennom, slik at lagene i konstruksjonen synes.
+Fasade: viser bygget utenfra rett forfra, uten perspektiv.
+Detaljtegning: viser en liten del, som en sammenføyning, i stor målestokk.",,,"Spør hvilken tegning rørleggeren bruker for å plassere radiatorene i en bolig, og hvilken for å se hvordan rørene går fra etasje til etasje."
+rortegning,concept,Tegne varmeanlegg og beregne varmebehov,Rørtegning og symboler,"Rørtegning: en tegning av et rørsystem der rør, ventiler og utstyr vises med faste symboler, med dimensjon, fall og strømningsretning.
+Isometrisk tegning: en tegning der rørsystemet vises i tre dimensjoner, med de tre aksene i 120 graders vinkel til hverandre, slik at rør i alle retninger synes på samme tegning.
+Strangskjema: en forenklet tegning av en rørstreng, for eksempel en stigeledning, som viser hvilke utstyr og grener som er koblet til den.",tegningstyper,,"Beskriv en enkel tegning av et varmeanlegg med kjel, pumpe, ekspansjonskar og to radiatorer, og la eleven fortelle hvor turledningen og returledningen går."
+varmetransport,concept,Tegne varmeanlegg og beregne varmebehov,Varmetransport,"Varmeledning: varme som går gjennom et materiale fra den varme til den kalde siden.
+Konveksjon: varme som flyttes med strømmende luft eller vann.
+Varmestråling: varme som overføres som infrarød stråling, uten at noe stoff må være i mellom.",,,"Spør hvordan varmen kommer ut av en radiator og inn i rommet, og hvordan den forsvinner ut gjennom veggen."
+varmeisolasjon,concept,Tegne varmeanlegg og beregne varmebehov,Varmeisolasjon og U-verdi,"Varmeisolasjon: materiale eller sjikt i en bygningsdel som skal hindre at varme slipper gjennom, som mineralull eller trefiberisolasjon.
+U-verdi: hvor mye varme som går gjennom én kvadratmeter av en bygningsdel når temperaturforskjellen er én grad, målt i W/(m²·K); jo lavere U-verdi, jo bedre isolerer bygningsdelen.",varmetransport,,"Spør hvorfor et vindu har mye høyere U-verdi enn en isolert yttervegg, og hva det betyr for varmebehovet i rommet."
+varmeeffekt,concept,Tegne varmeanlegg og beregne varmebehov,Effekt og energi,"Effekt: hvor mye energi som overføres per tidsenhet, målt i watt (W); 1 kilowatt (kW) = 1000 W. En radiator eller en varmekilde oppgis med hvor mange watt den kan avgi.
+Energi: effekt ganger tid, ofte oppgitt i kilowattimer (kWh); en radiator som avgir 1 kW i 10 timer, avgir 10 kWh.",,,Spør hva forskjellen er på hvor stor varmepumpa må være (effekt) og hvor mye strøm huset bruker i løpet av et år (energi).
+varmebehov,concept,Tegne varmeanlegg og beregne varmebehov,Varmebehov og varmetap,"Varmebehov: den effekten et rom eller et bygg trenger for å holde ønsket innetemperatur når det er kaldt ute; det er like stort som varmetapet.
+Transmisjonstap: varmetapet gjennom vegger, vinduer, tak og gulv; forenklet regnes det for hver bygningsdel som U-verdi ganger areal ganger temperaturforskjellen mellom inne og ute (U · A · ΔT).
+Ventilasjons- og infiltrasjonstap: varmen som forsvinner med luft som skiftes ut gjennom ventilasjonen og gjennom utette steder.
+Dimensjonerende utetemperatur: den laveste utetemperaturen anlegget skal klare å holde ønsket innetemperatur ved; den er forskjellig fra sted til sted.",varmeisolasjon;varmeeffekt,,"La eleven regne ut transmisjonstapet gjennom en vegg på 10 m² med U-verdi 0,18 når det er 20 °C inne og −20 °C ute (0,18 · 10 · 40 = 72 W). Spør hvorfor vinduet i samme vegg ofte taper mer enn hele resten av veggen."
+tegne-varmeanlegg,skill,Tegne varmeanlegg og beregne varmebehov,Tegne et varmeanlegg,"tegne et enkelt vannbårent varmeanlegg for en bolig eller et rom, for hånd eller digitalt, med varmekilde, sirkulasjonspumpe, ekspansjonskar, sikkerhetsventil, tur- og returledninger, varmeavgivere og ventiler, med riktige symboler og dimensjoner.",rortegning;vannbaren-varme,,"Du kan ikke se tegningen. Be eleven beskrive den komponent for komponent, eller lime inn en liste, og spør hvor ekspansjonskaret og sikkerhetsventilen sitter, og hvorfor."
+beregne-varmebehov,skill,Tegne varmeanlegg og beregne varmebehov,Beregne og dokumentere varmebehovet,"gjennomføre en forenklet beregning av varmebehovet for et rom eller en bolig: måle eller finne arealene, hente U-verdiene, regne transmisjonstapet for hver bygningsdel, legge til et tillegg for ventilasjon og infiltrasjon etter skolens metode, summere og dokumentere beregningen og valget av varmeavgivere i en oversiktlig tabell.",varmebehov,,"Følg utregningen trinn for trinn med elevens egne tall. Spør om svaret virker rimelig, for eksempel ved å sammenligne med effekten på radiatorene som står i rommet i dag."
+varmeanlegg-oppbygning,concept,"Bygge, trykkprøve og regulere varmeanlegg",Komponentene i et varmeanlegg,"Sirkulasjonspumpe: pumpa som får vannet til å sirkulere i det lukkede anlegget; den løfter ikke vannet opp, men overvinner motstanden i rør og ventiler.
+Fordeler: et rør med flere uttak der vannet fordeles til hver radiatorkrets eller gulvvarmesløyfe, med ventiler for hver krets.
+Lufteventil: en ventil på de høyeste punktene og på radiatorene der luft i anlegget slippes ut; luft kan stoppe sirkulasjonen så radiatoren blir kald.
+Varmeveksler: en innretning som overfører varme mellom to kretser uten at vannet blandes, for eksempel i kundesentralen for fjernvarme.
+Manometer og termometer: målere som viser trykket og temperaturen i anlegget.",vannbaren-varme,,"Spør eleven om å følge vannet én runde i anlegget, fra varmekilden ut til en radiator og tilbake, og navngi hver komponent på veien."
+varmeavgivere,concept,"Bygge, trykkprøve og regulere varmeanlegg",Varmeavgivere: radiator og gulvvarme,"Radiator: en varmeveksler som gir varme til rommet ved stråling og konveksjon; den monteres helst på ytterveggen under vinduet for å motvirke kaldras.
+Gulvvarme: rør med varmt vann lagt i sløyfer i gulvet, slik at hele gulvflaten varmer rommet; gulvet bør ikke være varmere enn 25 °C i oppholdsrom og 29 °C i andre rom.
+Høy- og lavtemperaturanlegg: radiatorer trenger høyere vanntemperatur enn gulvvarme, som kan gå med lav temperatur fordi flaten er stor; jo lavere temperatur, jo større flate trengs for samme effekt.
+Kaldras: kald luft som synker ned langs et kaldt vindu og strømmer innover gulvet.",varmeanlegg-oppbygning;varmetransport,,"Spør hvorfor en radiator under vinduet gir bedre komfort enn en radiator på innerveggen, og hvorfor en varmepumpe gir bedre varmefaktor med gulvvarme enn med små radiatorer."
+varmeanlegg-ventiler,concept,"Bygge, trykkprøve og regulere varmeanlegg",Ventiler i varmeanlegget,"Termostatisk radiatorventil: en ventil som åpner og stenger for vannet til radiatoren etter innstilt romtemperatur.
+Shuntventil: en treveisventil som blander returvann med varmt vann fra varmekilden, slik at vannet ut til anlegget får riktig temperatur.
+Innreguleringsventil: en ventil som kan forhåndsinnstilles slik at hver krets får riktig vannmengde.
+Stengeventil: en ventil som stenger en del av anlegget, for eksempel en radiator, slik at den kan skiftes uten å tømme hele anlegget.",varmeanlegg-oppbygning,,Spør hva som er forskjellen på å regulere temperaturen på vannet (med shuntventilen) og å regulere mengden vann (med radiatorventilen).
+trykk,concept,"Bygge, trykkprøve og regulere varmeanlegg",Trykk og trykkenheter,"Trykk: kraft per flateenhet; SI-enheten er pascal (Pa), og i rørfaget brukes ofte bar, der 1 bar = 100 000 Pa = 100 kPa.
+Vannsøyle: en vannsøyle på 10 meter gir et trykk på omtrent 1 bar i bunnen; derfor faller trykket jo høyere opp i bygget tappestedet ligger.
+Driftstrykk: trykket anlegget har når det er i vanlig bruk.",,,Spør hvorfor manometeret på kjelen i kjelleren viser høyere trykk enn trykket øverst i anlegget i tredje etasje.
+ekspansjon,concept,"Bygge, trykkprøve og regulere varmeanlegg",Volumutvidelse og lengdeutvidelse,"Volumutvidelse: vann tar større plass når det varmes opp; i et lukket system må utvidelsen tas opp i et ekspansjonskar, ellers stiger trykket til sikkerhetsventilen åpner.
+Ekspansjonskar: en lukket beholder med en luft- eller gassfylt belg som presses sammen når vannet utvider seg, slik at trykket ikke blir for høyt.
+Lengdeutvidelse: et rør blir lengre når det varmes opp og kortere når det kjøles ned; plastrør utvider seg mye mer enn metallrør, og røret må monteres slik at det kan bevege seg uten å skade seg selv eller bygget.",,,"Spør hvor mye av vannet som må få plass et sted når anlegget varmes fra kaldt til driftstemperatur, og hvor det tar veien."
+sikkerhetsventil,concept,"Bygge, trykkprøve og regulere varmeanlegg",Sikkerhetsventil og tilbakeslagsventil,"Sikkerhetsventil: en fjærbelastet ventil som åpner og slipper ut vann når trykket i en varmtvannsbereder eller et varmeanlegg blir høyere enn det anlegget tåler, slik at det ikke sprenges; utløpet skal føres til sluk.
+Tilbakeslagsventil: en ventil som bare lar vannet strømme én vei; på tappevann hindrer den at vann fra berederen eller anlegget renner tilbake til drikkevannsnettet.",ekspansjon;trykk,,Spør hvorfor det ikke skal være noen stengeventil mellom kjelen og sikkerhetsventilen.
+ekspansjonsanlegg,concept,"Bygge, trykkprøve og regulere varmeanlegg",Åpent og lukket ekspansjonsanlegg,"Åpent ekspansjonsanlegg: et ekspansjonskar på loftet over det høyeste punktet i anlegget, med lufteledning over tak; finnes i eldre anlegg.
+Lukket ekspansjonsanlegg: et lukket ekspansjonskar der vannet presses mot en luft- eller gassfylt belg; det vanlige i nye anlegg.
+Fortrykk: trykket i gassen i ekspansjonskaret før anlegget fylles; det stilles etter anleggets høyde slik at karet kan ta opp utvidelsen.",ekspansjon,,Spør hvorfor sikkerhetsventilen begynner å dryppe hver gang anlegget varmes opp hvis karet er for lite eller har mistet fortrykket.
+trykkprove,concept,"Bygge, trykkprøve og regulere varmeanlegg",Trykkprøving,"Trykkprøving: kontroll av at et rørsystem er tett, ved at det fylles og settes under et prøvetrykk høyere enn driftstrykket i en fastsatt tid, mens man ser om trykket faller og om det lekker noe sted.
+Trykkprøvingsprotokoll: dokumentasjonen av prøven, med anlegg, prøvetrykk, tid, resultat, dato og hvem som utførte den; prøvetrykk og tid tas fra produsentens anvisning og gjeldende norm.",trykk,,"Spør hvorfor et varmeanlegg med rør inne i vegger og gulv må trykkprøves før det lukkes inne, og hva protokollen skal inneholde."
+trykkprove-anlegg,skill,"Bygge, trykkprøve og regulere varmeanlegg",Trykkprøve et røranlegg,"trykkprøve et røranlegg etter produsentens anvisning: stenge av og fylle anlegget, lufte det, sette på prøvetrykket, holde det i fastsatt tid, kontrollere alle skjøter og føre resultatet i en trykkprøvingsprotokoll.",trykkprove,,"Du kan ikke se trykkprøven. La eleven beskrive den for et varmeanlegg med gulvvarme, fylle ut en trykkprøvingsprotokoll og forklare hva hen gjør hvis trykket faller."
+innregulering,concept,"Bygge, trykkprøve og regulere varmeanlegg",Innregulering av vannmengder,"Innregulering: å stille inn ventilene i anlegget slik at hver radiator eller gulvvarmesløyfe får den vannmengden den er beregnet for.
+Ubalanse: uten innregulering tar vannet den letteste veien, så kretsene nærmest pumpa får for mye vann og de lengst unna får for lite og blir kalde.
+Temperaturdifferanse: forskjellen mellom tur- og returtemperatur sier noe om vannmengden; for mye vann gir liten forskjell, for lite vann gir stor forskjell.",varmeanlegg-ventiler,,"Spør hvorfor det ikke hjelper å skru opp pumpa når radiatoren i rommet lengst unna er kald, og hva rørleggeren gjør i stedet."
+bygge-varmeanlegg,skill,"Bygge, trykkprøve og regulere varmeanlegg",Bygge et enkelt vannbårent varmeanlegg,"planlegge og beskrive byggingen av et enkelt vannbårent varmeanlegg etter tegning: montere varmekilde, pumpe, ekspansjonskar, sikkerhetsventil, fordeler, rør og varmeavgivere i riktig rekkefølge, feste rørene slik at de kan utvide seg, og dokumentere anlegget.",tegne-varmeanlegg;varmeanlegg-ventiler;sikkerhetsventil;varmeavgivere,,"Du kan ikke se arbeidet. La eleven lage en arbeidsplan og sjekkliste, for eksempel for gulvvarme i et bad eller radiatorer i en enebolig, og spør hvor glidepunktene og fastpunktene må være på et langt stålrør."
+gjore-rede-komponenter,skill,"Bygge, trykkprøve og regulere varmeanlegg",Gjøre rede for komponentene i et varmeanlegg,"gjøre rede for hvordan hver komponent i et vannbårent varmeanlegg virker, som varmekilde, sirkulasjonspumpe, ekspansjonskar, sikkerhetsventil, shuntventil, radiatorventil, innreguleringsventil og lufteventil, og hva som skjer i anlegget hvis den svikter.",varmeanlegg-oppbygning;varmeanlegg-ventiler;ekspansjonsanlegg,,Gå gjennom komponentene én om gangen og spør hva kunden merker hvis akkurat den svikter.
+innregulere-vannmengder,skill,"Bygge, trykkprøve og regulere varmeanlegg",Regulere vannmengdene i et varmeanlegg,"planlegge og beskrive innreguleringen av vannmengdene i et varmeanlegg: finne den beregnede vannmengden for hver krets, stille inn innregulerings- eller radiatorventilene etter produsentens tabell, kontrollere tur- og returtemperatur og justere til alle kretser får nok varme, og føre innstillingene i en protokoll.",innregulering;beregne-varmebehov,,"Du kan ikke se anlegget. La eleven bruke tabellen fra ventilprodusenten eller skolens oppgave, og spør hvilken krets hen begynner med, og hvorfor."
+anleggsvann,concept,Fylle og starte varmeanlegg,Vannkvalitet i varmeanlegg,"Anleggsvann: vannet som sirkulerer i varmeanlegget; det skiftes sjelden og må ha en kvalitet som ikke skader anlegget.
+Oksygen og korrosjon: oksygen i vannet, fra påfylling, luftlommer eller plastrør uten oksygensperre, gir korrosjon og rust i stålrør, radiatorer og kjeler, og slam som tetter ventiler og varmevekslere.
+Kalk: hardt vann kan felle ut kalk på varme flater, slik at varmeoverføringen blir dårligere.
+Avlufting: luft som slippes ut av anlegget gjennom lufteventiler ved fylling og oppstart, og ofte med en automatisk luftutskiller.
+Fyllingstrykk: anlegget fylles til et trykk som gir overtrykk også på det høyeste punktet, slik at luft ikke suges inn.",varmeanlegg-oppbygning;trykk,,"Spør hvorfor det er dårlig for anlegget å etterfylle mye nytt vann hver måned, og hva det tyder på."
+glykol,concept,Fylle og starte varmeanlegg,Glykol i varmeanlegg,"Glykol: en væske som blandes med vannet for å senke frysepunktet, brukt i anlegg og kretser som kan fryse, som solfangerkretser, kollektorslanger til varmepumper og anlegg i bygg som kan bli stående uten varme.
+Glykolblanding: blandingsforholdet må kontrolleres, fordi for lite glykol gir frostfare og mer glykol gir dårligere varmeoverføring og tyngre sirkulasjon.
+Glykol som avfall: glykol er helseskadelig og skal ikke tømmes i sluket, men leveres som farlig avfall.",anleggsvann,,"Spør hvorfor man ikke bare fyller alle varmeanlegg med glykol for å være sikker, og hva rørleggeren gjør med glykolen når anlegget tømmes."
+rate-korrosjon,concept,Fylle og starte varmeanlegg,Råte og korrosjon,"Råte: nedbrytning av tre og andre organiske materialer på grunn av soppangrep, som krever fukt over tid.
+Korrosjon: at metall løses opp ved elektrokjemiske reaksjoner; rust er korrosjon på jern og stål.
+Galvanisk korrosjon: korrosjon som oppstår når to ulike metaller er i kontakt med fukt, slik at det uedleste metallet tæres.",,,"Spør hvorfor stål og kobber i samme anlegg kan gi galvanisk korrosjon, og hvorfor oksygen i vannet gjør det verre."
+fylle-starte-anlegg,skill,Fylle og starte varmeanlegg,Fylle og starte et vannbårent varmeanlegg,"planlegge og beskrive fylling og oppstart av et vannbårent varmeanlegg: kontrollere at anlegget er trykkprøvd og ekspansjonskaret har riktig fortrykk, fylle og avlufte, sette riktig fyllingstrykk, starte pumpe og varmekilde, avlufte på nytt når anlegget er varmt, kontrollere trykk og temperatur og føre verdiene i en protokoll.",anleggsvann;ekspansjonsanlegg;trykkprove-anlegg,,"Du kan ikke se anlegget. La eleven lage en sjekkliste for oppstart, og spør hva hen gjør hvis trykket faller den første uka."
+drofte-vannkvalitet,skill,Fylle og starte varmeanlegg,Drøfte vannkvalitet og driftssikkerhet,"drøfte hvordan fylling, avlufting, vannkvalitet og eventuell glykol påvirker korrosjon, slam, varmeoverføring, støy og driftssikkerhet i et vannbårent anlegg, og hvilke kontroller som bør gjøres jevnlig.",anleggsvann;glykol;rate-korrosjon,,"Spør hva kunden merker når anlegget har luft eller slam, og hva det koster på lang sikt å ikke gjøre noe."
+fukt,concept,Isolering av varmeanlegg,"Relativ fuktighet, duggpunkt og kondens","Relativ fuktighet: hvor mye vanndamp lufta inneholder i forhold til det den maksimalt kan holde ved samme temperatur, oppgitt i prosent.
+Duggpunkt: temperaturen lufta må kjøles ned til for at vanndampen begynner å bli til vann.
+Kondens: vann som dannes når fuktig luft kjøles ned under duggpunktet, for eksempel på en kald flate inne i en vegg eller på et kaldt rør.",,,"Spør hvorfor kalde rør, som turledningen fra en bergvarmebrønn, kan få kondens, mens varme rør ikke får det."
+kondensisolering,concept,Isolering av varmeanlegg,Rørisolasjon og kondensisolering,"Rørisolasjon: varme- eller kuldeisolasjon av rør, for eksempel med mineralull eller skumplast.
+Kondensisolering: isolering av kalde rør og kanaler med et tett sjikt helt ut til overflaten, slik at fuktig luft ikke når den kalde flaten og kondenserer.",varmeisolasjon;fukt,,"Spør hvorfor isolasjonen på kalde rør i et varmepumpeanlegg må være tett helt ut, mens isolasjonen på varme rør skal hindre varmetap."
+isolasjonsmaterialer,concept,Isolering av varmeanlegg,Isolasjonsmaterialer,"Mineralull: glassull eller steinull, laget ved at glass eller stein smeltes og spinnes til fibre; isolerer mot varmetap og demper lyd, og tyngre plater tåler trykk.
+Ekspandert polystyren (EPS): en celleplast med mange små hulrom som gjør den lett og varmeisolerende.
+Cellegummi: et fleksibelt isolasjonsmateriale med lukkede celler, mye brukt på kalde rør.",,,"Spør hvilke materialer som brukes på varme rør i et fyrrom, og hvilke som brukes på kalde rør."
+kuldebro,concept,Isolering av varmeanlegg,Kuldebro,"Kuldebro: et parti av en isolert bygningsdel eller et anlegg som er vesentlig dårligere isolert enn resten, og som gir varmetap og kan gi kondens.",varmeisolasjon,,"Spør hvor det ofte blir hull i isolasjonen på et varmeanlegg, for eksempel ved ventiler, rørfester og gjennomføringer, og hva det gjør med varmetapet."
+varmetap-ror,concept,Isolering av varmeanlegg,Varmetap fra rør,"Varmetap fra rør: uisolerte varmerør avgir varme der den ikke trengs, for eksempel i kjeller, kryprom og sjakter; jo høyere vanntemperatur og jo lengre rør, jo større tap.
+Rørisolering: isolasjon rundt varmerør, med tykkelse valgt etter rørdimensjon og temperatur, slik at mer av varmen kommer fram til varmeavgiverne.",varmeisolasjon,,Spør hvorfor isolering av rørene i en kald kjeller både sparer energi og gjør at radiatorene lengst unna blir varmere.
+isolere-varmeanlegg,skill,Isolering av varmeanlegg,Isolere et varmeanlegg,"planlegge isolering av rørene i et varmeanlegg: velge isolasjonsmateriale og tykkelse til varme og kalde rør, isolere ventiler og bend uten åpninger, sørge for tette skjøter på kalde rør og følge produsentens anvisning.",varmetap-ror;kondensisolering;isolasjonsmaterialer,,"Du kan ikke se arbeidet. La eleven lage en plan for å isolere rørene i et fyrrom eller en teknisk sentral, og spør hvilke deler som er vanskeligst å få godt isolert."
+drofte-isolering-energi,skill,Isolering av varmeanlegg,Drøfte hvordan isolering kan spare energi,"drøfte hvordan ulike typer isolering av rør, utstyr og bygningskropp kan spare energi i et varmeanlegg, og vurdere kostnad, holdbarhet, kondensfare og brannegenskaper ved valg av isolasjon.",isolere-varmeanlegg;kuldebro,,"Spør hvor i et varmeanlegg en krone brukt på isolasjon gir mest igjen, og hvorfor."
+regulering,concept,Automatikk og styring,Regulering og styring,"Regulering: automatisk styring der en føler måler en verdi, for eksempel temperaturen, en regulator sammenligner den med ønsket verdi (settpunkt), og en ventil, pumpe eller varmekilde justeres slik at verdien holdes.
+Føler: en sensor som måler temperatur, trykk eller vannmengde og sender verdien til regulatoren.
+Settpunkt: den verdien regulatoren skal holde, for eksempel 21 °C i stua.",varmeanlegg-ventiler,,"Spør hva som er føleren, regulatoren og pådraget når en termostatisk radiatorventil holder temperaturen i et rom."
+termostat,concept,Automatikk og styring,Termostat,"Termostat: en regulator som slår av eller på, eller struper, varmen når temperaturen når en innstilt verdi.
+Mekanisk og elektronisk termostat: en mekanisk termostat bruker for eksempel en bimetallfjær eller en væske som utvider seg; en elektronisk bruker en temperaturføler og elektronikk.",regulering,,Spør hvorfor en radiator med termostatventil kan være kald selv om anlegget er varmt.
+utekompensering,concept,Automatikk og styring,Utekompensering,"Utekompensering: turtemperaturen ut til anlegget styres etter utetemperaturen, slik at vannet er varmt når det er kaldt ute og lunkent i mildvær; i et radiatoranlegg kan det være 80–90 °C de kaldeste dagene og 20–30 °C i milde perioder.
+Varmekurve: sammenhengen mellom utetemperatur og turtemperatur som regulatoren er stilt inn etter.
+Shunt: shuntventilen, styrt av regulatoren med en uteføler og en turføler, blander returvann inn i turvannet til temperaturen er riktig.",regulering;varmeanlegg-ventiler,,"Spør hva som skjer med varmefaktoren til en varmepumpe når varmekurven er stilt for høyt, og hvordan kunden merker at den er stilt for lavt."
+styringssystem,concept,Automatikk og styring,Styringssystemer for varmeanlegg,"Tidsstyring: anlegget senker temperaturen om natten eller når bygget står tomt, og hever den før folk kommer.
+Sentral driftskontroll (SD-anlegg): et dataanlegg i større bygg som overvåker og styrer varme, ventilasjon og annet teknisk utstyr fra ett sted, med alarmer og logging.
+Fjernstyring: mange varmepumper og regulatorer kan overvåkes og stilles inn med en app eller nettside.",regulering,,"Spør hvilke styringsmuligheter eleven har sett i praksisbedriften eller hjemme, og hvem som stiller dem inn."
+utforske-styring,skill,Automatikk og styring,Utforske automatikk og styring på et varmeanlegg,"utforske hvordan automatikken på et konkret varmeanlegg er bygd opp og fungerer: finne følere, regulator og pådrag, lese av varmekurve og settpunkter, forklare hva som skjer når utetemperaturen endrer seg, og vurdere om innstillingene gir god komfort og lavt energibruk.",utekompensering;termostat;styringssystem,,"Du kan ikke se anlegget. La eleven ta bilder av eller beskrive regulatoren og følerne på et anlegg på skolen, hjemme eller i praksisbedriften, eller bruke dokumentasjonen fra en produsent. Spør hva hen ville endret, og hvorfor."
+,resource,NDLA,Vannbårne varmeanlegg,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/vannbarne-varmeanlegg/c991961497,vannbaren-varme;varmeavgivere;varmeanlegg-oppbygning,,
+,resource,NDLA,Varmekilder i et vannbåret varmeanlegg,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/varmekilder-i-et-vannbaret-varmeanlegg/cba28ce5f9,varmekilder;varmepumpe;akkumulatortank,,
+,resource,NDLA,Energieffektivisering,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/energieffektivisering/eecdfce44a,energieffektivisering,,
+,resource,NDLA,Varmetap,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/varmetap/3db4acce0a,varmebehov;varmeisolasjon,,
+,resource,NDLA,Rør og rørdeler,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/ror-og-rordeler/f8b02f8e69,rormaterialer;ror-sammenfoyning,,
+,resource,NDLA,Kobberrør,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/kobberror/50f7fe7b7f,rormaterialer;lodding,,
+,resource,NDLA,Slik lodder du,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/slik-lodder-du/0c6c14425e,lodding;sveise-ror,,
+,resource,NDLA,HMS for rørleggeren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-rorleggeren/ade6cc4657,varme-arbeider,,
+,resource,NDLA,Trykk i vannrør,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/trykk-i-vannror/dcebb92040,trykk,,
+,resource,NDLA,Varme arbeider,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/varme-arbeider/c318a1d64e,tiltak-varme-arbeider;planlegge-varme-arbeider,,
+,resource,Store norske leksikon,Vannbåren varme,https://snl.no/vannb%C3%A5ren_varme,vannbaren-varme;akkumulatortank,,
+,resource,Store norske leksikon,Varmeanlegg,https://snl.no/varmeanlegg,vannbaren-varme;varmeanlegg-ventiler;utekompensering,,
+,resource,Store norske leksikon,Sentralvarme,https://snl.no/sentralvarme,varmeanlegg-oppbygning,,
+,resource,Store norske leksikon,Oppvarming av hus,https://snl.no/oppvarming_av_hus,varmekilder,,
+,resource,Store norske leksikon,Fjernvarme,https://snl.no/fjernvarme,varmekilder,,
+,resource,Store norske leksikon,Oljefyring,https://snl.no/oljefyring,varmekilder,,
+,resource,Store norske leksikon,Varmepumpe,https://snl.no/varmepumpe,varmepumpe,,
+,resource,Store norske leksikon,Varmefaktor,https://snl.no/varmefaktor,varmepumpe,,
+,resource,Store norske leksikon,Fornybar energi,https://snl.no/fornybar_energi,fornybare-varmekilder,,
+,resource,Store norske leksikon,Bioenergi,https://snl.no/bioenergi,fornybare-varmekilder,,
+,resource,Store norske leksikon,Solfanger,https://snl.no/solfanger,fornybare-varmekilder;akkumulatortank,,
+,resource,Store norske leksikon,Energieffektivisering,https://snl.no/energieffektivisering,energieffektivisering,,
+,resource,Store norske leksikon,Energiøkonomisering,https://snl.no/energi%C3%B8konomisering,energieffektivisering,,
+,resource,Store norske leksikon,Energimerking av bygninger,https://snl.no/energimerking_av_bygninger,energimerking,,
+,resource,Store norske leksikon,Kobber,https://snl.no/kobber,rormaterialer,,
+,resource,Store norske leksikon,Polyetylen,https://snl.no/polyetylen,rormaterialer,,
+,resource,Store norske leksikon,Lodding,https://snl.no/lodding,lodding;ror-sammenfoyning,,
+,resource,Store norske leksikon,Sveising,https://snl.no/sveising,sveising;ror-sammenfoyning;sveise-ror,,
+,resource,Store norske leksikon,Sveising av plast,https://snl.no/sveising_av_plast,sveising,,
+,resource,Store norske leksikon,Brann,https://snl.no/brann,brann,,
+,resource,Store norske leksikon,Brannvern,https://snl.no/brannvern,brann;vurdere-branntrygghet,,
+,resource,Store norske leksikon,Tegning – arkitektur,https://snl.no/tegning_-_arkitektur,tegningstyper,,
+,resource,Store norske leksikon,Isometrisk tegning,https://snl.no/isometrisk_tegning,rortegning,,
+,resource,Store norske leksikon,Varmeledning,https://snl.no/varmeledning,varmetransport,,
+,resource,Store norske leksikon,Konveksjon – fysikk,https://snl.no/konveksjon_-_fysikk,varmetransport,,
+,resource,Store norske leksikon,Varmeisolasjon,https://snl.no/varmeisolasjon,varmeisolasjon;varmetap-ror,,
+,resource,Store norske leksikon,U-verdi,https://snl.no/U-verdi,varmeisolasjon;varmebehov,,
+,resource,Store norske leksikon,Watt,https://snl.no/watt,varmeeffekt,,
+,resource,Store norske leksikon,Effekt – energi,https://snl.no/effekt_-_energi,varmeeffekt,,
+,resource,Store norske leksikon,Kilowattime,https://snl.no/kilowattime,varmeeffekt,,
+,resource,Store norske leksikon,Infiltrasjonstap,https://snl.no/infiltrasjonstap,varmebehov,,
+,resource,Store norske leksikon,Radiator,https://snl.no/radiator,varmeavgivere;varmeanlegg-oppbygning;varmeanlegg-ventiler,,
+,resource,Store norske leksikon,Gulv,https://snl.no/gulv,varmeavgivere,,
+,resource,Store norske leksikon,Kaldras,https://snl.no/kaldras,varmeavgivere,,
+,resource,Store norske leksikon,Varmeveksler,https://snl.no/varmeveksler,varmeanlegg-oppbygning,,
+,resource,Store norske leksikon,Trykk – fysikk,https://snl.no/trykk_-_fysikk,trykk,,
+,resource,Store norske leksikon,Bar – enhet for trykk,https://snl.no/bar_-_enhet_for_trykk,trykk,,
+,resource,Store norske leksikon,Ekspansjonsanlegg,https://snl.no/ekspansjonsanlegg,ekspansjon;ekspansjonsanlegg,,
+,resource,Store norske leksikon,Tilbakeslagsventil,https://snl.no/tilbakeslagsventil,sikkerhetsventil,,
+,resource,Store norske leksikon,Glykol,https://snl.no/glykol,glykol,,
+,resource,Store norske leksikon,Farlig avfall,https://snl.no/farlig_avfall,glykol,,
+,resource,Store norske leksikon,Korrosjon,https://snl.no/korrosjon,anleggsvann;rate-korrosjon,,
+,resource,Store norske leksikon,Galvanisk korrosjon,https://snl.no/galvanisk_korrosjon,rate-korrosjon,,
+,resource,Store norske leksikon,Kalk,https://snl.no/kalk,anleggsvann,,
+,resource,Store norske leksikon,Duggpunkt,https://snl.no/duggpunkt,fukt,,
+,resource,Store norske leksikon,Reguleringsteknikk,https://snl.no/reguleringsteknikk,regulering,,
+,resource,Store norske leksikon,Termostat,https://snl.no/termostat,termostat,,
+,resource,Store norske leksikon,Hussentral,https://snl.no/hussentral,styringssystem,,
+,resource,Store norske leksikon,Relativ fuktighet,https://snl.no/relativ_fuktighet,fukt,,
+,resource,Store norske leksikon,Kondens,https://snl.no/kondens,fukt;kondensisolering,,
+,resource,Store norske leksikon,Ekspandert plast,https://snl.no/ekspandert_plast,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Isolasjonsmaterialer,https://snl.no/isolasjonsmaterialer,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Mineralull,https://snl.no/mineralull,isolasjonsmaterialer,,
+,resource,Store norske leksikon,Rørisolasjon,https://snl.no/r%C3%B8risolasjon,kondensisolering,,
+,resource,Store norske leksikon,Kuldebro – bygningsteknikk,https://snl.no/kuldebro_-_bygningsteknikk,kuldebro,,
+,resource,Store norske leksikon,Kapillaritet,https://snl.no/kapillaritet,lodding,,
+,resource,Store norske leksikon,Råte,https://snl.no/r%C3%A5te,rate-korrosjon,,
+,resource,Store norske leksikon,Polypropylen,https://snl.no/polypropylen,rormaterialer,,
+,resource,Store norske leksikon,Brannslukkingsapparat,https://snl.no/brannslukkingsapparat,slokkeutstyr,,
+,resource,Store norske leksikon,Pulverslokker,https://snl.no/pulverslokker,slokkeutstyr,,
+,resource,Store norske leksikon,Projeksjonstegning,https://snl.no/projeksjonstegning,tegningstyper,,
+,resource,Store norske leksikon,Varmestråling,https://snl.no/varmestr%C3%A5ling,varmetransport,,

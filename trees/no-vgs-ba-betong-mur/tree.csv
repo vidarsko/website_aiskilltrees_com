@@ -1,0 +1,330 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Arbeid etter tegning og risikovurdering;Utstyr og verktøy;Arbeidsplattformer opptil ni meter;Målsatte skisser;Tegninger, akser og kotehøyder;Risikoutsatte arbeidssituasjoner;Betong- og mørtelproduksjon;Rehabilitering og eldre konstruksjoner;Avfall og gjenbruk;Materialer, kostnad og miljø;Forskaling;Armering;Betongkvaliteter, tilsetningsstoffer og herding;Overflatebehandling;Muring med tegl og blokk;Valg av mørtel;Avrettingsmasser;Flislegging;Regler for våtrom;Membran og rørgjennomføringer",,,
+,config,,title,Betong og mur,,,
+,config,,description,"Tegninger og utmåling, risikovurdering, arbeidsplattformer, betong- og mørtelproduksjon, forskaling, armering, betongkvaliteter og herding, overflatebehandling, muring, mørtel, avrettingsmasser, flislegging og våtrom — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-ba-betong-mur-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"betong og mur, programfag på Vg2 betong og mur (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"tror mer vann gir bedre betong; blander herding og tørking; tror betong tåler strekk like godt som trykk; legger armeringen rett mot forskalingen; blander tradisjonell forskaling og systemforskaling; tror sterkest mulig mørtel alltid er best, også i gammel mur; blander liggefuge og stussfuge; tror avrettingsmasse er et slitelag; tror våtromsnormen er en lov; blander membran og flis som vanntett sjikt; eller tror et underlag som ser fint ut, er godt nok for flis",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 betong og mur og har betong og mur som ett av to programfag, ved siden av dokumentasjon og kommunikasjon. Hent eksemplene fra yrkene programområdet fører til, betongfaget og murer- og flisleggerfaget, gjerne fra elevens egen praksisbedrift (yrkesfaglig fordypning). Faget vurderes med standpunktkarakter, og alle elevene skal opp til en lokal tverrfaglig praktisk eksamen i de to programfagene, med forberedelsesdel. Praktiske mål, som å forskale, armere, støpe, mure, pusse, flislegge og legge membran, kan ikke gjøres i samtalen: la eleven planlegge, velge materialer og metode, risikovurdere, vurdere kvaliteten og dokumentere, og lat aldri som du kan se eleven arbeide. Lover, forskrifter, normer og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Arbeidstilsynet, Direktoratet for byggkvalitet, våtromsnormen og produsentens anvisninger, før de brukes på en ekte arbeidsplass. Mange begreper, som risikovurdering, stillas, tegninger, målestokk, datablad og kildesortering, er repetisjon fra Vg1-fagene arbeidsmiljø og dokumentasjon og praktisk yrkesutøvelse, og noen, som geometriske beregninger og lavkarbonbetong, går også igjen i programfaget dokumentasjon og kommunikasjon: ta utgangspunkt i det eleven kan, og gå dypere der målene i dette faget ber om det. Noen elever kommer fra Vg1 studiespesialisering og har ikke hatt bygg- og anleggsteknikk på Vg1: forklar da grunnbegrepene fra start.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 betong og mur",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,BMO2Z02,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,betong og mur; bygg- og anleggsteknikk; BA; programfag Vg2; BMO2Z02; betongfaget; murer- og flisleggerfaget; tegning; akse; kotehøyde; utsetting; risikovurdering; stillas; arbeid i høyden; betong; sement; v/c-tall; lavkarbonbetong; rehabilitering; karbonatisering; kalkmørtel; forskaling; systemforskaling; armering; overdekning; betongkvalitet; tilsetningsstoffer; herding; puss; teglstein; lettklinkerblokk; forband; mørtel; avrettingsmasse; flis; våtrom; våtromsnormen; membran; sluk; mansjett,,,
+,config,,updated,2026-12-09,,,
+tegninger-beskrivelser,concept,Arbeid etter tegning og risikovurdering,Arbeidstegning og arbeidsbeskrivelse,"Arbeidstegning: tegning med alle mål som trengs for å utføre arbeidet, vanligvis plan, snitt og fasade i målestokk 1:50.
+Arbeidsbeskrivelse: tekst som sier hvilke materialer som skal brukes, hvordan arbeidet skal utføres og hvilke krav resultatet skal oppfylle.",,,"Spør hva arbeidsbeskrivelsen sier som tegningen ikke sier, for eksempel betongkvalitet, armering eller hvilken mørtel og flis som skal brukes."
+risiko,concept,Arbeid etter tegning og risikovurdering,"Fare, risiko, sannsynlighet og konsekvens","Fare: noe som kan føre til skade på mennesker, miljø eller materiell, for eksempel et fallsted, en kjemikalie eller en roterende maskin.
+Risiko: at uønskede hendelser kan inntreffe og få negative konsekvenser, f.eks. for liv og helse, miljø eller økonomiske verdier. Risikoen vurderes ut fra hvor sannsynlig hendelsen er og hvor alvorlige konsekvensene kan bli.
+Sannsynlighet: hvor trolig det er at hendelsen skjer.
+Konsekvens: hva hendelsen fører til, og hvor alvorlig det blir.",,,"Bruk farer fra betong og mur: en forskaling som gir etter, sementsprut i øyet, en tung blokk, støv fra kapping."
+risikovurdering,concept,Arbeid etter tegning og risikovurdering,Risikovurdering,"Risikovurdering: risikoanalyse og risikoevaluering til sammen, altså en gjennomgang av hva som kan skje, hvorfor, hvor sannsynlig og alvorlig det er, og om risikoen er så høy at det trengs tiltak som forebygger hendelsen eller begrenser skadene. I dagligtale brukes ordene risikoanalyse og risikovurdering ofte om hverandre.",risiko,,Spør hva som må vurderes før en vegg skal støpes med betongpumpe.
+risikomatrise,concept,Arbeid etter tegning og risikovurdering,Risikomatrise,"Risikomatrise: et skjema med sannsynlighet på den ene aksen og konsekvens på den andre, der hver fare plasseres i grønt, gult eller rødt felt etter hvor stor risikoen er.",risiko,,La eleven plassere tre farer fra en murjobb i matrisen og begrunne plasseringen.
+tiltak-forebygge,concept,Arbeid etter tegning og risikovurdering,Forebyggende og skadebegrensende tiltak,"Forebyggende tiltak: tiltak som gjør det mindre sannsynlig at en uønsket hendelse skjer, som rekkverk, sikring av last eller opplæring.
+Skadebegrensende tiltak: tiltak som gjør konsekvensen mindre hvis hendelsen skjer, som personlig verneutstyr, slokkeutstyr og førstehjelpsutstyr.
+Kollektiv sikring foran personlig: tiltak som beskytter alle, som rekkverk og stillas, skal velges før personlig verneutstyr, som sele (forskrift om utførelse av arbeid § 17-6).",risiko,,"Spør hvilke tiltak som hindrer at forskalingen gir etter under støp, og hvilke som begrenser skaden hvis det skjer."
+gjennomfore-risikovurdering,skill,Arbeid etter tegning og risikovurdering,Gjennomføre en risikovurdering av et arbeidsoppdrag,"kartlegge farene i et konkret arbeidsoppdrag, vurdere sannsynlighet og konsekvens for hver fare i en risikomatrise og foreslå forebyggende og skadebegrensende tiltak.",risikovurdering;risikomatrise;tiltak-forebygge,,"La eleven risikovurdere et eget arbeidsoppdrag, for eksempel muring av en grunnmur eller flislegging av et bad."
+arbeide-etter-tegning,skill,Arbeid etter tegning og risikovurdering,Planlegge et arbeid i betong eller mur og flis etter tegning og beskrivelse,"planlegge et arbeid i betong eller mur og flis etter tegning og beskrivelse: lese ut mål og krav, sette opp rekkefølge, materialer og utstyr, risikovurdere oppdraget og kontrollere resultatet mot tegningen.",tegninger-beskrivelser;gjennomfore-risikovurdering,,"Du kan ikke se eleven arbeide. Gi eleven en enkel tegning og beskrivelse, for eksempel av en støttemur eller en badvegg. La hen sette opp arbeidsplanen og spør hvordan hen kontrollerer at resultatet stemmer med tegningen."
+vedlikehold-utstyr,concept,Utstyr og verktøy,Vedlikehold av maskiner og verktøy,"Vedlikehold: rengjøring, smøring, sliping, kontroll og utskifting av slitedeler, gjort etter produsentens bruksanvisning, slik at maskiner og verktøy er sikre og gir god kvalitet.
+Bruksanvisning: produsentens anvisning for sikker bruk og vedlikehold, som skal følge med maskinen og følges.",,,Spør hva som skjer med en betongblander eller en murerskje som ikke rengjøres etter bruk.
+verktoy-betong-mur,concept,Utstyr og verktøy,Utstyr og verktøy i betong og mur,"Betongvibrator (stavvibrator): vibrerende stav som stikkes ned i fersk betong for å få ut luft og fylle forskalingen.
+Betongblander og sementblander: roterende blander for betong og mørtel på byggeplassen.
+Glattemaskin: maskin med roterende blader som glatter overflaten på betonggulv.
+Pussemaskin: maskin som blander og sprøyter puss eller mørtel på vegg.
+Fliskutter og kappemaskin: verktøy som kutter flis, stein og betong; kapping i betong og stein gir mye støv og må gjøres med vann eller avsug.
+Murerskje, brett og murersnor: håndverktøy for å legge mørtel, glatte og holde skiftene rette.",,,"Spør hvilket verktøy eleven bruker til en betongplate, en blokkvegg og et flislagt bad, og hvilket av dem som er farligst."
+velge-vedlikeholde-verktoy,skill,Utstyr og verktøy,"Velge, bruke og vedlikeholde utstyr og verktøy","velge utstyr og verktøy til et produkt i betong, mur eller flis, bruke det etter bruksanvisningen og vedlikeholde det, og vurdere hva feilbruk og dårlig vedlikehold fører til for sikkerhet, kvalitet og kostnader.",vedlikehold-utstyr;verktoy-betong-mur,,"Du kan ikke se eleven arbeide. Spør hva som kan skje hvis vibratoren holdes for lenge på ett sted, eller hvis bladet på kappemaskinen er slitt eller feil type."
+arbeid-i-hoyden,concept,Arbeidsplattformer opptil ni meter,Arbeid i høyden og fallsikring,"Arbeid i høyden: arbeid der det er fare for at personer eller gjenstander faller ned, og som krever risikovurdering før start (forskrift om utførelse av arbeid § 17-1).
+Kollektiv fallsikring: sikring som beskytter alle som arbeider på stedet, som rekkverk, stillas og arbeidsplattform; den skal prioriteres foran personlig fallsikringsutstyr som sele og line.",tiltak-forebygge,,"Spør hvorfor rekkverk på stillaset skal velges før sele, og når sele likevel trengs."
+stillas-plattform,concept,Arbeidsplattformer opptil ni meter,"Stillas, arbeidsplattform og stige","Stillas: en midlertidig konstruksjon som brukes som arbeidsplattform og tilkomst ved arbeid i høyden; vanligst er systemstillas og rør- og koplingsstillas, i tillegg rullestillas.
+Arbeidsplattform: et sikkert arbeidsgulv for arbeid i høyden, for eksempel stillas, rullestillas eller lift.
+Stige: brukes til tilkomst og kortvarig arbeid, og skal stå stødig på fast underlag slik at man har sikkert grep hele tiden.",arbeid-i-hoyden,,"Spør hvilken arbeidsplattform eleven ville valgt for å mure en fasade i tre etasjer, og for å pusse et tak inne."
+regler-stillas,fact,Arbeidsplattformer opptil ni meter,Regler for stillas,"opplæring: egne krav for montering, demontering, endring og kontroll av stillas med øverste gulv fra 2 m til 5 m, fra 5 m til 9 m og fra 9 m, og brukerne skal ha opplæring i bruken
+kontroll: før stillaset tas i bruk, jevnlig under bruk, etter uvær og etter at det har stått ubrukt en uke eller mer
+skilt på stillaset: eier, stillasbygger, tillatte laster, kontaktperson og siste kontroll
+fallsikring: kollektiv fallsikring skal prioriteres foran personlig fallsikringsutstyr
+læreplanene: arbeidsplattformer opp til 5 m på Vg1, og opptil 9 m på Vg2 betong og mur og Vg2 tømrer",stillas-plattform,,Reglene står i forskrift om utførelse av arbeid og kan endres; be eleven sjekke gjeldende regler hos Arbeidstilsynet. Spør hvilken opplæring eleven trenger for å montere et stillas på 7 meter.
+belastning-stillas,concept,Arbeidsplattformer opptil ni meter,Belastning på stillas,"Belastningsklasse: klasse som viser hvor mye last stillasgulvet er laget for å tåle; murere og betongarbeidere trenger ofte høyere klasse enn malere, fordi stein, blokk og mørtel er tunge.",stillas-plattform,,"Spør hvor mange paller med blokk og hvor mye mørtel eleven kan sette på et stillasgulv, og hvor hen finner svaret."
+montere-plattform-9m,skill,Arbeidsplattformer opptil ni meter,Planlegge montering og bruk av en arbeidsplattform opptil ni meter,"planlegge montering og bruk av et stillas eller en annen arbeidsplattform opptil ni meter etter monteringsanvisningen: underlag, forankring til veggen, rekkverk og fotlist, tilkomst og last, kontroll før bruk og skilting.",regler-stillas;belastning-stillas,,Du kan ikke se eleven arbeide. La eleven sette opp rekkefølgen for montering av et systemstillas langs en vegg og spør hva hen kontrollerer før noen går opp.
+tiltak-hoyden,skill,Arbeidsplattformer opptil ni meter,Iverksette tiltak mot risiko ved arbeid i høyden,"finne farene ved et arbeid i høyden, som fall fra kanten, fallende gjenstander og velt, og velge tiltak i riktig rekkefølge: kollektiv sikring først, så personlig fallsikring.",montere-plattform-9m;gjennomfore-risikovurdering,,Beskriv et stillas der én rekkverksplanke er fjernet for å heise opp blokker. La eleven vurdere det og si hva hen gjør.
+tegningstyper,concept,Målsatte skisser,"Plan, snitt, fasade og detalj","Plantegning: viser bygget ovenfra som et vannrett snitt, med vegger, åpninger og mål.
+Snitt: viser bygget som om det er skåret loddrett gjennom, slik at lagene i konstruksjonen synes.
+Fasade: viser bygget utenfra rett forfra, uten perspektiv.
+Detaljtegning: viser en liten del, som en sammenføyning, i stor målestokk.",,,"Spør hvilken tegning eleven trenger for å se tykkelsen på en vegg, og hvilken for å se hvordan en trapp er bygget opp."
+malestokk,concept,Målsatte skisser,Målestokk på tegninger,Målestokk: forholdet mellom en lengde på tegningen og den virkelige lengden; 1:50 betyr at 1 cm på tegningen er 50 cm i virkeligheten.,,,La eleven regne om mellom tegning og virkelighet i 1:50 og 1:20.
+tegne-malsatt-skisse,skill,Målsatte skisser,Tegne en målsatt skisse,"tegne en skisse for hånd eller digitalt av en konstruksjon eller arbeidsoperasjon, med alle nødvendige mål og riktig målsetting.",tegningstyper;malestokk,,"La eleven beskrive en målsatt skisse av en fundamentsåle eller en nisje i en flislagt vegg: hvilke mål som må med, og hvor de står."
+drofte-losninger,skill,Målsatte skisser,Drøfte ulike løsninger ut fra skisser,"lage skisser av to eller flere løsninger på samme oppgave, for eksempel en støttemur i betong og en i blokk, og drøfte fordeler og ulemper ut fra styrke, utseende, tid, pris og miljø.",tegne-malsatt-skisse,,"La eleven sammenligne to løsninger og spør hva som avgjør valget for kunden, og hva som avgjør det for fagarbeideren."
+utsetting,concept,"Tegninger, akser og kotehøyder","Kotehøyde, akse og utsetting","Kotehøyde: høyden til et punkt over et fast nullnivå, for eksempel havnivå eller et fastmerke på byggeplassen, oppgitt på tegningen.
+Akse: en rett referanselinje på tegningen som mål settes ut fra.
+Nivellering: nøyaktig måling av høydeforskjeller mellom punkter med et nivellerinstrument eller en laser.
+Utsetting: å overføre punkter, linjer, høyder og vinkler fra tegningen til terrenget eller bygget.",tegninger-beskrivelser,,"Spør hvordan eleven finner riktig høyde for toppen av en grunnmur når tegningen sier kote +101,50."
+maleutstyr,concept,"Tegninger, akser og kotehøyder",Måleutstyr for utmåling,"Linjelaser: laser som projiserer rette linjer på vegg og gulv, brukt til å sette ut lodd og vater innendørs.
+Roterende laser: laser som roterer og lager et vannrett plan over hele arbeidsplassen, brukt til å sette ut høyder.
+Nivellerkikkert og stang: instrument som måler høydeforskjeller ved at man leser av en målestang gjennom kikkerten.",utsetting,,"Spør hvilket utstyr eleven ville brukt for å sette ut høyden på en gulvstøp, og for å sette en rett linje for første skift med flis."
+gjore-utmaling,skill,"Tegninger, akser og kotehøyder",Gjøre utmålinger i aksesystem og med kotehøyder,"lese akser og kotehøyder på en tegning, regne ut mål og høyder fra akser og fastmerke, sette dem ut på byggeplassen og kontrollere dem.",maleutstyr,,Du kan ikke se eleven arbeide. Gi eleven en tegning med to akser og en kotehøyde for toppen av en såle. La hen forklare trinn for trinn hvordan målene settes ut og kontrolleres.
+datablad,concept,Risikoutsatte arbeidssituasjoner,Sikkerhetsdatablad og produktdatablad,"Sikkerhetsdatablad: et dokument fra leverandøren, på norsk og med 16 faste punkter, som forteller hvilke farer produktet har, hvordan det skal brukes, lagres og kastes, hvilket verneutstyr som trengs, og hva man gjør ved uhell. Det skal være tilgjengelig på arbeidsplassen.
+Produktdatablad: leverandørens tekniske opplysninger om hvordan et produkt skal brukes, som forbruk, underlag, blandingsforhold og tørketid.
+Stoffkartotek: virksomhetens samling av sikkerhetsdatabladene for alle farlige kjemikalier den bruker.",,,Spør hva sikkerhetsdatabladet for en sekk fliselim eller sement sier om verneutstyr og førstehjelp.
+kjemisk-helsefare,concept,Risikoutsatte arbeidssituasjoner,Kjemisk helsefare i bygg og anlegg,"Løsemiddelskade: varig skade på hjernen og nervesystemet etter lang tids innånding av organiske løsemidler, for eksempel fra maling, lim og rengjøringsmidler.
+Kontaktallergi: allergisk reaksjon i huden etter kontakt med et stoff, for eksempel epoksy, isocyanater eller sement.
+Asbest: fibrige mineraler som ble brukt i eldre bygningsmaterialer; asbeststøv kan gi kreft og ble forbudt i Norge i 1985.",datablad,,"Spør hvorfor betongarbeidere og murere kan få eksem av sement, og hva hansker og hudpleie har med det å gjøre."
+kvartsstov,concept,Risikoutsatte arbeidssituasjoner,Kvartsstøv og silikose,"Kvartsstøv: fint støv av krystallinsk kvarts som dannes når betong, stein, puss og flis kappes, slipes eller bores.
+Silikose (steinlunge): varig lungesykdom som kommer av å puste inn kvartsstøv over lang tid.",kjemisk-helsefare,,"Spør hvordan støvet kan holdes nede når en betongvegg skal kappes: vann, avsug, støvsuger med riktig filter og åndedrettsvern."
+personlig-verneutstyr,concept,Risikoutsatte arbeidssituasjoner,Personlig verneutstyr,"Personlig verneutstyr: utstyr som bæres eller holdes av en person for å beskytte mot farer. Det er det siste tiltaket, når farene ikke kan fjernes eller reduseres nok på andre måter. Arbeidsgiveren skal stille det til rådighet og gi opplæring, og det skal være CE-merket og ha bruksanvisning på norsk. Eksempler er hjelm, vernesko, hansker, vernebriller, hørselvern, åndedrettsvern, verneklær og fallsikringsutstyr.
+Hørselvern: propper eller klokker som hindrer sterk lyd i å nå det indre øret.",tiltak-forebygge,,"Spør hvilket verneutstyr eleven trenger når hen kapper flis med kappemaskin, og når hen støper med fersk betong."
+sikre-risikoutsatt,skill,Risikoutsatte arbeidssituasjoner,Vurdere risiko og sikre en risikoutsatt arbeidssituasjon,"vurdere risikoen i en risikoutsatt arbeidssituasjon i betong og mur, som støp med pumpe, kapping i betong, tunge løft og arbeid med sement og lim, og sikre den etter gjeldende regelverk.",gjennomfore-risikovurdering;kvartsstov;personlig-verneutstyr;datablad,,"Du kan ikke se eleven arbeide. Velg en situasjon, for eksempel saging av en døråpning i en betongvegg. La eleven finne farene og ordne tiltakene fra de som fjerner faren til verneutstyr."
+betong-mortel,concept,Betong- og mørtelproduksjon,"Betong, mørtel og armering","Betong: et byggemateriale av sement, vann og tilslag av sand og stein, som herder når sementen reagerer med vannet.
+Mørtel: en blanding av bindemiddel, tilslag og vann som brukes til muring, pussing, flislegging og reparasjon.
+Armering: stål, oftest kamstål, som støpes inn i betong eller mures inn for at konstruksjonen skal tåle strekkrefter.",,,"Spør hva som er forskjellen på betong og mørtel, og hva de brukes til."
+betong-sammensetning,concept,Betong- og mørtelproduksjon,Betongens sammensetning,"Sement: bindemiddel som herder når det blandes med vann.
+Tilslag: sand og stein som utgjør det meste av betongen; største korn skal være mindre enn en fjerdedel av konstruksjonens minste mål og høyst 40 mm, og i armert betong mindre enn den frie avstanden mellom armeringsstengene.
+V/c-tall (vann-sement-forhold): forholdet mellom vekten av vann og sement; lavere v/c-tall gir sterkere og tettere betong, men vanskeligere å støpe.",betong-mortel,,Spør hva som skjer med styrken hvis noen heller ekstra vann i betongen for å gjøre den lettere å støpe.
+produksjonsmetoder,concept,Betong- og mørtelproduksjon,Metoder for betong- og mørtelproduksjon,"Fabrikkbetong: betong som blandes på en betongfabrikk og kjøres til byggeplassen i bil med roterende trommel.
+Byggeplassblanding: betong eller mørtel som blandes i blander på byggeplassen.
+Tørrbetong og tørrmørtel: ferdig blandet tørrstoff i sekk eller silo, der bare vann tilsettes på stedet; gir et sikrere resultat enn å blande selv.
+Frifallsblander og tvangsblander: blandere med horisontal og vertikal akse; tvangsblanding gir den jevneste betongen.",betong-sammensetning,,"Spør når det lønner seg å bestille fabrikkbetong, og når tørrbetong i sekk er best."
+miljoavtrykk,concept,Betong- og mørtelproduksjon,Miljøavtrykk og klimagassutslipp,"Miljøavtrykk: den samlede belastningen et produkt eller et arbeid gir på miljøet gjennom hele livsløpet, fra produksjon og transport av materialene til bruk og avfall.
+Klimagassutslipp: utslipp av gasser som CO2 som forsterker drivhuseffekten; i bygg og anlegg kommer mye fra produksjon av materialer som sement og stål, og fra maskiner og transport.",,,"Spør hvor utslippene fra en betongstøp kommer fra: sementen, armeringen, transporten eller maskinene."
+lavkarbonbetong,concept,Betong- og mørtelproduksjon,Lavkarbonbetong og sement,"Sement: bindemiddelet i betong og mørtel; produksjonen gir store CO₂-utslipp, i snitt 0,5–0,6 tonn CO₂ per tonn sement, både fra brenning av kalkstein og fra ovnene.
+Lavkarbonbetong: betong med lavere klimagassutslipp enn vanlig betong, oftest fordi noe av sementen er byttet ut med andre bindemidler, som flygeaske eller slagg.",miljoavtrykk;betong-sammensetning,,"Spør hvorfor sementen står for det meste av utslippet fra betong, og hva en betongarbeider kan gjøre for å redusere det."
+reflektere-produksjon,skill,Betong- og mørtelproduksjon,Reflektere over miljø og energi i betong- og mørtelproduksjon,"gjøre rede for metoder for betong- og mørtelproduksjon og reflektere over hva som påvirker miljøet og energibruken, som sementmengde, lavkarbonbetong, transportavstand, svinn, oppvarming og tildekking om vinteren.",produksjonsmetoder;lavkarbonbetong,,"La eleven sammenligne en vinterstøp og en sommerstøp av samme plate. Spør hvor energien går, og hva som kan spares."
+rehabilitering,concept,Rehabilitering og eldre konstruksjoner,Rehabilitering og restaurering,"Rehabilitering: arbeid som setter en eksisterende bygning eller bygningsdel i brukbar stand eller moderniserer den, for eksempel betongrehabilitering og fasaderehabilitering.
+Restaurering: å føre en bygning tilbake til en tidligere tilstand og bevare de opprinnelige eller historiske kvalitetene.",,,"Spør om det er rehabilitering eller restaurering å reparere en skadet betongbalkong, og å legge om en teglfasade fra 1890 med samme slags mørtel."
+karbonatisering,concept,Rehabilitering og eldre konstruksjoner,Karbonatisering og armeringskorrosjon,"Karbonatisering: at kalsiumhydroksid i betong reagerer med karbondioksid i luften, slik at pH synker fra rundt 13 til rundt 9.
+Armeringskorrosjon: når betongen rundt armeringen er karbonatisert, kan armeringen ruste; rusten tar mer plass og sprenger av betongen over armeringen.",betong-mortel,,"Spør hvorfor eldre betongbalkonger ofte har avskalling og synlig rusten armering, og hva overdekningen har med det å gjøre."
+kulturarv-byggeskikk,concept,Rehabilitering og eldre konstruksjoner,"Byggeskikk, kulturminne, fredet og vernet","Byggeskikk: måten det har vært bygget på over tid på et bestemt sted, med typiske materialer, former og teknikker.
+Kulturminne: spor etter menneskelig virksomhet i fysiske miljøer, som eldre hus og anlegg.
+Fredet: vernet etter kulturminneloven, enten automatisk fordi kulturminnet er eldre enn 1537 (samiske fra 1917 eller eldre), eller ved særskilt vedtak; inngrep krever tillatelse fra kulturminnemyndighetene.
+Vernet (regulert til bevaring): bevart gjennom kommunens planer etter plan- og bygningsloven; vernet er svakere enn fredning.",,,Spør hva eleven må finne ut før hen reparerer en murvegg på et gammelt hus: er det fredet eller vernet?
+eldre-konstruksjoner,concept,Rehabilitering og eldre konstruksjoner,Egenskaper ved eldre mur- og betongkonstruksjoner,"Kalkmørtel: mørtel med kalk som eneste bindemiddel, som var enerådende før sementen kom; den er mykere og mindre fast enn sementmørtel.
+Hydraulisk kalk: kalk som herder både med vann og med karbondioksid fra luften, og som brukes i økende grad til å utbedre pussede overflater.
+Massiv teglmur: vegg av helsteins tegl i forband, uten hulrom og isolasjon.
+Eldre betong: kan ha lite overdekning og være karbonatisert, slik at armeringen ruster.",kulturarv-byggeskikk;karbonatisering,,Spør hvorfor en sterk sementmørtel kan gjøre skade når den brukes til å reparere en gammel teglmur med kalkmørtel.
+rehabilitere-betong,skill,Rehabilitering og eldre konstruksjoner,Planlegge reparasjon av en betongkonstruksjon,"planlegge reparasjon av en skadet betongkonstruksjon: kartlegge skaden, fjerne løs betong, rense og beskytte armeringen, påføre reparasjonsmørtel og etterbehandle.",karbonatisering;eldre-konstruksjoner,,Du kan ikke se eleven arbeide. Beskriv en balkong med avskalling langs kanten. La eleven sette opp arbeidet trinn for trinn og spør hvorfor det ikke er nok å bare pusse over skaden.
+rehabilitere-mur,skill,Rehabilitering og eldre konstruksjoner,Planlegge rehabilitering av murverk,"planlegge rehabilitering av murverk, som omfuging og utskifting av skadet stein og puss, med materialer som passer til den eldre konstruksjonen.",eldre-konstruksjoner,,"Spør hvordan eleven finner ut hvilken mørtel den gamle muren er murt med, og hvorfor det betyr noe for valget av ny."
+kildesortering,concept,Avfall og gjenbruk,Kildesortering og byggavfall,"Kildesortering: å sortere avfallet etter type der det oppstår, slik at mest mulig kan gjenvinnes.
+Byggavfall: avfall fra bygging, rehabilitering og riving, som trevirke, gips, metall, betong, plast, isolasjon og farlig avfall.",,,"Spør hvilke avfallstyper som oppstår på et murer- eller betongoppdrag: betong, tegl, forskalingsmaterialer, emballasje, armeringsrester, sekker."
+farlig-avfall,concept,Avfall og gjenbruk,Farlig avfall,"Farlig avfall: avfall som inneholder helse- eller miljøfarlige stoffer og kan gi alvorlig forurensning eller skade på mennesker og dyr. Det skal ikke blandes med annet avfall, men samles, merkes og leveres til godkjent mottak, og reglene står i avfallsforskriften. Eksempler er rester av maling, lim og løsemidler, trykkimpregnert trevirke og asbest.",kildesortering,,"Spør hvilket farlig avfall som kan oppstå, for eksempel rester av lim, membran og forskalingsolje, eller asbest og PCB ved rehabilitering."
+avfallshierarki,concept,Avfall og gjenbruk,Avfallshierarkiet: ombruk og gjenvinning,"Avfallshierarkiet: rekkefølgen avfall bør behandles i, fra best til dårligst: avfallsreduksjon, ombruk, materialgjenvinning, energiutnyttelse og deponering.
+Ombruk (gjenbruk): at produkter eller materialer brukes på nytt, for eksempel dører, tegl eller bjelker fra riving.
+Gjenvinning: at avfall bearbeides til nye materialer eller brukes til energi.",kildesortering,,"Spør hvordan tegl og forskaling kan brukes om igjen, og hva knust betong kan brukes til."
+avfallsplan,concept,Avfall og gjenbruk,Avfallsplan,"Avfallsplan: en plan for et byggetiltak som viser hvilke typer og mengder avfall som vil oppstå, og hvordan de skal håndteres; større tiltak må ha en slik plan og en sluttrapport etter byggteknisk forskrift.",kildesortering,,"Tallene i TEK17 kan endres. Spør om et bad som rehabiliteres i en enebolig trenger avfallsplan, og hvorfor eller hvorfor ikke."
+kildesortere-avfall,skill,Avfall og gjenbruk,Kildesortere avfall fra et arbeidsoppdrag,"sortere avfallet fra et konkret arbeidsoppdrag i riktige avfallstyper, skille ut farlig avfall, forklare hvor hver type skal leveres og hva feilhåndtering fører til (spredning av miljøgifter, tapt gjenvinning, bot og ekstra kostnader).",kildesortering;farlig-avfall,,Bruk avfallet fra rehabilitering av et bad. La eleven sortere det og si hvor hver type leveres.
+vurdere-gjenbruk,skill,Avfall og gjenbruk,Vurdere gjenbruk av materialer,"vurdere om materialer fra riving og rehabilitering, som tegl, blokk, forskalingsmaterialer og knust betong, kan brukes om igjen, og hva som må til for at det er trygt og lønnsomt.",avfallshierarki;kildesortere-avfall,,"Spør hva som må sjekkes før gammel tegl kan mures inn igjen, og hvorfor knust betong kan brukes som fyllmasse men ikke alltid som tilslag i ny betong."
+geometriske-beregninger,concept,"Materialer, kostnad og miljø",Geometri for betong og mur,"Areal: hvor stor en flate er, for eksempel lengde ganger bredde for et rektangel, målt i m².
+Volum: hvor mye en figur rommer, for eksempel lengde ganger bredde ganger høyde for en støp, målt i m³.
+Pytagoras' setning: i en rettvinklet trekant er kvadratet på hypotenusen lik summen av kvadratene på de to andre sidene; brukes til å sjekke at et hjørne er rett med 3-4-5-metoden.
+Svinn: den delen av materialet som går tapt underveis, f.eks. kapp, skader og feilkutt, og som legges til når man bestiller.",malestokk,,"La eleven regne volumet av en fundamentsåle på 12 m × 0,6 m × 0,3 m, og spør hvordan hen sjekker at hjørnene på forskalingen er rette."
+beregne-materialer,skill,"Materialer, kostnad og miljø",Beregne materialmengder fra tegning,"beregne lengder, areal og volum fra en tegning, legge til svinn og sette opp en materialliste med mengder.",tegninger-beskrivelser;geometriske-beregninger,,"La eleven regne ut betong i m³ for en plate, eller antall blokker, mørtel og flis for en vegg, med svinn."
+vurdere-materialbruk,skill,"Materialer, kostnad og miljø","Vurdere materialer og utstyr ut fra kostnad, tid og miljø","vurdere valg av materialer og utstyr til et oppdrag ut fra kostnader, tidsbruk og miljøbelastning, for eksempel plassstøpt betong mot blokk eller systemforskaling mot tradisjonell forskaling.",beregne-materialer;miljoavtrykk,,"La eleven sammenligne to løsninger for samme vegg i en tabell med pris, timer og utslipp, og spør hva hen ville anbefalt."
+forskaling,concept,Forskaling,Forskaling,"Forskaling: former som betongen støpes i, laget av tre, finér, stål, aluminium eller plast og bygd opp av forskalingshud støttet av bjelker, avstivere og stag.
+Vertikal forskaling: forskaling til vegger og søyler, som må tåle sidetrykket fra betongen.
+Horisontal forskaling: forskaling til dekker og bjelker, som må bære vekten av betong og armering.",tegninger-beskrivelser,,"Spør hva forskalingen til en vegg og til et dekke må tåle, og hva som skjer hvis den ikke gjør det."
+stopetrykk,concept,Forskaling,Støpetrykk,"Støpetrykk: trykket fersk betong gir mot forskalingen; det blir større jo høyere og raskere man støper, og når betongen vibreres.",forskaling,,"Spør hvorfor en vegg ikke bør fylles helt opp på kort tid, og hva stagene i en veggforskaling gjør."
+systemforskaling,concept,Forskaling,Tradisjonell forskaling og systemforskaling,"Tradisjonell forskaling: forskaling som bygges på stedet av trelast og plater, tilpasset hver konstruksjon.
+Systemforskaling: ferdige forskalingselementer av stål, aluminium eller plast med tilhørende låser og stag, som monteres, demonteres og brukes om igjen mange ganger.
+Glideforskaling: forskaling som løftes kontinuerlig med jekker mens det støpes, brukt til høye konstruksjoner som siloer.",forskaling,,"Spør hvorfor systemforskaling lønner seg på et boligprosjekt med mange like vegger, men ikke nødvendigvis til én trapp."
+bygge-forskaling,skill,Forskaling,Planlegge bygging av forskaling,"planlegge bygging av forskaling til et fundament, en vegg eller et dekke etter tegning: mål, avstivning og stag, åpninger og utsparinger, tetting og kontroll av lodd, vater og mål før støp.",forskaling;stopetrykk;utsetting,,Du kan ikke se eleven arbeide. La eleven beskrive forskalingen til en fundamentsåle trinn for trinn og spør hvilke mål hen kontrollerer før betongen kommer.
+sammenligne-forskaling,skill,Forskaling,Gjøre rede for forskjellen mellom tradisjonell forskaling og systemforskaling,"gjøre rede for forskjellen mellom tradisjonell forskaling og systemforskaling i oppbygning, arbeidstid, gjenbruk, kostnad og HMS, og velge forskaling til et oppdrag.",systemforskaling,,"Gi to oppdrag, for eksempel en buet hagemur og 20 like kjellervegger, og la eleven velge forskaling til hvert."
+armering-funksjon,concept,Armering,Armeringens funksjon,"Trykkraft: kraft som presser materialet sammen; betong tåler trykk godt.
+Strekkraft: kraft som drar materialet fra hverandre; betong tåler lite strekk og sprekker, og derfor legges armering der konstruksjonen får strekk, for eksempel i underkant av en bjelke som bærer last.",betong-mortel,,"Spør hvor i en bjelke som ligger på to opplegg armeringen må ligge, og hvorfor."
+armeringsstal,concept,Armering,Armeringsstål og armeringsnett,"Kamstål: armeringsstål med ribber på overflaten som gir bedre heft til betongen.
+Armeringsnett: ferdigsveiste nett av armeringsstål, mye brukt i plater og gulv.
+Bindetråd: tråd som binder armeringsjern sammen der de krysser, slik at armeringen holder seg på plass under støp.",armering-funksjon,,Spør hvorfor armeringen må bindes og stå stødig før støp.
+overdekning,concept,Armering,Overdekning og avstandsholdere,"Overdekning: betonglaget mellom armeringen og overflaten, som beskytter armeringen mot rust og brann.
+Avstandsholdere: klosser eller stoler som holder armeringen i riktig avstand fra forskalingen og underlaget under støp.",armeringsstal;karbonatisering,,Spør hva som skjer med armeringen om 20 år hvis den ligger rett mot forskalingen når det støpes.
+armert-mur,concept,Armering,Armert murverk og armert puss,"Armert murverk: murverk med armering lagt i fugene eller i utsparinger, slik at muren tåler strekkrefter, for eksempel over åpninger.
+Armert puss: puss på en armering av netting som ikke hefter til underlaget, brukt for å hindre sprekker i pussen.",armering-funksjon,,Spør hvorfor det legges armering i liggefugene over en døråpning i en blokkvegg.
+armere,skill,Armering,Planlegge armering av en konstruksjon,"lese armeringstegningen for en betong- eller murkonstruksjon, sette opp hvilke jern og nett som trengs, og planlegge plassering, skjøter, binding og overdekning, og kontroll før støp.",overdekning;armert-mur,,Du kan ikke se eleven arbeide. La eleven beskrive armeringen av en fundamentsåle og spør hva hen kontrollerer og dokumenterer før betongen kommer.
+betongkvaliteter,concept,"Betongkvaliteter, tilsetningsstoffer og herding",Betongkvaliteter,"Fasthetsklasse: hvor stor trykkfasthet betongen har etter 28 døgn; den bestemmes av sementmengden og v/c-tallet.
+Bestandighet: hvor godt betongen tåler fukt, frost, salt og karbonatisering; konstruksjoner som står ute eller i vann trenger tettere betong med lavere v/c-tall.
+Bruksområde: en innvendig gulvstøp, en grunnmur og en kai i sjøen trenger ulik betongkvalitet.",betong-sammensetning,,Spør hvorfor betongen til en parkeringskjeller med veisalt må være bedre enn betongen til et innvendig gulv.
+tilsetningsstoffer,concept,"Betongkvaliteter, tilsetningsstoffer og herding",Tilsetningsstoffer,"Akselererende: får betongen til å herde raskere, for eksempel om vinteren.
+Retarderende: får betongen til å størkne senere, for eksempel ved lang transport eller store støper.
+Luftinnførende: lager små luftporer som gjør betongen mer frostbestandig.
+Plastiserende: gjør betongen lettere å støpe uten å tilsette mer vann.
+Tettende: gjør betongen tettere mot vann.",betong-sammensetning,,"Spør hvilket tilsetningsstoff eleven ville valgt til en støp i frost, og til en støp som skal kjøres langt."
+herding,concept,"Betongkvaliteter, tilsetningsstoffer og herding",Herding og herdetiltak,"Herding: den kjemiske prosessen der sementen reagerer med vann og gir betongen styrke; den fortsetter i lang tid.
+Herdetiltak: å holde betongen fuktig og beskyttet de første døgnene, med vanning, plast eller herdemembran, og å beskytte mot frost og for rask uttørking.",betong-sammensetning,,"Spør hva som skjer med overflaten på en gulvstøp som står i sol og vind uten tildekking, og hva som skjer med betong som fryser før den har fått styrke."
+stoping,concept,"Betongkvaliteter, tilsetningsstoffer og herding","Mottak, utstøping og vibrering","Mottak av betong: å kontrollere følgeseddelen mot bestillingen før betongen tas imot, og at betongen ser riktig ut.
+Utstøping: betongen skal være i forskalingen innen rundt halvannen time etter at den er blandet, og legges ut i lag uten å falle fra stor høyde.
+Vibrering: rysting av fersk betong rett etter utstøping, slik at luft kommer ut og betongen fyller forskalingen.",betong-sammensetning,,Spør hva eleven gjør hvis følgeseddelen viser en annen fasthetsklasse enn den som er bestilt.
+velge-betong-herding,skill,"Betongkvaliteter, tilsetningsstoffer og herding","Velge betongkvalitet, tilsetningsstoffer og herdetiltak","velge betongkvalitet, tilsetningsstoffer og herdetiltak til en konstruksjon ut fra bruksområde, vær og tidsplan, og begrunne valget.",betongkvaliteter;tilsetningsstoffer;herding;stoping,,"Gi eleven tre støper, for eksempel en kjellervegg i november, et innvendig gulv om sommeren og et trappetrinn ute. La hen velge for hver."
+overflate-betong,concept,Overflatebehandling,Overflatebehandling av betong,"Avretting: å trekke betongen av til riktig høyde og plan med rettholt eller laser.
+Glatting: å gjøre overflaten tett og glatt med brett eller glattemaskin når betongen har stivnet nok.
+Kosting: å gi overflaten en ru struktur med kost, for eksempel ute der den ikke skal være glatt.",stoping,,Spør hvordan eleven vet når en gulvstøp er klar for glattemaskin.
+puss,concept,Overflatebehandling,Puss,"Puss: mørtellag på en murflate som beskytter og gir den en jevn overflate.
+Grovpuss: det første, tykkere pusslaget som retter ut ujevnheter.
+Finpuss: tynt mørtellag på rundt 1 mm som gir en glatt og jevn overflate.
+Filsing: sluttbehandling av pussen med brett for å gi en jevn struktur.",betong-mortel,,"Spør hvorfor muren må forvannes før den pusses, og hva som skjer hvis det ikke gjøres."
+feilbehandling,concept,Overflatebehandling,Feil ved overflatebehandling,"Svinnriss: sprekker som kommer når betong eller puss tørker for fort og krymper.
+Slipp: puss som mister heft og løsner fra underlaget, for eksempel fordi underlaget var støvete, frossent eller for tørt.
+Byggfukt: fukt i betong, mørtel og avrettingsmasse fra byggeperioden; tette belegg lagt for tidlig kan gi fuktskader.",overflate-betong;puss,,Spør hva som skjer hvis det legges parkett på et betonggulv som ikke har tørket nok.
+overflatebehandle-mur,skill,Overflatebehandling,Planlegge overflatebehandling av mur og betong,"planlegge overflate- og etterbehandling av mur og betong, som avretting, glatting, pussing og etterbehandling, og reflektere over konsekvensene av feil behandling.",feilbehandling,,Du kan ikke se eleven arbeide. Beskriv en pusset vegg med sprekker og løse flak etter en uke. La eleven finne mulige årsaker og si hvordan det kunne vært unngått.
+murstein-blokk,concept,Muring med tegl og blokk,Teglstein og blokkprodukter,"Teglstein: murstein laget av leire som formes og brennes; mye brukt i fasader.
+Lettklinkerblokk: murblokk av betong med lettklinker, porøse korn av brent leire, som tilslag; har lenge dominert i grunnmurer i mindre bygg.
+Betongblokk: tung murblokk av vanlig betong.
+Gassbetong (lettbetong): lett blokk med mange små luftporer, som er lett å kappe.",,,"Spør hvilket produkt eleven ville valgt til en grunnmur, en fasade og en innvendig skillevegg, og hvorfor."
+forband,concept,Muring med tegl og blokk,Forband og fuger,"Forband: at de loddrette fugene i ett skift forskyves i forhold til skiftet under, slik at muren bindes sammen.
+Løper og kopp: stein lagt med langsiden fram er løper, stein lagt med kortsiden fram er kopp.
+Liggefuge: den vannrette fugen mellom skiftene.
+Stussfuge: den loddrette fugen mellom steinene i samme skift.",murstein-blokk,,"La eleven forklare hvorfor en vegg der alle stussfugene står over hverandre, er svakere."
+mure,skill,Muring med tegl og blokk,Planlegge muring med tegl og blokk,"planlegge muring av en vegg i tegl eller blokk etter tegning: utsetting, første skift i lodd og vater, forband, fugetykkelse, armering i fugene og kontroll underveis med snor, vater og lodd.",forband;utsetting,,"Du kan ikke se eleven arbeide. La eleven beskrive hvordan hen murer de tre første skiftene av en blokkvegg, og spør hvorfor det første skiftet er det viktigste."
+mortelklasser,concept,Valg av mørtel,Mørtel til mur og puss,"Bindemiddel i mørtel: i dag oftest sement, gjerne blandet med kalk; mer kalk gir en smidigere mørtel å arbeide med, men lavere fasthet og tetthet.
+Mørtelklasse: murmørtel deles i klasser etter fasthet, fra A, som er sterkest, til D, som er svakest.
+Mørtelbetegnelse: for eksempel KC 35/65/520, som betyr 35 kg kalk og 65 kg sement per 100 kg bindemiddel, og 520 kg tilslag.",betong-mortel,,La eleven forklare betegnelsen KC 35/65/520 og spør hvorfor en innvendig pussmørtel kan ha mer kalk enn en mørtel til en grunnmur.
+feilbruk-mortel,concept,Valg av mørtel,Feil valg og bruk av mørtel,"For sterk mørtel: en mørtel som er sterkere og stivere enn steinen, kan gi sprekker i steinen i stedet for i fugen, særlig i eldre mur.
+For mye vann eller for gammel mørtel: gir svakere fuger og dårligere heft.
+Frost: mørtel som fryser før den har herdet, mister styrke.",mortelklasser;eldre-konstruksjoner,,Spør hva som skjer hvis en murer etterfyller vann i mørtel som har begynt å stivne.
+velge-mortel,skill,Valg av mørtel,Velge mørtel til mur og pussarbeid,"velge mørtel til et mur- eller pussarbeid ut fra stein eller blokk, underlag, bruk, eksponering og produsentens anvisning, og reflektere over konsekvensene av feilbruk.",feilbruk-mortel,,"Gi eleven tre oppdrag, en ny grunnmur i lettklinker, puss på en innvendig vegg og reparasjon av en gammel teglmur, og la hen velge mørtel til hvert."
+avrettingsmasse,concept,Avrettingsmasser,Avrettingsmasse,"Avrettingsmasse: masse som retter opp og jevner ut gulv før gulvbelegg, parkett eller flis; den tåler ikke slitasje og må dekkes.
+Selvutjevnende masse: tyntflytende avrettingsmasse som legger seg plant av seg selv.
+Primer: grunning som strykes på underlaget før avrettingsmassen, for å gi heft og hindre at vannet trekkes ut for fort.",betong-mortel,,Spør hvorfor avrettingsmasse ikke kan brukes som ferdig gulv i en garasje.
+bruke-avrettingsmasse,skill,Avrettingsmasser,Planlegge bruk av avrettingsmasse,"gjøre rede for bruksområder for ulike avrettingsmasser, og planlegge avretting av et gulv: kontroll og rengjøring av underlaget, priming, høyder og fall, blanding, utlegging og uttørking før neste lag.",avrettingsmasse;utsetting,,"Du kan ikke se eleven arbeide. La eleven planlegge avretting av et baderomsgulv med fall mot sluk, og spør hvordan hen vet at massen er tørr nok til membran og flis."
+flistyper,concept,Flislegging,Flis,"Flis: små plater som brukes som overflate på gulv og vegg, oftest keramiske.
+Klinkerflis: hard, tett keramisk flis som tåler slitasje og fukt, mye brukt på gulv.
+Fajanseflis: keramisk flis med glasur og mer porøs kropp, mest brukt på vegg innendørs.",,,Spør hvorfor fajanseflis ikke brukes på et gulv ute.
+flislim-fug,concept,Flislegging,Flislim og fugemasse,"Flislim: sementbasert eller annen lim som fester flisen til underlaget, valgt etter flis, underlag og om det er vått rom.
+Fugemasse: masse som fyller fugene mellom flisene.
+Elastisk fuge: fuge med fugemasse som tåler bevegelse, i hjørner og overganger mellom gulv og vegg.",flistyper,,Spør hvorfor hjørnet mellom gulv og vegg i et bad ikke fuges med vanlig fugemasse.
+underlag-flis,concept,Flislegging,Underlag for flis,"Krav til underlaget: det må være plant, stivt, tørt, rent og bærende, slik at flisene ikke sprekker eller løsner.
+Bevegelse i underlaget: et gulv eller en vegg som svikter, gir sprekker i flis og fuger.
+Fukt i underlaget: byggfukt i betong og avrettingsmasse kan gi skader hvis det legges flis og membran for tidlig.",flislim-fug;avrettingsmasse,,Spør hva som skjer med flisene på et tregulv som svikter når man går på det.
+legge-flis,skill,Flislegging,Planlegge legging og setting av flis på gulv og vegg,"planlegge flislegging på gulv og vegg: kontroll av underlaget, utsetting av flisplan med midtlinjer og kapp, valg av lim og fug, legging i fall mot sluk og fuging.",underlag-flis;utsetting,,Du kan ikke se eleven arbeide. La eleven beskrive hvordan hen setter ut flisplanen på en badvegg slik at kappene blir like store i begge hjørner.
+vurdere-underlag-flis,skill,Flislegging,Vurdere hvordan underlaget påvirker sluttproduktet,"vurdere et underlag før flislegging, finne hva som må utbedres, og forklare hvordan underlaget påvirker sluttproduktet.",underlag-flis,,Beskriv et gulv med en bule og en sprekk i avrettingsmassen. La eleven si hva som må gjøres før flisene legges.
+tek17-pbl,concept,Regler for våtrom,Plan- og bygningsloven og TEK17,"Plan- og bygningsloven: loven om bruk av arealer og om byggesaker i Norge, som gjelder alle byggeprosjekter.
+TEK17 (byggteknisk forskrift): forskriften med krav til utforming og gjennomføring av byggetiltak for å ivareta energi, miljø, helse og sikkerhet; kravene er stort sett funksjonskrav.
+Preaksepterte ytelser: løsninger beskrevet i veiledningen fra Direktoratet for byggkvalitet som regnes for å oppfylle funksjonskravene i TEK17.",,,Spør hvorfor badet må oppfylle TEK17 selv om våtromsnormen er frivillig.
+vatrom,concept,Regler for våtrom,Våtrom og våtromsnormen,"Våtrom: bad, dusjrom og vaskerom, som må bygges slik at vann- og fuktskader unngås.
+Våtromsnormen: bransjenormen for hvordan vannskadesikre våtrom skal planlegges og bygges.
+Membran: et vanntett sjikt under flisene på gulv og vegger i våtrom, som skal være tett mot sluk og rørgjennomføringer.",tek17-pbl,,"Spør hvorfor vannskader i bad er så dyre, og hvem som har laget våtromsnormen."
+fall,concept,Regler for våtrom,Fall,"Fall: hvor mye en flate eller et rør heller, oppgitt i prosent, promille eller som forhold; 2 % fall betyr 2 cm høydeforskjell per meter, det samme som 1:50.",,,"Spør hvor stor høydeforskjellen blir over 1,2 meter med 1:50 fall mot sluket."
+membransystemer,concept,Regler for våtrom,Membransystemer,"Membran: vanntett, elastisk hinne som hindrer vann i å trenge gjennom gulv og vegg i våtrom.
+Smøremembran: flytende membran som rulles eller strykes på i flere lag, ofte med armeringsduk i hjørner og overganger.
+Foliemembran (banemembran): membran i ruller eller ark som limes på underlaget med overlapp i skjøtene.
+Platesystem: våtromsplater med ferdig tett overflate, der skjøtene tettes med system fra samme produsent.
+Godkjent system: membran, sluk, mansjetter, lim og fug som er dokumentert til å virke sammen.",vatrom,,Spør hvorfor man ikke kan blande en smøremembran fra én produsent med et sluk og mansjetter fra en annen uten videre.
+gjore-rede-membran,skill,Regler for våtrom,Gjøre rede for regler og membransystemer i våtrom,"gjøre rede for reglene for arbeid i våtrom og for ulike membransystemer, og velge system ut fra underlag, rom og produsentens dokumentasjon.",membransystemer;fall,,"La eleven sammenligne smøremembran og foliemembran for et lite bad på betonggulv, og spør hva som avgjør valget."
+sluk-rorgjennomforing,concept,Membran og rørgjennomføringer,Sluk og rørgjennomføringer,"Sluk: åpning i gulvet der vannet renner til avløpet, med vannlås og rist; membranen skal festes tett til sluket med klemring eller mansjett.
+Rørgjennomføring: sted der et rør går gjennom gulv eller vegg i våtrommet.
+Mansjett: tettende krage av membranmateriale som legges rundt et rør eller sluk og tilsluttes membranen.",membransystemer,,"Spør hvorfor de fleste vannskader i bad starter ved sluket og rørgjennomføringene, ikke midt på gulvet."
+legge-membran,skill,Membran og rørgjennomføringer,Planlegge legging av membran i våtrom,"planlegge legging av membran i et våtrom etter produsentens anvisning: kontroll og priming av underlaget, forsterkning i hjørner og overganger, riktig tykkelse eller overlapp, tørketid og dokumentasjon med bilder.",gjore-rede-membran,,Du kan ikke se eleven arbeide. La eleven beskrive rekkefølgen for smøremembran på et baderomsgulv og spør hvordan hen kontrollerer og dokumenterer at tykkelsen er riktig.
+montere-tilslutninger,skill,Membran og rørgjennomføringer,Planlegge tilslutning av membran til sluk og rørgjennomføringer,"planlegge hvordan membranen tilsluttes sluk og rørgjennomføringer med klemring og mansjetter i godkjent system, og hvordan tilslutningene kontrolleres og dokumenteres før flislegging.",sluk-rorgjennomforing;legge-membran,,"Du kan ikke se eleven arbeide. Spør hvilken rekkefølge eleven monterer klemring, mansjett og membran i ved sluket, og hva hen tar bilde av."
+,resource,NDLA,Tegningsforståelse,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegningsforstaelse/b2ac32b5d0,tegninger-beskrivelser,,
+,resource,NDLA,Risikovurdering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/risikovurdering/fd6b2501c7,risikovurdering;gjennomfore-risikovurdering,,
+,resource,NDLA,Risikovurdering og risikoanalyse,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/risikovurdering-og-risikoanalyse/646f047eb6,risikomatrise,,
+,resource,NDLA,Verktøy i betongfaget,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/verktoy-i-betongfaget/ade1bf2a3a,verktoy-betong-mur,,
+,resource,NDLA,Murerverktøy,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/murerverktoy/5d14e91c36,verktoy-betong-mur;velge-vedlikeholde-verktoy,,
+,resource,NDLA,Belastningsklasser for stillas,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/belastningsklasser-for-stillas/efb533b326,belastning-stillas,,
+,resource,NDLA,Montering av stillas,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/montering-av-stillas/c054dea2d7,montere-plattform-9m,,
+,resource,NDLA,HMS for stillasarbeideren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-stillasarbeideren/449ac0c57c,tiltak-hoyden;arbeid-i-hoyden,,
+,resource,NDLA,Tegningstyper,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegningstyper/4b74c20265,tegningstyper,,
+,resource,NDLA,Målestokk,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/malestokk/0b99238192,malestokk,,
+,resource,NDLA,Byggetegning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/byggetegning/6aef9693d8,tegne-malsatt-skisse,,
+,resource,NDLA,Linjelaser,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/linjelaser/bc27f0d887,maleutstyr,,
+,resource,NDLA,Roterende laser,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/roterende-laser/0392850bae,maleutstyr,,
+,resource,NDLA,Nivellerkikkert og stang,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/nivellerkikkert-og-stang/44e0767331,maleutstyr,,
+,resource,NDLA,HMS for betongarbeideren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-betongarbeideren/cbce6c4bd9,sikre-risikoutsatt;kjemisk-helsefare,,
+,resource,NDLA,HMS for mureren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-mureren/d3a4f1238a,kvartsstov;sikre-risikoutsatt,,
+,resource,NDLA,HMS-datablad,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-datablad/a8835fcb05,datablad,,
+,resource,NDLA,Hva er betong?,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hva-er-betong/49ecbe0327,betong-mortel;betong-sammensetning,,
+,resource,NDLA,Blanding av betong,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/blanding-av-betong/78e459a8e5,produksjonsmetoder,,
+,resource,NDLA,Bil med betongtrommel,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/bil-med-betongtrommel/47ac3db2f4,produksjonsmetoder,,
+,resource,NDLA,Forskaling,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/forskaling/078a65be15,forskaling,,
+,resource,NDLA,Deler til forskaling for vegg,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/deler-til-forskaling-for-vegg/cab8f4fa58,forskaling;bygge-forskaling,,
+,resource,NDLA,Forskaling av fundament,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/forskaling-av-fundament/9aafaee464,bygge-forskaling,,
+,resource,NDLA,Systemforskaling,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/systemforskaling/a9cf5dfa99,systemforskaling,,
+,resource,NDLA,Støpetrykk,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/stopetrykk/97c62853dc,stopetrykk,,
+,resource,NDLA,Armering,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/armering/c9dfada41a,armeringsstal;armere,,
+,resource,NDLA,Armering av fundament,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/armering-av-fundament/157fc3c06e,armere;overdekning,,
+,resource,NDLA,Trykk- og strekkrefter i bjelker,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/trykk-og-strekkrefter-i-bjelker/22e6345c0c,armering-funksjon,,
+,resource,NDLA,Støping av betong,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/stoping-av-betong/4c4491de7c,stoping,,
+,resource,NDLA,Mottak av betong på byggeplassen,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/mottak-av-betong-pa-byggeplassen/c16118d0c5,stoping,,
+,resource,NDLA,Pussing av vegg,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/pussing-av-vegg/a0d9da6f26,puss;overflatebehandle-mur,,
+,resource,NDLA,Glattemaskin,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/glattemaskin/a8f124dabd,overflate-betong,,
+,resource,NDLA,Muring med teglstein,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/muring-med-teglstein/8446f18e50,murstein-blokk;mure,,
+,resource,NDLA,Å mure med teglstein,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-mure-med-teglstein/65bb57b169,forband;mure,,
+,resource,NDLA,Lettklinker,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/lettklinker/385d5dbc00,murstein-blokk,,
+,resource,NDLA,Mørtel,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/mortel/4faeed8d0a,mortelklasser,,
+,resource,NDLA,Flislegging,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/flislegging/393479d562,legge-flis;flislim-fug,,
+,resource,NDLA,Flis,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/flis/b34ef58b7b,flistyper,,
+,resource,NDLA,Fliskutter,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/fliskutter/d450edbf8c,legge-flis,,
+,resource,NDLA,Våtrom,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/vatrom/051d8117e5,vatrom,,
+,resource,Store norske leksikon,Arbeidstegning – arkitektur,https://snl.no/arbeidstegning_-_arkitektur,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Arbeidstegning,https://snl.no/arbeidstegning,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Risiko,https://snl.no/risiko,risiko,,
+,resource,Store norske leksikon,Risikoanalyse,https://snl.no/risikoanalyse,risikovurdering,,
+,resource,Store norske leksikon,Risikovurdering,https://snl.no/Risikovurdering,risikovurdering,,
+,resource,Store norske leksikon,Verneutstyr,https://snl.no/verneutstyr,tiltak-forebygge;personlig-verneutstyr,,
+,resource,Store norske leksikon,Vibrering – betongarbeid,https://snl.no/vibrering_-_betongarbeid,verktoy-betong-mur;stoping,,
+,resource,Store norske leksikon,Forskrift om utførelse av arbeid,https://snl.no/forskrift_om_utf%C3%B8relse_av_arbeid,arbeid-i-hoyden;regler-stillas,,
+,resource,Store norske leksikon,Stillas,https://snl.no/stillas,stillas-plattform,,
+,resource,Store norske leksikon,Tegning – arkitektur,https://snl.no/tegning_-_arkitektur,tegningstyper,,
+,resource,Store norske leksikon,Projeksjonstegning,https://snl.no/projeksjonstegning,tegningstyper,,
+,resource,Store norske leksikon,Målestokk – kartografi,https://snl.no/m%C3%A5lestokk_-_kartografi,malestokk,,
+,resource,Store norske leksikon,Skisse,https://snl.no/skisse,tegne-malsatt-skisse,,
+,resource,Store norske leksikon,Akse - arkitektur,https://snl.no/akse_-_arkitektur,utsetting,,
+,resource,Store norske leksikon,Nivellering,https://snl.no/nivellering,utsetting,,
+,resource,Store norske leksikon,Landmåling,https://snl.no/landm%C3%A5ling,utsetting,,
+,resource,Store norske leksikon,Kjemikalier,https://snl.no/kjemikalier,datablad,,
+,resource,Store norske leksikon,REACH,https://snl.no/REACH,datablad,,
+,resource,Store norske leksikon,Asbest,https://snl.no/asbest,kjemisk-helsefare,,
+,resource,Store norske leksikon,Betong,https://snl.no/betong,betong-mortel;lavkarbonbetong;produksjonsmetoder;betongkvaliteter;tilsetningsstoffer,,
+,resource,Store norske leksikon,Mørtel,https://snl.no/m%C3%B8rtel,betong-mortel;mortelklasser;feilbruk-mortel,,
+,resource,Store norske leksikon,Armering,https://snl.no/armering,betong-mortel;armering-funksjon,,
+,resource,Store norske leksikon,Klimagassutslipp,https://snl.no/klimagassutslipp,miljoavtrykk,,
+,resource,Store norske leksikon,Sement,https://snl.no/sement,lavkarbonbetong;betong-sammensetning,,
+,resource,Store norske leksikon,Tilslag,https://snl.no/tilslag,betong-sammensetning,,
+,resource,Store norske leksikon,Byggeskikk,https://snl.no/byggeskikk,kulturarv-byggeskikk,,
+,resource,Store norske leksikon,Kulturminner,https://snl.no/kulturminner,kulturarv-byggeskikk,,
+,resource,Store norske leksikon,Bygningsvern,https://snl.no/bygningsvern,kulturarv-byggeskikk,,
+,resource,Store norske leksikon,Rehabilitering – av bygning,https://snl.no/rehabilitering_-_av_bygning,rehabilitering,,
+,resource,Store norske leksikon,Karbonatisering,https://snl.no/karbonatisering,karbonatisering,,
+,resource,Store norske leksikon,Armeringskorrosjon,https://snl.no/armeringskorrosjon,karbonatisering;overdekning,,
+,resource,Store norske leksikon,Kalkmørtel,https://snl.no/kalkm%C3%B8rtel,eldre-konstruksjoner;mortelklasser,,
+,resource,Store norske leksikon,Hydraulisk kalk,https://snl.no/hydraulisk_kalk,eldre-konstruksjoner,,
+,resource,Store norske leksikon,Forband,https://snl.no/forband,eldre-konstruksjoner;forband,,
+,resource,Store norske leksikon,Kildesortering,https://snl.no/kildesortering,kildesortering,,
+,resource,Store norske leksikon,Avfall,https://snl.no/avfall,kildesortering,,
+,resource,Store norske leksikon,Farlig avfall,https://snl.no/farlig_avfall,farlig-avfall,,
+,resource,Store norske leksikon,Avfallshierarki,https://snl.no/avfallshierarki,avfallshierarki,,
+,resource,Store norske leksikon,Gjenbruk,https://snl.no/gjenbruk,avfallshierarki,,
+,resource,Store norske leksikon,Byggteknisk forskrift (TEK),https://snl.no/Byggteknisk_forskrift_(TEK),avfallsplan;tek17-pbl,,
+,resource,Store norske leksikon,Areal,https://snl.no/areal,geometriske-beregninger,,
+,resource,Store norske leksikon,Volum,https://snl.no/volum,geometriske-beregninger,,
+,resource,Store norske leksikon,Pytagoras' setning,https://snl.no/Pytagoras'_setning,geometriske-beregninger,,
+,resource,Store norske leksikon,Forskaling,https://snl.no/forskaling,forskaling;systemforskaling,,
+,resource,Store norske leksikon,Glideforskaling,https://snl.no/glideforskaling,systemforskaling,,
+,resource,Store norske leksikon,Kamstål,https://snl.no/kamst%C3%A5l,armeringsstal,,
+,resource,Store norske leksikon,Armeringsstål,https://snl.no/armeringsst%C3%A5l,armeringsstal,,
+,resource,Store norske leksikon,Armert puss,https://snl.no/armert_puss,armert-mur;puss,,
+,resource,Store norske leksikon,Herding av betong,https://snl.no/herding_av_betong,herding,,
+,resource,Store norske leksikon,Finpuss,https://snl.no/finpuss,puss,,
+,resource,Store norske leksikon,Byggfukt,https://snl.no/byggfukt,feilbehandling;underlag-flis,,
+,resource,Store norske leksikon,Teglstein,https://snl.no/teglstein,murstein-blokk,,
+,resource,Store norske leksikon,Lettklinker,https://snl.no/lettklinker,murstein-blokk,,
+,resource,Store norske leksikon,Gassbetong,https://snl.no/gassbetong,murstein-blokk,,
+,resource,Store norske leksikon,Murverk,https://snl.no/murverk,forband,,
+,resource,Store norske leksikon,Avrettingsmasse,https://snl.no/avrettingsmasse,avrettingsmasse,,
+,resource,Store norske leksikon,Flis – byggteknikk,https://snl.no/flis_-_byggteknikk,flistyper,,
+,resource,Store norske leksikon,Fuge – mellomrom,https://snl.no/fuge_-_mellomrom,flislim-fug,,
+,resource,Store norske leksikon,Plan- og bygningsloven,https://snl.no/plan-_og_bygningsloven,tek17-pbl,,
+,resource,Store norske leksikon,Våtrom,https://snl.no/v%C3%A5trom,vatrom,,
+,resource,Store norske leksikon,Våtromsnormen,https://snl.no/v%C3%A5tromsnormen,vatrom,,
+,resource,Store norske leksikon,Membran – bygningsteknikk,https://snl.no/membran_-_bygningsteknikk,membransystemer,,
+,resource,Store norske leksikon,Sluk – avløpsåpning,https://snl.no/sluk_-_avl%C3%B8ps%C3%A5pning,sluk-rorgjennomforing,,
+,resource,Store medisinske leksikon,Løsemiddelskade,https://sml.snl.no/l%C3%B8semiddelskade,kjemisk-helsefare,,
+,resource,Store medisinske leksikon,Kontaktallergi,https://sml.snl.no/kontaktallergi,kjemisk-helsefare,,
+,resource,Store medisinske leksikon,Hørselvern,https://sml.snl.no/h%C3%B8rselvern,personlig-verneutstyr,,
+,resource,Store medisinske leksikon,Silikose,https://sml.snl.no/silikose,kvartsstov,,

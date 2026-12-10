@@ -1,0 +1,323 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"HMS-regelverk i praksis;Areal og forbruk med analogt og digitalt utstyr;Miljø og kundens kostnader;Yrkesfellesskap, plikter og rettigheter;Ergonomi, verneutstyr, støy og støv;Tegninger, standarder og prosedyrer;Tildekking og maskering;Malingsfeil og avvik;Stiger, plattformer og stillas;Samspill, tørking og herding;Kjemikalier, avfall og substitusjonsplikt;Digital skjæring av sjablonger;Kvalitetssikring og dokumentasjon;Entrepriseformer;Prosjekt, kostnader og lønnsomhet",,,
+,config,,title,"Helse, miljø og sikkerhet",,,
+,config,,description,"HMS-regelverk, areal og forbruk, miljø og kostnader, arbeidsliv, ergonomi og verneutstyr, tegninger og standarder, maskering, malingsfeil, arbeid i høyden, tørking og herding, kjemikalier og substitusjonsplikt, digital skjæring, kvalitetssikring, entreprise og lønnsomhet i overflateteknikk — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,social-sciences,,,
+,config,,storageKey,no-vgs-ba-overflateteknikk-helse-miljo-sikkerhet-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"helse, miljø og sikkerhet, programfag på Vg2 overflateteknikk (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"forveksler fare og risiko, eller kaller en liste over farer en risikovurdering selv om sannsynlighet og konsekvens ikke er vurdert; tror personlig verneutstyr er det første tiltaket, når bytte av produkt, avsug og kollektive tiltak skal velges først; tror verneombudet har ansvaret for arbeidsmiljøet, som ligger hos arbeidsgiveren; blander sikkerhetsdatablad og produktdatablad; tror substitusjonsplikten bare gjelder når et produkt er forbudt; tror maling er tørr når den er støvtørr; blander tørking og herding; tror malingsrester og vaskevann kan helles i avløpet; blander avvik og uønsket hendelse; blander totalentreprise og generalentreprise; eller blander faste og variable kostnader, eller tror omsetning er det samme som fortjeneste",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 overflateteknikk og har helse, miljø og sikkerhet som ett av to programfag, ved siden av forbehandling og påføring. Hent eksemplene fra yrkene programområdet fører til, maler- og overflateteknikkfaget og industrimalerfaget, gjerne fra elevens egen praksisbedrift (yrkesfaglig fordypning). Læreplanen er skrevet på nynorsk; treet er på bokmål. Faget vurderes med standpunktkarakter, og alle elevene skal opp til en lokal tverrfaglig praktisk eksamen i de to programfagene, med forberedelsesdel. Praktiske mål, som å arbeide ergonomisk, bruke verneutstyr, stiger og stillas, maskere, utbedre malingsfeil, kildesortere kjemikalier og skjære ut sjablonger, kan ikke gjøres i samtalen: la eleven planlegge, velge materialer og metode, beregne, risikovurdere, vurdere kvaliteten og dokumentere, og lat aldri som du kan se eleven utføre noe. Lover, forskrifter, standarder, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Arbeidstilsynet, Miljødirektoratet, Direktoratet for byggkvalitet, kommunen, standardene i beskrivelsen og produsentens produktdatablader og sikkerhetsdatablader, før de brukes på en ekte arbeidsplass. Noen begreper, som risikovurdering, HMS, verneutstyr, kildesortering, tegninger og fagterminologi, er repetisjon fra Vg1-fagene arbeidsmiljø og dokumentasjon og praktisk yrkesutøvelse: ta utgangspunkt i det eleven kan, og gå dypere der målene i dette faget ber om det. Noen elever kommer fra Vg1 studiespesialisering og har ikke hatt bygg- og anleggsteknikk på Vg1: forklar da grunnbegrepene fra start. Treet erstatter ikke den praktiske opplæringen og den dokumenterte sikkerhetsopplæringen som kreves før eleven bruker stillas, lift eller høytrykkssprøyte.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 overflateteknikk",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,OFT2Z04,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,"helse, miljø og sikkerhet; HMS; overflateteknikk; OFT; bygg- og anleggsteknikk; BA; programfag Vg2; OFT2Z04; maler; industrimaler; risikovurdering; arbeidsmiljøloven; areal; forbruk; laseravstandsmåler; miljømerking; Svanemerket; tariffavtale; inkluderende yrkesfellesskap; ergonomi; støy; slipestøv; åndedrettsvern; Norsk Standard; spesifikasjon; maskering; malingsfeil; flassing; avvik; stillas; tørking; herding; tokomponent; substitusjonsplikt; farlig avfall; skjæreplotter; sjablong; kvalitetssikring; entrepriseformer; kalkyle; lønnsomhet",,,
+,config,,updated,2026-12-09,,,
+hms,concept,HMS-regelverk i praksis,HMS,"HMS: virksomhetens systematiske arbeid for å fremme helse, miljø og sikkerhet og forebygge skader, sykdom og andre belastninger i arbeidet. Arbeidsgiveren har hovedansvaret, arbeidstakerne skal medvirke, og myndighetene lager regler og fører tilsyn.",,,Repetisjon fra Vg1. Spør hva HMS betyr for en maler som sprøyter i et bygg der andre arbeider samtidig.
+arbeidsmiljoloven,concept,HMS-regelverk i praksis,Arbeidsmiljøloven,"Arbeidsmiljøloven: den grunnleggende loven for arbeidslivet, som blant annet krever et fullt forsvarlig fysisk og psykososialt arbeidsmiljø. Den har også regler om arbeidstid, ansettelse, oppsigelse og stillingsvern, og Arbeidstilsynet fører tilsyn med at den følges.",,,
+plikter-hms,concept,HMS-regelverk i praksis,Arbeidsgivers og arbeidstakers plikter i HMS-arbeidet,"Arbeidsgivers HMS-plikt: arbeidsgiveren har hovedansvaret for at HMS-reglene følges og for at det drives systematisk HMS-arbeid i virksomheten (arbeidsmiljøloven §§ 2-1 og 3-1).
+Arbeidstakers medvirkningsplikt: arbeidstakeren skal delta i HMS-arbeidet, bruke påbudt verneutstyr, vise aktsomhet og melde fra om feil, mangler og skader (arbeidsmiljøloven § 2-3).",hms;arbeidsmiljoloven,,"Spør hvem som har ansvaret hvis det ikke finnes avsug når maleren sliper gammel maling, og hva maleren selv skal gjøre."
+risiko,concept,HMS-regelverk i praksis,"Fare, risiko, sannsynlighet og konsekvens","Fare: noe som kan føre til skade på mennesker, miljø eller materiell, for eksempel et fallsted, en kjemikalie eller en roterende maskin.
+Risiko: at uønskede hendelser kan inntreffe og få negative konsekvenser, f.eks. for liv og helse, miljø eller økonomiske verdier. Risikoen vurderes ut fra hvor sannsynlig hendelsen er og hvor alvorlige konsekvensene kan bli.
+Sannsynlighet: hvor trolig det er at hendelsen skjer.
+Konsekvens: hva hendelsen fører til, og hvor alvorlig det blir.",,,"Bruk farer fra faget: løsemiddeldamp, slipestøv fra gammel maling, høytrykkssprøyte, fall fra stige og stillas, og maling som søles på kundens inventar."
+tiltak-forebygge,concept,HMS-regelverk i praksis,Forebyggende og skadebegrensende tiltak,"Forebyggende tiltak: tiltak som gjør det mindre sannsynlig at en uønsket hendelse skjer, som rekkverk, sikring av last eller opplæring.
+Skadebegrensende tiltak: tiltak som gjør konsekvensen mindre hvis hendelsen skjer, som personlig verneutstyr, slokkeutstyr og førstehjelpsutstyr.
+Kollektiv sikring foran personlig: tiltak som beskytter alle, som rekkverk og stillas, skal velges før personlig verneutstyr, som sele (forskrift om utførelse av arbeid § 17-6).",risiko,,Spør hvorfor vannbasert produkt og avsug kommer før åndedrettsvern i rekkefølgen av tiltak.
+risikovurdering,concept,HMS-regelverk i praksis,Risikovurdering,"Risikovurdering: risikoanalyse og risikoevaluering til sammen, altså en gjennomgang av hva som kan skje, hvorfor, hvor sannsynlig og alvorlig det er, og om risikoen er så høy at det trengs tiltak som forebygger hendelsen eller begrenser skadene. I dagligtale brukes ordene risikoanalyse og risikovurdering ofte om hverandre.",risiko,,
+gjennomfore-risikovurdering,skill,HMS-regelverk i praksis,Gjennomføre en risikovurdering av et arbeidsoppdrag,"kartlegge farene i et konkret arbeidsoppdrag, vurdere sannsynlighet og konsekvens for hver fare i en risikomatrise og foreslå forebyggende og skadebegrensende tiltak.",risikovurdering;tiltak-forebygge,,"La eleven risikovurdere et oppdrag fra faget, f.eks. sprøytemaling av en trappeoppgang i en boligblokk der beboerne bor, eller blåserensing og maling av et stålrekkverk."
+planlegge-hms-arbeid,skill,HMS-regelverk i praksis,"Planlegge arbeid som hindrer skade på mennesker, materiell og miljø","planlegge og gjennomføre et arbeidsoppdrag etter gjeldende HMS-regelverk, med tiltak som hindrer skade på mennesker, materiell og miljø, og vise hvilke regler tiltakene bygger på.",gjennomfore-risikovurdering;plikter-hms,,"La eleven planlegge HMS-tiltakene for et oppdrag, f.eks. maling av et klasserom i en skole i drift. Spør hvordan eleven beskytter elever, inventar og avløp, ikke bare seg selv."
+konsekvenser-brudd-hms,skill,HMS-regelverk i praksis,Reflektere over konsekvensene av å ikke følge HMS-regelverket,"reflektere over hva det kan føre til for arbeidstakeren, kunden, miljøet og bedriften når HMS-regelverket ikke følges, både på kort og lang sikt.",planlegge-hms-arbeid,,"Bruk eksempler som løsemiddelskade etter mange år uten verneutstyr, et pålegg fra Arbeidstilsynet og en vannskade fra maling skylt i en sluk. Spør hvem som får regningen."
+areal-forbruk,concept,Areal og forbruk med analogt og digitalt utstyr,"Areal, forbruk og antall strøk","Areal: flaten som skal behandles, regnet i kvadratmeter; for en vegg lengde ganger høyde, med fradrag for store åpninger som dører og vinduer.
+Forbruk (strekkevne): hvor mye produkt som går med per kvadratmeter per strøk, oppgitt i produktdatabladet som m² per liter eller liter per m².
+Antall strøk: hvor mange ganger produktet skal påføres; det står i beskrivelsen eller produktdatabladet.",,,"Spør hvor forbruket for produktet står, og hvorfor det oppgis per strøk."
+maleutstyr-areal,fact,Areal og forbruk med analogt og digitalt utstyr,Analogt og digitalt utstyr for å måle og beregne,"målebånd og tommestokk: analoge verktøy for å måle lengder og høyder
+laseravstandsmåler: måler avstand digitalt og kan regne ut areal direkte
+tegning og digital modell: mål og areal kan hentes fra tegningen eller BIM-modellen
+regneark og kalkulasjonsprogram: regner ut areal, forbruk og pris og gjør det lett å endre tallene
+målerapp på mobil: kan måle rom og flater, men må kontrolleres mot et sikkert mål",,,"Spør hvilket utstyr eleven bruker i praksisbedriften, og når en digital måling bør kontrolleres med målebånd."
+beregne-areal-forbruk,skill,Areal og forbruk med analogt og digitalt utstyr,Beregne areal og materialforbruk,"beregne arealet som skal behandles ut fra tegning, beskrivelse eller egne mål, og regne ut forbruket av maling, sparkel, tapet eller belegg med antall strøk og svinn.",areal-forbruk;maleutstyr-areal,,"Gi eleven mål på et rom og et produkt med oppgitt forbruk, og la eleven regne ut forbruket både for hånd og i et regneark. Spør hvordan eleven kontrollerer at regnearket regner riktig."
+kontrollere-beregning,skill,Areal og forbruk med analogt og digitalt utstyr,Kontrollere en beregning med digitalt og analogt utstyr,"kontrollere en beregning av areal og forbruk ved å sammenligne digitale mål og utregninger med manuelle mål og overslag, og rette feil før materialene bestilles.",beregne-areal-forbruk,,"Gi eleven en utregning med en feil i, f.eks. et areal der vinduene ikke er trukket fra, eller kvadratmeter regnet som meter. La eleven finne feilen med et grovt overslag."
+baerekraft,concept,Miljø og kundens kostnader,Bærekraftig utvikling,"Bærekraftig utvikling: utvikling som tilfredsstiller dagens behov uten å ødelegge fremtidige generasjoners muligheter til å tilfredsstille sine behov. Den har tre sider som henger sammen: miljø, økonomi og sosiale forhold.",,,
+miljoavtrykk,concept,Miljø og kundens kostnader,Miljøavtrykk og klimagassutslipp,"Miljøavtrykk: den samlede belastningen et produkt eller et arbeid gir på miljøet gjennom hele livsløpet, fra produksjon og transport av materialene til bruk og avfall.
+Klimagassutslipp: utslipp av gasser som CO2 som forsterker drivhuseffekten; i bygg og anlegg kommer mye fra produksjon av materialer som sement og stål, og fra maskiner og transport.",baerekraft,,"Spør hvilke valg i malerfaget som påvirker miljøavtrykket mest: produktvalg, levetid, svinn, rester og hvor ofte flaten må vedlikeholdes."
+miljomerking,concept,Miljø og kundens kostnader,Miljømerking,"Miljømerking: merking av varer og tjenester som skal hjelpe forbrukerne å velge de minst miljøskadelige, f.eks. Svanemerket og EU Ecolabel, som er godkjent av offentlige myndigheter.
+Miljødeklarasjon (EPD): et dokument fra produsenten som viser produktets miljøpåvirkning gjennom levetiden, f.eks. klimagassutslipp.",miljoavtrykk,,"Spør hva et miljømerke på et malingsspann forteller, og hva det ikke forteller."
+drofte-miljoavtrykk,skill,Miljø og kundens kostnader,Drøfte løsninger som minimerer miljøavtrykket,"drøfte to eller flere løsninger for samme oppdrag ut fra materialvalg, transport, svinn, energibruk og avfall, og begrunne hvilken som gir minst miljøavtrykk og best ressursutnyttelse.",miljoavtrykk,,"La eleven drøfte valg som reduserer miljøavtrykket, f.eks. et produkt med lengre levetid, å bestille riktig mengde og å ta vare på rester."
+drofte-losninger-kunde,skill,Miljø og kundens kostnader,Drøfte løsninger som reduserer kostnader for kunden,"drøfte med fagterminologi ulike løsninger på et oppdrag som reduserer kostnadene for kunden, både nå og over byggets levetid, og vise hva løsningene betyr for kvalitet og miljø.",drofte-miljoavtrykk;miljomerking,,"La eleven sammenligne to løsninger for samme kunde, f.eks. billig maling som må males om etter få år mot et dyrere system som holder lenger, eller vask og flekkmaling mot full ommaling. Be eleven skrive en kort forklaring til kunden."
+partene-arbeidslivet,concept,"Yrkesfellesskap, plikter og rettigheter",Partene i arbeidslivet,"Partene i arbeidslivet: arbeidstakernes organisasjoner, fagforeningene, og arbeidsgivernes organisasjoner, arbeidsgiverforeningene, som forhandler om lønn og arbeidsvilkår.
+Fagforening: en sammenslutning av arbeidstakere som skal ivareta medlemmenes interesser overfor arbeidsgiverne.
+Trepartssamarbeid: samarbeid mellom arbeidsgiverorganisasjonene, arbeidstakerorganisasjonene (partene) og staten om arbeidslivet og deler av den økonomiske politikken. Det gjelder f.eks. lønnsoppgjør, fagopplæring og sykefravær.",,,Spør hvilke organisasjoner som representerer malerne og malerbedriftene.
+tariffavtale,concept,"Yrkesfellesskap, plikter og rettigheter",Tariffavtale og hovedavtale,"Tariffavtale: en skriftlig avtale mellom en fagforening og en arbeidsgiverforening eller en enkelt arbeidsgiver om lønn og arbeidsvilkår, som arbeidstid, overtid, ferie og pensjon.
+Hovedavtale: en overordnet tariffavtale mellom hovedorganisasjonene om spillereglene for forhandlinger og samarbeid. Hovedavtalen mellom LO og NHO kalles ofte «arbeidslivets grunnlov». Den gir blant annet de tillitsvalgte rettigheter.",partene-arbeidslivet,,
+arbeidsavtale,concept,"Yrkesfellesskap, plikter og rettigheter",Arbeidsavtale og prøvetid,"Arbeidsavtale: en skriftlig avtale mellom arbeidsgiver og arbeidstaker om blant annet arbeidsoppgaver, lønn, arbeidstid, ferie og oppsigelsesfrister. Varer arbeidsforholdet mer enn én måned, skal den inngås snarest mulig og senest sju dager etter oppstart. Varer det kortere, skal den inngås med en gang, og en eventuell prøvetid skal stå i avtalen.
+Prøvetid: en periode i starten av en ansettelse, normalt høyst seks måneder og avtalt skriftlig, der arbeidsgiveren kan prøve om arbeidstakeren passer til stillingen, og der oppsigelsesfristen er kortere. I prøvetiden kan arbeidstakeren sies opp på grunn av manglende tilpasning, faglig dyktighet eller pålitelighet.",,,Spør hva som skal stå i lærekontrakten og arbeidsavtalen eleven får når læretiden starter.
+rettigheter-plikter,concept,"Yrkesfellesskap, plikter og rettigheter",Rettigheter og plikter i arbeidsforholdet,"Arbeidstakers rettigheter: blant annet lønn etter avtale, arbeidstid og ferie etter loven, et fullt forsvarlig arbeidsmiljø og vern mot usaklig oppsigelse.
+Arbeidstakers plikter: blant annet å utføre arbeidet etter avtale og instruks, være lojal mot arbeidsgiveren og medvirke i HMS-arbeidet.
+Styringsrett: arbeidsgiverens rett til å lede, organisere, fordele og kontrollere arbeidet, innenfor lov, tariffavtale og arbeidsavtale.",arbeidsavtale;plikter-hms,,
+beskrive-plikter-rettigheter,skill,"Yrkesfellesskap, plikter og rettigheter",Beskrive plikter og rettigheter i et arbeidsforhold,"beskrive de viktigste pliktene og rettighetene arbeidsgiver og arbeidstaker har i et arbeidsforhold, og vise hvor i lov, tariffavtale eller arbeidsavtale de står.",rettigheter-plikter,,"La eleven beskrive pliktene og rettighetene til en lærling i en malerbedrift: arbeidstid, opplæring, verneutstyr, lojalitet og å si fra om feil."
+inkluderende-fellesskap,concept,"Yrkesfellesskap, plikter og rettigheter",Diskriminering og trakassering,"Diskriminering: usaklig forskjellsbehandling. Likestillings- og diskrimineringsloven forbyr diskriminering på grunn av blant annet kjønn, graviditet, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet, kjønnsuttrykk og alder.
+Trakassering: handlinger, unnlatelser eller ytringer som virker eller er ment å virke krenkende, skremmende, fiendtlige, nedverdigende eller ydmykende.
+Likeverdig og inkluderende yrkesfellesskap: et arbeidsmiljø der alle blir behandlet med respekt og får like muligheter, uavhengig av hvem de er.",,,
+drofte-yrkesfellesskap,skill,"Yrkesfellesskap, plikter og rettigheter",Drøfte krav og forventninger til et likeverdig og inkluderende yrkesfellesskap,"drøfte hvilke krav og forventninger som stilles til et likeverdig og inkluderende yrkesfellesskap på en byggeplass eller i et verksted, med eksempler på hva som bryter med det og hva både arbeidstaker og arbeidsgiver kan gjøre.",inkluderende-fellesskap;rettigheter-plikter,,La eleven drøfte krav og forventninger til et likeverdig og inkluderende yrkesfellesskap med eksempler fra byggeplassen og fra arbeid i kundens hjem.
+ergonomi,concept,"Ergonomi, verneutstyr, støy og støv",Ergonomi og arbeidsteknikk,"Ergonomi: å tilpasse arbeidet, maskinene og redskapene til mennesket, for å forebygge feilbelastninger og slitasje på kroppen.
+Arbeidsteknikk: å utføre arbeidet uten unødig bruk av kraft og uten at det oppstår helseskader, med riktig kroppsbruk og riktige hjelpemidler.
+Belastningslidelse: smerter og skader i muskler, sener og ledd som skyldes langvarige eller gjentatte påkjenninger, som tunge løft, vridde stillinger og arbeid med armene over skulderhøyde.",,,"Spør hvilke arbeidsstillinger som sliter mest på en maler: arbeid over hodet ved maling av tak, knestående arbeid ved gulv og belegg, og gjentatte bevegelser ved sliping."
+arbeide-ergonomisk,skill,"Ergonomi, verneutstyr, støy og støv",Planlegge et arbeid etter ergonomiske prinsipper,"planlegge et arbeidsoppdrag slik at tunge løft, vridde stillinger, arbeid over skulderhøyde og ensformig arbeid blir færrest mulig, med riktige hjelpemidler, arbeidshøyde, jobbrotasjon og pauser.",ergonomi,,"Bruk eksempler fra overflatefaget: riktig arbeidshøyde med stillas eller forlengerskaft, lett verktøy med god håndtering og knebeskyttere ved knestående arbeid. La eleven planlegge maling av et høyt tak eller legging av belegg i et stort rom. Spør hva som er den største belastningen, og hvordan den kan reduseres."
+stoy-vibrasjon-stov,concept,"Ergonomi, verneutstyr, støy og støv","Støy, vibrasjon og støv","Støy: uønsket lyd eller lyd som kan gi helseskade; langvarig sterk støy gir varig hørselsskade.
+Vibrasjon: risting som overføres til hender og armer fra håndholdt verktøy, eller til hele kroppen fra maskiner, og som kan gi helseskader.
+Støv: finfordelte faste partikler i lufta; i bygg og anlegg er særlig kvartsstøv fra betong og stein, trestøv og asbest helsefarlig å puste inn.",ergonomi;personlig-verneutstyr,,"Spør hvor maleren møter støy, vibrasjon og støv: slipemaskiner, blåseutstyr og slipestøv fra sparkel og gammel maling."
+stoy-vibrasjon-verdier,fact,"Ergonomi, verneutstyr, støy og støv",Tiltaks- og grenseverdier for støy og vibrasjon,"grenseverdi for daglig støy (med effekten av hørselvern regnet inn): L_EX,8h = 85 dB
+øvre tiltaksverdi for støy: L_EX,8h = 85 dB og toppnivå L_pC,peak = 130 dB
+nedre tiltaksverdi for vanlig støyende arbeid: L_EX,8h = 80 dB
+tiltaksverdi for hånd-arm-vibrasjon: 2,5 m/s² over 8 timer
+grenseverdi for hånd-arm-vibrasjon: 5 m/s² over 8 timer
+tiltaksverdi for helkroppsvibrasjon: 0,5 m/s² over 8 timer",stoy-vibrasjon-stov,,
+drofte-stoy-vibrasjon,skill,"Ergonomi, verneutstyr, støy og støv","Drøfte konsekvenser av støy, vibrasjon og støv","drøfte hvordan støy, vibrasjon og støv i eget yrke kan gi helseskader på kort og lang sikt, og vurdere tiltak som reduserer eksponeringen, fra valg av metode og utstyr til avsug, vanning og verneutstyr.",stoy-vibrasjon-stov;stoy-vibrasjon-verdier,,"La eleven drøfte konsekvensene av slipestøv, støy fra blåseutstyr og vibrasjon fra slipemaskiner for en maler gjennom et langt arbeidsliv."
+personlig-verneutstyr,concept,"Ergonomi, verneutstyr, støy og støv",Personlig verneutstyr,"Personlig verneutstyr: utstyr som bæres eller holdes av en person for å beskytte mot farer. Det er det siste tiltaket, når farene ikke kan fjernes eller reduseres nok på andre måter. Arbeidsgiveren skal stille det til rådighet og gi opplæring, og det skal være CE-merket og ha bruksanvisning på norsk. Eksempler er hjelm, vernesko, hansker, vernebriller, hørselvern, åndedrettsvern, verneklær og fallsikringsutstyr.
+Hørselvern: propper eller klokker som hindrer sterk lyd i å nå det indre øret.",tiltak-forebygge,,"Spør hvilket verneutstyr maleren trenger ved sprøyting, ved sliping og ved blåserensing."
+andedrettsvern,concept,"Ergonomi, verneutstyr, støy og støv",Åndedrettsvern,"Åndedrettsvern: verneutstyr som beskytter mot å puste inn støv, gass eller damp.
+Filtrerende åndedrettsvern: masker som renser lufta gjennom et filter; filtertypen må passe til det man skal beskyttes mot, og filteret har begrenset levetid.
+Tilpasning: masken beskytter bare hvis den slutter tett til ansiktet; skjegg kan gi lekkasje.",personlig-verneutstyr,,"Spør hvilket åndedrettsvern som passer mot slipestøv, og hvilket mot løsemiddeldamp ved sprøyting."
+velge-verneutstyr,skill,"Ergonomi, verneutstyr, støy og støv",Velge personlig verneutstyr til et arbeidsoppdrag,"velge personlig verneutstyr til et arbeidsoppdrag ut fra farene i risikovurderingen, sikkerhetsdatabladet og bruksanvisningen, og kontrollere at utstyret passer og er helt.",personlig-verneutstyr;stoy-vibrasjon-stov,,"La eleven velge verneutstyr til et oppdrag ut fra risikovurderingen og sikkerhetsdatabladene, og forklare valget."
+tegninger-beskrivelser,concept,"Tegninger, standarder og prosedyrer",Arbeidstegning og arbeidsbeskrivelse,"Arbeidstegning: tegning med alle mål som trengs for å utføre arbeidet, vanligvis plan, snitt og fasade i målestokk 1:50.
+Arbeidsbeskrivelse: tekst som sier hvilke materialer som skal brukes, hvordan arbeidet skal utføres og hvilke krav resultatet skal oppfylle.",,,"Repetisjon fra Vg1. Spør hvilke opplysninger maleren henter fra tegning og arbeidsbeskrivelse: flater, underlag, produkt, antall strøk, glans og farge."
+standarder-prosedyrer,concept,"Tegninger, standarder og prosedyrer","Standarder, spesifikasjoner og prosedyrer","Standard: en felles oppskrift på hvordan noe skal lages eller gjøres; Norsk Standard (NS) utgis av Standard Norge og samordnes med europeiske og internasjonale standarder.
+Spesifikasjon: kundens eller prosjektets tekniske krav til et arbeid, f.eks. malingssystem, filmtykkelse og rensegrad.
+Prosedyre: bedriftens beskrivelse av hvordan en arbeidsoperasjon skal utføres trinn for trinn.",tegninger-beskrivelser,,"Spør hvorfor en industrimaler ofte arbeider etter en malingsspesifikasjon, mens en maler i et bolighus oftere arbeider etter en arbeidsbeskrivelse og produsentens anvisning."
+bruke-arbeidsdokumenter,skill,"Tegninger, standarder og prosedyrer","Bruke tegninger, standarder, spesifikasjoner og prosedyrer i et oppdrag","finne kravene til et arbeid i tegninger, standarder, spesifikasjoner, prosedyrer og arbeidsbeskrivelser, og planlegge arbeidet slik at alle kravene blir oppfylt.",standarder-prosedyrer,,"Gi eleven et utdrag fra en beskrivelse eller spesifikasjon, og la eleven lage en liste over kravene. Spør hva eleven gjør hvis to dokumenter sier forskjellige ting."
+tildekking-maskering,concept,Tildekking og maskering,Tildekking og maskering,"Tildekking: å dekke til gulv, inventar og flater som ikke skal behandles, f.eks. med papp, plast eller presenning.
+Maskering: å beskytte kanter og detaljer med maskeringstape og papir eller folie, slik at man får rette linjer og ikke søler.
+Tape til formålet: maskeringstape finnes for ulike underlag og ulik tid; feil tape kan rive med seg maling eller sette limrester.",,,"Spør hvorfor tapen ofte bør fjernes mens malingen ennå er litt fersk, og hva som skjer hvis den sitter for lenge i sol."
+planlegge-tildekking,skill,Tildekking og maskering,Planlegge tildekking og maskering,"planlegge tildekking og maskering av underlag og detaljer som ikke skal behandles, velge materialer og tape til formålet, og fjerne maskeringen uten skader.",tildekking-maskering,,"La eleven planlegge tildekkingen før sprøyting av en stue med parkett, vinduer og stikkontakter. Spør hva som blir annerledes ved sprøyting enn ved rulling."
+malingsfeil,concept,Malingsfeil og avvik,Malingsfeil,"Flassing: at malingen løsner fra underlaget, ofte på grunn av fukt, dårlig forbehandling eller manglende heft.
+Blæring: blærer i malingsfilmen, ofte fordi fukt eller løsemiddel er stengt inne.
+Renning: at for tykk eller for tynn maling renner nedover en loddrett flate.
+Krakelering: sprekker i filmen, f.eks. når et hardt strøk legges over et mykt eller ikke gjennomtørt strøk.
+Dårlig dekkevne og skjolder: ujevn farge eller glans, f.eks. på grunn av for få strøk eller ujevnt sugende underlag.",,,"Gi eleven en beskrivelse av en feil og spør hva som kan være årsaken, og hvordan den kunne vært unngått."
+uonsket-hendelse,concept,Malingsfeil og avvik,"Uønsket hendelse, nestenulykke og avvik","Uønsket hendelse: en hendelse som førte til, eller kunne ført til, skade på mennesker, miljø eller materiell, også nestenulykker.
+Nestenulykke: en hendelse som kunne ført til skade, men som ikke gjorde det.
+Avvik: at krav i lover, forskrifter eller virksomhetens egne rutiner ikke er fulgt, eller at det har skjedd en uønsket hendelse som førte til, eller kunne ført til, skade på mennesker, materiell eller miljø. Det kan også være at arbeidet ikke følger tegningen eller beskrivelsen.",,,"Bruk avvik fra faget: feil farge levert til kunden, for få strøk i forhold til beskrivelsen, eller maling søl på kundens parkett."
+identifisere-malingsfeil,skill,Malingsfeil og avvik,Forebygge og identifisere malingsfeil,"identifisere en malingsfeil, finne den sannsynlige årsaken og forklare hvordan feilen kunne vært forebygd gjennom forbehandling, klimaforhold, produktvalg og påføring.",malingsfeil,,"Beskriv eller vis bilder av feil, og la eleven finne årsaken. Spør hvilke målinger eller notater fra jobben som kunne vist årsaken."
+utbedre-malingsfeil,skill,Malingsfeil og avvik,Utbedre en malingsfeil,"planlegge hvordan en malingsfeil skal utbedres, fra fjerning av skadet maling og ny forbehandling til ny påføring, og vurdere hva utbedringen koster i tid og materialer.",identifisere-malingsfeil,,La eleven planlegge utbedringen av flassende maling på en kledning eller renninger på en dør. Spør hvorfor det ofte ikke er nok å male over.
+skrive-avviksmelding,skill,Malingsfeil og avvik,Rapportere en uønsket hendelse eller et avvik,"beskrive hva som skjedde, hvor og når, hva som kunne ha skjedd og hvilke strakstiltak som ble gjort, i bedriftens avviksskjema.",uonsket-hendelse,,
+vurdere-konsekvens-avvik,skill,Malingsfeil og avvik,Vurdere konsekvensene av avvik,"vurdere hva et avvik fra beskrivelsen, spesifikasjonen eller produktdatabladet betyr for kvalitet, levetid, garanti, kostnader og forholdet til kunden, og hvem som må varsles.",uonsket-hendelse;identifisere-malingsfeil,,"Gi eleven et avvik, f.eks. at grunning ble hoppet over på en del av stålkonstruksjonen, og la eleven vurdere konsekvensene. Spør hvorfor det er bedre å melde avviket med en gang enn å håpe at det ikke oppdages."
+arbeid-i-hoyden,concept,"Stiger, plattformer og stillas",Arbeid i høyden og fallsikring,"Arbeid i høyden: arbeid der det er fare for at personer eller gjenstander faller ned, og som krever risikovurdering før start (forskrift om utførelse av arbeid § 17-1).
+Kollektiv fallsikring: sikring som beskytter alle som arbeider på stedet, som rekkverk, stillas og arbeidsplattform; den skal prioriteres foran personlig fallsikringsutstyr som sele og line.",tiltak-forebygge,,"Spør hvilke situasjoner i faget som er arbeid i høyden: maling av fasader og høye tak, trappeoppganger og arbeid fra stige."
+stillas-plattform,concept,"Stiger, plattformer og stillas","Stillas, arbeidsplattform og stige","Stillas: en midlertidig konstruksjon som brukes som arbeidsplattform og tilkomst ved arbeid i høyden; vanligst er systemstillas og rør- og koplingsstillas, i tillegg rullestillas.
+Arbeidsplattform: et sikkert arbeidsgulv for arbeid i høyden, for eksempel stillas, rullestillas eller lift.
+Stige: brukes til tilkomst og kortvarig arbeid, og skal stå stødig på fast underlag slik at man har sikkert grep hele tiden.",arbeid-i-hoyden,,"Spør når stige er greit, og når maleren må bruke rullestillas, stillas eller lift."
+regler-stillas,fact,"Stiger, plattformer og stillas",Regler for stillas,"opplæring: egne krav for montering, demontering, endring og kontroll av stillas med øverste gulv fra 2 m til 5 m, fra 5 m til 9 m og fra 9 m, og brukerne skal ha opplæring i bruken
+kontroll: før stillaset tas i bruk, jevnlig under bruk, etter uvær og etter at det har stått ubrukt en uke eller mer
+skilt på stillaset: eier, stillasbygger, tillatte laster, kontaktperson og siste kontroll
+fallsikring: kollektiv fallsikring skal prioriteres foran personlig fallsikringsutstyr
+læreplanene: arbeidsplattformer opp til 5 m på Vg1, og opptil 9 m på Vg2 betong og mur og Vg2 tømrer",stillas-plattform,,
+kontrollere-plattform,skill,"Stiger, plattformer og stillas",Kontrollere en arbeidsplattform før bruk,"kontrollere et rullestillas eller en annen arbeidsplattform før bruk: underlag, låste hjul, avstivning, rekkverk, fotlist, adkomst og skilt, og avgjøre om den kan tas i bruk.",regler-stillas,,
+risikotiltak-hoyden,skill,"Stiger, plattformer og stillas",Gjennomføre risikotiltak ved arbeid i høyden,"risikovurdere et arbeid i høyden og velge tiltak: kollektiv sikring først, sikring av verktøy og materialer, sperring av området under og personlig fallsikring der det trengs.",arbeid-i-hoyden;tiltak-forebygge;kontrollere-plattform,,"La eleven sette opp tiltakene for maling av en fasade fra stillas eller lift, med sikring av verktøy og spann og sperring av området under."
+vannbasert-losemiddel,concept,"Samspill, tørking og herding","Vannbaserte, løsemiddelbaserte og tokomponentprodukter","Vannbasert maling (dispersjonsmaling): maling der bindemiddelet er fordelt i vann, f.eks. akrylmaling; den lukter lite og gir mindre løsemiddeldamp.
+Løsemiddelbasert maling: maling der bindemiddelet er løst i et organisk løsemiddel, f.eks. alkydmaling fortynnet med white spirit.
+Tokomponentprodukt: maling, lakk eller lim som leveres i to deler som må blandes like før bruk, og som herder ved en kjemisk reaksjon, f.eks. epoksy.",,,"Repetisjon fra forbehandling og påføring. Spør hvilken av disse tre produkttypene eleven har brukt, og hvordan de tørker."
+torking-herding,concept,"Samspill, tørking og herding",Tørking og herding,"Fysikalsk tørking: malingen blir fast ved at vann eller løsemiddel fordamper, f.eks. akrylmaling.
+Oksidativ tørking: bindemiddelet reagerer med oksygen i lufta, f.eks. alkydmaling og oljer.
+Kjemisk herding: komponentene i et tokomponentprodukt reagerer med hverandre og blir faste, f.eks. epoksy.
+Stadier: malingen går fra støvtørr via klebefri til gjennomtørr; overmalingstiden i produktdatabladet sier når neste strøk kan legges på.",vannbasert-losemiddel,,"Spør hvorfor lav temperatur gjør at både tørking og herding går langsommere, og hva som skjer hvis neste strøk legges på for tidlig."
+samspill-produkter,concept,"Samspill, tørking og herding",Samspill mellom produkter,"Malingssystem: grunning, mellomstrøk og toppstrøk som er laget for å virke sammen; produsenten oppgir hvilke produkter som passer sammen.
+Uforlikelige produkter: produkter som ikke fungerer sammen, f.eks. et sterkt løsemiddelbasert strøk som løser opp underliggende maling, eller et strøk som ikke får heft på en blank, hard film.
+Kjemikalier og belegg: rester av vaskemiddel, silikon eller fett kan hindre heft og herding.",torking-herding,,Spør hvordan eleven finner ut om en ny maling kan legges over den gamle når ingen vet hva som ble brukt sist. La eleven foreslå en prøveflate.
+forklare-samspill-herding,skill,"Samspill, tørking og herding","Gjøre rede for samspill, tørking og herding","gjøre rede for hvordan produktene i et malingssystem virker sammen med hverandre og med underlaget, og beskrive tørke- og herdeprosessen for vannbaserte, løsemiddelbaserte og tokomponentprodukter.",samspill-produkter;torking-herding,,La eleven forklare et malingssystem fra et produktdatablad og når hvert strøk kan legges på. Spør hva som skjer med tokomponentmaling som er blandet i feil forhold.
+datablad,concept,"Kjemikalier, avfall og substitusjonsplikt",Sikkerhetsdatablad og produktdatablad,"Sikkerhetsdatablad: et dokument fra leverandøren, på norsk og med 16 faste punkter, som forteller hvilke farer produktet har, hvordan det skal brukes, lagres og kastes, hvilket verneutstyr som trengs, og hva man gjør ved uhell. Det skal være tilgjengelig på arbeidsplassen.
+Produktdatablad: leverandørens tekniske opplysninger om hvordan et produkt skal brukes, som forbruk, underlag, blandingsforhold og tørketid.
+Stoffkartotek: virksomhetens samling av sikkerhetsdatabladene for alle farlige kjemikalier den bruker.",,,
+faresymboler,fact,"Kjemikalier, avfall og substitusjonsplikt",Farepiktogrammer,"flamme: brannfarlig
+eksploderende bombe: eksplosjonsfarlig
+flamme over sirkel: oksiderende
+gassflaske: gass under trykk
+etsende (dråper på hånd og metall): etsende
+dødningehode: giftig (akutt giftig)
+utropstegn: helsefare (irriterende, allergifremkallende eller skadelig)
+figur med stjerne i brystet: kronisk (alvorlig) helsefare
+død fisk og tre: miljøfare",,,
+kjemisk-helsefare,concept,"Kjemikalier, avfall og substitusjonsplikt",Kjemisk helsefare i bygg og anlegg,"Løsemiddelskade: varig skade på hjernen og nervesystemet etter lang tids innånding av organiske løsemidler, for eksempel fra maling, lim og rengjøringsmidler.
+Kontaktallergi: allergisk reaksjon i huden etter kontakt med et stoff, for eksempel epoksy, isocyanater eller sement.
+Asbest: fibrige mineraler som ble brukt i eldre bygningsmaterialer; asbeststøv kan gi kreft og ble forbudt i Norge i 1985.",datablad,,"Spør hvorfor maleren skal unngå langvarig innånding av løsemiddeldamp, og hvorfor epoksy og isocyanater krever ekstra beskyttelse av hud og luftveier."
+lese-datablad,skill,"Kjemikalier, avfall og substitusjonsplikt",Finne opplysninger i et sikkerhetsdatablad,"finne faremomentene, påbudt verneutstyr, førstehjelpstiltak, krav til lagring og hvordan avfallet skal behandles, i sikkerhetsdatabladet for et produkt.",datablad;faresymboler,,
+substitusjonsplikt,concept,"Kjemikalier, avfall og substitusjonsplikt",Substitusjonsplikt,Substitusjonsplikt: plikten til å bytte ut helse- og miljøfarlige stoffer med ufarlige eller mindre farlige alternativer når det kan skje uten urimelig kostnad eller ulempe (produktkontrolloven).,datablad,,"Spør hvilke produkter i faget som kan byttes ut med mindre farlige, f.eks. løsemiddelbasert maling med vannbasert, eller malingsfjerner med mekanisk fjerning."
+oppfylle-substitusjonsplikt,skill,"Kjemikalier, avfall og substitusjonsplikt",Oppfylle substitusjonsplikten,"vurdere om et helse- eller miljøfarlig produkt kan byttes ut med et mindre farlig alternativ, sammenligne datablader og dokumentere vurderingen.",substitusjonsplikt;lese-datablad,,Gi eleven to produkter til samme oppgave og la eleven sammenligne databladene og velge. Spør hva eleven gjør hvis det mindre farlige produktet gir dårligere resultat.
+kildesortering,concept,"Kjemikalier, avfall og substitusjonsplikt",Kildesortering og byggavfall,"Kildesortering: å sortere avfallet etter type der det oppstår, slik at mest mulig kan gjenvinnes.
+Byggavfall: avfall fra bygging, rehabilitering og riving, som trevirke, gips, metall, betong, plast, isolasjon og farlig avfall.",,,
+farlig-avfall,concept,"Kjemikalier, avfall og substitusjonsplikt",Farlig avfall,"Farlig avfall: avfall som inneholder helse- eller miljøfarlige stoffer og kan gi alvorlig forurensning eller skade på mennesker og dyr. Det skal ikke blandes med annet avfall, men samles, merkes og leveres til godkjent mottak, og reglene står i avfallsforskriften. Eksempler er rester av maling, lim og løsemidler, trykkimpregnert trevirke og asbest.",kildesortering,,"Spør hvilket avfall i faget som er farlig: malingsrester, løsemiddelholdig vaskevann, tomme spann med rester, spraybokser og gammel maling som kan inneholde bly eller PCB."
+regler-avfall,fact,"Kjemikalier, avfall og substitusjonsplikt",Regler for avfall fra byggetiltak,"sortering: minst 70 vektprosent av avfallet fra et byggetiltak skal sorteres i rene avfallstyper (TEK17 § 9-8)
+avfallsplan: kreves ved nybygg og tilbygg over 300 m² BRA, vesentlig endring eller reparasjon over 100 m² BRA, riving over 100 m² BRA, eller over 10 tonn bygg- og rivningsavfall (TEK17 § 9-6)
+levering: alt avfall skal leveres til godkjent mottak, ombruk eller gjenvinning
+sluttrapport: viser hvordan avfallet faktisk ble disponert (TEK17 § 9-9)
+kartlegging av farlig avfall: før tiltak i eksisterende bygg (TEK17 § 9-7)",kildesortering,,
+kildesortere-avfall,skill,"Kjemikalier, avfall og substitusjonsplikt",Kildesortere avfall fra et arbeidsoppdrag,"sortere avfallet fra et konkret arbeidsoppdrag i riktige avfallstyper, skille ut farlig avfall, forklare hvor hver type skal leveres og hva feilhåndtering fører til (spredning av miljøgifter, tapt gjenvinning, bot og ekstra kostnader).",kildesortering;farlig-avfall,,"La eleven lage en plan for håndtering av kjemikalier og avfall på et malingsoppdrag: lagring, rester, vaskevann, tomme spann og levering."
+konsekvenser-feil-avfall,skill,"Kjemikalier, avfall og substitusjonsplikt",Reflektere over konsekvensene av feilhåndtert avfall,"reflektere over hva det fører til for miljøet, helsa, bedriften og byggherren når avfall blandes, brennes eller dumpes, med eksempler fra bygg og anlegg.",kildesortere-avfall,,"Spør hva som skjer når malingsrester og vaskevann helles i avløpet, eller når løsemiddelrester havner i restavfallet."
+vektorgrafikk,concept,Digital skjæring av sjablonger,Vektorgrafikk og pikselgrafikk,"Vektorgrafikk: digitale bilder som er bygd opp av linjer og kurver beskrevet med koordinater; de kan skaleres uten å miste kvalitet og kan styre en skjæremaskin.
+Pikselgrafikk (rastergrafikk): bilder som består av mange små punkter; de må gjøres om til vektorer før de kan skjæres ut.",,,Spør hvorfor en logo i et bildeformat fra en nettside ofte ikke kan skjæres ut direkte.
+skjaereplotter,concept,Digital skjæring av sjablonger,Skjæreplotter og sjablong,"Skjæreplotter: en datastyrt maskin som skjærer ut tekst, figurer og symboler i folie eller maskeringsfilm etter en vektorfil.
+Sjablong: en mal med utskåret mønster som brukes til å male det samme mønsteret på en flate.
+Maskering og tekst: utskåret folie kan brukes som maskering ved maling, eller som ferdig tekst og symboler på en flate.",vektorgrafikk,,"Spør hvilke oppdrag en maler kan bruke en skjæreplotter til, f.eks. skilting, merking av gulv, logoer og mønstre."
+skjaere-digitalt,skill,Digital skjæring av sjablonger,"Skjære ut sjablonger, maskering, tekst og symboler digitalt","planlegge et digitalt skjæreoppdrag: klargjøre vektorfilen, velge folie, mål og plassering, skjære ut, fjerne overflødig folie og overføre den til flaten.",skjaereplotter,,"La eleven planlegge en sjablong eller tekst for et konkret oppdrag, f.eks. merking av en parkeringsplass innendørs eller et logo på en vegg. Spør hvordan eleven sikrer at teksten blir rett og i riktig størrelse."
+internkontroll,concept,Kvalitetssikring og dokumentasjon,Internkontroll,"Internkontroll: systematiske tiltak som virksomheten selv setter i verk for å sikre at arbeidet planlegges, organiseres, utføres og vedlikeholdes i samsvar med kravene i HMS-regelverket. Kravene står i internkontrollforskriften, og arbeidet omfatter blant annet mål, ansvarsfordeling, kartlegging av farer, risikovurdering, tiltak, rutiner for å rette opp avvik og en jevnlig gjennomgang, og deler av det skal dokumenteres skriftlig.
+Internkontrollforskriften: forskriften om systematisk helse-, miljø- og sikkerhetsarbeid i virksomheter, som krever at alle virksomheter har et slikt system.",hms,,
+kvalitetssikring,concept,Kvalitetssikring og dokumentasjon,Kvalitet og kvalitetssikringssystem,"Kvalitetssikring: planlagte og systematiske aktiviteter som skal sikre at et produkt eller en tjeneste oppfyller kravene til kvalitet.
+Kvalitetssikringssystem: bedriftens rutiner, sjekklister og skjemaer som sikrer at arbeidet blir gjort riktig, og at det dokumenteres.",internkontroll,,"Spør hvilke sjekklister en malerbedrift bruker, f.eks. for klimamålinger, filmtykkelse og overlevering."
+egenkontroll,concept,Kvalitetssikring og dokumentasjon,Egenkontroll og dokumentasjon av eget arbeid,"Egenkontroll: fagarbeiderens egen kontroll av at arbeidet er utført etter tegning, beskrivelse og krav, ofte med sjekkliste, før det overleveres.
+Dokumentasjon av arbeid: skriftlige notater, sjekklister, målinger og bilder som viser hva som er gjort, hvordan og med hvilke materialer, slik at kvaliteten kan etterprøves.",,,"Spør hva maleren kontrollerer før overlevering: dekkevne, glans, rene kanter, riktig farge og at tildekking er fjernet."
+redegjore-kvalitetssystem,skill,Kvalitetssikring og dokumentasjon,Gjøre rede for et kvalitetssikringssystem,"gjøre rede for hvordan et kvalitetssikringssystem i en bedrift i faget er bygd opp, med rutiner, sjekklister, kontrollpunkter og avviksbehandling, og hvordan det henger sammen med HMS-arbeidet og internkontrollen.",internkontroll;kvalitetssikring,,La eleven beskrive systemet i egen praksisbedrift eller i et eksempel du gir. Spør hva som skjer med et avvik fra det blir oppdaget til det er lukket.
+dokumentere-arbeid,skill,Kvalitetssikring og dokumentasjon,Dokumentere eget arbeid,"dokumentere eget arbeid med sjekkliste, bilder, målinger og avvik, slik at kunden eller bedriften kan etterprøve kvaliteten.",egenkontroll;kvalitetssikring,,"La eleven lage dokumentasjonen for et tenkt oppdrag, f.eks. maling av en stålkonstruksjon med klimamålinger, produktnummer, filmtykkelse og bilder. Spør hvorfor målinger av det som skjules av neste strøk er viktige."
+byggherre-sha,concept,Entrepriseformer,Byggherre og SHA-plan,"Byggherre: den som et bygge- eller anleggsarbeid utføres for, og som bestiller og betaler arbeidet; i plan- og bygningsloven kalt tiltakshaver.
+SHA-plan: byggherrens skriftlige plan for sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplassen, laget før arbeidet starter og bygd på risikovurderinger (byggherreforskriften).",,,
+entreprise,concept,Entrepriseformer,"Byggherre, entreprenør og underentreprenør","Entreprise: en avtale om å utføre et større bygge- eller anleggsarbeid for en byggherre.
+Entreprenør: firmaet som påtar seg å utføre arbeidet.
+Underentreprenør: et firma som utfører en del av arbeidet etter kontrakt med en annen entreprenør, ikke med byggherren.
+Anbud: et bindende tilbud om å utføre et arbeid på bestemte betingelser.",byggherre-sha,,Spør hvilken rolle en malerbedrift oftest har i et stort byggeprosjekt.
+entrepriseformer,concept,Entrepriseformer,Entrepriseformer,"Totalentreprise: én entreprenør har ansvaret for både prosjekteringen og utførelsen.
+Generalentreprise: byggherren har prosjektert, og én entreprenør utfører hele arbeidet på én kontrakt.
+Delte entrepriser: byggherren har egne kontrakter med flere entreprenører for hver sin del av arbeidet.
+Utførelsesentreprise: fellesnavn på generalentreprise og delte entrepriser, der prosjekteringen ligger i egne kontrakter.",entreprise,,
+drofte-entrepriseformer,skill,Entrepriseformer,Reflektere over fordeler og ulemper ved entrepriseformer,"reflektere over fordeler og ulemper ved totalentreprise, generalentreprise og delte entrepriser, sett fra både byggherren og entreprenøren, med vekt på ansvar, risiko, pris og samordning.",entrepriseformer,,"La eleven reflektere over fordeler og ulemper for byggherren og for malerbedriften som underentreprenør, f.eks. når det gjelder risiko, fremdrift og hvem som har ansvaret for feil i underlaget fra andre fag."
+prosjekt,concept,"Prosjekt, kostnader og lønnsomhet",Prosjekt og fremdriftsplan,"Prosjekt: et tiltak med avgrenset omfang som gjennomføres én gang for å nå et mål innenfor en gitt tid og et gitt budsjett, f.eks. å bygge et hus, en vei eller et uteanlegg.
+Fremdriftsplan: en tidsplan som viser rekkefølgen og varigheten av aktivitetene i prosjektet.
+Gantt-diagram: en fremdriftsplan der aktivitetene står nedover og tiden bortover, og hver aktivitet er en stolpe som viser når den starter og slutter.
+Milepæl: et delmål i prosjektet som skal være nådd på en bestemt dato, f.eks. at grunnarbeidet er ferdig.",,,
+prosjektverktoy,concept,"Prosjekt, kostnader og lønnsomhet",Prosjektverktøy,"Prosjektverktøy: hjelpemidler for å planlegge, følge opp og dokumentere et prosjekt, som fremdriftsplan, sjekklister, tegneprogram, regneark og apper for timeføring, bilder og avvik.
+Byggemøte: et fast møte der partene i prosjektet går gjennom fremdrift, endringer og problemer, og der det skrives referat.",prosjekt,,
+planlegge-prosjekt,skill,"Prosjekt, kostnader og lønnsomhet",Lage en fremdriftsplan for et prosjekt,"lage en enkel fremdriftsplan for et prosjekt med aktiviteter, rekkefølge, tidsbruk, mannskap og maskiner eller utstyr.",prosjekt,,La eleven sette opp en fremdriftsplan for et maleoppdrag med tørketider mellom strøk. Spør hva som skjer med planen hvis det er for kaldt eller fuktig til å male ute.
+kostnader,concept,"Prosjekt, kostnader og lønnsomhet",Faste og variable kostnader,"Faste kostnader: kostnader som på kort sikt ikke endrer seg med hvor mye som produseres, som husleie, lønn til faste ansatte og avskrivning på maskiner.
+Variable kostnader: kostnader som øker og minker med aktiviteten, som materialer, drivstoff og leie av utstyr til et oppdrag.",,,
+kalkyle,concept,"Prosjekt, kostnader og lønnsomhet",Kostnadskalkyle,"Kalkyle: en beregning av hva et oppdrag vil koste, med materialer, arbeidstimer ganger timepris, leie av maskiner og utstyr og påslag for andre kostnader og fortjeneste.
+Merverdiavgift: avgift som legges på prisen til kunden, normalt 25 prosent.",kostnader,,"Spør hvilke poster som må være med i et tilbud på maling av en leilighet: maling, sparkel, tildekking, timer, transport, avfall og påslag."
+lage-kostnadskalkyle,skill,"Prosjekt, kostnader og lønnsomhet",Lage en kostnadskalkyle for et oppdrag,"sette opp materialmengder, timeforbruk og utstyr for et oppdrag, regne ut kostnaden og legge på påslag og merverdiavgift.",kalkyle;beregne-areal-forbruk,,"Gi eleven et lite oppdrag med mål og priser, og la eleven regne ut kalkylen selv. Spør om merverdiavgiften skal med når kunden er en privatperson."
+lonnsomhet,concept,"Prosjekt, kostnader og lønnsomhet",Lønnsomhet og dekningsbidrag,"Lønnsomhet: at inntektene fra et oppdrag eller en bedrift er større enn alle kostnadene.
+Dekningsbidrag: omsetning minus variable kostnader, altså det som er igjen til å dekke de faste kostnadene og gi overskudd.",kostnader,,
+drofte-lonnsomhet,skill,"Prosjekt, kostnader og lønnsomhet",Drøfte faktorer som påvirker lønnsomheten,"drøfte hvordan tidsbruk, svinn, feil og omarbeid, maskinbruk, pris og HMS påvirker lønnsomheten i et konkret prosjekt.",lonnsomhet;kalkyle,,"La eleven drøfte faktorer som påvirker lønnsomheten i en malerbedrift: timer brukt på forbehandling, ventetid på tørking og andre fag, reklamasjoner, vær og svinn."
+,resource,NDLA,HMS for maleren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-maleren/c34095d443,planlegge-hms-arbeid;stoy-vibrasjon-stov;personlig-verneutstyr;arbeid-i-hoyden;kjemisk-helsefare,,
+,resource,NDLA,Arbeidsoppdrag for maleren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/arbeidsoppdrag-for-maleren/1381cdfc1b,beregne-areal-forbruk,,
+,resource,NDLA,Elektronisk avstandsmåler,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/elektronisk-avstandsmaler/83a47ac9d9,maleutstyr-areal,,
+,resource,NDLA,Målebånd,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/maleband/687d02a754,maleutstyr-areal,,
+,resource,NDLA,Maling,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/maling/864eda61ee,torking-herding;samspill-produkter;vannbasert-losemiddel,,
+,resource,NDLA,Tørking,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/torking/92ab7b2a6e,torking-herding,,
+,resource,NDLA,Herding,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/herding/9bd56fba57,torking-herding,,
+,resource,NDLA,Avviksrapportering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/avviksrapportering/170e708e10,vurdere-konsekvens-avvik;uonsket-hendelse;skrive-avviksmelding;redegjore-kvalitetssystem,,
+,resource,NDLA,Grunnleggende HMS,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/grunnleggende-hms/557cfda59d,hms,,
+,resource,NDLA,HMS-arbeid,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-arbeid/41fa04818e,hms,,
+,resource,NDLA,Arbeidsmiljøloven,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsmiljoloven/4bc61b4137,arbeidsmiljoloven;plikter-hms,,
+,resource,NDLA,Ulike roller i HMS-arbeidet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ulike-roller-i-hms-arbeidet/a71b941242,plikter-hms,,
+,resource,NDLA,"Ansvar, roller og oppgaver",https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ansvar-roller-og-oppgaver/8423d3c158,plikter-hms,,
+,resource,NDLA,Risikovurdering og risikoanalyse,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/risikovurdering-og-risikoanalyse/646f047eb6,risiko;risikovurdering,,
+,resource,NDLA,Vern mot skader,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/vern-mot-skader/6ff1aad48a,tiltak-forebygge;personlig-verneutstyr,,
+,resource,NDLA,Risikovurdering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/risikovurdering/fd6b2501c7,risikovurdering;gjennomfore-risikovurdering,,
+,resource,NDLA,Bærekraftige materialer og produkter,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/barekraftige-materialer-og-produkter/a9cba44cc4,baerekraft;miljoavtrykk;drofte-miljoavtrykk,,
+,resource,NDLA,Organisasjoner i arbeidslivet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/organisasjoner-i-arbeidslivet/96806004e4,partene-arbeidslivet,,
+,resource,NDLA,Trepartssamarbeidet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/trepartssamarbeidet/6e01f5339a,partene-arbeidslivet,,
+,resource,NDLA,Hovedavtalen i arbeidslivet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hovedavtalen-i-arbeidslivet/9ba11670a8,tariffavtale,,
+,resource,NDLA,Arbeidsforhold,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsforhold/8da12556d3,arbeidsavtale;rettigheter-plikter;beskrive-plikter-rettigheter,,
+,resource,NDLA,Ferie og feriepenger,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ferie-og-feriepenger/353a553dfb,rettigheter-plikter,,
+,resource,NDLA,Mobbing og trakassering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/mobbing-og-trakassering/0725939e86,inkluderende-fellesskap;drofte-yrkesfellesskap,,
+,resource,NDLA,Ergonomiske prinsipper,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ergonomiske-prinsipper/cb4d3c6c67,ergonomi,,
+,resource,NDLA,Ergonomi,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ergonomi/105a102f02,ergonomi,,
+,resource,NDLA,Industristøvsuger,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/industristovsuger/0f8fdd62c1,stoy-vibrasjon-stov,,
+,resource,NDLA,Personlig verneutstyr,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/personlig-verneutstyr/6e601bad4b,personlig-verneutstyr;velge-verneutstyr,,
+,resource,NDLA,Åndedrettsvern,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/andedrettsvern/8a18f29a62,andedrettsvern,,
+,resource,NDLA,"Personlig verneutstyr, kan du det?",https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/personlig-verneutstyr-kan-du-det/b20983f802,velge-verneutstyr,,
+,resource,NDLA,Tegningsforståelse,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegningsforstaelse/b2ac32b5d0,tegninger-beskrivelser,,
+,resource,NDLA,Byggetegning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/byggetegning/6aef9693d8,tegninger-beskrivelser,,
+,resource,NDLA,HMS-system og avvikshåndtering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-system-og-avvikshandtering/c48c6ced48,skrive-avviksmelding;internkontroll,,
+,resource,NDLA,HMS for stillasarbeideren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-stillasarbeideren/449ac0c57c,arbeid-i-hoyden;risikotiltak-hoyden,,
+,resource,NDLA,Stillasbyggeren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/stillasbyggeren/ebe9d17c19,stillas-plattform,,
+,resource,NDLA,Montering av stillas,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/montering-av-stillas/c054dea2d7,stillas-plattform,,
+,resource,NDLA,Belastningsklasser for stillas,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/belastningsklasser-for-stillas/efb533b326,regler-stillas;kontrollere-plattform,,
+,resource,NDLA,HMS-datablad,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-datablad/a8835fcb05,datablad;lese-datablad,,
+,resource,NDLA,Sikkerhetsdatablad – e-forelesning,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/sikkerhetsdatablad---e-forelesning/6397f3bb7d,datablad;lese-datablad,,
+,resource,NDLA,Faresymboler på kjemiske stoff og stoffblandinger,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/faresymboler-pa-kjemiske-stoff-og-stoffblandinger/500d5354ff,faresymboler,,
+,resource,NDLA,Kjemisk helsefare,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/kjemisk-helsefare/3a3f4690ba,kjemisk-helsefare,,
+,resource,NDLA,Arbeidsmiljø og kjemikaliebruk,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsmiljo-og-kjemikaliebruk/e08e443dff,kjemisk-helsefare,,
+,resource,NDLA,Konsekvenser av miljøgifter,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/konsekvenser-av-miljogifter/1629bebae8,farlig-avfall;kildesortere-avfall;konsekvenser-feil-avfall,,
+,resource,NDLA,Internkontroll,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/internkontroll/773eed8a62,internkontroll,,
+,resource,NDLA,Internkontrollforskriften,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/internkontrollforskriften/070b22f77e,internkontroll,,
+,resource,NDLA,Å dokumentere i bygg- og anleggsbransjen,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-dokumentere-i-bygg--og-anleggsbransjen/04556fda8e,egenkontroll,,
+,resource,Store norske leksikon,HMS,https://snl.no/HMS,hms,,
+,resource,Store norske leksikon,Arbeidsmiljøloven,https://snl.no/arbeidsmilj%C3%B8loven,arbeidsmiljoloven;rettigheter-plikter,,
+,resource,Store norske leksikon,Arbeidsgiver,https://snl.no/arbeidsgiver,plikter-hms,,
+,resource,Store norske leksikon,Arbeidstaker,https://snl.no/arbeidstaker,plikter-hms,,
+,resource,Store norske leksikon,Risiko,https://snl.no/risiko,risiko,,
+,resource,Store norske leksikon,Verneutstyr,https://snl.no/verneutstyr,tiltak-forebygge;personlig-verneutstyr,,
+,resource,Store norske leksikon,Risikoanalyse,https://snl.no/risikoanalyse,risikovurdering,,
+,resource,Store norske leksikon,Risikovurdering,https://snl.no/Risikovurdering,risikovurdering,,
+,resource,Store norske leksikon,Bærekraftig utvikling,https://snl.no/b%C3%A6rekraftig_utvikling,baerekraft,,
+,resource,Store norske leksikon,Klimagassutslipp,https://snl.no/klimagassutslipp,miljoavtrykk,,
+,resource,Store norske leksikon,Miljømerking,https://snl.no/milj%C3%B8merking,miljomerking,,
+,resource,Store norske leksikon,Fagforening,https://snl.no/fagforening,partene-arbeidslivet,,
+,resource,Store norske leksikon,Trepartssamarbeid,https://snl.no/trepartssamarbeid,partene-arbeidslivet,,
+,resource,Store norske leksikon,Tariffavtale,https://snl.no/tariffavtale,tariffavtale,,
+,resource,Store norske leksikon,Hovedavtale,https://snl.no/hovedavtale,tariffavtale,,
+,resource,Store norske leksikon,Arbeidsavtale,https://snl.no/arbeidsavtale,arbeidsavtale,,
+,resource,Store norske leksikon,Styringsrett,https://snl.no/styringsrett,rettigheter-plikter,,
+,resource,Store norske leksikon,Diskriminering,https://snl.no/diskriminering,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Trakassering,https://snl.no/trakassering,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Likestillings- og diskrimineringsloven,https://snl.no/likestillings-_og_diskrimineringsloven,inkluderende-fellesskap,,
+,resource,Store medisinske leksikon,Ergonomi,https://sml.snl.no/ergonomi,ergonomi,,
+,resource,Store medisinske leksikon,Arbeidsteknikk,https://sml.snl.no/arbeidsteknikk,ergonomi,,
+,resource,Store medisinske leksikon,Belastningssykdommer,https://sml.snl.no/belastningssykdommer,ergonomi,,
+,resource,Store norske leksikon,Støy,https://snl.no/st%C3%B8y,stoy-vibrasjon-stov,,
+,resource,Store medisinske leksikon,Vibrasjonsskader,https://sml.snl.no/vibrasjonsskader,stoy-vibrasjon-stov,,
+,resource,Store norske leksikon,Støv,https://snl.no/st%C3%B8v,stoy-vibrasjon-stov,,
+,resource,Store medisinske leksikon,Hørselvern,https://sml.snl.no/h%C3%B8rselvern,personlig-verneutstyr,,
+,resource,Store norske leksikon,Arbeidstegning – arkitektur,https://snl.no/arbeidstegning_-_arkitektur,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Arbeidstegning,https://snl.no/arbeidstegning,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Norsk Standard,https://snl.no/Norsk_Standard,standarder-prosedyrer,,
+,resource,Store medisinske leksikon,Arbeidsulykke,https://sml.snl.no/arbeidsulykke,uonsket-hendelse,,
+,resource,Store norske leksikon,Forskrift om utførelse av arbeid,https://snl.no/forskrift_om_utf%C3%B8relse_av_arbeid,arbeid-i-hoyden;regler-stillas,,
+,resource,Store norske leksikon,Stillas,https://snl.no/stillas,stillas-plattform,,
+,resource,Store norske leksikon,Akrylmaling,https://snl.no/akrylmaling,vannbasert-losemiddel,,
+,resource,Store norske leksikon,Alkydmaling,https://snl.no/alkydmaling,vannbasert-losemiddel,,
+,resource,Store norske leksikon,Tokomponent-,https://snl.no/tokomponent-,vannbasert-losemiddel;torking-herding,,
+,resource,Store norske leksikon,Tørking,https://snl.no/t%C3%B8rking,torking-herding,,
+,resource,Store norske leksikon,Herding – polymerkjemi,https://snl.no/herding_-_polymerkjemi,torking-herding,,
+,resource,Store norske leksikon,Korrosjonshemmende maling,https://snl.no/korrosjonshemmende_maling,samspill-produkter,,
+,resource,Store norske leksikon,Maling,https://snl.no/maling,samspill-produkter,,
+,resource,Store norske leksikon,Kjemikalier,https://snl.no/kjemikalier,datablad,,
+,resource,Store norske leksikon,REACH,https://snl.no/REACH,datablad,,
+,resource,Store medisinske leksikon,Faresymboler,https://sml.snl.no/faresymboler,faresymboler,,
+,resource,Store medisinske leksikon,Løsemiddelskade,https://sml.snl.no/l%C3%B8semiddelskade,kjemisk-helsefare,,
+,resource,Store medisinske leksikon,Kontaktallergi,https://sml.snl.no/kontaktallergi,kjemisk-helsefare,,
+,resource,Store norske leksikon,Asbest,https://snl.no/asbest,kjemisk-helsefare,,
+,resource,Store norske leksikon,Substitusjonsprinsippet,https://snl.no/substitusjonsprinsippet,substitusjonsplikt,,
+,resource,Store norske leksikon,Produktkontrolloven,https://snl.no/produktkontrolloven,substitusjonsplikt,,
+,resource,Store norske leksikon,Kildesortering,https://snl.no/kildesortering,kildesortering,,
+,resource,Store norske leksikon,Avfall,https://snl.no/avfall,kildesortering,,
+,resource,Store norske leksikon,Farlig avfall,https://snl.no/farlig_avfall,farlig-avfall,,
+,resource,Store norske leksikon,Bildeformat,https://snl.no/bildeformat,vektorgrafikk,,
+,resource,Store norske leksikon,Plotter – IT,https://snl.no/plotter_-_IT,skjaereplotter,,
+,resource,Store norske leksikon,Sjablong,https://snl.no/sjablong,skjaereplotter,,
+,resource,Store norske leksikon,Internkontroll,https://snl.no/internkontroll,internkontroll,,
+,resource,Store norske leksikon,Internkontrollforskriften,https://snl.no/internkontrollforskriften,internkontroll,,
+,resource,Store norske leksikon,Kvalitetssikring,https://snl.no/kvalitetssikring,kvalitetssikring,,
+,resource,Store norske leksikon,Byggherre,https://snl.no/byggherre,byggherre-sha,,
+,resource,Store norske leksikon,Byggherreforskriften,https://snl.no/byggherreforskriften,byggherre-sha,,
+,resource,Store norske leksikon,Tiltakshaver,https://snl.no/tiltakshaver,byggherre-sha,,
+,resource,Store norske leksikon,Entreprise,https://snl.no/entreprise,entreprise,,
+,resource,Store norske leksikon,Anbud,https://snl.no/anbud,entreprise,,
+,resource,Store norske leksikon,Kontrakt – bygg og anlegg,https://snl.no/kontrakt_-_bygg_og_anlegg,entrepriseformer,,
+,resource,Store norske leksikon,Totalentreprise,https://snl.no/totalentreprise,entrepriseformer,,
+,resource,Store norske leksikon,Prosjekt,https://snl.no/prosjekt,prosjekt,,
+,resource,Store norske leksikon,Faste kostnader,https://snl.no/faste_kostnader,kostnader,,
+,resource,Store norske leksikon,Variable kostnader,https://snl.no/variable_kostnader,kostnader,,
+,resource,Store norske leksikon,Kalkulasjon,https://snl.no/kalkulasjon,kalkyle,,
+,resource,Store norske leksikon,Merverdiavgift,https://snl.no/merverdiavgift,kalkyle,,
+,resource,Store norske leksikon,Dekningsbidrag,https://snl.no/dekningsbidrag,lonnsomhet,,
+,resource,Store norske leksikon,CLP,https://snl.no/CLP,faresymboler,,
+,resource,Store norske leksikon,Gantt-diagram,https://snl.no/Gantt-diagram,prosjekt,,
+,resource,Store norske leksikon,Milepæl – prosjektledelse,https://snl.no/milep%C3%A6l_-_prosjektledelse,prosjekt,,

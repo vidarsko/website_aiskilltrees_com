@@ -1,0 +1,238 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Klima, fukt og ventilasjon;Areal og materialforbruk;Valg av produkt;Farger i ulikt lys;Fargelære, NCS og RAL;Krav til underlaget;Forbehandling av underlag;Blåserensing av stål;Kjemikalier til forbehandling og påføring;Korrosjon og råte;Påføring av maling, sparkel og belegg;Legging og sveising av belegg;Tapetsering;Foliering;Vedlikehold av verktøy og påføringsutstyr",,,
+,config,,title,Forbehandling og påføring,,,
+,config,,description,"Klima og fukt, areal og forbruk, produktvalg, farger og lys, NCS og RAL, underlag og forbehandling, blåserensing, kjemikalier, korrosjon og råte, påføring, belegg, tapet, foliering og vedlikehold av utstyr i overflateteknikk — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-ba-overflateteknikk-forbehandling-paforing-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"forbehandling og påføring, programfag på Vg2 overflateteknikk (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"tror en flate er tørr nok fordi den ser tørr ut, uten å måle overflatetemperatur og duggpunkt; ser bare på lufttemperaturen og ikke på temperaturen på flaten; blander forbruk per strøk og totalforbruk, eller glemmer antall strøk og svinn; blander additiv og subtraktiv fargeblanding; leser NCS-koden feil og blander svarthet og kulørthet; tror en farge ser lik ut i alt lys; maler over kritting, fett, rust eller råte uten forbehandling; blander organisk og uorganisk underlag; tror sandblåsing med kvartssand er greit; blander våtfilm og tørrfilm; eller rengjør verktøy for løsemiddelbasert maling med vann og heller rester i avløpet",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 overflateteknikk og har forbehandling og påføring som ett av to programfag, ved siden av helse, miljø og sikkerhet. Hent eksemplene fra yrkene programområdet fører til, maler- og overflateteknikkfaget og industrimalerfaget, gjerne fra elevens egen praksisbedrift (yrkesfaglig fordypning). Læreplanen er skrevet på nynorsk; treet er på bokmål. Faget vurderes med standpunktkarakter, og alle elevene skal opp til en lokal tverrfaglig praktisk eksamen i de to programfagene, med forberedelsesdel. Praktiske mål, som å måle klimaforhold, blande farger, forbehandle og blåserense, sprøyte og rulle maling, legge og sveise belegg, tapetsere, foliere og vedlikeholde utstyr, kan ikke gjøres i samtalen: la eleven planlegge, velge materialer og metode, beregne, risikovurdere, vurdere kvaliteten og dokumentere, og lat aldri som du kan se eleven utføre noe. Lover, forskrifter, standarder, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende krav hos riktig kilde, som Arbeidstilsynet, Direktoratet for byggkvalitet, våtromsnormen, standardene i beskrivelsen og produsentens produktdatablader og sikkerhetsdatablader, før de brukes på en ekte arbeidsplass. Noen begreper, som kjemikalier, datablader, verneutstyr, tegninger og fagterminologi, er repetisjon fra Vg1-fagene arbeidsmiljø og dokumentasjon og praktisk yrkesutøvelse: ta utgangspunkt i det eleven kan, og gå dypere der målene i dette faget ber om det. Noen elever kommer fra Vg1 studiespesialisering og har ikke hatt bygg- og anleggsteknikk på Vg1: forklar da grunnbegrepene fra start. Treet erstatter ikke den praktiske opplæringen, og heller ikke opplæringen som kreves før eleven bruker høytrykkssprøyte eller blåseutstyr.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 overflateteknikk",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,OFT2Z03,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,forbehandling og påføring; overflateteknikk; OFT; bygg- og anleggsteknikk; BA; programfag Vg2; OFT2Z03; maler; industrimaler; relativ fuktighet; duggpunkt; areal; forbruk; maling; lakk; beis; akrylmaling; alkydmaling; tokomponent; eksponeringsmiljø; fargetemperatur; simultankontrast; fargelære; NCS; RAL; underlag; grunning; sparkling; blåserensing; blåsemidler; korrosjon; råte; forsinking; høytrykkssprøyte; filmtykkelse; vinylbelegg; tettskjæring; trådsveising; tapet; foliering,,,
+,config,,updated,2026-12-09,,,
+fukt,concept,"Klima, fukt og ventilasjon","Relativ fuktighet, duggpunkt og kondens","Relativ fuktighet: hvor mye vanndamp lufta inneholder i forhold til det den maksimalt kan holde ved samme temperatur, oppgitt i prosent.
+Duggpunkt: temperaturen lufta må kjøles ned til for at vanndampen begynner å bli til vann.
+Kondens: vann som dannes når fuktig luft kjøles ned under duggpunktet, for eksempel på en kald flate inne i en vegg eller på et kaldt rør.",,,Spør hvorfor maling på en kald stålkonstruksjon en fuktig morgen kan få dårlig heft selv om flaten ser tørr ut.
+klima-overflate,concept,"Klima, fukt og ventilasjon",Klimaforhold ved overflatebehandling,"Lufttemperatur og overflatetemperatur: temperaturen i lufta og på flaten som skal behandles; den kan være forskjellig, og det er temperaturen på flaten som avgjør om det dannes kondens.
+Duggpunktsmargin: hvor mange grader overflatetemperaturen ligger over duggpunktet; er margin for liten, kan det dannes en usynlig fuktfilm på flaten.
+Ventilasjon: luftutskifting som fører bort fukt og damp fra løsemidler, slik at malingen kan tørke og arbeidsmiljøet blir trygt.",fukt,,"Spør hva produktdatabladet sier om laveste temperatur og høyeste relative fuktighet ved påføring for et produkt eleven bruker. Vanlig bransjekrav for stål er at overflaten skal være minst 3 °C over duggpunktet, men la eleven finne kravet i datablad eller spesifikasjon."
+klimamaling-utstyr,fact,"Klima, fukt og ventilasjon",Utstyr for å måle klimaforhold,"hygrometer: måler relativ luftfuktighet i prosent
+overflatetermometer: måler temperaturen på flaten som skal behandles
+fuktmåler for tre: måler trefuktigheten i prosent
+fuktmåler for betong og mur: viser om underlaget er tørt nok
+duggpunktsberegning: regner ut duggpunktet fra lufttemperatur og relativ fuktighet, ofte i et digitalt måleinstrument",klima-overflate,,"Spør hvilket instrument eleven bruker for hver måling, og hvorfor lufttemperaturen alene ikke er nok."
+male-klima,skill,"Klima, fukt og ventilasjon",Måle og registrere klimaforhold før og under arbeidet,"måle lufttemperatur, overflatetemperatur og relativ fuktighet, finne duggpunktet og vurdere om forholdene er innenfor kravene i produktdatabladet, og skrive målingene i en logg.",klima-overflate;klimamaling-utstyr,,"Gi eleven et sett målinger, f.eks. luft 8 °C, flate 5 °C og 85 % relativ fuktighet, og la eleven avgjøre om arbeidet kan starte. Spør hva eleven kan gjøre for å bedre forholdene."
+vurdere-fukt-resultat,skill,"Klima, fukt og ventilasjon",Vurdere hvordan fukt og ventilasjon påvirker resultatet,"vurdere hvordan fukt i underlaget, høy luftfuktighet og dårlig ventilasjon påvirker tørking, heft, utseende og levetid for en overflatebehandling, og foreslå tiltak.",male-klima,,"Bruk eksempler som maling på fuktig panel, lakk på et gulv i et kaldt rom uten lufting, og maling av en baderomsvegg. Spør hvilke feil som kan vise seg etter en uke, og hvilke etter flere år."
+tegninger-beskrivelser,concept,Areal og materialforbruk,Arbeidstegning og arbeidsbeskrivelse,"Arbeidstegning: tegning med alle mål som trengs for å utføre arbeidet, vanligvis plan, snitt og fasade i målestokk 1:50.
+Arbeidsbeskrivelse: tekst som sier hvilke materialer som skal brukes, hvordan arbeidet skal utføres og hvilke krav resultatet skal oppfylle.",,,"Repetisjon fra Vg1. Spør hvilke opplysninger maleren henter fra beskrivelsen: underlag, produkt, antall strøk, glans og farge."
+areal-forbruk,concept,Areal og materialforbruk,"Areal, forbruk og antall strøk","Areal: flaten som skal behandles, regnet i kvadratmeter; for en vegg lengde ganger høyde, med fradrag for store åpninger som dører og vinduer.
+Forbruk (strekkevne): hvor mye produkt som går med per kvadratmeter per strøk, oppgitt i produktdatabladet som m² per liter eller liter per m².
+Antall strøk: hvor mange ganger produktet skal påføres; det står i beskrivelsen eller produktdatabladet.",tegninger-beskrivelser,,"Spør hvorfor forbruket i produktdatabladet ofte er et anslag, og hva som gjør at et grovt eller sugende underlag trenger mer."
+svinn,concept,Areal og materialforbruk,Svinn og kappliste,"Svinn: den delen av materialet som går tapt underveis, f.eks. kapp, skader og feilkutt, og som legges til når man bestiller.
+Kappliste (materialliste): en liste over delene som skal kappes, med antall, lengde, dimensjon og materiale.",,,"Spør hva som er svinn for en maler: rester i spann og rull, søl, oversprøyt ved sprøyting og tapetlengder som må kastes for å få mønsteret til å gå opp."
+beregne-areal-forbruk,skill,Areal og materialforbruk,Beregne areal og materialforbruk,"beregne arealet som skal behandles ut fra tegning, beskrivelse eller egne mål, og regne ut forbruket av maling, sparkel, tapet eller belegg med antall strøk og svinn.",areal-forbruk;svinn,,"Gi eleven et rom, f.eks. 4 × 5 m med takhøyde 2,4 m, én dør og to vinduer, og et produkt som dekker 8 m² per liter. La eleven regne ut maling til to strøk på veggene og vise utregningen. Spør hva svaret blir på en grov murvegg."
+malingstyper,concept,Valg av produkt,"Maling, lakk og beis","Maling: et flytende produkt som gir en dekkende film; den består av bindemiddel, pigment, løse- eller fortynningsmiddel og tilsetningsstoffer.
+Bindemiddel: den delen som binder malingen til underlaget og holder filmen sammen, f.eks. akryl, alkyd eller epoksy; det bestemmer mye av egenskapene og hvordan malingen tørker.
+Lakk: et klart eller pigmentert produkt med mye bindemiddel som gir en tett, hard og ofte blank film.
+Beis: en lettflytende væske som gir tre farge uten å dekke vedstrukturen, og som trenger inn i stedet for å legge en film.
+Glans: hvor blank flaten blir; NDLA oppgir glanstall fra 02 (helmatt) til 90 (helblank).",,,"Spør hvilket produkt eleven ville valgt til en stuevegg, et tregulv og en utvendig kledning der kunden vil se treets struktur."
+vannbasert-losemiddel,concept,Valg av produkt,"Vannbaserte, løsemiddelbaserte og tokomponentprodukter","Vannbasert maling (dispersjonsmaling): maling der bindemiddelet er fordelt i vann, f.eks. akrylmaling; den lukter lite og gir mindre løsemiddeldamp.
+Løsemiddelbasert maling: maling der bindemiddelet er løst i et organisk løsemiddel, f.eks. alkydmaling fortynnet med white spirit.
+Tokomponentprodukt: maling, lakk eller lim som leveres i to deler som må blandes like før bruk, og som herder ved en kjemisk reaksjon, f.eks. epoksy.",malingstyper,,"Spør hvorfor utviklingen har gått mot vannbaserte produkter, og når et tokomponentprodukt likevel er riktig valg."
+eksponeringsmiljo,concept,Valg av produkt,Eksponeringsmiljø og levetid,"Eksponeringsmiljø: belastningene overflaten utsettes for der den skal være, som sol og UV-lys, regn og fukt, frost, slitasje, vask, kjemikalier og salt.
+Korrosivitetskategori: en gradering av hvor korrosivt miljøet er for stål, fra svært lav (C1) til svært høy og ekstrem (C5 og CX); den bestemmer hvilket malingssystem stålet trenger.
+Levetid: hvor lenge overflatebehandlingen holder før den må vedlikeholdes eller fornyes.",malingstyper,,"Spør hvordan miljøet er forskjellig for en stålbjelke inne i et tørt lager, et rekkverk ved sjøen og en vegg i et garderobeanlegg. Ikke be eleven pugge kategoriene: la eleven slå dem opp i standarden eller spesifikasjonen."
+datablad,concept,Valg av produkt,Sikkerhetsdatablad og produktdatablad,"Sikkerhetsdatablad: et dokument fra leverandøren, på norsk og med 16 faste punkter, som forteller hvilke farer produktet har, hvordan det skal brukes, lagres og kastes, hvilket verneutstyr som trengs, og hva man gjør ved uhell. Det skal være tilgjengelig på arbeidsplassen.
+Produktdatablad: leverandørens tekniske opplysninger om hvordan et produkt skal brukes, som forbruk, underlag, blandingsforhold og tørketid.
+Stoffkartotek: virksomhetens samling av sikkerhetsdatabladene for alle farlige kjemikalier den bruker.",,,"Spør hvilke opplysninger eleven trenger fra produktdatabladet for å velge produkt: underlag, bruksområde, forbruk, tørketid, glans og påføringsmetode."
+velge-produkt,skill,Valg av produkt,"Velge produkt ut fra egenskaper, miljø og levetid","vurdere og velge produkt til en oppgave ut fra underlaget, eksponeringsmiljøet, ønsket levetid og egenskapene i produktdatabladet, og begrunne valget.",vannbasert-losemiddel;eksponeringsmiljo;datablad,,"Gi eleven to eller tre oppgaver, f.eks. en kjøkkenvegg, en utvendig trekledning og et stålrekkverk ved sjøen. La eleven velge produkt og begrunne, og spør hva som skjer hvis man velger et innendørsprodukt ute."
+lys-fargeoppfatning,concept,Farger i ulikt lys,Lys og fargeoppfatning,"Fargetemperatur: et mål på om lyset er varmt (gulig) eller kaldt (blålig), oppgitt i kelvin; lavt kelvintall gir varmt lys og høyt gir kaldt lys.
+Fargegjengivelse (Ra-indeks): hvor naturlig farger ser ut i et lys, på en skala opp til 100; Ra over 80 regnes som tilfredsstillende.
+Dagslys og kunstig lys: den samme fargen kan se ulik ut i dagslys, under glødelys og under ulike LED-lys.",,,"Spør hvorfor kunden bør se fargeprøven i det rommet og det lyset der fargen skal brukes, og ikke bare i butikken."
+simultankontrast,concept,Farger i ulikt lys,Simultankontrast og omgivelser,"Simultankontrast: at en farge ser ut til å endre seg etter fargene rundt den; en grå flate ser lysere ut mot svart og mørkere mot hvitt.
+Stor og liten flate: en farge ser ofte sterkere og mørkere ut på en hel vegg enn på en liten fargeprøve.",lys-fargeoppfatning,,Spør hvorfor en farge kunden valgte fra et lite kort kan virke for sterk på en hel vegg.
+beskrive-fargeoppfatning,skill,Farger i ulikt lys,Beskrive hvordan farger oppfattes i ulikt lys,"beskrive og forklare hvordan en farge oppfattes under ulike lysforhold og i ulike omgivelser, og bruke det i råd til en kunde.",lys-fargeoppfatning;simultankontrast,,La eleven forklare en kunde hvorfor den grå fargen ser blålig ut i et rom mot nord og varmere i et rom med varmt lys. Spør hvordan eleven ville prøvd fargen før hele rommet males.
+fargelaere,concept,"Fargelære, NCS og RAL",Fargelære,"Additiv fargeblanding: blanding av farget lys; rødt, grønt og blått lys gir sammen hvitt.
+Subtraktiv fargeblanding: blanding av farge i pigmenter og maling; hver farge tar bort deler av lyset, og blandingen blir mørkere.
+Komplementærfarger: farger som ligger motsatt i fargesirkelen og gir sterk kontrast, f.eks. gult og blått.",,,Spør hvorfor blanding av maling oppfører seg annerledes enn blanding av lys på en skjerm.
+ncs,concept,"Fargelære, NCS og RAL",NCS-systemet,"NCS (Natural Colour System): et svensk fargesystem for overflatefarger som bygger på seks elementærfarger: hvitt (W), svart (S), gult (Y), rødt (R), blått (B) og grønt (G); det er vanlig standard i Skandinavia.
+NCS-kode: en kode som S 3060-Y80R, der 30 er svartheten, 60 er kulørtheten og Y80R er kulørtonen, her gult med 80 % innslag av rødt.",fargelaere,,Gi eleven to NCS-koder og spør hvilken som er mørkest og hvilken som er mest kulørt.
+ral,concept,"Fargelære, NCS og RAL",RAL-systemet,"RAL: et tysk fargesystem der fargene har faste nummer, f.eks. RAL 9010; det brukes mye for industrimaling, pulverlakk og metallprodukter.
+Forskjell fra NCS: en RAL-kode er et nummer på en bestemt fargeprøve, mens en NCS-kode beskriver hvordan fargen ser ut.",fargelaere,,"Spør når industrimaleren møter RAL-koder, og hva eleven må gjøre hvis kunden oppgir en RAL-farge men leverandøren blander etter NCS."
+tolke-fargekode,skill,"Fargelære, NCS og RAL",Tolke fargekoder i NCS og RAL,"lese en NCS-kode og forklare svarthet, kulørthet og kulørtone, og finne og kontrollere en RAL-farge mot fargeprøven.",ncs;ral,,"La eleven tolke koder du gir, og spør hva som skjer med fargen hvis svartheten økes og kulørtheten holdes lik."
+blande-farge,skill,"Fargelære, NCS og RAL",Blande og kontrollere en farge,"planlegge blandingen av en farge, kontrollere den mot fargeprøven i riktig lys før arbeidet starter, og passe på at hele flaten får maling fra samme blanding.",fargelaere;tolke-fargekode,,La eleven beskrive hvordan en farge blandes og kontrolleres. Spør hvorfor det kan bli synlige forskjeller når et nytt spann blandes midt på en vegg.
+underlagstyper,concept,Krav til underlaget,Organiske og uorganiske underlag,"Organisk underlag: underlag av materialer fra levende organismer eller karbonforbindelser, som tre, papp, papir og plast.
+Uorganisk underlag: underlag av mineraler og metaller, som betong, mur, puss, gips, stål og aluminium.
+Alkalisk underlag: nytt betong- og pussunderlag er sterkt basisk og kan bryte ned enkelte malingstyper.",,,Spør hvilke av flatene i et vanlig hus som er organiske og hvilke som er uorganiske.
+krav-underlag,concept,Krav til underlaget,Krav til underlaget,"Underlaget skal være rent, tørt, fast og bærende før påføring, uten støv, fett, løs maling, kritting, mugg eller salter.
+Heft (vedheft): hvor godt malingen eller belegget sitter fast på underlaget.
+Kritting: et pulveraktig lag på gammel maling som er brutt ned av sol og vær, og som gir dårlig heft.
+Krav i beskrivelsen: beskrivelsen, standarden eller produktdatabladet sier hvilke krav underlaget skal oppfylle, f.eks. høyeste fuktinnhold.",underlagstyper,,Spør hva som skjer med ny maling på et krittende eller fuktig underlag.
+vurdere-underlag,skill,Krav til underlaget,Vurdere om underlaget tilfredsstiller kravene,"undersøke et underlag med enkle prøver, som fuktmåling, tapeprøve for heft og stryk med hånden for kritting, og avgjøre om det tilfredsstiller kravene før påføring, eller hva som må gjøres først.",krav-underlag;klimamaling-utstyr,,"Gi eleven et underlag fra en befaring, f.eks. en gammel malt kledning med flass og grønske, eller nye sparklede gipsplater. La eleven si hvilke prøver som skal tas og hva som avgjør om det kan males."
+forbehandling,concept,Forbehandling av underlag,Forbehandling,"Rengjøring og avfetting: å vaske bort smuss, fett, sot og mugg slik at malingen får heft.
+Skraping og sliping: å fjerne løs maling og gjøre flaten jevn og matt nok til at neste strøk fester.
+Grunning: første strøk som gir heft og tetter et sugende underlag; primer er et annet ord for grunning, og en etsprimer brukes på enkelte metaller.
+Sparkling: å fylle hull, skjøter og ujevnheter med sparkelmasse; flekksparkling, skjøtesparkling og helsparkling er ulike nivåer.",krav-underlag,,"Spør hvorfor en ny trekledning ute skal grunnes, og hvorfor sparklede gipsplater skal grunnes før tapetsering."
+forbehandle-underlag,skill,Forbehandling av underlag,Forbehandle organiske og uorganiske underlag,"velge og planlegge forbehandlingen av et organisk eller uorganisk underlag etter spesifiserte krav, i riktig rekkefølge og med riktige produkter og verktøy.",forbehandling;underlagstyper,,"La eleven skrive arbeidsrekkefølgen for to oppgaver, f.eks. en gammel malt panelvegg inne og en ny betongvegg, og begrunne hvert trinn. Spør hva som skjer hvis et trinn hoppes over."
+blaserensing,concept,Blåserensing av stål,Blåserensing,"Blåserensing: å slynge et blåsemiddel mot en flate med trykkluft for å fjerne rust, gammel maling og glødeskall, og gi flaten en ru profil som malingen fester godt til.
+Rensegrad: hvor ren stålflaten er etter blåsing, beskrevet i standard med grader som Sa 1, Sa 2, Sa 2½ og Sa 3, der Sa 3 er renest.
+Overflateprofil (ruhet): hvor ru flaten blir; den må passe til malingssystemet.",krav-underlag,,"Spør hvorfor en stålkonstruksjon som skal stå utendørs ofte må blåses før maling, og hvorfor det ikke er nok å stålbørste. La eleven finne kravet til rensegrad i spesifikasjonen."
+blasemidler,concept,Blåserensing av stål,Blåsemidler,"Mineralske blåsemidler: f.eks. olivin, granat og slagg; de er skarpe og gir en ru overflate.
+Metalliske blåsemidler: stålkuler og stålgrit; kuler gir en mer avrundet profil, grit en skarpere.
+Myke blåsemidler: f.eks. glassperler, soda og organiske midler; de renser skånsomt og gir lite profil.
+Silikose: en alvorlig lungesykdom fra innånding av kvartsstøv; derfor velges blåsemidler uten fritt kvarts.",blaserensing,,"Spør hvilket blåsemiddel som passer på et stålbjelkelag som skal males, og hvilket på en gammel tredør der treet ikke skal skades."
+vurdere-blasemiddel,skill,Blåserensing av stål,Vurdere hvordan blåsemiddelet påvirker flaten,"vurdere hvordan valget av blåsemiddel, trykk og avstand påvirker renhet, profil og skader på flaten, og velge blåsemiddel til en oppgave.",blasemidler,,La eleven sammenligne to blåsemidler for samme flate. Spør hva som skjer hvis profilen blir for grov for et tynt malingssystem.
+planlegge-blaserensing,skill,Blåserensing av stål,Planlegge blåserensing av stål,"planlegge blåserensing av en stålflate med valg av blåsemiddel, rensegrad, verneutstyr, avsperring, oppsamling av avfall og kontroll av resultatet før maling.",vurdere-blasemiddel;krav-underlag,,"La eleven planlegge jobben for et konkret stålobjekt. Spør hvor lang tid som kan gå fra blåsing til grunning, og hvorfor stålet ikke bør stå lenge ubehandlet."
+kjemikalier-overflate,concept,Kjemikalier til forbehandling og påføring,Kjemikalier i overflatefaget,"Fortynning: vann eller løsemiddel (tynner) som gjør produktet tynnere; det skal være den typen produsenten oppgir.
+Avfettings- og vaskemiddel: brukes til å rengjøre flaten før maling.
+Malingsfjerner: et kjemisk middel som løser opp gammel maling.
+Tokomponentprodukt: herder bare riktig når komponentene blandes i riktig forhold og brukes innen brukstiden.",datablad,,"Spør hvilke kjemikalier eleven har brukt i faget, og hvor eleven fant ut hvordan de skal brukes."
+kjemisk-helsefare,concept,Kjemikalier til forbehandling og påføring,Kjemisk helsefare i bygg og anlegg,"Løsemiddelskade: varig skade på hjernen og nervesystemet etter lang tids innånding av organiske løsemidler, for eksempel fra maling, lim og rengjøringsmidler.
+Kontaktallergi: allergisk reaksjon i huden etter kontakt med et stoff, for eksempel epoksy, isocyanater eller sement.
+Asbest: fibrige mineraler som ble brukt i eldre bygningsmaterialer; asbeststøv kan gi kreft og ble forbudt i Norge i 1985.",datablad,,"Spør hvorfor maleren skal unngå langvarig innånding av løsemiddeldamp, og hvorfor epoksy og isocyanater krever ekstra beskyttelse av hud og luftveier."
+faresymboler,fact,Kjemikalier til forbehandling og påføring,Farepiktogrammer,"flamme: brannfarlig
+eksploderende bombe: eksplosjonsfarlig
+flamme over sirkel: oksiderende
+gassflaske: gass under trykk
+etsende (dråper på hånd og metall): etsende
+dødningehode: giftig (akutt giftig)
+utropstegn: helsefare (irriterende, allergifremkallende eller skadelig)
+figur med stjerne i brystet: kronisk (alvorlig) helsefare
+død fisk og tre: miljøfare",,,
+lese-datablad,skill,Kjemikalier til forbehandling og påføring,Finne opplysninger i et sikkerhetsdatablad,"finne faremomentene, påbudt verneutstyr, førstehjelpstiltak, krav til lagring og hvordan avfallet skal behandles, i sikkerhetsdatabladet for et produkt.",datablad;faresymboler,,
+bruke-kjemikalie,skill,Kjemikalier til forbehandling og påføring,Følge anvisningene ved bruk av et kjemisk produkt,"planlegge bruken av et kjemisk produkt etter sikkerhetsdatabladet, med verneutstyr, ventilasjon, lagring og avfall, og forklare hva som kan skje hvis anvisningene ikke følges.",lese-datablad;kjemisk-helsefare,,"Gi eleven et produkt fra faget, f.eks. en tokomponent epoksymaling eller en malingsfjerner. La eleven planlegge bruken og forklare hva som skjer hvis anvisningen ikke følges."
+konsekvenser-feilbruk-kjemikalie,skill,Kjemikalier til forbehandling og påføring,Reflektere over konsekvenser av feilbruk av kjemikalier,"reflektere over hva feilbruk av kjemikalier kan føre til for helsa, resultatet, miljøet og bedriften, f.eks. feil fortynning, feil blandingsforhold eller bruk uten ventilasjon.",bruke-kjemikalie;kjemikalier-overflate,,"Bruk eksempler som tokomponentmaling blandet i feil forhold, alkydmaling fortynnet med vann, og løsemiddelbasert produkt brukt i et lukket rom. Spør hvem som betaler når resultatet må gjøres om."
+rate-korrosjon,concept,Korrosjon og råte,Råte og korrosjon,"Råte: nedbrytning av tre og andre organiske materialer på grunn av soppangrep, som krever fukt over tid.
+Korrosjon: at metall løses opp ved elektrokjemiske reaksjoner; rust er korrosjon på jern og stål.
+Galvanisk korrosjon: korrosjon som oppstår når to ulike metaller er i kontakt med fukt, slik at det uedleste metallet tæres.",fukt,,"Spør hvor maleren oftest finner råte på en trekledning, og hvor rust starter på et malt rekkverk."
+korrosjonsvern,concept,Korrosjon og råte,Korrosjonsvern,"Korrosjonsbeskyttende malingssystem: flere lag maling som til sammen beskytter stål; vanligvis grunning, mellomstrøk og toppstrøk.
+Forsinking (galvanisering): å trekke stål med sink, ofte ved dypping i smeltet sink; sinken beskytter stålet også der laget er skadet.
+Råtebeskyttelse: å holde treverket tørt, grunne med sopp- og råtehindrende grunning og vedlikeholde malingen før den slipper.",rate-korrosjon,,"Spør hvorfor forsinket stål trenger en egen forbehandling før det males, og la eleven finne kravet i produktdatabladet."
+identifisere-korrosjon-rate,skill,Korrosjon og råte,Identifisere korrosjon og råte og forklare konsekvensene,"identifisere tegn på korrosjon og råte, som rustflekker, blærer, flassing, myke partier og misfarging, og forklare hvilke konsekvenser skaden får for materialet, underlaget og videre behandling.",rate-korrosjon,,"Beskriv eller vis bilder av skader, og la eleven avgjøre hva det er og hvor alvorlig det er. Spør hvorfor maling over rust eller råte er bortkastet arbeid."
+forebygge-korrosjon-rate,skill,Korrosjon og råte,Forebygge korrosjon og råte,"planlegge tiltak som forebygger korrosjon og råte, fra valg av malingssystem og forbehandling til detaljer som hindrer at vann blir stående, og vedlikeholdsintervaller.",korrosjonsvern;identifisere-korrosjon-rate,,"La eleven foreslå tiltak for en utsatt detalj, f.eks. endeved på en kledning eller en sveiseskjøt på et rekkverk ved sjøen."
+paforingsmetoder,concept,"Påføring av maling, sparkel og belegg",Påføringsmetoder,"Pensel: gir god inntrengning og presisjon, egnet til detaljer, hjørner og grove underlag.
+Rull: rask påføring på store, jevne flater.
+Sparkel: verktøy for å legge og glatte sparkelmasse.
+Luftsprøyting: malingen forstøves med trykkluft; gir fin finish, men mye oversprøyt.
+Høytrykkssprøyting (airless): malingen presses ut gjennom en dyse med høyt trykk uten luft; rask på store flater, men gir risiko for injeksjonsskader.",malingstyper,,"Spør hvilken metode eleven ville valgt til en stor fasade, en vinduskarm og et stålbjelkelag i en hall."
+filmtykkelse,concept,"Påføring av maling, sparkel og belegg",Filmtykkelse,"Våtfilmtykkelse: tykkelsen på malingen rett etter påføring, målt med en våtfilmkam.
+Tørrfilmtykkelse: tykkelsen på den tørre malingsfilmen; den er tynnere enn våtfilmen fordi løse- eller fortynningsmiddelet fordamper, og kravet står ofte i spesifikasjonen.",paforingsmetoder,,"Spør hvorfor for tynn film gir dårlig beskyttelse, og hva som kan skje med for tykk film."
+velge-paforingsmetode,skill,"Påføring av maling, sparkel og belegg",Velge verktøy og metode for påføring,"velge påføringsmetode og verktøy for maling, sparkel og belegg ut fra underlag, produkt, flatens størrelse og krav til finish.",paforingsmetoder,,Gi eleven to eller tre oppgaver og la eleven velge og begrunne. Spør hva som må til for at sprøyting er lønnsomt.
+planlegge-paforing,skill,"Påføring av maling, sparkel og belegg",Planlegge påføring og kontroll av resultatet,"planlegge påføringen av et produkt med riktig fortynning, verktøy, rekkefølge og tørketid mellom strøk, og kontrollere filmtykkelse og utseende underveis.",velge-paforingsmetode;filmtykkelse;datablad,,La eleven planlegge maling av en vegg eller et stålobjekt fra start til ferdig strøk. Spør hvordan eleven vil oppdage og rette for tynn film eller renning før det er for sent.
+gulvbelegg,concept,Legging og sveising av belegg,Gulvbelegg,"Vinylbelegg (PVC-belegg): et gulvbelegg av plast som limes på underlaget og kan skjøtsveises; det brukes mye i våtrom og offentlige bygg.
+Linoleum: et gulvbelegg av naturmaterialer som linolje, kork- eller tremel og jute.
+Lim og underlag: belegget limes med lim tilpasset belegg og underlag; underlaget skal være tørt, rent og jevnt.",krav-underlag,,"Spør hvorfor underlaget må være jevnt, og hva som skjer med et vinylbelegg på et gulv med restfukt."
+tettskjaering-sveising,concept,Legging og sveising av belegg,Tettskjæring og sveising av belegg,"Tettskjæring: å legge banene med overlapp og skjære gjennom begge lagene samtidig, slik at skjøten blir helt tett.
+Trådsveising: å frese en fuge i skjøten og smelte en sveisetråd ned i den med en beleggsveiser (varmluft), og skjære bort overskuddet når tråden er kald.
+Lysretning: belegg legges ofte vinkelrett på vindusveggen, slik at skjøtene synes minst.",gulvbelegg,,"Spør hvorfor sveiste skjøter er nødvendige i et våtrom, og hvorfor overskuddet skal skjæres bort først når tråden har kjølt seg."
+planlegge-belegg,skill,Legging og sveising av belegg,"Planlegge legging, tettskjæring og sveising av belegg","planlegge legging av belegg i et rom med inndeling av baner, liming, tettskjæring og sveising, og kontrollere at skjøtene blir tette og jevne.",tettskjaering-sveising,,"La eleven planlegge leggingen i et rom med mål du gir. Spør hvor skjøtene bør legges, og hvordan eleven sjekker at sveisen er god."
+tapettyper,concept,Tapetsering,Tapettyper,"Papirtapet: tapet av papir, ofte med kunstfiberbakside; limet strykes som regel på tapetet.
+Vinyltapet: tapet med en overflate av plast som tåler vask og slitasje.
+Fibertapet (non-woven): tapet av fibermateriale som er formstabilt; limet strykes ofte på veggen.
+Glassfibertapet: tapet av vevd glassfiber som males etter oppsetting og gir en sterk overflate.",,,"Spør hvilken tapettype som passer i en gang i en skole, og hvilken i et soverom."
+rapport-tapet,concept,Tapetsering,Rapport og lodd,"Rapport: avstanden før mønsteret i tapetet gjentar seg; det avgjør hvor mye tapet som går med, fordi lengdene må forskyves for at mønsteret skal gå opp.
+Lodd: en loddrett linje på veggen som den første lengden settes etter, slik at tapetet står rett.",tapettyper,,Spør hvorfor et tapet med stor rapport gir mer svinn.
+planlegge-tapetsering,skill,Tapetsering,Planlegge tapetsering,"planlegge tapetsering av et rom med forbehandling og grunning av underlaget, valg av lim, beregning av ruller, start ved lodd og rekkefølge rundt rommet.",rapport-tapet;forbehandling,,La eleven planlegge tapetseringen av en vegg med vindu. Spør hvorfor sparklede gipsplater skal grunnes før tapetet settes opp.
+drofte-tapet-underlag,skill,Tapetsering,Drøfte hvordan underlag og tapettype påvirker resultatet,"drøfte hvordan underlaget og valget av tapettype påvirker utseende, heft, holdbarhet og hvor lett tapetet er å fjerne senere.",tapettyper;krav-underlag,,"Bruk eksempler som tapet på et ugrunnet sugende underlag, tynt tapet på en ujevn vegg og vinyltapet i et rom med fuktproblemer. Spør hva eleven vil si til kunden."
+foliering,concept,Foliering,Foliering,"Foliering: å kle en flate med en tynn, selvklebende plastfolie, ofte av vinyl, for dekor, informasjon og beskyttelse.
+Bruksområder: dekor og reklame på vinduer, vegger og kjøretøy; beskyttende folie mot riper og slitasje; folie som en del av korrosjonsvern på utsatte flater.
+Forbehandling: flaten må være ren, tørr, fettfri og jevn, ellers slipper folien eller får bobler.",krav-underlag,,"Spør når foliering er et bedre valg enn maling, og når det ikke er det."
+planlegge-foliering,skill,Foliering,"Planlegge foliering til belegging, korrosjonsvern eller dekor","planlegge en folieringsjobb med valg av folie, forbehandling, påføring uten bobler og avslutning av kanter, og vurdere om folie passer til formålet.",foliering,,"La eleven planlegge foliering av et glassparti med dekor, eller av en flate som skal beskyttes. Spør hvorfor kantene er det mest kritiske."
+vedlikehold-utstyr,concept,Vedlikehold av verktøy og påføringsutstyr,Vedlikehold av maskiner og verktøy,"Vedlikehold: rengjøring, smøring, sliping, kontroll og utskifting av slitedeler, gjort etter produsentens bruksanvisning, slik at maskiner og verktøy er sikre og gir god kvalitet.
+Bruksanvisning: produsentens anvisning for sikker bruk og vedlikehold, som skal følge med maskinen og følges.",,,"Spør hvilket utstyr i malerfaget som må vedlikeholdes: pensler, ruller, sparkler, sprøyter, slipemaskiner og beleggsveisere."
+kontroll-for-bruk,concept,Vedlikehold av verktøy og påføringsutstyr,Kontroll før bruk,"Kontroll før bruk: en rask sjekk av maskinen eller verktøyet før arbeidet starter, f.eks. av vern, ledning og støpsel, skarphet, lekkasjer og at nødstopp virker.
+Ut av bruk: utstyr med feil som gjør det farlig, merkes og settes til side til det er reparert, og feilen meldes.",vedlikehold-utstyr,,"Spør hva som må sjekkes på en høytrykkssprøyte før bruk: slanger, koblinger, dyse, dysevern og avtrekkersperre."
+rengjoring-paforingsutstyr,concept,Vedlikehold av verktøy og påføringsutstyr,Rengjøring av påføringsutstyr,"Rengjøring med riktig middel: verktøy for vannbaserte produkter rengjøres med vann, verktøy for løsemiddelbaserte produkter med den tynneren produsenten oppgir.
+Rester og vaskevann: malingsrester og løsemiddelholdig vaskevann skal ikke i avløpet, men leveres som avfall etter reglene.
+Tokomponentprodukter: utstyret må rengjøres før produktet herder.",vedlikehold-utstyr,,Spør hvorfor en høytrykkssprøyte som ikke er spylt ut etter bruk kan være ødelagt neste dag.
+vedlikeholde-verktoy,skill,Vedlikehold av verktøy og påføringsutstyr,Vedlikeholde en maskin eller et verktøy,"vedlikeholde en maskin eller et verktøy etter bruksanvisningen, f.eks. rengjøre, smøre, skifte eller slipe slitedeler, og sjekke at det virker trygt etterpå.",vedlikehold-utstyr;kontroll-for-bruk,,La eleven beskrive vedlikeholdet av en høytrykkssprøyte eller en beleggsveiser etter bruksanvisningen.
+rengjore-paforingsutstyr,skill,Vedlikehold av verktøy og påføringsutstyr,Rengjøre og lagre påføringsutstyr,"rengjøre pensler, ruller og sprøyteutstyr med riktig middel, håndtere rester og vaskevann riktig, og lagre utstyret slik at det er klart til neste jobb.",rengjoring-paforingsutstyr,,La eleven beskrive rengjøringen etter en dag med alkydmaling og etter en dag med akrylmaling. Spør hva som skal skje med restene.
+,resource,NDLA,Maling utvendig,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/maling-utvendig/3c5d265f1f,vurdere-fukt-resultat;forbehandle-underlag;korrosjonsvern,,
+,resource,NDLA,Tørking,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/torking/92ab7b2a6e,klima-overflate,,
+,resource,NDLA,Arbeidsoppdrag for maleren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/arbeidsoppdrag-for-maleren/1381cdfc1b,beregne-areal-forbruk,,
+,resource,NDLA,Maling,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/maling/864eda61ee,malingstyper;vannbasert-losemiddel;velge-produkt,,
+,resource,NDLA,Maling av panel,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/maling-av-panel/bf6375c875,eksponeringsmiljo,,
+,resource,NDLA,Farger skaper stemning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/farger-skaper-stemning/1cde23de34,lys-fargeoppfatning;beskrive-fargeoppfatning,,
+,resource,NDLA,Å analysere farger,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-analysere-farger/67dcc4653c,simultankontrast;fargelaere,,
+,resource,NDLA,Å kommunisere om farger,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-kommunisere-om-farger/f46f5e13c0,beskrive-fargeoppfatning;blande-farge,,
+,resource,NDLA,NCS fargesystem,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/ncs-fargesystem/4a56437492,ncs,,
+,resource,NDLA,NCS fargekoder,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/ncs-fargekoder/f9235242ff,ncs;tolke-fargekode,,
+,resource,NDLA,Hva betyr en NCS fargekode?,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hva-betyr-en-ncs-fargekode/d6885088ab,tolke-fargekode,,
+,resource,NDLA,Maling av gipsvegger,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/maling-av-gipsvegger/5e30339d0f,krav-underlag;forbehandling;planlegge-paforing,,
+,resource,NDLA,Sparkelmasse,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/sparkelmasse/19ab475d41,forbehandling,,
+,resource,NDLA,Malingsskrape,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/malingsskrape/de800fa766,forbehandle-underlag,,
+,resource,NDLA,HMS for maleren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-maleren/c34095d443,kjemisk-helsefare;kjemikalier-overflate;planlegge-blaserensing,,
+,resource,NDLA,Pensel,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/pensel/ac64f50baf,paforingsmetoder,,
+,resource,NDLA,Malerull,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/malerull/55eb0e31e6,paforingsmetoder,,
+,resource,NDLA,Malersprøyte,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/malersproyte/b9e7d9d822,paforingsmetoder;velge-paforingsmetode,,
+,resource,NDLA,Kjenner du malerverktøyene?,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/kjenner-du-malerverktoyene/8ad1827f67,velge-paforingsmetode,,
+,resource,NDLA,Gulvbelegg,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/gulvbelegg/19e0fa512c,gulvbelegg,,
+,resource,NDLA,Legging av gulvbelegg,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/legging-av-gulvbelegg/e0ad18966d,tettskjaering-sveising;planlegge-belegg,,
+,resource,NDLA,Beleggsveiser,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/beleggsveiser/12817d1231,tettskjaering-sveising,,
+,resource,NDLA,Risser til gulvbelegg,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/risser-til-gulvbelegg/4fed3a3a20,planlegge-belegg,,
+,resource,NDLA,Tapet,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tapet/d8c0963310,tapettyper,,
+,resource,NDLA,Glassfibertapet,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/glassfibertapet/e5745ec1c8,tapettyper,,
+,resource,NDLA,Tapetsering,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tapetsering/c20f7dd970,planlegge-tapetsering;drofte-tapet-underlag;rapport-tapet,,
+,resource,NDLA,Tegningsforståelse,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tegningsforstaelse/b2ac32b5d0,tegninger-beskrivelser,,
+,resource,NDLA,Byggetegning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/byggetegning/6aef9693d8,tegninger-beskrivelser,,
+,resource,NDLA,HMS-datablad,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hms-datablad/a8835fcb05,datablad;lese-datablad,,
+,resource,NDLA,Sikkerhetsdatablad – e-forelesning,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/sikkerhetsdatablad---e-forelesning/6397f3bb7d,datablad;lese-datablad,,
+,resource,NDLA,Kjemisk helsefare,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/kjemisk-helsefare/3a3f4690ba,kjemisk-helsefare,,
+,resource,NDLA,Arbeidsmiljø og kjemikaliebruk,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsmiljo-og-kjemikaliebruk/e08e443dff,kjemisk-helsefare;bruke-kjemikalie,,
+,resource,NDLA,Faresymboler på kjemiske stoff og stoffblandinger,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/faresymboler-pa-kjemiske-stoff-og-stoffblandinger/500d5354ff,faresymboler,,
+,resource,NDLA,Sikkerhet og datablad i bedrift,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/sikkerhet-og-datablad-i-bedrift/4980f12716,bruke-kjemikalie,,
+,resource,Store norske leksikon,Relativ fuktighet,https://snl.no/relativ_fuktighet,fukt,,
+,resource,Store norske leksikon,Duggpunkt,https://snl.no/duggpunkt,fukt,,
+,resource,Store norske leksikon,Kondens,https://snl.no/kondens,fukt,,
+,resource,Store norske leksikon,Tørking,https://snl.no/t%C3%B8rking,klima-overflate,,
+,resource,Store norske leksikon,Ventilasjon,https://snl.no/ventilasjon,klima-overflate,,
+,resource,Store norske leksikon,Hygrometer,https://snl.no/hygrometer,klimamaling-utstyr,,
+,resource,Store norske leksikon,Arbeidstegning – arkitektur,https://snl.no/arbeidstegning_-_arkitektur,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Arbeidstegning,https://snl.no/arbeidstegning,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Svinn,https://snl.no/svinn,svinn,,
+,resource,Store norske leksikon,Maling,https://snl.no/maling,malingstyper,,
+,resource,Store norske leksikon,Lakk,https://snl.no/lakk,malingstyper,,
+,resource,Store norske leksikon,Beising,https://snl.no/beising,malingstyper,,
+,resource,Store norske leksikon,Akrylmaling,https://snl.no/akrylmaling,vannbasert-losemiddel,,
+,resource,Store norske leksikon,Alkydmaling,https://snl.no/alkydmaling,vannbasert-losemiddel,,
+,resource,Store norske leksikon,Tokomponent-,https://snl.no/tokomponent-,vannbasert-losemiddel;kjemikalier-overflate,,
+,resource,Store norske leksikon,Kjemikalier,https://snl.no/kjemikalier,datablad,,
+,resource,Store norske leksikon,REACH,https://snl.no/REACH,datablad,,
+,resource,Store norske leksikon,Fargetemperatur – fysikk,https://snl.no/fargetemperatur_-_fysikk,lys-fargeoppfatning,,
+,resource,Store norske leksikon,Ra-indeks,https://snl.no/Ra-indeks,lys-fargeoppfatning,,
+,resource,Store norske leksikon,Simultankontrast,https://snl.no/simultankontrast,simultankontrast,,
+,resource,Store norske leksikon,Fargelære,https://snl.no/fargel%C3%A6re,fargelaere;ral,,
+,resource,Store norske leksikon,Additiv fargeblanding,https://snl.no/additiv_fargeblanding,fargelaere,,
+,resource,Store norske leksikon,Subtraktiv fargeblanding,https://snl.no/subtraktiv_fargeblanding,fargelaere,,
+,resource,Store norske leksikon,NCS,https://snl.no/NCS,ncs,,
+,resource,Store norske leksikon,Grunning,https://snl.no/grunning,forbehandling,,
+,resource,Store norske leksikon,Sparkelmasse,https://snl.no/sparkelmasse,forbehandling,,
+,resource,Store norske leksikon,Sandblåsing,https://snl.no/sandbl%C3%A5sing,blaserensing;blasemidler,,
+,resource,Store medisinske leksikon,Silikose,https://sml.snl.no/silikose,blasemidler,,
+,resource,Store norske leksikon,Tynner,https://snl.no/tynner,kjemikalier-overflate,,
+,resource,Store medisinske leksikon,Løsemiddelskade,https://sml.snl.no/l%C3%B8semiddelskade,kjemisk-helsefare,,
+,resource,Store medisinske leksikon,Kontaktallergi,https://sml.snl.no/kontaktallergi,kjemisk-helsefare,,
+,resource,Store norske leksikon,Asbest,https://snl.no/asbest,kjemisk-helsefare,,
+,resource,Store medisinske leksikon,Faresymboler,https://sml.snl.no/faresymboler,faresymboler,,
+,resource,Store norske leksikon,Råte,https://snl.no/r%C3%A5te,rate-korrosjon,,
+,resource,Store norske leksikon,Korrosjon,https://snl.no/korrosjon,rate-korrosjon,,
+,resource,Store norske leksikon,Galvanisk korrosjon,https://snl.no/galvanisk_korrosjon,rate-korrosjon,,
+,resource,Store norske leksikon,Korrosjonshemmende maling,https://snl.no/korrosjonshemmende_maling,korrosjonsvern,,
+,resource,Store norske leksikon,Forsinking,https://snl.no/forsinking,korrosjonsvern,,
+,resource,Store norske leksikon,Linoleum,https://snl.no/linoleum,gulvbelegg,,
+,resource,Store norske leksikon,Polyvinylklorid,https://snl.no/polyvinylklorid,gulvbelegg,,
+,resource,Store norske leksikon,Tapet,https://snl.no/tapet,tapettyper;rapport-tapet,,
+,resource,Store norske leksikon,CLP,https://snl.no/CLP,faresymboler,,

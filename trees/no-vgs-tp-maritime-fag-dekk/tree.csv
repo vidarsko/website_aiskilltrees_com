@@ -1,0 +1,271 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Beredskap og kommunikasjon i en nødsituasjon;Redningsfarkoster og MOB-båt;Maritim radio;Navigasjon;Vær og klima;Laste- og stabilitetsberegninger;Lastsikring;Fortøyning og ankring;Lukkede rom og arbeid i høyden;Signaler, lanterneføring og sjømerker;Vakttjeneste og daglige rutiner på dekk;Nødstrøm, brannpumpe og nødlensepumpe;Nødutstyr og arbeid på støttenivå",,,
+,config,,title,Dekk,,,
+,config,,description,"Beredskap og nødkommunikasjon, redningsfarkoster og MOB-båt, maritim radio, navigasjon, vær, laste- og stabilitetsberegninger, lastsikring, fortøyning og ankring, lukkede rom og arbeid i høyden, lanterner og sjømerker, vakttjeneste, nødsystemer og nødutstyr på dekk i det valgfrie programfaget dekk på Vg2 maritime fag — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-tp-maritime-fag-dekk-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"dekk, valgfritt programfag på Vg2 maritime fag (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"blander misvisning og deviasjon og legger dem til eller trekker dem fra med feil fortegn; blander nautisk mil og kilometer og knop og km/h; tror kompasskurs og rettvisende kurs er det samme; blander babord og styrbord og fargene på lanternene; tror fallende lufttrykk betyr bedre vær; tror et anker holder fartøyet med vekten sin alene; blander spring og brest; blander tyngdepunkt (G), oppdriftssenter (B) og metasenter (M); tror en halvfull tank er tryggere enn en full; tror mayday kan brukes om alle problemer om bord; tror man kan prøvesende på nødkanalen; tror entringsvakten skal gå inn og redde; og tror vakt bare er å være våken",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 maritime fag og har dekk som ett av tre programfag; de andre, skipstekniske tjenester og dokumentasjon og kvalitet, handler om konstruksjon og stabilitet, sveising, overflatebehandling, løft, tauverk og lastsikring, og om sikkerhets- og beredskapssystemer, regelverk, kvalitetssikring, avvik og vedlikeholdssystem. Eksemplene skal hentes fra arbeidet til matroser og skipsmotormekanikere (tidligere kalt motormenn) på dekk og i maskinrommet på lasteskip, offshorefartøy, ferger og andre fartøy, gjerne fra elevens egen praksis; deretter følger læretid om bord fram til fagprøven. Faget vurderes med standpunktkarakter, og elevene skal opp til en lokal tverrfaglig praktisk eksamen med forberedelsesdel der skipstekniske tjenester, dokumentasjon og kvalitet og ett valgfritt programfag (dekk eller maskin) inngår. Praktiske mål, som å sende en nødmelding, sette ut en MOB-båt, fortøye, ankre, gå vakt, gå inn i et lukket rom eller bruke nødutstyr, kan ikke gjøres i samtalen: la eleven planlegge, forklare, begrunne, beregne, vurdere og dokumentere, og lat aldri som du kan se eleven utføre noe eller se fartøyet, utstyret eller lasten. Treet erstatter ikke opplæring med instruktør: varme arbeider, løfteutstyr, arbeid i lukkede rom og i høyden og nødutstyr skal læres praktisk under tilsyn, og eleven skal følge rederiets prosedyrer og fabrikantens dokumentasjon. Lover, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Sjøfartsdirektoratet, Kystverket eller Lovdata, før de brukes i en ekte sak. Noen begreper er repetisjon fra Vg1-fagene produksjon og tjenester, konstruksjons- og styringsteknikk og produktivitet og kvalitetsstyring, som HMS, risikovurdering, sikker jobbanalyse, lastsikring, beredskap og førstehjelp: ta utgangspunkt i det eleven kan fra før, og gå dypere der målene i dette faget ber om det.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 maritime fag",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,MAR4Z02,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,technology-industry,,,
+,config,,keywords,dekk; maritime fag; teknologi- og industrifag; MAR; programfag Vg2; matros; beredskap; nødsignaler; mayday; livbåt; redningsflåte; MOB-båt; davit; mann over bord; maritim radio; VHF; GMDSS; DSC; navigasjon; sjøkart; nautisk mil; knop; kompass; misvisning; deviasjon; GPS; ECDIS; radar; AIS; lufttrykk; vind; tidevann; ising; stabilitet; metasenter; lastsikring; fortøyning; anker; lukkede rom; lanterner; sjømerker; fyr; vakt; nødstrøm; nødlensepumpe; nødutstyr,,,
+,config,,updated,2026-12-09,,,
+beredskap,concept,Beredskap og kommunikasjon i en nødsituasjon,Beredskap og nødprosedyrer,"Beredskap: å være forberedt på å håndtere uønskede hendelser.
+Beredskapsplan: virksomhetens skriftlige plan for hva hver enkelt skal gjøre ved f.eks. brann, mann over bord, gasslekkasje, utblåsning eller et uhell med farlig gods, med varslingsliste, mønstringssted og utstyr.
+Nødprosedyre: de fastsatte trinnene som følges når hendelsen skjer; de øves på forhånd, f.eks. med brann- og evakueringsøvelser.",,,"Om bord skal alle kunne sin oppgave i beredskapen, fordi hjelp utenfra kan være langt unna. Bruk oppgavene til en matros som eksempler."
+nodsignaler,concept,Beredskap og kommunikasjon i en nødsituasjon,Nødsignaler og nødtrafikk,"Nødsignaler: signaler som sendes ut når et fartøy er i fare til sjøs; i en nødsituasjon er ethvert signal som gir oppmerksomhet og hjelp godt nok, men det finnes faste prosedyrer.
+Fysiske signaler: f.eks. å vinke med begge armene over hodet, SOS med lys eller lyd (tre korte, tre lange, tre korte), nødraketter, nødbluss og oransje røyk.
+Mayday: det internasjonale nødsignalet over radiotelefoni, fra fransk m'aidez («hjelp meg»), som brukes når det er alvorlig og overhengende fare.
+Seelonce mayday: frasen som pålegger radiotaushet på kanalen der nødtrafikken foregår, så kanalen bare brukes til nødsituasjonen.",beredskap,,Spør hvorfor det er viktig at andre holder radiotaushet under nødtrafikk.
+intern-kommunikasjon,concept,Beredskap og kommunikasjon i en nødsituasjon,Kommunikasjon om bord i en nødsituasjon,"Alarm: alarmsignalet forteller hva som har skjedd og hvor man skal møte; signalene og oppgavene står på mønstringslisten.
+Melding til broen: den som oppdager en brann, en person i sjøen eller en lekkasje, varsler broen straks med hva, hvor og hvor alvorlig.
+Kommunikasjon under hendelsen: korte, tydelige meldinger på avtalt språk, ofte over håndholdt radio, og bekreftelse på at meldingen er forstått.",beredskap,,"Spør hva en kort, god melding til broen skal inneholde, og hvorfor mottakeren skal gjenta den."
+beskrive-beredskapsoppgaver,skill,Beredskap og kommunikasjon i en nødsituasjon,Beskrive beredskapsoppgaver og kommunikasjon i en nødsituasjon,"beskrive hvilke oppgaver en matros har i beredskapen ved brann, mann over bord og når fartøyet må forlates, og hvordan det kommuniseres internt og med omverdenen.",nodsignaler;intern-kommunikasjon,,"Gi et scenario, f.eks. brann i et lasterom om natten, og la eleven beskrive hva hen gjør og sier fra alarmen går. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+livbat-redningsflate,concept,Redningsfarkoster og MOB-båt,Livbåter og redningsflåter,"Livbåt: en mindre båt bygd som redningsmiddel på skip og innretninger til havs; på skip skal det generelt være livbåter med plass til alle om bord på hver side, fordi sterk slagside kan gjøre utsetting umulig på den ene siden.
+Redningsflåte: en oppblåsbar flåte som tas i bruk ved forlis eller livstruende fare.
+Generell regel: et skip skal ha redningsfarkoster til alle det er sertifisert for, selv om én redningsfarkost blir ødelagt.
+Krav: Sjøfartsdirektoratet fastsetter regler for hvordan redningsfarkostene skal være bygd og utstyrt, og reglene følger i stor grad internasjonale konvensjoner.",beredskap,,Spør hvorfor livbåtene må ha plass til alle på hver side. Ikke oppgi andre tallkrav; si at kravene står i forskriftene og fartøyets sertifikater.
+mob-bat,concept,Redningsfarkoster og MOB-båt,MOB-båt og davit,"MOB-båt: en hurtig, forholdsvis liten båt som sjøsettes fra skipet for å redde personer i vannet eller gjøre annet arbeid; den er ofte oransje eller gul, har mye oppdrift og skal kunne gå i 4 timer med gjennomsnittlig 20 knop i rolig sjø.
+Davit: en bevegelig kran som setter ut livbåt eller MOB-båt; den kan være mekanisk, hydraulisk, elektrisk eller håndstyrt, og svinger båten ut fra skipssiden før den låres ned.",livbat-redningsflate,,Spør hvorfor et stort skip ofte sender ut MOB-båten i stedet for å snu skipet.
+mann-over-bord,concept,Redningsfarkoster og MOB-båt,Mann over bord,"Mann over bord: det faste uttrykket til sjøs for at en person er i vannet og trenger hjelp; ropet «Mann over bord!» er et nødsignal.
+Første tiltak: rope og varsle broen, kaste livbøye, holde øye med og peke på personen og merke posisjonen.
+Mann over bord-manøver: faste metoder for å manøvrere skipet tilbake til personen, f.eks. Anderson-manøveren; større skip sender ofte ut MOB-båten.",mob-bat,,Spør hvorfor én person bare skal holde øye med den i vannet og ikke gjøre noe annet.
+gjore-rede-redningsfarkost,skill,Redningsfarkoster og MOB-båt,Gjøre rede for krav til og retningslinjer for redningsfarkost og MOB-båt,"gjøre rede for hvilke redningsfarkoster et fartøy skal føre og hvorfor, hvordan de klargjøres, kontrolleres og settes ut, og hvordan en mann over bord-situasjon håndteres med MOB-båten.",mann-over-bord,,"Bruk et fartøy eleven kjenner. Be om å sjekke gjeldende krav hos Sjøfartsdirektoratet. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+vhf-radio,concept,Maritim radio,VHF-radio og radiodekningsområder,"VHF: radiobølger i frekvensområdet 30–300 MHz; VHF-radio er den vanligste radioen om bord til kontakt med andre skip og kystradio over kortere avstander.
+Radiodekningsområder: fire områder, A1 til A4, der A1 finnes langs kysten og A4 gjelder polare strøk; hvilket radioutstyr skipet må ha, avhenger av hvor langt fra land det skal seile.
+Operatørsertifikat: alle skip med radiostasjon skal ha sertifiserte operatører etter GMDSS-kravene.",nodsignaler,,Spør hvorfor et skip som går i polare strøk trenger mer radioutstyr enn et skip langs kysten.
+gmdss-dsc,concept,Maritim radio,GMDSS og DSC,"GMDSS: det internasjonale systemet for nødradiokommunikasjon på skip, med krav til utstyr, prosedyrer og utdanning; nødmeldinger skal kunne sendes enkelt og sikkert uansett hvor skipet er, og systemet brukes også til sikkerhetsmeldinger og koordinering av søk og redning.
+DSC (Digital Selective Calling): digitale anrop direkte til eller fra skip og kystradiostasjoner; med GPS tilkoblet sendes posisjon og skipets identifikasjon (MMSI-nummer) automatisk når nødknappen trykkes.",vhf-radio,,Spør hva som sendes automatisk når nødknappen på en DSC-radio trykkes inn.
+nodpeilesender-sart,concept,Maritim radio,Nødpeilesender og SART,"Nødpeilesender: en radiosender som aktiveres manuelt eller automatisk i en nødsituasjon, så redningstjenesten kan finne posisjonen; den har vært påbudt på norske skip siden 1982.
+SART: en nødpeilesender som tas med i livbåten eller redningsflåten, så den kan ses på radar eller elektronisk kart; alle SOLAS-skip skal ha minst én.",gmdss-dsc,,Spør hvorfor SART-en skal tas med i livbåten.
+bruke-maritim-radio,skill,Maritim radio,Bruke maritim radio etter regelverket,"beskrive hvordan en rutinesamtale og en nødmelding (mayday) bygges opp med anrop, identifikasjon, posisjon, hva som har skjedd og hva slags hjelp som trengs, og hvordan man oppfører seg på radio under nødtrafikk.",nodpeilesender-sart,,"La eleven skrive og si fram meldingen som en øvelse i samtalen. Modellen ser ikke radioen: eleven skal aldri sende en øvingsmelding på en ekte kanal, og bruk av radio krever sertifikat og øving med instruktør."
+navigasjon,concept,Navigasjon,Navigasjon og sjøkart,"Navigasjon: læren om hvordan man finner veien over havet og kunsten å bruke den; seilasen planlegges, utføres, overvåkes og kontrolleres.
+Sjøkart: et kart over kyst og hav med dybder, broer, fyr og sjømerker, tørrfall og landmerker; gradnettet viser bredde- og lengdegrader, og projeksjonen gjør at en kurs kan settes ut som en rett linje.
+Avstand i kartet: distanser i nautiske mil måles på breddeskalaen, altså langs kartets sidekant.",,,Spør hvorfor avstanden måles på breddeskalaen og ikke på lengdeskalaen.
+enheter-navigasjon,fact,Navigasjon,Enheter i navigasjon,"nautisk mil: 1852 meter
+knop: én nautisk mil per time (1,852 km/h)
+kabellengde: en tidel nautisk mil
+kurs: retning i grader fra 000 til 360, regnet med klokka fra nord",navigasjon,,Øv på å regne om mellom nautiske mil og kilometer og mellom knop og km/h.
+kompass-kurs,concept,Navigasjon,"Kompass, misvisning og deviasjon","Magnetkompass: viser retningen mot den magnetiske nordpolen og trenger ikke strøm.
+Gyrokompass: viser retningen mot den geografiske nordpolen og trenger strøm.
+Misvisning: vinkelen mellom retningen kompassnåla peker og retningen mot den geografiske nordpolen; den varierer med sted og tid og står i sjøkartet.
+Deviasjon: feilen på magnetkompasset som skyldes stål, kabler og last om bord.
+Kursrettelser: kompasskursen rettes for deviasjon og misvisning for å finne rettvisende kurs, og for vind og strøm for å finne kursen over grunnen.",enheter-navigasjon,,"Spør hvorfor gyrokompasset ikke har misvisning eller deviasjon, og hvorfor skipet likevel har et magnetkompass."
+elektroniske-hjelpemidler,concept,Navigasjon,Elektroniske navigasjonshjelpemidler,"GPS: satellittnavigasjon som gir nøyaktig posisjon og tid over hele jorda.
+ECDIS: elektronisk sjøkartsystem som kan erstatte papirkart når det bruker offisielle kart og er bygd etter IMOs krav; det henter data fra GPS, gyrokompass og logg og viser ofte AIS og radar.
+Radar: måler peiling og avstand til andre skip og land med radiobølger, uavhengig av lys og sikt.
+AIS: sender og mottar skipenes identifikasjon, posisjon, fart og kurs; påbudt for skip over 300 bruttotonn siden 2002.",kompass-kurs,,"Spør hvorfor man ikke kan stole på bare ett hjelpemiddel, og hva radaren ser som AIS ikke viser."
+beregne-fart-distanse-tid,skill,Navigasjon,"Beregne fart, distanse og tid","beregne distanse, fart eller tid når to av dem er kjent, med nautiske mil, knop og timer og minutter, og regne om til kilometer og km/h.",enheter-navigasjon,,"Gi oppgaver som 24 nautiske mil i 12 knop, eller hvor langt fartøyet går på 40 minutter i 15 knop."
+beregne-kurs,skill,Navigasjon,Rette en kurs for misvisning og deviasjon,"regne fra kompasskurs til rettvisende kurs og tilbake ved å legge til eller trekke fra deviasjon og misvisning med riktig fortegn (østlig og vestlig), og forklare hvorfor.",kompass-kurs,,Gi oppdiktede verdier for misvisning og deviasjon og si at det er et øvingseksempel.
+beskrive-navigasjon,skill,Navigasjon,Beskrive grunnleggende prinsipper for navigasjon,"beskrive hvordan en seilas planlegges og følges opp med sjøkart, kurs, posisjon, fart og elektroniske hjelpemidler, og hva som kontrolleres underveis.",beregne-fart-distanse-tid;beregne-kurs;elektroniske-hjelpemidler,,La eleven beskrive en kort seilas langs kysten hen kjenner. Modellen ser ikke kartet; eleven beskriver det hen ser.
+lufttrykk-vind,concept,Vær og klima,"Lufttrykk, lavtrykk og vind","Lufttrykk: trykket lufta utøver; fordelingen av høytrykk og lavtrykk sier mye om vind og vær.
+Lavtrykk: et område med lavere lufttrykk enn omgivelsene; på den nordlige halvkule blåser lufta mot klokka rundt et lavtrykk, og lavtrykk gir ofte mye vind og nedbør; raskt fallende trykk på barometeret varsler at vinden kan øke.
+Beauforts vindskala: vindstyrke fra 0 til 12 med navn som bris, kuling og storm, ofte sammen med vindstyrken i meter per sekund.",,,Spør hva eleven gjør om barometeret faller raskt mens fartøyet er ute.
+sjo-tidevann,concept,Vær og klima,"Bølger, tidevann og strøm","Bølger: bølgene i havoverflaten skyldes for det meste vinden; vindsjø er bølgene i området der vinden virker, og dønning er mer regelmessige bølger som har gått ut av vindområdet og kan komme langveisfra; inn mot grunnere vann øker bølgehøyden, og bølgene kan bryte.
+Tidevann: flo og fjære, en regelmessig veksling i vannstanden langs kysten med omtrent 12 timer og 25 minutter mellom to høyvann; størst ved nymåne og fullmåne (springflo).
+Betydning for seilasen: tidevann gir vekslende dybde og strøm i trange farvann og ved kai, og må tas med i planleggingen.",lufttrykk-vind,,Spør hvorfor fortøyningene må følges med på når fartøyet ligger ved kai i et område med stor forskjell på flo og fjære.
+ising-take,concept,Vær og klima,Ising og tåke,"Ising: is som dannes når sjøsprøyt, nedbør eller underkjølte dråper fryser fast; på fartøy legger isen seg på dekk, rekkverk og rigg, gjør det glatt og legger vekt høyt oppe, så stabiliteten blir dårligere.
+Tåke: små vanndråper eller iskrystaller som svever like over havet og gjør sikten dårlig, gjerne ned mot hundre meter; da må utkikken skjerpes og farten tilpasses.",lufttrykk-vind,,Spør hvorfor ising er særlig farlig for mindre fartøy.
+forklare-vaer-seilas,skill,Vær og klima,Forklare hvordan vær og klima påvirker seilasen,"bruke et værvarsel og observasjoner om bord til å forklare hvordan vind, bølger, tidevann, ising og tåke påvirker seilasen, arbeidet på dekk og sikkerheten, og hvilke tiltak som tas.",sjo-tidevann;ising-take,,"Gi et værvarsel med ord, f.eks. sørvest liten kuling økende til stiv kuling, og spør hvilke forberedelser som gjøres på dekk."
+oppdrift-deplasement,concept,Laste- og stabilitetsberegninger,"Oppdrift, deplasement, dypgang og trim","Oppdrift: kraften oppover fra vannet, som er lik tyngden av vannet skroget fortrenger (Arkimedes' lov); den virker gjennom oppdriftssenteret (B), tyngdepunktet til den delen av skroget som er under vann.
+Deplasement: vekten av vannet skroget fortrenger, som er lik fartøyets vekt med alt om bord.
+Dypgang: hvor dypt fartøyet stikker i vannet, avlest på dypgangsmerkene forut, midtskips og akter.
+Trim: forskjellen mellom dypgangen forut og akter.",,,"Spør hva som skjer med dypgangen når fartøyet går fra saltvann inn i ferskvann, og hvorfor."
+flytestabilitet,concept,Laste- og stabilitetsberegninger,Stabilitet for fartøy,"Stabilitet: et fartøys evne til å rette seg opp igjen etter å ha krenget. Den avhenger av hvor tyngdepunktet (G) ligger i forhold til metasenteret (M): ligger M over G, har fartøyet positiv stabilitet. Last som plasseres høyt, fri væskeoverflate i tanker og is på dekk hever tyngdepunktet og gir dårligere stabilitet; derfor gjøres stabilitetsberegninger ved lasting.",oppdrift-deplasement,,"Bruk en tegning eleven lager selv med G, B og M. Ikke oppgi krav til GM; si at stabilitetskravene står i fartøyets stabilitetsdata og regelverket."
+metasenterhoyde,concept,Laste- og stabilitetsberegninger,Metasenterhøyde og rettende moment,"Metasenterhøyde (GM): den loddrette avstanden mellom tyngdepunktet G og metasenteret M; den bestemmer hvor godt fartøyet retter seg opp etter krenging.
+Rettende moment: når fartøyet krenger, flytter B seg ut mot den laveste siden, og tyngden gjennom G og oppdriften gjennom B danner et moment som dreier fartøyet tilbake så lenge M ligger over G.
+Stiv og rank: stor GM gir et stivt fartøy med krappe, korte slingrebevegelser; liten GM gir et rankt fartøy med større og langsommere bevegelser.",flytestabilitet,,Spør hvorfor både for stor og for liten GM kan være et problem. Ikke oppgi tallkrav.
+fri-vaeskeoverflate,concept,Laste- og stabilitetsberegninger,Fri væskeoverflate og ballast,"Fri væskeoverflate: væske i en tank som ikke er full, eller vann på dekk, flytter seg mot den laveste siden når fartøyet krenger, så tyngdepunktet flytter seg samme vei og stabiliteten blir dårligere; Estonia-ulykken i 1994 er et eksempel der sjøvann på bildekket fikk fartøyet til å kantre.
+Ballast: ekstra vekt om bord, i dag vanligvis vann i tanker, ofte i dobbeltbunnen, som pumpes inn og ut for å gi fartøyet riktig dypgang og stabilitet.",flytestabilitet,,"Spør hvorfor man helst skal ha tankene enten fulle eller tomme, og hvorfor ballast pumpes inn når et skip går uten last."
+moment-tyngdepunkt,concept,Laste- og stabilitetsberegninger,Moment og felles tyngdepunkt,"Vektmoment: en vekt ganget med avstanden fra et referansepunkt, f.eks. kjølen (K), målt i tonnmeter.
+Felles tyngdepunkt: summen av vektmomentene delt på summen av vektene; for fartøyet gir det KG, høyden av tyngdepunktet over kjølen.
+Vekt som lastes høyt eller flyttes oppover, hever G; vekt som lastes lavt eller losses høyt oppe, senker G.",flytestabilitet,,"Gi enkle tall og la eleven sette opp en tabell med vekt, høyde over kjølen og moment."
+beregne-tyngdepunkt,skill,Laste- og stabilitetsberegninger,Beregne fartøyets tyngdepunkt etter lasting,"beregne fartøyets nye tyngdepunkt (KG) når vekter lastes, losses eller flyttes, ved å summere vekter og momenter, og si om stabiliteten blir bedre eller dårligere.",moment-tyngdepunkt,,"Gi et fartøy med kjent vekt og KG og to–tre laster som lastes, losses eller flyttes, og be eleven sette opp momenttabellen. Bruk enkle, oppdiktede tall og si at det er et øvingseksempel."
+beregne-gm,skill,Laste- og stabilitetsberegninger,Beregne metasenterhøyden GM,"finne metasenterhøyden som GM = KM − KG, med KM fra fartøyets stabilitetsdata, og forklare hva en større eller mindre GM betyr for hvordan fartøyet oppfører seg i sjøen.",beregne-tyngdepunkt;metasenterhoyde,,Oppgi KM som et tall fra fartøyets stabilitetsdata i oppgaven. Ikke oppgi krav til minste GM; si at kravene står i fartøyets stabilitetsdata og regelverket.
+vurdere-lastestabilitet,skill,Laste- og stabilitetsberegninger,Vurdere hvordan en lasteplan påvirker stabiliteten,"bruke beregningene til å vurdere om en lasting gjør fartøyet stivere eller ranker, hvordan fri væskeoverflate og ballast påvirker resultatet, og hvem om bord som har ansvaret for stabiliteten.",beregne-gm;fri-vaeskeoverflate,,Spør hva eleven gjør om beregningen gir en GM som er mindre enn før lastingen. Overstyrmannen har ansvaret for stabiliteten.
+lastsikring,concept,Lastsikring,Lastsikring,"Lastsikring: å sikre lasten slik at den ikke kan forskyve seg, velte eller falle av ved bremsing, i svinger eller i sjøgang. Lasten kan sikres ved låsing, der den står tett mot lasterommets sider og annen last, ved surring med stropper eller kjetting, eller begge deler. Lasten fordeles slik at tyngdepunktet ligger lavt og kjøretøyet eller fartøyet ikke blir overbelastet eller ustabilt.",,,"Bruk last på dekk og i lasterom: containere, stykkgods, rør på dekk av et offshorefartøy og kjøretøy på en ferge. Ikke oppgi friksjonstall eller krefter."
+lasting-stuing,concept,Lastsikring,"Lasting, stuing og lastbærere","Stuing: å plassere lasten om bord så den ikke kan skades eller skade annet, er tilgjengelig i riktig rekkefølge for lossing, og gir fartøyet riktig trim og stabilitet, med tung last lavt.
+Lastbærer: pall, container, nett, kurv eller annen enhet som lasten fraktes og løftes i; den skal være merket og kontrollert.
+Farlig last: last som kan gi brann, eksplosjon, forgiftning eller forurensning, og som skal stues, merkes og skilles fra annen last etter eget regelverk.",lastsikring,,"Spør hvorfor tung last plasseres lavt, og hvorfor farlig last holdes atskilt fra annen last."
+sikringsmetoder,concept,Lastsikring,Metoder for å sikre last om bord,"Låsing: lasten festes med låser som passer i festepunktene, f.eks. containerlåser i hjørnene på containere.
+Surring: lasten bindes fast med kjetting, stropper eller vaier med strammere til festepunkter i dekket.
+Stuing tett og avstiving: lasten stues tett eller støttes opp med avstiving så den ikke kan skli eller velte.
+Sjøgang: krengning, stamping og akselerasjoner i sjøgang gir store krefter, så lasten sikres for det verste været på turen og etterkontrolleres underveis.",lasting-stuing,,Spør hvorfor surringene skal kontrolleres igjen etter at fartøyet har vært ute i dårlig vær.
+bruke-lastsikring,skill,Lastsikring,Beskrive og bruke metoder for behandling og sikring av last,"beskrive hvordan en last tas imot, kontrolleres, stues og sikres med riktig metode, og hvordan sikringen kontrolleres før avgang og under seilasen.",sikringsmetoder;vurdere-lastestabilitet,,"Gi en konkret last, f.eks. tre rørbunter på dekk av et offshorefartøy eller en trailer på en ferge. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+tauverk,concept,Fortøyning og ankring,"Tauverk, knuter og spleis","Tau: et langt, sterkt og bøyelig materiale av mange tynne fibre som er slått (tvunnet) eller flettet sammen, laget av naturfiber eller kunstfiber.
+Knute (stikk): en rask og fleksibel måte å feste tau på, f.eks. pålestikk, som lager en fast løkke som holder under belastning og likevel er lett å løse når tauet er uten belastning.
+Spleis: å skjøte et tau eller lage et øye ved å flette tauets egne kordeler inn i hverandre; en spleis er slankere og varigere enn en knute.
+Kaus: en ring med ytterspor som settes inn i et øye for å hindre slitasje der tauet ligger mot en bolt, sjakkel eller krok.",,,Spør hvorfor en spleis ofte brukes i stedet for en knute på fortøyninger og stropper.
+farlige-soner-tau,concept,Fortøyning og ankring,Farlige soner ved tau og vaier under belastning,"Belastet tau og vaier: et tau eller en vaier under strekk lagrer energi, og ryker det, kan endene slå tilbake med stor kraft.
+Farlig sone: området i retningen tauet går og på innsiden av vinkler der tauet går rundt en pullert, en blokk eller et skjær; der skal ingen stå når tauet er belastet.",tauverk,,"Spør hvor man skal stå når en fortøyning hives inn på vinsjen, og hvorfor."
+fortoyning,concept,Fortøyning og ankring,Fortøyning og fortøyningsutstyr,"Fortøyning: tauverk, trosser eller vaier som holder fartøyet fast til kai, bøye eller andre faste punkter.
+Spring: fortøyning som går langs skipet og hindrer bevegelse forover eller akterover.
+Brest: fortøyning som står ut på tvers av skipet og hindrer bevegelse sideveis.
+Pullert: korte, tykke stolper på kai og om bord som fortøyningene festes til eller ledes rundt.
+Vinsjer og spill: fortøyningsvinsjer hiver inn og holder fortøyningene stramme.",tauverk,,Spør hvilken fortøyning som hindrer skipet i å gå forover når det ligger ved kai med strøm akterfra.
+anker,concept,Fortøyning og ankring,Anker og ankringsutstyr,"Anker: et tungt, krokliknende redskap som holder fartøyet fordi det graver seg ned i bunnen, ikke på grunn av vekten alene; kjettingen som ligger på bunnen gir også motstand.
+Ankerkjetting: kjettingen mellom skip og anker, som skal være sertifisert til bruk.
+Ankerspill: vinsjen som hiver og fierer ankerkjettingen, med kabelar som griper kjettingen og bremser som stopper den.
+Ankervakt: vakt mens fartøyet ligger på anker, for å kontrollere at ankeret ikke har sluppet så fartøyet driver.",farlige-soner-tau,,Spør hvorfor man slipper ut mer kjetting enn dybden.
+beskrive-fortoyning,skill,Fortøyning og ankring,Beskrive en fortøyningsprosedyre,"beskrive hvordan fartøyet fortøyes og kastes loss trygt: klargjøring av utstyr, kommunikasjon med broen, rekkefølgen på fortøyningene, hvor man står når tauene er belastet, og hva som kontrolleres etterpå.",fortoyning,,"Gi et anløp med vind på kaia og spør hvilken fortøyning som går først. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+beskrive-ankring,skill,Fortøyning og ankring,Beskrive en ankringsprosedyre,"beskrive hvordan et anker klargjøres, slippes, sjekkes for at det holder og hives inn igjen, med kommunikasjon med broen og sikker plassering ved ankerspillet.",anker,,"Spør hvordan man ser om ankeret holder, og hva ankervakten skal følge med på. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+risikovurdering,concept,Lukkede rom og arbeid i høyden,Risikovurdering,"Risikovurdering: risikoanalyse og risikoevaluering til sammen, altså en gjennomgang av hva som kan skje, hvorfor, hvor sannsynlig og alvorlig det er, og om risikoen er så høy at det trengs tiltak som forebygger hendelsen eller begrenser skadene. I dagligtale brukes ordene risikoanalyse og risikovurdering ofte om hverandre. Eksempler: løfte en motor ut av en arbeidsmaskin, lakkere i kabin, bruke traverskran, kjøre truck, arbeide på et kjøretøy med høyspenningsanlegg.",,,"Bruk arbeid i tanker, i mast og over åpne luker som eksempler. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+sikker-jobbanalyse,concept,Lukkede rom og arbeid i høyden,Sikker jobbanalyse (SJA) og arbeidstillatelse,"Sikker jobbanalyse (SJA): en systematisk gjennomgang av en bestemt arbeidsoperasjon, gjort av dem som skal utføre den, rett før arbeidet starter: jobben deles i trinn, farene ved hvert trinn kartlegges, og tiltakene avtales og fordeles. SJA brukes når en jobb er ny, uvanlig eller farlig, eller når den ikke dekkes av en prosedyre.
+Arbeidstillatelse: en skriftlig tillatelse som må godkjennes før farlig arbeid, som varme arbeider eller arbeid i tanker, kan starte; den er vanlig offshore, om bord og i prosessindustrien.",risikovurdering,,Knytt SJA og arbeidstillatelse til arbeid i lukkede rom og i høyden om bord. Dette er repetisjon fra Vg1; gå dypere der målet ber om det.
+lage-sja,skill,Lukkede rom og arbeid i høyden,Gjennomføre en sikker jobbanalyse for en konkret jobb,"dele en konkret jobb i trinn, finne farene ved hvert trinn og avtale tiltak og ansvar før jobben starter.",sikker-jobbanalyse;risikovurdering,,"Gi en konkret jobb om bord, f.eks. inspeksjon av en ballasttank. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+lukkede-rom-hoyde,concept,Lukkede rom og arbeid i høyden,Arbeid i lukkede rom og i høyden,"Lukket rom (farlig rom): et rom med dårlig ventilasjon, som tanker, ballasttanker, kofferdammer og tomrom i et skip, der lufta kan mangle oksygen eller inneholde giftige eller brennbare gasser. Før noen går inn, skal rommet ventileres og lufta måles, det skal foreligge en entringstillatelse, og en vakt med redningsutstyr skal stå utenfor.
+Arbeid i høyden: arbeid der man kan falle, f.eks. i mast, på stillas eller over åpne luker; det krever fallsikring og en plan for redning.",,,"Bruk eksempler fra dekk, f.eks. en ballasttank, en kofferdam, en tom drivstofftank eller arbeid i mast eller over en åpen luke. Ikke oppgi grenseverdier for oksygen eller gasser; si at de står i rederiets prosedyre."
+farlig-atmosfaere,concept,Lukkede rom og arbeid i høyden,Farlig atmosfære i lukkede rom,"Oksygenmangel: i tanker og tomrom med lite ventilasjon kan rustdannelse over tid bruke opp oksygenet, og damp fra rester i en tom oljetank kan fortrenge det, så den som går inn, ikke får nok oksygen.
+Giftige gasser: f.eks. hydrogensulfid, en fargeløs, giftig og brennbar gass som lukter råtne egg og kan dannes over tid i slike rom.
+Brennbar atmosfære: damp fra olje- og drivstoffrester kan blandes med luft så blandingen kan tennes.
+Gassmåling (OBG): før entring måles oksygennivået, brennbare gasser og giftige gasser, og den som går inn, har med personlig gassmåler som varsler.",lukkede-rom-hoyde,,"Spør hvorfor man ikke skal hoppe ned i en tank for å redde en bevisstløs kollega, og hva man skal gjøre i stedet. Ikke oppgi grenseverdier."
+entringstillatelse,concept,Lukkede rom og arbeid i høyden,Entringstillatelse og entringsvakt,"Entringstillatelse: en skriftlig arbeidstillatelse som må være godkjent av den ansvarlige offiseren før noen går inn i et lukket rom; den sier hvem som skal inn, hvilke målinger som er gjort, hvilke tiltak som gjelder og hvor lenge den varer.
+Entringsvakt: en person som står ved inngangen hele tiden mens noen er inne, holder kontakt med dem, holder oversikt over hvem som er inne og slår alarm, men går ikke selv inn.
+Redningsplan: en avtalt plan og utstyr, som pusteapparat, båre og løfteutstyr, for å få ut en person som blir skadet eller bevisstløs i rommet.",farlig-atmosfaere;sikker-jobbanalyse,,"Spør hva entringsvakten skal gjøre om personen inne ikke svarer, og hvorfor vakten ikke skal gå inn selv."
+fallsikring,concept,Lukkede rom og arbeid i høyden,Fallsikring og arbeid i høyden om bord,"Fallsikring: tiltak som hindrer fall eller tar av fallet, først kollektive tiltak som rekkverk, stillas og lukking av åpne luker, deretter personlig fallsikring med fallsele festet i et godkjent forankringspunkt.
+Arbeid i høyden om bord: f.eks. i mast, på stillas i lasterom, over åpne luker og ved skipssiden, der sjøgang, vind, is og glatte flater øker faren; arbeid utenbords krever i tillegg redningsvest.
+Redning etter fall: en person som henger i fallsele, må hentes ned raskt, så det skal være en plan og utstyr for redning før arbeidet starter.",lukkede-rom-hoyde,,"Spør hvorfor rekkverk og lukket luke kommer før fallsele, og hvorfor en plan for redning må være klar før arbeidet starter."
+gjore-rede-lukkede-rom,skill,Lukkede rom og arbeid i høyden,Gjøre rede for hvordan arbeid i lukkede rom og i høyden forberedes og utføres,"beskrive trinn for trinn hvordan arbeid i et lukket rom og arbeid i høyden om bord forberedes, utføres og avsluttes, med entringstillatelse, ventilasjon og gassmåling, vakt, fallsikring og redningsplan, og begrunne hvert trinn.",entringstillatelse;fallsikring;lage-sja,,"Gi en konkret jobb, f.eks. inspeksjon av en ballasttank eller å skifte en lampe i masta, og be eleven gå gjennom forberedelse, utførelse og avslutning. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+sjoveisreglene,concept,"Signaler, lanterneføring og sjømerker",Sjøveisreglene,"Sjøveisreglene: reglene for å forebygge sammenstøt på sjøen, bygd på den internasjonale konvensjonen COLREGs fra 1972; de viktigste reglene gjelder plikten til å holde utkikk, alltid å gå med sikker fart, vikeplikt og bruk av trafikkseparasjonssystemer.
+Styringsreglene: den delen av sjøveisreglene som sier hvordan fartøy skal styre unna hverandre når det er fare for sammenstøt.
+Lyd- og lyssignaler: sjøveisreglene sier også hvilke lanterner, dagsignaler og lydsignaler fartøy skal bruke.",,,Spør hvilket ansvar en matros på utkikk har etter sjøveisreglene.
+lanterner,concept,"Signaler, lanterneføring og sjømerker",Lanterner,"Lanterner: lys på fartøyet som gjør at det blir sett i mørket og viser hvor det er på vei og hva det driver med; de føres i den mørke delen av døgnet og i dårlig sikt, etter sjøveisreglene.
+Sidelanterner: rødt lys på babord side og grønt lys på styrbord side.
+Andre lanterner: hvite lanterner, f.eks. topplanterne og hekklanterne, og egne lanterner for fartøy som f.eks. fisker, slepes eller ikke kan manøvrere.",sjoveisreglene,,Spør hva eleven kan si om et fartøy når hen ser både rødt og grønt lys rett forut.
+sjomerker-fyr,concept,"Signaler, lanterneføring og sjømerker",Sjømerker og fyr,"Sjømerker: faste og flytende merker som veileder skipsfarten i kystfarvann og innseilinger; de brukes alltid sammen med sjøkartet. Kystverket har ansvaret for dem i Norge, og IALA koordinerer standardene.
+Fyr: en innretning med lys som veileder skip i mørke; mange fyr har sektorer med ulik farge, og man seiler i den hvite sektoren for å holde en sikker led.
+Lyskarakteristikk: rytmen et fyr blinker i, som gjør at fyrene kan skilles fra hverandre; den står i sjøkartet og i fyrlista.",sjoveisreglene,,Spør hva det betyr når fartøyet går over fra hvit til rød sektor.
+forklare-signaler,skill,"Signaler, lanterneføring og sjømerker","Forklare lanterneføring, signaler og sjømerker","forklare hva lanternene på et fartøy forteller om fartøyets kurs og aktivitet, hvordan sjømerker og fyrsektorer brukes for å holde en sikker led, og hvilke regler som gjelder når fartøy møtes.",lanterner;sjomerker-fyr,,"Beskriv med ord hva eleven ser i mørket, f.eks. et grønt og et hvitt lys på babord baug, og be eleven tolke det."
+vakt-paa-skip,concept,Vakttjeneste og daglige rutiner på dekk,Vakt på skip,"Vakt: tjenesten med ansvar for skipets drift og sikkerhet, og tiden den varer; når skipet er underveis, deles døgnet i vakter så bemanningen på bro, i maskin og på dekk alltid er forsvarlig.
+Vaktsystemer: trevaktsystem med to firetimersvakter i døgnet og åtte timer fri mellom, eller tovaktsystem med to sekstimersvakter og seks timer fri mellom.
+Utkikk: sjøveisreglene krever at alle fartøy holder ordentlig utkikk ved syn, hørsel og alle tilgjengelige midler; en matros på vakt står ofte utkikk på broen.
+Rorgjenger: den som styrer etter ordre fra vakthavende navigatør; ofte en matros.",sjoveisreglene,,"Spør hva utkikken skal melde, og hvordan meldingen gis."
+daglige-rutiner-dekk,concept,Vakttjeneste og daglige rutiner på dekk,Daglige rutiner i dekksavdelingen,"Dagarbeid: matrosene gjør vedlikehold, rengjøring, klargjøring for lasting og lossing og sjøklaring etter arbeidsordre; båtsmannen leder arbeidet på dekk og rapporterer til overstyrmannen.
+Runder og kontroller: f.eks. sjekk av fortøyninger og landgang i havn, surringer og luker til sjøs og ankervakt når fartøyet ligger på anker.
+Logg: hendelser og tilstand føres i dagboka (loggen) om bord, på norsk eller engelsk.",vakt-paa-skip,,Spør hva matrosen på vakt i havn skal følge med på.
+beskrive-vakttjeneste,skill,Vakttjeneste og daglige rutiner på dekk,Beskrive vakttjeneste og daglige rutiner,"beskrive hva en vakt om bord består i, hvordan vakten overtas og overleveres, hva som skal følges med på og loggføres, og hva som skal meldes videre.",daglige-rutiner-dekk,,"Bruk en brovakt med utkikk til sjøs og en havnevakt, og be eleven beskrive overlevering og hva som meldes. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+nodstrom,concept,"Nødstrøm, brannpumpe og nødlensepumpe",Nødstrømsanlegg,"Nødstrøm: avbruddsfri strømforsyning til det som er strengt nødvendig når den vanlige strømforsyningen svikter, f.eks. nødlys, radio, navigasjonslys, alarmer og nødbrannpumpe.
+Strømkilde: batterier eller et aggregat med forbrenningsmotor som starter automatisk, f.eks. et dieselaggregat; om bord står nødgeneratoren utenfor maskinrommet, så den ikke rammes av samme brann eller vannfylling.",,,Spør hvorfor nødaggregatet ikke står i maskinrommet.
+brannpumpe-lensepumpe,concept,"Nødstrøm, brannpumpe og nødlensepumpe",Brannpumpe og nødlensepumpe,"Brannpumpe: pumper sjøvann til brannslokkesystemet; brannpumper er ofte flertrinns sentrifugalpumper, og det finnes en nødbrannpumpe som kan brukes når hovedpumpene ikke virker.
+Lensepumpe: pumper vann ut av lensebrønner og rom i skipet.
+Nødlensepumpe: en ekstra mulighet til å lense vann ut av fartøyet når den vanlige pumpen ikke virker; på mindre fartøy kan den være hånddrevet, f.eks. en dekkspumpe.",nodstrom,,Spør hvorfor nødbrannpumpen må kunne gå uavhengig av maskinrommet.
+forklare-nodsystemer,skill,"Nødstrøm, brannpumpe og nødlensepumpe",Forklare hensikten med og virkemåten til nødsystemene,"forklare hva nødstrømsanlegget, brannpumpen og nødlensepumpen skal gjøre når det vanlige systemet svikter, hvordan de startes og hvor de er plassert i forhold til maskinrommet, og hvorfor de prøves jevnlig.",brannpumpe-lensepumpe,,"Spør hvordan nødsystemene prøves jevnlig og hvem som gjør det. Ikke oppgi intervaller. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+nodutstyr-dekk,concept,Nødutstyr og arbeid på støttenivå,Nødutstyr i dekksavdelingen,"Redningsvest: en flytevest som skal holde hodet over vannet; norske skip skal ha minst én per person om bord.
+Redningsdrakt (overlevelsesdrakt): en drakt med tettsluttende hette, votter og støvler som gir oppdrift og reduserer nedkjøling.
+Livbøye, linekaster og nødbluss: utstyr for å nå og merke en person i vannet og for å bli sett.
+Brannutstyr: slanger, brannhydranter, håndslokkere, brannmannsutstyr og pusteapparat, plassert etter fartøyets brannplan.",beredskap,,"Spør hvor nødutstyret er plassert på et fartøy eleven kjenner, og hvordan det kontrolleres."
+gjore-rede-nodutstyr,skill,Nødutstyr og arbeid på støttenivå,Gjøre rede for bruken av nødutstyret på dekk,"gjøre rede for hva nødutstyret i dekksavdelingen brukes til, hvordan det tas på eller tas i bruk, og hvordan det kontrolleres og holdes klart.",nodutstyr-dekk,,La eleven forklare påkledning av redningsdrakt trinn for trinn. Modellen ser ikke eleven; øvingen skjer praktisk med instruktør.
+arbeidsplan,concept,Nødutstyr og arbeid på støttenivå,Arbeidsplan og arbeidsordre,"Arbeidsplan: en oversikt over arbeidsoperasjonene i riktig rekkefølge, med verktøy, maskiner, deler, materialer, HMS-tiltak og tidsbruk.
+Arbeidsordre: det skriftlige oppdraget fra kunden eller arbeidsgiveren som sier hva som skal gjøres, på hvilken maskin eller hvilket kjøretøy, og som brukes til å registrere tid, deler og utført arbeid.",,,"Bruk en arbeidsordre fra vedlikeholdssystemet om bord. Dette er repetisjon fra Vg1; gå dypere der målet ber om det, med eksempler fra dekk og maskinrom om bord."
+planlegge-stotteniva,skill,Nødutstyr og arbeid på støttenivå,Planlegge og utføre en arbeidsoppgave på støttenivå,"planlegge en arbeidsoppgave på støttenivå om bord, med arbeidsordre, prosedyre, risikovurdering, verktøy, verneutstyr og rapportering til den ansvarlige offiseren, og beskrive hvordan den utføres og avsluttes.",arbeidsplan;lage-sja;gjore-rede-nodutstyr,,"Gi en oppgave på støttenivå i dekksavdelingen, f.eks. månedlig kontroll av redningsvester eller klargjøring av en redningsflåte for service. Modellen kan ikke se eleven, fartøyet, utstyret eller lasten: la eleven beskrive, planlegge, begrunne og vurdere, og lat aldri som du ser at noe blir utført."
+,resource,NDLA,Nedkjøling og forfrysninger,https://ndla.no/r/teknologi-tp-pin-vg2/nedkjoling-og-forfrysninger/dd0cc516c8,mann-over-bord;nodutstyr-dekk,,
+,resource,NDLA,Ballast,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/ballast/fa1e29b204,fri-vaeskeoverflate,,
+,resource,NDLA,Begreper i lastsikring,https://ndla.no/r/transport-logistikk-og-lofteoperasjonar-tp-tol-vg2---ressurssamling/begreper-i-lastsikring/373cb41de2,lastsikring,,
+,resource,NDLA,Regler for lastsikring på bil,https://ndla.no/r/transport-logistikk-og-lofteoperasjonar-tp-tol-vg2---ressurssamling/regler-for-lastsikring-pa-bil/7f6e2cc45e,lastsikring,,
+,resource,NDLA,"Pakking, lastsikring og merking",https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/pakking-lastsikring-og-merking/32f790ea82,lastsikring,,
+,resource,NDLA,Lastbærere til transport av last,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/lastbarere-til-transport-av-last/8ca39b3b27,lasting-stuing,,
+,resource,NDLA,Risikovurdering og risikoanalyse,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/risikovurdering-og-risikoanalyse/370dd83cee,risikovurdering,,
+,resource,NDLA,Risikovurdering,https://ndla.no/r/produktivitet-og-kvalitetsstyring-tp-tip-vg1/risikovurdering/7980f67173,risikovurdering,,
+,resource,NDLA,Sikker jobb-analyse (SJA),https://ndla.no/r/teknologi-tp-pin-vg2/sikker-jobb-analyse-sja/a1a9425ac0,sikker-jobbanalyse,,
+,resource,NDLA,Sikker jobbanalyse,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/sikker-jobbanalyse/7f30c49f89,sikker-jobbanalyse,,
+,resource,NDLA,Arbeidstillatelse offshore,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/arbeidstillatelse-offshore/058ee258b6,sikker-jobbanalyse,,
+,resource,NDLA,Entringstillatelse,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/entringstillatelse/5c668ea431,lukkede-rom-hoyde;entringstillatelse,,
+,resource,NDLA,Arbeid i høyden,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/arbeid-i-hoyden/dd81703ae4,lukkede-rom-hoyde;fallsikring,,
+,resource,NDLA,Entringsvakt,https://ndla.no/r/prosedyrer-og-praksis-tp-brt-vg2/entringsvakt/2402eb0da0,entringstillatelse,,
+,resource,Store norske leksikon,Beredskap,https://snl.no/beredskap,beredskap,,
+,resource,Store norske leksikon,Sikkerhet og beredskap på norsk sokkel,https://snl.no/sikkerhet_og_beredskap_p%C3%A5_norsk_sokkel,beredskap,,
+,resource,Store norske leksikon,Nødsignaler,https://snl.no/n%C3%B8dsignaler,nodsignaler,,
+,resource,Store norske leksikon,Mayday,https://snl.no/mayday,nodsignaler,,
+,resource,Store norske leksikon,Seelonce mayday,https://snl.no/seelonce_mayday,nodsignaler,,
+,resource,Store norske leksikon,Livbåt,https://snl.no/livb%C3%A5t,livbat-redningsflate,,
+,resource,Store norske leksikon,Redningsflåte,https://snl.no/redningsfl%C3%A5te,livbat-redningsflate,,
+,resource,Store norske leksikon,MOB-båt,https://snl.no/MOB-b%C3%A5t,mob-bat,,
+,resource,Store norske leksikon,Davit – livbåtanordning,https://snl.no/davit_-_livb%C3%A5tanordning,mob-bat,,
+,resource,Store norske leksikon,Mann over bord,https://snl.no/mann_over_bord,mann-over-bord,,
+,resource,Store norske leksikon,Mann over bord-manøver,https://snl.no/mann_over_bord-man%C3%B8ver,mann-over-bord,,
+,resource,Store norske leksikon,VHF,https://snl.no/VHF,vhf-radio,,
+,resource,Store norske leksikon,Radiodekningsområder – sjøvesen,https://snl.no/radiodekningsomr%C3%A5der_-_sj%C3%B8vesen,vhf-radio,,
+,resource,Store norske leksikon,VHF-samband,https://snl.no/VHF-samband,vhf-radio,,
+,resource,Store norske leksikon,GMDSS – skipsradiosystem,https://snl.no/GMDSS_-_skipsradiosystem,gmdss-dsc,,
+,resource,Store norske leksikon,DSC – skipsradiosystem,https://snl.no/DSC_-_skipsradiosystem,gmdss-dsc,,
+,resource,Store norske leksikon,Nødpeilesender,https://snl.no/n%C3%B8dpeilesender,nodpeilesender-sart,,
+,resource,Store norske leksikon,SART – skipsradiosystem,https://snl.no/SART_-_skipsradiosystem,nodpeilesender-sart,,
+,resource,Store norske leksikon,Navigasjon,https://snl.no/navigasjon,navigasjon,,
+,resource,Store norske leksikon,Sjøkart,https://snl.no/sj%C3%B8kart,navigasjon,,
+,resource,Store norske leksikon,Breddegrad,https://snl.no/breddegrad,navigasjon,,
+,resource,Store norske leksikon,Nautisk mil,https://snl.no/nautisk_mil,enheter-navigasjon,,
+,resource,Store norske leksikon,Knop,https://snl.no/knop,enheter-navigasjon,,
+,resource,Store norske leksikon,Kurs – navigasjon,https://snl.no/kurs_-_navigasjon,enheter-navigasjon,,
+,resource,Store norske leksikon,Misvisning,https://snl.no/misvisning,kompass-kurs,,
+,resource,Store norske leksikon,Deviasjon – kompassavvik,https://snl.no/deviasjon_-_kompassavvik,kompass-kurs,,
+,resource,Store norske leksikon,Kursrettelser,https://snl.no/kursrettelser,kompass-kurs,,
+,resource,Store norske leksikon,ECDIS – kartplotter,https://snl.no/ECDIS_-_kartplotter,elektroniske-hjelpemidler,,
+,resource,Store norske leksikon,Radar,https://snl.no/radar,elektroniske-hjelpemidler,,
+,resource,Store norske leksikon,AIS,https://snl.no/AIS,elektroniske-hjelpemidler,,
+,resource,Store norske leksikon,Lufttrykk,https://snl.no/lufttrykk,lufttrykk-vind,,
+,resource,Store norske leksikon,Lavtrykk,https://snl.no/lavtrykk,lufttrykk-vind,,
+,resource,Store norske leksikon,Beauforts vindskala,https://snl.no/Beauforts_vindskala,lufttrykk-vind,,
+,resource,Store norske leksikon,Tidevann,https://snl.no/tidevann,sjo-tidevann,,
+,resource,Store norske leksikon,Havbølger,https://snl.no/havb%C3%B8lger,sjo-tidevann,,
+,resource,Store norske leksikon,Ising,https://snl.no/ising,ising-take,,
+,resource,Store norske leksikon,Tåke,https://snl.no/t%C3%A5ke,ising-take,,
+,resource,Store norske leksikon,Deplasement,https://snl.no/deplasement,oppdrift-deplasement,,
+,resource,Store norske leksikon,Oppdriftssenter,https://snl.no/oppdriftssenter,oppdrift-deplasement,,
+,resource,Store norske leksikon,Trim – sjøfart,https://snl.no/trim_-_sj%C3%B8fart,oppdrift-deplasement,,
+,resource,Store norske leksikon,Flytestabilitet,https://snl.no/flytestabilitet,flytestabilitet,,
+,resource,Store norske leksikon,Metasenter,https://snl.no/metasenter,flytestabilitet;metasenterhoyde,,
+,resource,Store norske leksikon,Krenging – skip,https://snl.no/krenging_-_skip,metasenterhoyde,,
+,resource,Store norske leksikon,Effekt av fri væskeoverflate,https://snl.no/effekt_av_fri_v%C3%A6skeoverflate,fri-vaeskeoverflate,,
+,resource,Store norske leksikon,Ballast – skipsfart,https://snl.no/ballast_-_skipsfart,fri-vaeskeoverflate,,
+,resource,Store norske leksikon,Vektstabilitet – sjøvesen,https://snl.no/vektstabilitet_-_sj%C3%B8vesen,moment-tyngdepunkt,,
+,resource,Store norske leksikon,Tyngdepunkt – fysikk,https://snl.no/tyngdepunkt_-_fysikk,moment-tyngdepunkt,,
+,resource,Store norske leksikon,Stuer,https://snl.no/stuer,lasting-stuing,,
+,resource,Store norske leksikon,Farlig last,https://snl.no/farlig_last,lasting-stuing,,
+,resource,Store norske leksikon,Tau – tauverk,https://snl.no/tau_-_tauverk,tauverk,,
+,resource,Store norske leksikon,Pålestikk,https://snl.no/p%C3%A5lestikk,tauverk,,
+,resource,Store norske leksikon,Spleis – tauverk,https://snl.no/spleis_-_tauverk,tauverk,,
+,resource,Store norske leksikon,Fortøyning,https://snl.no/fort%C3%B8yning,fortoyning,,
+,resource,Store norske leksikon,Spring – fortøyning,https://snl.no/spring_-_fort%C3%B8yning,fortoyning,,
+,resource,Store norske leksikon,Pullert,https://snl.no/pullert,fortoyning,,
+,resource,Store norske leksikon,Anker,https://snl.no/anker,anker,,
+,resource,Store norske leksikon,Ankerspill,https://snl.no/ankerspill,anker,,
+,resource,Store norske leksikon,Ankerkjetting,https://snl.no/ankerkjetting,anker,,
+,resource,Store norske leksikon,Risikoanalyse,https://snl.no/risikoanalyse,risikovurdering,,
+,resource,Store norske leksikon,Risiko- og sårbarhetsanalyse,https://snl.no/risiko-_og_s%C3%A5rbarhetsanalyse,risikovurdering,,
+,resource,Store norske leksikon,Farlige rom,https://snl.no/farlige_rom,lukkede-rom-hoyde;farlig-atmosfaere,,
+,resource,Store norske leksikon,Hydrogensulfid,https://snl.no/hydrogensulfid,farlig-atmosfaere,,
+,resource,Store norske leksikon,Sjøveisreglene,https://snl.no/sj%C3%B8veisreglene,sjoveisreglene,,
+,resource,Store norske leksikon,Styringsreglene – sjøvesen,https://snl.no/styringsreglene_-_sj%C3%B8vesen,sjoveisreglene,,
+,resource,Store norske leksikon,Lanterne – lys på fartøy,https://snl.no/lanterne_-_lys_p%C3%A5_fart%C3%B8y,lanterner,,
+,resource,Store norske leksikon,Babord,https://snl.no/babord,lanterner,,
+,resource,Store norske leksikon,Styrbord,https://snl.no/styrbord,lanterner,,
+,resource,Store norske leksikon,Sjømerker,https://snl.no/sj%C3%B8merker,sjomerker-fyr,,
+,resource,Store norske leksikon,Fyr,https://snl.no/fyr,sjomerker-fyr,,
+,resource,Store norske leksikon,Lyskarakteristikk,https://snl.no/lyskarakteristikk,sjomerker-fyr,,
+,resource,Store norske leksikon,Vakt – på skip,https://snl.no/vakt_-_p%C3%A5_skip,vakt-paa-skip,,
+,resource,Store norske leksikon,Utkikk – sjøvesen,https://snl.no/utkikk_-_sj%C3%B8vesen,vakt-paa-skip,,
+,resource,Store norske leksikon,Rorgjenger – sjøvesen,https://snl.no/rorgjenger_-_sj%C3%B8vesen,vakt-paa-skip,,
+,resource,Store norske leksikon,Båtsmann,https://snl.no/b%C3%A5tsmann,daglige-rutiner-dekk,,
+,resource,Store norske leksikon,Ankervakt,https://snl.no/ankervakt,daglige-rutiner-dekk,,
+,resource,Store norske leksikon,Dagbok – sjøfart,https://snl.no/dagbok_-_sj%C3%B8fart,daglige-rutiner-dekk,,
+,resource,Store norske leksikon,Nødstrøm,https://snl.no/n%C3%B8dstr%C3%B8m,nodstrom,,
+,resource,Store norske leksikon,Dieselaggregat,https://snl.no/dieselaggregat,nodstrom,,
+,resource,Store norske leksikon,Nødlensepumpe,https://snl.no/n%C3%B8dlensepumpe,brannpumpe-lensepumpe,,
+,resource,Store norske leksikon,Pumpe,https://snl.no/pumpe,brannpumpe-lensepumpe,,
+,resource,Store norske leksikon,Dekkspumpe,https://snl.no/dekkspumpe,brannpumpe-lensepumpe,,
+,resource,Store norske leksikon,Redningsvest,https://snl.no/redningsvest,nodutstyr-dekk,,
+,resource,Store norske leksikon,Redningsdrakt,https://snl.no/redningsdrakt,nodutstyr-dekk,,
+,resource,Store medisinske leksikon,Oksygenmangel,https://sml.snl.no/oksygenmangel,farlig-atmosfaere,,

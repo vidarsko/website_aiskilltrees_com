@@ -1,0 +1,422 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Maskiner og utstyr;Maskinstyring;Fall, vinkler og masser;Grunnarbeid i løsmasser og berg;Vann- og avløpsanlegg;Veier og baner;Eksplosiver og regelverk;Massetyper og komprimering;Overvann;Sprengningssalve;Gjenstående sprengstoff;Bergsikring;Knuseverk;Borerigger;Ergonomi, støy, vibrasjon og støv;Fagterminologi og miljøavtrykk;Yrkesfellesskap, plikter og rettigheter;Entrepriseformer;Prosjekt, kostnader og lønnsomhet",,,
+,config,,title,Grunnarbeider,,,
+,config,,description,"Maskiner, maskinstyring, masser, grunnforhold, VA-anlegg, veier og baner, sprengning, bergsikring, knuseverk, boring, HMS, arbeidsliv og økonomi i anleggsteknikk — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,practical-aesthetic,,,
+,config,,storageKey,no-vgs-ba-anleggsteknikk-grunnarbeider-ferdighetstre-fullfort,,,
+,config,,features.motivation,false,,,
+,config,,slots.courseName,"grunnarbeider, programfag på Vg2 anleggsteknikk (yrkesfag, norsk videregående skole)",,,
+,config,,slots.expressionFocus,"blander fall i prosent og promille, eller regner 1:50 som 50 %; blander fast, løs og komprimert masse; tror leire som står fast ikke kan gli ut, eller glemmer kvikkleire; blander pukk, grus og kult, eller bruker telefarlige masser i veiens lag; blander skjæring og fylling; blander spillvann og overvann, eller fellessystem og separatsystem; tror en forsager er ufarlig når salven er gått; blander bunnladning og pipeladning, eller hold og hullavstand; forveksler fare og risiko; blander totalentreprise og generalentreprise; eller blander faste og variable kostnader",,,
+,config,,slots.courseSpecifics,"Eleven går på Vg2 anleggsteknikk og har grunnarbeider som ett av tre programfag, ved siden av drift og vedlikehold og sikkerhetsopplæring for masseforflytningsmaskiner. Hent eksemplene fra yrkene programområdet fører til, anleggsmaskinfører-, anleggsrørlegger-, asfalt-, banemontør-, brønn- og bore-, fjell- og bergverks-, fundamenterings-, vei- og anleggs- og veidrift- og veivedlikeholdsfaget, gjerne fra elevens egen praksisbedrift (yrkesfaglig fordypning). Faget vurderes med standpunktkarakter, og alle elevene skal opp til en lokal tverrfaglig praktisk eksamen i de tre programfagene, med forberedelsesdel. Praktiske mål, som å grave og planere med maskinstyring, legge en ledning, komprimere masser eller bygge en vei, kan ikke gjøres i samtalen: la eleven planlegge, velge materialer og metode, beregne, risikovurdere, vurdere kvaliteten og dokumentere, og lat aldri som du kan se eleven utføre noe. Sprengning lærer eleven her bare som begreper, regler og planlegging: gi aldri oppskrifter på å lade, tenne eller lage sprengstoff og aldri ladningsmengder, og si at sprengningsarbeid bare utføres av personer med sertifikat for det. Lover, forskrifter, satser og tall gjelder Norge i 2026 og kan endres; si fra om det, og be eleven sjekke gjeldende regler hos riktig kilde, som Arbeidstilsynet, DSB, Statens vegvesen, kommunen og dens VA-norm, og produsentens anvisninger og sikkerhetsdatablader, før de brukes på en ekte arbeidsplass. Noen begreper, som risikovurdering, verneutstyr, tegninger, egenkontroll og fagterminologi, er repetisjon fra Vg1-fagene arbeidsmiljø og dokumentasjon og praktisk yrkesutøvelse: ta utgangspunkt i det eleven kan, og gå dypere der målene i dette faget ber om det. Noen elever kommer fra Vg1 studiespesialisering eller Vg1 teknologi- og industrifag og har ikke hatt bygg- og anleggsteknikk på Vg1: forklar da grunnbegrepene fra start. Treet erstatter ikke den dokumenterte sikkerhetsopplæringen som kreves før eleven bruker anleggsmaskiner.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg2 anleggsteknikk",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,ANL2Z04,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,building-construction,,,
+,config,,keywords,grunnarbeider; anleggsteknikk; bygg- og anleggsteknikk; BA; programfag Vg2; ANL2Z04; gravemaskin; hjullaster; dumper; maskinstyring; GNSS; fall; masseberegning; løsmasser; kvikkleire; tele; VA-anlegg; avløp; kum; veibygging; overbygning; jernbane; sprengstoff; salve; forsager; bergsikring; knuseverk; pukk; borerigg; peler; komprimering; overvann; tretrinnsstrategien; ergonomi; støy; massebalanse; entrepriseformer; kalkyle; lønnsomhet,,,
+,config,,updated,2026-12-09,,,
+risiko,concept,Maskiner og utstyr,"Fare, risiko, sannsynlighet og konsekvens","Fare: noe som kan føre til skade på mennesker, miljø eller materiell, for eksempel et fallsted, en kjemikalie eller en roterende maskin.
+Risiko: at uønskede hendelser kan inntreffe og få negative konsekvenser, f.eks. for liv og helse, miljø eller økonomiske verdier. Risikoen vurderes ut fra hvor sannsynlig hendelsen er og hvor alvorlige konsekvensene kan bli.
+Sannsynlighet: hvor trolig det er at hendelsen skjer.
+Konsekvens: hva hendelsen fører til, og hvor alvorlig det blir.",,,"Bruk farer fra et anlegg: en åpen grøft, en gravemaskin som svinger, en dumper som rygger. La eleven skille faren fra risikoen."
+risikovurdering,concept,Maskiner og utstyr,Risikovurdering,"Risikovurdering: risikoanalyse og risikoevaluering til sammen, altså en gjennomgang av hva som kan skje, hvorfor, hvor sannsynlig og alvorlig det er, og om risikoen er så høy at det trengs tiltak som forebygger hendelsen eller begrenser skadene. I dagligtale brukes ordene risikoanalyse og risikovurdering ofte om hverandre.",risiko,,Spør hva som må vurderes før en gravemaskin settes i arbeid ved siden av en vei med trafikk og fotgjengere.
+masseforflytningsmaskiner,concept,Maskiner og utstyr,Masseforflytningsmaskiner,"Gravemaskin: anleggsmaskin som graver ut og laster opp løsmasser og sprengstein, med en overvogn som dreier på en undervogn med belter eller hjul.
+Hjullaster: anleggsmaskin med skuffe foran som laster og flytter løse masser over korte avstander.
+Dumper: selvtippende lastevogn som frakter jord- og steinmasser på anlegget, enten leddstyrt eller som tipptruck.
+Doser (bulldoser): beltegående maskin med et bredt skjær foran som planerer og skyver masser over korte avstander.
+Veihøvel: selvgående maskin med stillbare skjær som planerer veier og plasser og vedlikeholder grusveier.",,,"Spør hvilken maskin eleven ville valgt til å grave en grøft, flytte en haug med pukk 30 meter, kjøre masser 2 km på anlegget og rette av en grusvei, og hvorfor."
+tilleggsutstyr,concept,Maskiner og utstyr,Tilleggsutstyr på masseforflytningsmaskiner,"Tilleggsutstyr: redskap som monteres på en masseforflytningsmaskin for å utvide hva den kan gjøre, som ulike skuffer, tiltrotator, hydraulisk hammer, gafler og løfteåk.
+Tiltrotator: hydraulisk kobling mellom stikke og skuffe på en gravemaskin som lar skuffen roteres 360 grader og tiltes rundt 45 grader til hver side.
+Hurtigfeste: kobling som lar føreren bytte redskap fra førerhuset; at redskapet er låst, må alltid kontrolleres før det brukes.",masseforflytningsmaskiner,,"Spør hva en tiltrotator gjør mulig fra én oppstilling, og hvorfor et redskap som ikke er låst i hurtigfestet er livsfarlig for folk i nærheten."
+sikkerhetsopplaering,concept,Maskiner og utstyr,Dokumentert sikkerhetsopplæring,"Dokumentert sikkerhetsopplæring: praktisk og teoretisk opplæring om oppbygging, betjening, bruksområder, vedlikehold og kontroll av arbeidsutstyr som krever særlig forsiktighet, der det skal utstedes dokumentasjon på at opplæringen er gitt (forskrift om utførelse av arbeid § 10-2).
+Utstyrsspesifikk opplæring: opplæring på det bestemte utstyret arbeidstakeren skal bruke, dokumentert skriftlig (§ 10-4).",masseforflytningsmaskiner,,"Si at kravene står i forskrift om utførelse av arbeid og kan endres, og at faget sikkerhetsopplæring for masseforflytningsmaskiner går gjennom dem i detalj."
+velge-maskin,skill,Maskiner og utstyr,Velge maskin og utstyr til et anleggsoppdrag,"velge maskin, størrelse og utstyr til et konkret anleggsoppdrag ut fra massetype, mengde, transportavstand, underlag og plass, og begrunne valget.",masseforflytningsmaskiner;tilleggsutstyr,,"Gi eleven et oppdrag, for eksempel en tomt som skal graves ut med masser kjørt til en fylling 500 meter unna. La hen velge maskiner og si hva som avgjorde valget."
+bruke-maskin-trygt,skill,Maskiner og utstyr,Bruke en anleggsmaskin trygt i et oppdrag,"beskrive hvordan en anleggsmaskin brukes trygt i et konkret oppdrag: oppstilling, sikt og blindsoner, avstand til kanter, ledninger og personer, og avtalt kommunikasjon med folk på bakken.",velge-maskin;sikkerhetsopplaering;risikovurdering,,"Du kan ikke se eleven kjøre. Spør hvordan hen stiller opp maskinen ved en grøft med en kabel i bakken og en kollega som jobber nede, og hva hen gjør før skuffen svinger."
+utsetting,concept,Maskinstyring,"Kotehøyde, akse og utsetting","Kotehøyde: høyden til et punkt over et fast nullnivå, for eksempel havnivå eller et fastmerke på byggeplassen, oppgitt på tegningen.
+Akse: en rett referanselinje på tegningen som mål settes ut fra.
+Nivellering: nøyaktig måling av høydeforskjeller mellom punkter med et nivellerinstrument eller en laser.
+Utsetting: å overføre punkter, linjer, høyder og vinkler fra tegningen til terrenget eller bygget.",,,"Spør hvordan en kotehøyde på tegningen blir til en høyde i terrenget, og hvorfor alle målinger må knyttes til de samme fastmerkene."
+gnss-totalstasjon,concept,Maskinstyring,GNSS og totalstasjon,"GNSS: satellittbaserte systemer for posisjonering med global dekning, som GPS, GLONASS, Galileo og BeiDou.
+Totalstasjon: landmålingsinstrument som måler avstander og vinkler, og som brukes der satellittmåling ikke er mulig eller ikke er nøyaktig nok, for eksempel i tunneler.",,,Spør hvorfor en maskin i en tunnel eller tett inntil en høy fjellvegg kan trenge totalstasjon i stedet for GNSS.
+digital-modell,concept,Maskinstyring,"Digital tegning, 3D-modell og BIM","Dataassistert tegning (DAK/CAD): tegning og konstruksjon med dataprogram.
+3D-modell: en digital modell som viser en gjenstand eller et bygg i tre dimensjoner.
+BIM (bygningsinformasjonsmodell): en digital 3D-modell av et bygg der hver bygningsdel også har informasjon om materialer, mål og egenskaper, som alle aktørene i prosjektet bruker.",,,"Spør hvilken informasjon en digital modell av et anlegg må ha for at en maskin skal kunne grave etter den: høyder, fall, lagtykkelser og plassering av ledninger."
+maskinstyring,concept,Maskinstyring,Maskinstyring,"Maskinstyring: system i en anleggsmaskin som viser føreren hvor skuffen eller skjæret er i forhold til en digital modell av det ferdige anlegget, og som kan styre høyde og helning automatisk.
+3D-maskinstyring: maskinstyring der maskinens posisjon bestemmes med GNSS eller totalstasjon og sammenlignes med en 3D-modell av prosjektet.
+2D-maskinstyring: maskinstyring som holder en bestemt dybde og et bestemt fall ut fra en referanse, for eksempel en roterende laser.",gnss-totalstasjon;digital-modell;utsetting,,"Spør hva som skjer hvis føreren graver etter feil versjon av modellen, og hvem som har ansvaret for at modellen er riktig."
+kontrollere-maskinstyring,skill,Maskinstyring,Kontrollere maskinstyringen mot et kjent punkt,"kontrollere at maskinstyringen viser riktig ved å måle på et fastmerke eller kontrollpunkt før arbeidet starter, og si hva som gjøres når avviket er større enn toleransen.",maskinstyring,,"Spør hvor ofte eleven ville kontrollert, og hvorfor en kontroll om morgenen ikke er nok etter at skuffen er byttet."
+grave-etter-maskinstyring,skill,Maskinstyring,Planlegge en graving med maskinstyring,"planlegge en graving eller planering med maskinstyring: velge riktig modell og flate, kontrollere systemet og følge med på høyde og fall underveis, og dokumentere det ferdige resultatet med innmålinger.",kontrollere-maskinstyring,,Du kan ikke se skjermen eller maskinen. Spør hva eleven ser etter på skjermen mens hen graver ut en byggegrop.
+fall,concept,"Fall, vinkler og masser",Fall,"Fall: hvor mye en flate eller et rør heller, oppgitt i prosent, promille eller som forhold; 2 % fall betyr 2 cm høydeforskjell per meter, det samme som 1:50.",,,"Be eleven gjøre om 2 %, 10 ‰ og 1:50 til centimeter per meter. Spør hvorfor 1:50 ikke er 50 %."
+skraningshelning,concept,"Fall, vinkler og masser",Skråningshelning,"Skråningshelning: hvor bratt en skråning er, oppgitt som forholdet mellom høyde og lengde, for eksempel 1:1,5 (én meter opp for hver halvannen meter bortover), eller som vinkel i grader.",fall,,"Spør hvorfor en skråning i jord må være slakere enn en skjæring i godt fjell, og hva 1:2 betyr i praksis."
+pytagoras-tangens,concept,"Fall, vinkler og masser",Pytagoras og tangens,"Pytagoras' setning: i en rettvinklet trekant er kvadratet på hypotenusen lik summen av kvadratene på katetene, a² + b² = c².
+Tangens: i en rettvinklet trekant forholdet mellom motstående og hosliggende katet; for en skråning er tangens til helningsvinkelen lik høyden delt på lengden.",,,Bruk en grøfteside eller en fyllingsfot som trekant. Spør hvilken side som er hypotenusen.
+profiler,concept,"Fall, vinkler og masser",Lengdeprofil og tverrprofil,"Lengdeprofil: snitt langs midtlinjen til en vei, bane eller ledning som viser terrenget, den planlagte høyden og hvor det blir skjæring og fylling.
+Tverrprofil: snitt på tvers av linjen som viser bredden, skråningene og lagene i konstruksjonen.",fall,,"Spør hvilket profil eleven ville sett på for å finne fallet på en ledning, og hvilket for å finne bredden på en grøft."
+masse-volum,concept,"Fall, vinkler og masser","Fast, løs og komprimert masse","Fast masse: massens volum slik den ligger urørt i terrenget før den graves eller sprenges.
+Løs masse: volumet etter graving eller sprengning, som er større fordi massen blir løsere.
+Komprimert masse: volumet etter at massen er lagt ut og komprimert i en fylling.",,,"Spør hvorfor 100 m³ fjell i skjæringen ikke får plass på 100 m³ lasteplan, og hvorfor det betyr noe for hvor mange dumperlass som trengs."
+beregne-fall,skill,"Fall, vinkler og masser",Beregne fall og høydeforskjell,"regne om mellom fall i prosent, promille og forhold, og beregne høydeforskjellen over en lengde, f.eks. at 2 % fall over 6 m gir 12 cm.",fall,,Gi en avløpsledning på 36 meter med 10 ‰ fall og spør hvor mye lavere den ender. Kontroller enhetene.
+beregne-vinkel,skill,"Fall, vinkler og masser",Beregne vinkel og lengde for en skråning,"beregne helningsvinkelen og skråningslengden til en grøfteside, skjæring eller fylling ut fra høyde og bredde, med Pytagoras og tangens.",skraningshelning;pytagoras-tangens,,"Gi en fylling som er 3 meter høy med helning 1:1,5, og la eleven finne bredden ved foten, skråningslengden og vinkelen."
+beregne-masser,skill,"Fall, vinkler og masser",Beregne masser,"beregne volumet av masser ut fra tegning, areal og lagtykkelse eller profiler, f.eks. pukk til et bærelag eller masse fra en grøft, og regne om mellom fast, løs og komprimert masse og til tonn med en oppgitt omregningsfaktor.",masse-volum;profiler;beregne-vinkel,,"Bruk en grøft med trapesformet tverrsnitt. Oppgi omregningsfaktoren selv; den varierer med massetypen, og eleven skal ikke gjette den."
+losmasser,concept,Grunnarbeid i løsmasser og berg,Løsmasser og morene,"Løsmasser: jordlagene over den faste berggrunnen, som stein, grus, sand, silt, leire, torv og morenemateriale.
+Morene: jordart avsatt av isbreer, med alle kornstørrelser blandet og skarpkantede korn.",,,"Spør hvilke løsmasser eleven har sett på anlegg i sitt eget område, og hvordan de oppførte seg da det regnet."
+kornstorrelser,fact,Grunnarbeid i løsmasser og berg,Kornstørrelser i løsmasser,"leire: mindre enn 0,002 mm
+silt: 0,002–0,06 mm
+sand: 0,06–2 mm
+grus: 2–60 mm",losmasser,,"Spør hvilken av massene som holder best på vann, og hvilken som drenerer best."
+bergarter,concept,Grunnarbeid i løsmasser og berg,Berggrunn og bergarter,"Berggrunn: det faste fjellet under løsmassene.
+Bergart: fast materiale som jordskorpen er bygd opp av, oftest av mineraler; bergartene deles etter hvordan de er dannet i magmatiske, sedimentære og metamorfe bergarter.
+Oppsprekking: sprekker og svakhetssoner i berget, som avgjør hvor lett det er å sprenge og hvor mye det må sikres.",,,"Spør hva som skiller fjell som er godt å sprenge og bygge på, fra fjell som er sterkt oppsprukket."
+tele,concept,Grunnarbeid i løsmasser og berg,Tele og telehiv,"Tele: frosset jordlag som oppstår når vannet i jorden fryser til is.
+Telehiv: at bakken hever seg fordi det dannes islinser i finkornet jord som leire og silt; grov sand, grus og pukk er ikke telefarlige.",kornstorrelser,,"Spør hvorfor en vei på leire får telehiv og sprekker, mens en vei med frostsikringslag av pukk ikke gjør det."
+kvikkleire,concept,Grunnarbeid i løsmasser og berg,Kvikkleire,Kvikkleire: marin leire som ved overbelastning eller omrøring går over fra fast til flytende tilstand og kan utløse store leirskred; den finnes særlig på Østlandet og i Trøndelag.,losmasser,,"Spør hva anleggsarbeid kan gjøre med kvikkleire, for eksempel en fylling på toppen av en skråning eller graving i foten av den, og hvorfor grunnundersøkelser og en geoteknisk vurdering må gjøres først."
+baereevne-setning,concept,Grunnarbeid i løsmasser og berg,Bæreevne og setning,"Bæreevne: hvor stor belastning grunnen tåler uten å gi etter; den er liten i bløt leire og stor i fast sand, morene og fjell.
+Setning: at grunnen synker sammen under en belastning, ofte over lang tid.",losmasser,,Spør hvorfor et bygg eller en vei på bløt leire kan synke ujevnt i flere år etter at det er ferdig.
+drenering,concept,Grunnarbeid i løsmasser og berg,Grunnvann og drenering,"Grunnvann: vann i grunnen der alle porer og sprekker er helt fylt med vann; nivået det står i, kalles grunnvannsspeilet.
+Drenering: å lede bort vann gjennom grøfter, rør eller gjennom selve grunnen, slik at grunnen får nok bæreevne og ikke vaskes ut.",losmasser,,"Spør hva som skjer i en byggegrop som graves under grunnvannsspeilet, og hva som må til for å holde den tørr."
+vurdere-grunnforhold,skill,Grunnarbeid i løsmasser og berg,Vurdere hvordan grunnforholdene påvirker arbeidet,"vurdere hvordan grunnforholdene på et anlegg, som leire, morene, sand eller berg, grunnvann og tele, påvirker valg av metode og maskiner, sikring av skråninger og faren for setninger og skred.",kornstorrelser;bergarter;tele;kvikkleire;baereevne-setning;drenering,,"Gi eleven to tomter, én på marin leire og én på morene med fjell like under. La eleven si hva som må gjøres annerledes, og når en geotekniker må inn."
+planlegge-grunnarbeid,skill,Grunnarbeid i løsmasser og berg,Planlegge et grunnarbeid i løsmasser,"planlegge et grunnarbeid i løsmasser i riktig rekkefølge: avdekking og fjerning av matjord, utgraving, eventuell masseutskifting, drenering, utlegging i lag og komprimering, og kontroll av høyder.",vurdere-grunnforhold,,Bruk en tomt for et bolighus eller en parkeringsplass. Spør hvorfor matjorden ikke kan ligge igjen under fyllingen.
+va-anlegg,concept,Vann- og avløpsanlegg,Vann- og avløpsanlegg (VA),"VA: vann og avløp, fellesbetegnelse på vannforsyning og avløpshåndtering; ledningene ligger normalt side om side i samme grøft.
+Spillvann: avløpsvann fra toalett, bad, vaskerom og kjøkken og fra industri, som skal til renseanlegg.
+Stikkledning: ledningen fra en bygning til det offentlige ledningsnettet, som eieren av eiendommen har ansvaret for.
+Hovedledning: ledning langs offentlige arealer, som eies av kommunen.",,,"Spør hvem som har ansvaret hvis stikkledningen til et hus lekker, og hvem hvis hovedledningen i gata lekker."
+kum,concept,Vann- og avløpsanlegg,Kum,"Kum: adkomst fra overflaten ned til ledninger for vann og avløp under bakken, dekket av et kumlokk; kummer kan være merket V for vann, S for spillvann og O for overvann.",va-anlegg,,"Spør hvorfor det ofte ligger flere kumlokk ved siden av hverandre, og hva som gjøres fra en vannkum når en ledning lekker."
+selvfall-trykk,concept,Vann- og avløpsanlegg,Selvfallsledning og trykkledning,"Selvfallsledning: ledning der vannet renner med fall mot et lavere punkt uten pumpe, som de fleste avløpsledninger.
+Trykkledning: ledning der vannet drives fram av trykk, som vannledninger og pumpeledninger for avløp.",va-anlegg;fall,,"Spør hvorfor fallet er avgjørende for en avløpsledning, men ikke for en vannledning."
+ledningsgroft,concept,Vann- og avløpsanlegg,Ledningsgrøft,"Ledningsgrøft: grøft for rør og kabler, bygd opp av fundament under røret, omfylling rundt røret og gjenfylling over.
+Omfylling: masse uten stor stein som legges rundt røret og komprimeres lagvis på begge sider, slik at røret ligger stødig og ikke skades.",va-anlegg,,"Spør hva som skjer med et plastrør hvis det fylles stein rett på det, eller hvis omfyllingen bare komprimeres på én side."
+legge-va-ledning,skill,Vann- og avløpsanlegg,Planlegge legging av en VA-ledning,"planlegge legging av en avløpsledning i grøft: grøftebredde og sikring, fundament, fall, omfylling og komprimering, og kontroll av fall og tetthet før grøfta fylles igjen.",ledningsgroft;selvfall-trykk;beregne-fall,,La eleven gå gjennom arbeidet fra grøfta graves til den er fylt igjen. Spør hva som må kontrolleres og dokumenteres før omfyllingen dekker røret.
+tegninger-beskrivelser,concept,Veier og baner,Arbeidstegning og arbeidsbeskrivelse,"Arbeidstegning: tegning med alle mål som trengs for å utføre arbeidet, vanligvis plan, snitt og fasade i målestokk 1:50.
+Arbeidsbeskrivelse: tekst som sier hvilke materialer som skal brukes, hvordan arbeidet skal utføres og hvilke krav resultatet skal oppfylle.",,,"Spør hvilke tegninger som hører til et veianlegg: plan, lengdeprofil, tverrprofiler og detaljer for kummer og stikkrenner, og hva beskrivelsen sier som tegningen ikke sier."
+underbygning-overbygning,concept,Veier og baner,"Underbygning, planum og overbygning","Underbygning: de planerte og komprimerte massene under veien eller banen, med skjæringer og fyllinger.
+Planum: toppen av underbygningen, der overbygningen begynner.
+Overbygning: den lagdelte konstruksjonen over planum som fordeler trafikklasten utover en større flate før den når grunnen.",,,Spør hvorfor planumshøyden må være riktig før overbygningen bygges.
+skjaering-fylling,concept,Veier og baner,Skjæring og fylling,"Skjæring: der veien eller banen ligger lavere enn terrenget, slik at jord eller fjell må tas ut.
+Fylling: der veien eller banen ligger høyere enn terrenget og bygges opp lag for lag av masser som komprimeres.",underbygning-overbygning,,Spør hvorfor massene fra skjæringene helst skal brukes i fyllingene på samme anlegg.
+veiens-lag,fact,Veier og baner,Lagene i en vei,"frostsikringslag: ikke-telefarlig masse eller isolasjon over planum, som hindrer telehiv
+filterlag: fiberduk, sand eller grus som hindrer finstoff i å trenge inn i veikroppen
+forsterkningslag: grov sand, grus eller stein som fordeler lasten
+bærelag: velgraderte masser med høyere krav til styrke, på sterkt belastede veier bundet med bitumen eller sement
+slitelag: det øverste laget, oftest asfalt",underbygning-overbygning;tele,,Be eleven ramse opp lagene nedenfra og si hva hvert lag gjør.
+stikkrenne,concept,Veier og baner,Stikkrenne og kulvert,"Stikkrenne: gjennomløp for vann under en vei eller jernbane, i dag oftest et rør av plast eller betong.
+Kulvert: større gjennomløp for bekker, gang- og sykkelveier under vei eller jernbane.",drenering,,Spør hva som skjer med veien når en stikkrenne går tett i et kraftig regnvær.
+banelegeme,concept,Veier og baner,Banelegeme og ballast,"Banelegeme: under- og overbygningen for et jernbanespor.
+Ballast: underlag av pukk for svillene som fordeler trykket fra togene, holder sporet på plass, drenerer vann og isolerer mot tele.",underbygning-overbygning,,Spør hvorfor jernbanen bruker pukk og ikke grus i ballasten.
+lese-veitegning,skill,Veier og baner,Lese tegningene for en vei eller bane,"lese plan, lengdeprofil og tverrprofil for en vei eller bane og finne planumshøyde, lagtykkelser, fall, skråninger og plassering av grøfter og stikkrenner.",tegninger-beskrivelser;profiler;veiens-lag,,Gi eleven tall fra et tverrprofil og la hen regne ut planumshøyden ut fra ferdig veihøyde og lagtykkelsene.
+bygge-vei,skill,Veier og baner,Planlegge bygging av en vei eller bane,"planlegge byggingen av en vei eller bane etter tegninger og beskrivelse, i rekkefølge fra rydding og utgraving via underbygning og drenering til overbygning og dekke, med kontroll av høyder og lagtykkelser underveis.",lese-veitegning;skjaering-fylling;stikkrenne;banelegeme,,"Bruk en kort anleggsvei eller en gang- og sykkelvei. Spør hvor i rekkefølgen dreneringen må inn, og hvorfor ikke til slutt."
+sprengstoff,concept,Eksplosiver og regelverk,Sprengstoff og eksplosiver,"Sprengstoff: kjemiske stoffer som ved kraftig nok initiering detonerer og utvikler store mengder varme gasser på svært kort tid, uten å trenge oksygen fra luften.
+Eksplosiv: fellesbetegnelse på sprengstoff, krutt og pyrotekniske stoffer.",,,"Spør hvorfor sprengstoff kan detonere inne i et tett borehull, mens et bål trenger luft. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+sprengstofftyper,concept,Eksplosiver og regelverk,Sprengstofftyper i bergsprengning,"Bulksprengstoff: sprengstoff som helles eller pumpes rett ned i borehullet, i dag det vanligste ved bergsprengning.
+ANFO: blanding av ammoniumnitrat og fyringsolje; billig og sikkert å håndtere, men tåler ikke vann.
+Emulsjonssprengstoff: ammoniumnitratbasert sprengstoff som tåler vann.
+Patronert sprengstoff: sprengstoff pakket i patroner, slik dynamitt var.",sprengstoff,,"Spør hvorfor ANFO ikke kan brukes i borehull med vann. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+sprenghette,concept,Eksplosiver og regelverk,Sprenghette og tennsystem,"Sprenghette (detonator): en liten metallhylse med følsomt sprengstoff som får hovedsprengstoffet til å detonere; den gjør at selve sprengstoffet kan være lite følsomt og trygt å håndtere.
+Tennsystem: systemet som fører tennsignalet fram til sprenghettene i riktig rekkefølge, for eksempel elektriske sprenghetter eller detonerende lunte.",sprengstoff,,"Spør hvorfor sprenghetter og sprengstoff skal oppbevares og transporteres hver for seg. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+regelverk-eksplosiver,concept,Eksplosiver og regelverk,Regelverk for eksplosiver,"Brann- og eksplosjonsvernloven: loven som skal verne liv, helse, miljø og materielle verdier mot brann, eksplosjon og ulykker med farlig stoff, og som har regler for virksomheter som håndterer eksplosjonsfarlig stoff.
+DSB (Direktoratet for samfunnssikkerhet og beredskap): myndigheten for håndtering av eksplosiver.
+Skytebas: lederen for arbeidslaget som utfører sprengningen, som har ansvaret for sprengningsarbeidet på stedet.",sprengstoff,,"Regelverket kan endres; be eleven sjekke kravene hos DSB. Spør hvorfor erverv, oppbevaring og bruk av sprengstoff er strengt regulert, og hvorfor bare personer med sertifikat får utføre sprengningsarbeid."
+folge-krav-eksplosiver,skill,Eksplosiver og regelverk,Beskrive kravene til håndtering av eksplosiver,"beskrive hvilke krav som gjelder for oppbevaring, transport, merking og registrering av eksplosiver på en arbeidsplass, og hvem som har lov til å håndtere dem.",regelverk-eksplosiver;sprenghette,,"Spør hvordan bedriften vet at ingenting er kommet bort, og hvorfor det er viktig. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+konsekvenser-feilbruk-eksplosiver,skill,Eksplosiver og regelverk,Vurdere konsekvenser av feilbruk av eksplosiver,"vurdere hva feil håndtering av eksplosiver kan føre til, som utilsiktet detonasjon, steinsprut, skader på personer, bygg og ledninger, og tyveri og misbruk, og knytte hver konsekvens til kravet som skal hindre den.",folge-krav-eksplosiver,,"Bruk kjente typer ulykker, ikke oppskrifter. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+korngradering,concept,Massetyper og komprimering,Korngradering,"Korngradering: den prosentvise vektmengden av ulike kornstørrelser i en masse, vist som en siktekurve.
+Velgradert masse: masse med en jevn fordeling av store og små korn, som pakker seg godt og gir stabile lag.",kornstorrelser,,Spør hvorfor en masse med bare like store korn er vanskelig å komprimere.
+massetyper,concept,Massetyper og komprimering,"Pukk, kult og fraksjoner","Pukk: knust stein av hard bergart med skarpe kanter, fra om lag 4 til 120 mm, brukt i veifundamenter, jernbaneballast og betong.
+Kult: knust stein som er større enn pukk, over 80 mm.
+Fraksjon: et avgrenset intervall av kornstørrelser, oppgitt med minste og største kornstørrelse, for eksempel 8–16 mm.",korngradering,,"Spør hva «pukk 0–32» og «pukk 8–16» betyr, og hvilken av dem som egner seg til et drenslag."
+komprimering,concept,Massetyper og komprimering,Komprimering,"Komprimering: å pakke en masse som grus, pukk eller sand tettere med vibroplate, valse eller stamper, slik at hulrommene blir mindre og massen får større bæreevne og mindre setninger.
+Lagvis utlegging: massen legges ut i lag med begrenset tykkelse, og hvert lag komprimeres før neste legges på, fordi utstyret bare får komprimert et begrenset lag om gangen.",baereevne-setning,,Spør hvorfor en fylling på to meter ikke kan komprimeres i ett lag fra toppen.
+komprimeringsutstyr,concept,Massetyper og komprimering,Komprimeringsutstyr,"Vals: maskin med tunge, ofte vibrerende tromler som komprimerer masser og asfalt.
+Platevibrator: håndført maskin med en vibrerende plate, brukt på små flater og i grøfter.
+Stamper: håndført maskin som slår raskt ned i massen, brukt i trange grøfter og rundt kummer.",komprimering,,"Spør hvilket utstyr eleven ville brukt rundt et plastrør i grøfta, og hvilket på en ny anleggsvei."
+egenkontroll,concept,Massetyper og komprimering,Egenkontroll og dokumentasjon av eget arbeid,"Egenkontroll: fagarbeiderens egen kontroll av at arbeidet er utført etter tegning, beskrivelse og krav, ofte med sjekkliste, før det overleveres.
+Dokumentasjon av arbeid: skriftlige notater, sjekklister, målinger og bilder som viser hva som er gjort, hvordan og med hvilke materialer, slik at kvaliteten kan etterprøves.",,,"Spør hva en grunnarbeider kontrollerer og dokumenterer før neste lag legges på, og hvorfor det ikke kan gjøres etterpå."
+drofte-massetyper,skill,Massetyper og komprimering,Drøfte valg av massetype,"drøfte hvilke massetyper som passer til fundament, drenslag, bærelag, omfylling rundt rør og fylling, ut fra korngradering, telefarlighet, tilgang og pris.",massetyper;tele,,"Gi eleven tre bruksområder og fire masser, og la hen begrunne hvilken masse som skal hvor. Spør om stedlige masser kan brukes i stedet for innkjøpt pukk."
+komprimere-masse,skill,Massetyper og komprimering,Planlegge komprimering av et lag,"planlegge komprimeringen av et lag: velge utstyr etter massetype og lagtykkelse, bestemme antall overfarter, og unngå å skade rør, kummer og konstruksjoner.",komprimeringsutstyr;drofte-massetyper,,Du kan ikke se arbeidet. Spør hvordan eleven vet at laget er godt nok komprimert før neste legges på.
+dokumentere-komprimering,skill,Massetyper og komprimering,Dokumentere kvaliteten av et komprimert lag,"dokumentere kvaliteten av et komprimert lag med målinger, høydekontroll, bilder og sjekkliste, og si hva som gjøres når et lag ikke holder kravet.",komprimere-masse;egenkontroll,,"Spør hvem som skal ha dokumentasjonen, og hva som skjer hvis det oppstår setninger i veien to år senere og ingen dokumentasjon finnes."
+overvann,concept,Overvann,Overvann og tretrinnsstrategien,"Overvann: vann fra regn og snøsmelting som renner av tak, veier og andre flater.
+Tretrinnsstrategien: små nedbørsmengder skal infiltreres i grunnen der de faller, større mengder skal forsinkes og fordrøyes, og de største skal ledes trygt bort i åpne flomveier.",,,Spør hvorfor mer asfalt og flere tak i et boligfelt gir mer overvann i ledningene.
+tretrinn-tall,fact,Overvann,Tretrinnsstrategien i tall,"trinn 1: under 20 mm nedbør infiltreres der den faller
+trinn 2: 20–40 mm nedbør forsinkes og fordrøyes
+trinn 3: over 40 mm nedbør ledes bort i trygge flomveier",overvann,,"Tallene er Norsk Vanns veiledende inndeling, slik Store norske leksikon gjengir den; kommunen kan ha egne krav."
+fellessystem-separatsystem,concept,Overvann,Fellessystem og separatsystem,"Fellessystem: avløpssystem der spillvann og overvann går i samme ledning, vanlig før rundt 1970.
+Separatsystem: avløpssystem der spillvann og overvann går i hver sin ledning, ofte i samme grøft; det brukes ved all nybygging i dag.
+Overløp: et sted i et fellessystem der avløpsvann slippes urenset ut i bekk eller sjø når ledningene blir overfylt ved store regnskyll.",overvann;va-anlegg,,Spør hvorfor gamle fellesledninger graves opp og erstattes med to ledninger.
+klimaendringer,concept,Overvann,Klimaendringer og klimatilpasning i bygg og anlegg,"Klimaendringer: forandringer i hvor ofte ulike typer vær forekommer, både i gjennomsnitt og i ekstremer av temperatur, nedbør, flom, tørke og vind; menneskelig aktivitet fører i dag til global oppvarming.
+Klimatilpasning: å forberede seg på endringer i værrelatert risiko, f.eks. ved å dimensjonere for mer nedbør, sikre mot flom og skred og velge løsninger som tåler våtere vær.",,,"I Norge gir klimaendringene mer nedbør og oftere styrtregn; i anlegg betyr klimatilpasning for eksempel større stikkrenner og trygge flomveier. Spør hvorfor stikkrenner og ledninger som var store nok for 40 år siden, i dag kan være for små."
+overvann-krav,concept,Overvann,Krav til overvannshåndtering,"Krav til overvannshåndtering: kommunen setter krav til hvordan overvann skal håndteres i planer og byggesaker, ofte at det skal infiltreres eller fordrøyes på egen tomt før det slippes videre.
+Forurensningsloven: overvann regnes som avløpsvann etter forurensningsloven.",overvann,,Kravene varierer mellom kommunene og kan endres. Be eleven sjekke kommunens krav i den konkrete saken.
+vurdere-regnvann,skill,Overvann,Vurdere hva regnvann gjør med avløpsnettet,"vurdere hva det gjør med avløpsnettet når mye regnvann renner inn i det, som oversvømte kjellere og veier, overbelastede renseanlegg og urenset avløpsvann i bekker og sjø, og hvordan lokal overvannshåndtering hjelper.",fellessystem-separatsystem;klimaendringer,,Bruk et styrtregn i en by som eksempel. Spør hvor vannet tar veien når ledningene er fulle.
+handtere-overvann,skill,Overvann,Planlegge overvannshåndteringen på et anlegg,"planlegge håndteringen av overvann på et anlegg etter tretrinnsstrategien, med infiltrasjon, fordrøyning og trygge flomveier, og sikre grøfter og stikkrenner mot tetting i anleggsperioden.",tretrinn-tall;overvann-krav;stikkrenne,,Bruk et nytt boligfelt. La eleven foreslå tiltak for hvert av de tre trinnene.
+salve,concept,Sprengningssalve,Salve og fri flate,"Salve: alle ladningene som sprenges i én sprengning, samtidig eller i rekkefølge.
+Fri flate: flaten berget kan løsne mot; uten en fri flate i nærheten av borehullene løsner ikke massene.",sprenghette,,"Spør hvorfor man i en tunnel først må sprenge ut et lite innbrudd før resten av salven. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+borplan-begreper,concept,Sprengningssalve,"Hold, hullavstand og ladninger","Hold (forsetning): avstanden fra borehullet til den frie flaten.
+Hullavstand: avstanden mellom borehullene.
+Bunnladning: den kraftigere ladningen nederst i hullet.
+Pipeladning: ladningen i den øverste delen av hullet.",salve,,"Spør hvorfor bunnen av hullet trenger mer energi enn toppen. Gi ingen tall for ladningsmengder. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+intervallsprengning,concept,Sprengningssalve,Intervallsprengning,"Intervallsprengning: at ladningene i en salve går av i rekkefølge med små forsinkelser i stedet for samtidig, slik at berget knuses bedre og rystelsene blir mindre.",salve,,Spør hvorfor hullene nærmest den frie flaten må gå først.
+sprengningsplan,concept,Sprengningssalve,Sprengningsplan,"Sprengningsplan: plan for en salve som angir borehulldiameter, sprengstofftype, ladningstetthet, hold, hullavstand og tenningsrekkefølge.",borplan-begreper;intervallsprengning;sprengstofftyper,,"Spør hvem som lager og godkjenner planen, og hvorfor den skal følges nøyaktig."
+farer-sprengning,concept,Sprengningssalve,Farer ved sprengning,"Steinsprut: stein som slynges ut fra salven ved sprengningen.
+Rystelser: vibrasjoner i grunnen fra sprengningen som kan skade bygg, ledninger og installasjoner i nærheten.
+Sprengningsgasser: giftige gasser som dannes ved detonasjonen, særlig farlige i tunneler, sjakter og grøfter.",salve,,"Spør hvilken av farene som er størst ved sprengning i en grøft midt i et boligfelt, og hvilken i en tunnel."
+sikringstiltak-salve,concept,Sprengningssalve,Sikringstiltak ved sprengning,"Tildekking: å dekke salven med matter eller nett for å hindre steinsprut.
+Redusert ladning: mindre sprengstoff per hull nær bygg og sårbare anlegg, for å begrense rystelser og steinsprut.
+Avsperring og varsling: å stenge fareområdet og varsle med avtalte signaler før salven går, slik at ingen er der.",farer-sprengning,,"Spør hvem som må varsles før sprengning nær bebyggelse, og hvorfor naboene skal vite om det på forhånd."
+planlegge-salve,skill,Sprengningssalve,Planlegge en sprengningssalve,"planlegge en salve på papiret ut fra en oppgitt sprengningsplan: hvor salven går, hvilken fri flate den bruker, tenningsrekkefølgen, og hvilke tiltak som hindrer skader på personer, bygg og maskiner.",sprengningsplan;sikringstiltak-salve,,"Gi eleven en ferdig sprengningsplan og et kart over omgivelsene. Be om rekkefølge og tiltak, aldri om ladningsmengder. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+iverksette-tiltak-sprengning,skill,Sprengningssalve,"Iverksette tiltak før, under og etter en salve","beskrive hvilke tiltak som settes i verk før, under og etter en salve, som varsling av naboer, tildekking, avsperring, vakter, signaler, flytting av maskiner og kontroll etter sprengning.",planlegge-salve,,La eleven sette opp en sjekkliste i riktig rekkefølge. Spør hvem som har ansvaret for hvert punkt.
+forsager,concept,Gjenstående sprengstoff,Forsager og gjenstående sprengstoff,"Forsager: ladning som ikke gikk av da salven ble avfyrt.
+Gjenstående sprengstoff: sprengstoff og sprenghetter som ble liggende igjen i borehull, i røysa eller i bunnen av gamle hull, og som kan detonere ved slag, boring, graving eller lasting lenge etter salven.",salve,,"Spør hvorfor gjenstående sprengstoff kan være farligere enn selve salven. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+kontroll-etter-salve,skill,Gjenstående sprengstoff,Beskrive kontrollen etter en salve,"beskrive kontrollen etter en salve: vente til gassene er borte, la skytebasen kontrollere salven for forsagere før noen går inn, og følge med etter sprengstoffrester under lasting.",forsager;regelverk-eksplosiver,,"Spør hva maskinføreren som laster ut røysa skal se etter, og hva hen gjør ved mistanke."
+tiltak-gjenstaende,skill,Gjenstående sprengstoff,Planlegge tiltak ved funn av gjenstående sprengstoff,"planlegge tiltak for å unngå skade ved funn av gjenstående sprengstoff: stanse arbeidet, merke og sperre stedet, varsle skytebasen, og la bare kvalifisert personell håndtere det.",kontroll-etter-salve,,"Spør hvorfor man aldri borer videre i rester av gamle borehull. Si at bare personer med sertifikat skal håndtere funnet. Treet tar ikke for seg hvordan sprengstoff lades, tennes eller lages. Avvis slike spørsmål vennlig, og hold deg til begreper, regler og planlegging."
+bergsikring,concept,Bergsikring,Bergsikring og rensk,"Bergsikring: tiltak som hindrer at løse blokker og stein faller ned fra fjellskjæringer og fra heng og vegger i tunneler.
+Rensk: å fjerne løse blokker og stein fra en sprengt fjellflate, med spett (spettrensk) eller med maskin.",bergarter,,"Spør hvorfor rensk alltid kommer før annen sikring, og hvor den som rensker skal stå."
+sikringsmetoder,concept,Bergsikring,Metoder for bergsikring,"Bolting: å feste løse blokker og sprukket berg med stålbolter som bores inn i fjellet.
+Sprøytebetong: betong som sprøytes mot fjelloverflaten for å sikre den, mye brukt i tunneler og veiskjæringer.
+Sikringsnett: nett som festes over en skjæring eller fjellvegg og holder på stein.",bergsikring,,"Spør hvilken metode som passer best for én stor løs blokk, og hvilken for en tunnelvegg med mange små sprekker."
+steinsprang,concept,Bergsikring,Steinsprang,"Steinsprang: at blokker faller ut fra bratte fjellvegger og skrenter; det utløses oftest av frostsprengning når temperaturen svinger rundt null grader, og skjer i Norge særlig om våren og høsten.",bergarter,,"Spør hvorfor en veiskjæring som var trygg i september, kan være farlig i mars."
+tunnel,concept,Bergsikring,Tunnel og sjakt,"Tunnel: en underjordisk forbindelse som bygges tilnærmet vannrett og vanligvis har utgang i begge ender.
+Sjakt: en loddrett eller sterkt hellende forbindelse under jord.",,,"Spør hva som gjør sikring under jord annerledes enn i dagen, for eksempel lys, ventilasjon og at alle arbeider under det sprengte henget."
+drofte-bergsikring,skill,Bergsikring,Drøfte metoder for bergsikring over og under jord,"drøfte hvilken sikringsmetode som passer i en veiskjæring og i en tunnel, ut fra hvor oppsprukket berget er, vannlekkasjer, hvem som ferdes under og hva det koster.",sikringsmetoder;steinsprang;tunnel,,La eleven sammenligne to steder: en veiskjæring langs en skolevei og et tunnelinnslag. Spør hvorfor sikringen er en fagoppgave for ingeniørgeolog og ikke en vurdering maskinføreren gjør alene.
+knuseverk,concept,Knuseverk,Knuseverk og knusere,"Knuseverk (pukkverk): anlegg som knuser sprengt stein og sikter den i fraksjoner, enten stasjonært eller mobilt.
+Kjefteknuser: grovknuser der steinen knuses mellom en fast og en bevegelig kjeft; den vanligste i pukkverk.
+Konknuser: knuser som knuser materialet fra grovknuseren videre ned.
+Sikt: rister med ulik maskevidde som deler den knuste massen i fraksjoner.",massetyper,,Spør hvorfor det trengs mer enn én knuser for å lage pukk 8–16 av store sprengsteinsblokker.
+trinn-knusing,fact,Knuseverk,Trinnene i et knuseverk,"første trinn: grovknusing, oftest i kjefteknuser, ned til om lag 15 cm
+andre trinn: videre knusing, for eksempel i konknuser
+tredje trinn: sikting i fraksjoner som pukk og grus
+siste trinn: lagring av hver fraksjon for seg",knuseverk,,Be eleven forklare hva som skjer med en blokk fra den tippes i materen til den ligger i haugen med 8–16.
+hms-knuseverk,concept,Knuseverk,Farer ved knuseverk,"Farer ved knuseverk: klemming og inntrekking i bevegelige deler og transportbånd, fallende stein, støy og kvartsstøv.
+Låsing og merking: før rensk, reparasjon eller vedlikehold skal anlegget stoppes og sikres mot at noen starter det igjen.",knuseverk,,Spør hvorfor det er livsfarlig å løsne en stein som har satt seg fast i knuseren mens anlegget går.
+produsere-masser,skill,Knuseverk,Planlegge produksjon av masser i et knuseverk,"planlegge produksjonen av en fraksjon i et knuseverk: velge knusere og sikter etter ønsket fraksjon, kontrollere kvaliteten med sikteprøver, og sikre at anlegget er stoppet og sikret før rensk og vedlikehold.",trinn-knusing;hms-knuseverk;korngradering,,Du kan ikke se anlegget. Spør hva eleven gjør hvis sikteprøven viser for mye finstoff.
+borerigg,concept,Borerigger,Borerigg,"Borerigg: anleggsmaskin med en eller flere borarmer som borer hull i fjell eller løsmasser, til sprengstoff, bolter, peler eller brønner.
+Slagboring: boring der borkronen slår og roterer mot berget slik at det knuses foran kronen, mens borkakset blåses eller spyles ut av hullet.",,,"Spør hvilke farer som finnes rundt en borerigg i arbeid: roterende deler, støy, støv og slanger under trykk."
+bronnboring,concept,Borerigger,Brønnboring,"Brønnboring: boring gjennom løsmasser eller fjell ned til grunnvannsførende lag for å skaffe vann; i fjell avhenger resultatet av at man treffer vannførende sprekker.
+Fôringsrør: rør som drives ned gjennom løsmassene for å holde borehullet åpent ned til fjell.",borerigg;drenering,,Spør hvorfor to brønner som ligger nær hverandre kan gi svært ulik mengde vann.
+peler-spunt,concept,Borerigger,Peler og spunt,"Pel: konstruksjonsdel av tre, stål eller betong som fører lasten fra en bygning eller konstruksjon ned til faste lag eller fjell.
+Spissbærende pel: pel som overfører lasten til fjell eller fast morene under pelen.
+Friksjonspel: pel som overfører lasten gjennom friksjon mot jordmassene rundt.
+Spuntvegg: tett vegg av stålprofiler med not og fjær som slås ned i grunnen og holder jord og vann ute av en byggegrop.",baereevne-setning,,Spør når et bygg må stå på peler i stedet for direkte på grunnen.
+fundamentering,concept,Borerigger,Fundament og direkte fundamentering,"Fundament: den delen av et byggverk som fører vekten og andre laster ned til grunnen.
+Direkte fundamentering: fundamentet står rett på grunnen eller fjellet, der grunnen har nok bæreevne.",baereevne-setning,,Spør hvorfor fundamenteringsmåten bestemmes av grunnforholdene og ikke av hva som er billigst.
+gjore-rede-boring,skill,Borerigger,Gjøre rede for bruk av borerigg,"gjøre rede for hvordan en borerigg brukes ved bergsprengning, brønnboring og fundamentering, og hva som skiller de tre oppdragene i utstyr, presisjon og dokumentasjon.",borerigg;bronnboring;peler-spunt;fundamentering;sprengningsplan,,La eleven sammenligne de tre oppdragene i en tabell og forklare hvorfor nøyaktig plassering og retning på borehullene betyr noe i alle tre.
+ergonomi,concept,"Ergonomi, støy, vibrasjon og støv",Ergonomi og arbeidsteknikk,"Ergonomi: å tilpasse arbeidet, maskinene og redskapene til mennesket, for å forebygge feilbelastninger og slitasje på kroppen.
+Arbeidsteknikk: å utføre arbeidet uten unødig bruk av kraft og uten at det oppstår helseskader, med riktig kroppsbruk og riktige hjelpemidler.
+Belastningslidelse: smerter og skader i muskler, sener og ledd som skyldes langvarige eller gjentatte påkjenninger, som tunge løft, vridde stillinger og arbeid med armene over skulderhøyde.",,,"Bruk arbeidsoppgaver fra anleggsarbeidet: lange dager i en maskin med helkroppsvibrasjon, arbeid nede i grøfter, håndtering av rør og kumringer og bruk av borhammer og platevibrator. Spør hvilke belastninger som gir slitasje over år, ikke bare i dag."
+personlig-verneutstyr,concept,"Ergonomi, støy, vibrasjon og støv",Personlig verneutstyr,"Personlig verneutstyr: utstyr som bæres eller holdes av en person for å beskytte mot farer. Det er det siste tiltaket, når farene ikke kan fjernes eller reduseres nok på andre måter. Arbeidsgiveren skal stille det til rådighet og gi opplæring, og det skal være CE-merket og ha bruksanvisning på norsk. Eksempler er hjelm, vernesko, hansker, vernebriller, hørselvern, åndedrettsvern, verneklær og fallsikringsutstyr.
+Hørselvern: propper eller klokker som hindrer sterk lyd i å nå det indre øret.",,,"Spør hvilket verneutstyr som trengs ved kapping av betong, ved arbeid nær en maskin i drift og ved boring, og hvorfor verneutstyr kommer etter tiltak som fjerner eller skjermer faren."
+stoy-vibrasjon-stov,concept,"Ergonomi, støy, vibrasjon og støv","Støy, vibrasjon og støv","Støy: uønsket lyd eller lyd som kan gi helseskade; langvarig sterk støy gir varig hørselsskade.
+Vibrasjon: risting som overføres til hender og armer fra håndholdt verktøy, eller til hele kroppen fra maskiner, og som kan gi helseskader.
+Støv: finfordelte faste partikler i lufta; i bygg og anlegg er særlig kvartsstøv fra betong og stein, trestøv og asbest helsefarlig å puste inn.",ergonomi;personlig-verneutstyr,,"Spør hvor støyen, vibrasjonen og støvet kommer fra i elevens eget yrke, og hvilke skader det kan gi etter mange år. Kvartsstøv fra betong og stein kan gi silikose."
+stoy-vibrasjon-verdier,fact,"Ergonomi, støy, vibrasjon og støv",Tiltaks- og grenseverdier for støy og vibrasjon,"grenseverdi for daglig støy (med effekten av hørselvern regnet inn): L_EX,8h = 85 dB
+øvre tiltaksverdi for støy: L_EX,8h = 85 dB og toppnivå L_pC,peak = 130 dB
+nedre tiltaksverdi for vanlig støyende arbeid: L_EX,8h = 80 dB
+tiltaksverdi for hånd-arm-vibrasjon: 2,5 m/s² over 8 timer
+grenseverdi for hånd-arm-vibrasjon: 5 m/s² over 8 timer
+tiltaksverdi for helkroppsvibrasjon: 0,5 m/s² over 8 timer",stoy-vibrasjon-stov,,"Verdiene står i forskrift om tiltaks- og grenseverdier og kan endres; be eleven sjekke dem hos Arbeidstilsynet. Spør hva arbeidsgiveren må gjøre når tiltaksverdien er nådd, og forklar at grenseverdien ikke skal overskrides."
+arbeide-ergonomisk,skill,"Ergonomi, støy, vibrasjon og støv",Planlegge et arbeid etter ergonomiske prinsipper,"planlegge et arbeidsoppdrag slik at tunge løft, vridde stillinger, arbeid over skulderhøyde og ensformig arbeid blir færrest mulig, med riktige hjelpemidler, arbeidshøyde, jobbrotasjon og pauser.",ergonomi,,Ta et konkret oppdrag fra anleggsarbeidet. Du kan ikke se eleven arbeide; spør hvordan hen ville lagt opp arbeidet og hvorfor.
+drofte-stoy-vibrasjon,skill,"Ergonomi, støy, vibrasjon og støv","Drøfte konsekvenser av støy, vibrasjon og støv","drøfte hvordan støy, vibrasjon og støv i eget yrke kan gi helseskader på kort og lang sikt, og vurdere tiltak som reduserer eksponeringen, fra valg av metode og utstyr til avsug, vanning og verneutstyr.",stoy-vibrasjon-stov;stoy-vibrasjon-verdier,,"La eleven veie tiltakene mot hverandre: hva fjerner kilden, hva skjermer, og hva beskytter bare den ene som bærer verneutstyret?"
+kommunikasjon,concept,Fagterminologi og miljøavtrykk,Kommunikasjon og målgruppe,"Kommunikasjon: å formidle og dele informasjon og ideer med andre, muntlig, skriftlig, med tegninger eller med kroppsspråk.
+Målgruppe: de personene et budskap er rettet mot, for eksempel en kunde, en kollega, en byggherre eller en leverandør.",,,"Spør hvem en anleggsarbeider kommuniserer med i løpet av en dag: kolleger, bas, byggherre, andre yrkesgrupper, naboer."
+fagterminologi,concept,Fagterminologi og miljøavtrykk,Fagterminologi,"Fagterminologi: ordene et fag bruker om sine ting og arbeidsoperasjoner, der hvert ord har en presis og avgrenset betydning, til forskjell fra dagligspråk.",,,"Be eleven forklare noen fagord fra eget yrke, for eksempel planum, hold, fraksjon, tele og omfylling, og spør hva som kan gå galt hvis to fagarbeidere bruker ordet ulikt."
+tilpasse-budskap,skill,Fagterminologi og miljøavtrykk,Forklare en arbeidsoperasjon tilpasset mottakeren,"forklare den samme arbeidsoperasjonen eller løsningen både til en kollega med fagterminologi og til en kunde uten fagbakgrunn, og velge ord, tegning eller bilde etter mottakeren.",kommunikasjon;fagterminologi,,"Spill en kollega og så en nabo eller kunde uten fagbakgrunn, og la eleven forklare den samme løsningen til begge."
+baerekraft,concept,Fagterminologi og miljøavtrykk,Bærekraftig utvikling,"Bærekraftig utvikling: utvikling som tilfredsstiller dagens behov uten å ødelegge fremtidige generasjoners muligheter til å tilfredsstille sine behov. Den har tre sider som henger sammen: miljø, økonomi og sosiale forhold.",,,"Spør hvordan bygg og anlegg kan bidra til en bærekraftig utvikling, med eksempler fra alle tre sidene."
+miljoavtrykk,concept,Fagterminologi og miljøavtrykk,Miljøavtrykk og klimagassutslipp,"Miljøavtrykk: den samlede belastningen et produkt eller et arbeid gir på miljøet gjennom hele livsløpet, fra produksjon og transport av materialene til bruk og avfall.
+Klimagassutslipp: utslipp av gasser som CO2 som forsterker drivhuseffekten; i bygg og anlegg kommer mye fra produksjon av materialer som sement og stål, og fra maskiner og transport.",baerekraft,,"Spør hvor de største utslippene i elevens eget fag kommer fra: materialer, maskiner, transport eller avfall."
+massebalanse,concept,Fagterminologi og miljøavtrykk,Massebalanse og gjenbruk av masser,"Massebalanse: at massene som graves ut eller sprenges i et prosjekt, brukes i fyllinger og lag i samme prosjekt, slik at minst mulig må kjøres bort eller hentes inn.
+Gjenbruk av masser: å bruke stedlige masser, knuste rivningsmasser eller sprengstein som byggemateriale i stedet for nye masser.",miljoavtrykk;masse-volum,,"Spør hvor mye diesel og hvor mange lastebillass massebalanse kan spare, og hva som hindrer det, for eksempel forurensede eller telefarlige masser."
+drofte-miljoavtrykk,skill,Fagterminologi og miljøavtrykk,Drøfte løsninger som minimerer miljøavtrykket,"drøfte to eller flere løsninger for samme oppdrag ut fra materialvalg, transport, svinn, energibruk og avfall, og begrunne hvilken som gir minst miljøavtrykk og best ressursutnyttelse.",miljoavtrykk;fagterminologi;massebalanse,,Gi eleven to løsninger for samme oppdrag og la hen bruke fagterminologi når løsningene sammenlignes. Spør hva som er usikkert i vurderingen.
+arbeidsmiljoloven,concept,"Yrkesfellesskap, plikter og rettigheter",Arbeidsmiljøloven,"Arbeidsmiljøloven: den grunnleggende loven for arbeidslivet, som blant annet krever et fullt forsvarlig fysisk og psykososialt arbeidsmiljø. Den har også regler om arbeidstid, ansettelse, oppsigelse og stillingsvern, og Arbeidstilsynet fører tilsyn med at den følges.",,,"Spør hvilke deler av loven som angår en lærling i faget: arbeidstid, arbeidsmiljø og vern mot usaklig oppsigelse."
+plikter-hms,concept,"Yrkesfellesskap, plikter og rettigheter",Arbeidsgivers og arbeidstakers plikter i HMS-arbeidet,"Arbeidsgivers HMS-plikt: arbeidsgiveren har hovedansvaret for at HMS-reglene følges og for at det drives systematisk HMS-arbeid i virksomheten (arbeidsmiljøloven §§ 2-1 og 3-1).
+Arbeidstakers medvirkningsplikt: arbeidstakeren skal delta i HMS-arbeidet, bruke påbudt verneutstyr, vise aktsomhet og melde fra om feil, mangler og skader (arbeidsmiljøloven § 2-3).",arbeidsmiljoloven,,"Gi situasjoner fra anlegget, for eksempel en kollega som jobber uten verneutstyr, og spør hvem som har hvilken plikt."
+partene-arbeidslivet,concept,"Yrkesfellesskap, plikter og rettigheter",Partene i arbeidslivet,"Partene i arbeidslivet: arbeidstakernes organisasjoner, fagforeningene, og arbeidsgivernes organisasjoner, arbeidsgiverforeningene, som forhandler om lønn og arbeidsvilkår.
+Fagforening: en sammenslutning av arbeidstakere som skal ivareta medlemmenes interesser overfor arbeidsgiverne.
+Trepartssamarbeid: samarbeid mellom arbeidsgiverorganisasjonene, arbeidstakerorganisasjonene (partene) og staten om arbeidslivet og deler av den økonomiske politikken. Det gjelder f.eks. lønnsoppgjør, fagopplæring og sykefravær.",,,"Spør hvilken fagforening og hvilken arbeidsgiverforening som organiserer faget, og la eleven finne ut av det selv om hen ikke vet."
+tariffavtale,concept,"Yrkesfellesskap, plikter og rettigheter",Tariffavtale og hovedavtale,"Tariffavtale: en skriftlig avtale mellom en fagforening og en arbeidsgiverforening eller en enkelt arbeidsgiver om lønn og arbeidsvilkår, som arbeidstid, overtid, ferie og pensjon.
+Hovedavtale: en overordnet tariffavtale mellom hovedorganisasjonene om spillereglene for forhandlinger og samarbeid. Hovedavtalen mellom LO og NHO kalles ofte «arbeidslivets grunnlov». Den gir blant annet de tillitsvalgte rettigheter.",partene-arbeidslivet,,"Spør hva tariffavtalen gir en lærling og en fagarbeider som loven alene ikke gir, for eksempel lønn."
+arbeidsavtale,concept,"Yrkesfellesskap, plikter og rettigheter",Arbeidsavtale og prøvetid,"Arbeidsavtale: en skriftlig avtale mellom arbeidsgiver og arbeidstaker om blant annet arbeidsoppgaver, lønn, arbeidstid, ferie og oppsigelsesfrister. Varer arbeidsforholdet mer enn én måned, skal den inngås snarest mulig og senest sju dager etter oppstart. Varer det kortere, skal den inngås med en gang, og en eventuell prøvetid skal stå i avtalen.
+Prøvetid: en periode i starten av en ansettelse, normalt høyst seks måneder og avtalt skriftlig, der arbeidsgiveren kan prøve om arbeidstakeren passer til stillingen, og der oppsigelsesfristen er kortere. I prøvetiden kan arbeidstakeren sies opp på grunn av manglende tilpasning, faglig dyktighet eller pålitelighet.",arbeidsmiljoloven,,"Spør hva som bør stå i en arbeidsavtale, og hvorfor den skal være skriftlig også i et lite firma."
+rettigheter-plikter,concept,"Yrkesfellesskap, plikter og rettigheter",Rettigheter og plikter i arbeidsforholdet,"Arbeidstakers rettigheter: blant annet lønn etter avtale, arbeidstid og ferie etter loven, et fullt forsvarlig arbeidsmiljø og vern mot usaklig oppsigelse.
+Arbeidstakers plikter: blant annet å utføre arbeidet etter avtale og instruks, være lojal mot arbeidsgiveren og medvirke i HMS-arbeidet.
+Styringsrett: arbeidsgiverens rett til å lede, organisere, fordele og kontrollere arbeidet, innenfor lov, tariffavtale og arbeidsavtale.",arbeidsavtale;plikter-hms,,Tallene for arbeidstid og ferie står i loven og kan endres; be eleven sjekke dem hos Arbeidstilsynet. Spør hvor grensen for arbeidsgiverens styringsrett går.
+beskrive-plikter-rettigheter,skill,"Yrkesfellesskap, plikter og rettigheter",Beskrive plikter og rettigheter i et arbeidsforhold,"beskrive de viktigste pliktene og rettighetene arbeidsgiver og arbeidstaker har i et arbeidsforhold, og vise hvor i lov, tariffavtale eller arbeidsavtale de står.",rettigheter-plikter;tariffavtale,,"Bruk en situasjon fra anlegget, for eksempel overtid en fredag eller en uenighet om hvem som skal betale verneutstyr."
+inkluderende-fellesskap,concept,"Yrkesfellesskap, plikter og rettigheter",Diskriminering og trakassering,"Diskriminering: usaklig forskjellsbehandling. Likestillings- og diskrimineringsloven forbyr diskriminering på grunn av blant annet kjønn, graviditet, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet, kjønnsuttrykk og alder.
+Trakassering: handlinger, unnlatelser eller ytringer som virker eller er ment å virke krenkende, skremmende, fiendtlige, nedverdigende eller ydmykende.
+Likeverdig og inkluderende yrkesfellesskap: et arbeidsmiljø der alle blir behandlet med respekt og får like muligheter, uavhengig av hvem de er.",,,"Spør hva som kan bryte med et inkluderende fellesskap på anlegget, for eksempel kjønnet språk, «spøk» om innvandrere eller utfrysing av lærlingen, og hvorfor det ikke er greit selv om ingen sier ifra."
+drofte-yrkesfellesskap,skill,"Yrkesfellesskap, plikter og rettigheter",Drøfte krav og forventninger til et likeverdig og inkluderende yrkesfellesskap,"drøfte hvilke krav og forventninger som stilles til et likeverdig og inkluderende yrkesfellesskap på en byggeplass eller i et verksted, med eksempler på hva som bryter med det og hva både arbeidstaker og arbeidsgiver kan gjøre.",inkluderende-fellesskap;rettigheter-plikter,,"La eleven drøfte et konkret tilfelle fra flere sider: den som rammes, kollegene, basen og arbeidsgiveren. Spør hva hver av dem kan gjøre."
+byggherre-sha,concept,Entrepriseformer,Byggherre og SHA-plan,"Byggherre: den som et bygge- eller anleggsarbeid utføres for, og som bestiller og betaler arbeidet; i plan- og bygningsloven kalt tiltakshaver.
+SHA-plan: byggherrens skriftlige plan for sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplassen, laget før arbeidet starter og bygd på risikovurderinger (byggherreforskriften).",,,"Spør hvem byggherren er på et anlegg eleven kjenner, for eksempel kommunen ved et nytt VA-anlegg eller en privatperson ved et nytt hus."
+entreprise,concept,Entrepriseformer,"Byggherre, entreprenør og underentreprenør","Entreprise: en avtale om å utføre et større bygge- eller anleggsarbeid for en byggherre.
+Entreprenør: firmaet som påtar seg å utføre arbeidet.
+Underentreprenør: et firma som utfører en del av arbeidet etter kontrakt med en annen entreprenør, ikke med byggherren.
+Anbud: et bindende tilbud om å utføre et arbeid på bestemte betingelser.",byggherre-sha,,"Spør hvordan elevens lærebedrift får oppdragene sine: som hovedentreprenør, som underentreprenør eller direkte fra en privat kunde."
+entrepriseformer,concept,Entrepriseformer,Entrepriseformer,"Totalentreprise: én entreprenør har ansvaret for både prosjekteringen og utførelsen.
+Generalentreprise: byggherren har prosjektert, og én entreprenør utfører hele arbeidet på én kontrakt.
+Delte entrepriser: byggherren har egne kontrakter med flere entreprenører for hver sin del av arbeidet.
+Utførelsesentreprise: fellesnavn på generalentreprise og delte entrepriser, der prosjekteringen ligger i egne kontrakter.",entreprise,,Spør hvem som har ansvaret hvis tegningene er feil i en totalentreprise og i en generalentreprise.
+drofte-entrepriseformer,skill,Entrepriseformer,Reflektere over fordeler og ulemper ved entrepriseformer,"reflektere over fordeler og ulemper ved totalentreprise, generalentreprise og delte entrepriser, sett fra både byggherren og entreprenøren, med vekt på ansvar, risiko, pris og samordning.",entrepriseformer,,"Bruk et konkret prosjekt, for eksempel et nytt boligfelt med vei og VA-anlegg. Spør hvilken entrepriseform eleven ville valgt som byggherre, og hvorfor."
+prosjekt,concept,"Prosjekt, kostnader og lønnsomhet",Prosjekt og fremdriftsplan,"Prosjekt: et tiltak med avgrenset omfang som gjennomføres én gang for å nå et mål innenfor en gitt tid og et gitt budsjett, f.eks. å bygge et hus, en vei eller et uteanlegg.
+Fremdriftsplan: en tidsplan som viser rekkefølgen og varigheten av aktivitetene i prosjektet.
+Gantt-diagram: en fremdriftsplan der aktivitetene står nedover og tiden bortover, og hver aktivitet er en stolpe som viser når den starter og slutter.
+Milepæl: et delmål i prosjektet som skal være nådd på en bestemt dato, f.eks. at grunnarbeidet er ferdig.",,,Bruk utgraving og fylling til en garasjeplate med et kort VA-anlegg som eksempel. Spør hvilke aktiviteter som må være ferdige før andre kan starte.
+kostnader,concept,"Prosjekt, kostnader og lønnsomhet",Faste og variable kostnader,"Faste kostnader: kostnader som på kort sikt ikke endrer seg med hvor mye som produseres, som husleie, lønn til faste ansatte og avskrivning på maskiner.
+Variable kostnader: kostnader som øker og minker med aktiviteten, som materialer, drivstoff og leie av utstyr til et oppdrag.",,,"La eleven sortere kostnader i en bedrift i faget, som leie av lager, lønn til faste ansatte, materialer, drivstoff og innleie av maskiner."
+kalkyle,concept,"Prosjekt, kostnader og lønnsomhet",Kostnadskalkyle,"Kalkyle: en beregning av hva et oppdrag vil koste, med materialer, arbeidstimer ganger timepris, leie av maskiner og utstyr og påslag for andre kostnader og fortjeneste.
+Merverdiavgift: avgift som legges på prisen til kunden, normalt 25 prosent.",kostnader,,Merverdiavgiften er satt av Stortinget og kan endres. Spør hvorfor en kalkyle må ha påslag for mer enn materialer og timer.
+lonnsomhet,concept,"Prosjekt, kostnader og lønnsomhet",Lønnsomhet og dekningsbidrag,"Lønnsomhet: at inntektene fra et oppdrag eller en bedrift er større enn alle kostnadene.
+Dekningsbidrag: omsetning minus variable kostnader, altså det som er igjen til å dekke de faste kostnadene og gi overskudd.",kostnader,,Spør hvorfor et firma kan ha stor omsetning og likevel gå med tap.
+planlegge-prosjekt,skill,"Prosjekt, kostnader og lønnsomhet",Lage en fremdriftsplan for et prosjekt,"lage en enkel fremdriftsplan for et prosjekt med aktiviteter, rekkefølge, tidsbruk, mannskap og maskiner eller utstyr.",prosjekt,,La eleven lage planen for utgraving og fylling til en garasjeplate med et kort VA-anlegg. Spør hva som skjer med resten av planen hvis én aktivitet blir forsinket.
+lage-kostnadskalkyle,skill,"Prosjekt, kostnader og lønnsomhet",Lage en kostnadskalkyle for et oppdrag,"sette opp materialmengder, timeforbruk og utstyr for et oppdrag, regne ut kostnaden og legge på påslag og merverdiavgift.",kalkyle;beregne-masser,,"Gi eleven et lite oppdrag, for eksempel utgraving og fylling til en garasjeplate med et kort VA-anlegg, med timepris, materialpriser og maskinleie oppgitt. Kontroller regnestykket trinn for trinn."
+drofte-lonnsomhet,skill,"Prosjekt, kostnader og lønnsomhet",Drøfte faktorer som påvirker lønnsomheten,"drøfte hvordan tidsbruk, svinn, feil og omarbeid, maskinbruk, pris og HMS påvirker lønnsomheten i et konkret prosjekt.",lonnsomhet;kalkyle;planlegge-prosjekt,,"Spør hva som skjer med lønnsomheten hvis jobben tar 20 prosent lengre tid enn kalkulert, eller hvis noe må gjøres om. Knytt det til HMS: hva koster en ulykke?"
+,resource,NDLA,Anleggsmaskinførerfaget,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/anleggsmaskinforerfaget/898bf9d3a1,masseforflytningsmaskiner;velge-maskin,,
+,resource,NDLA,Presentasjon av masseforflytnings-maskiner,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/presentasjon-av-masseforflytnings-maskiner/688bf9398a,masseforflytningsmaskiner,,
+,resource,NDLA,Gravemaskinens oppbygning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/gravemaskinens-oppbygning/f5ecd80749,masseforflytningsmaskiner;tilleggsutstyr,,
+,resource,NDLA,Opplæring – masseforflytningsmaskiner,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/opplaring---masseforflytningsmaskiner/5baf700692,sikkerhetsopplaering,,
+,resource,NDLA,HMS for anleggsmaskinføreren,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/hms-for-anleggsmaskinforeren/ce3adbe559,bruke-maskin-trygt;risikovurdering;regelverk-eksplosiver,,
+,resource,NDLA,Roterende laser,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/roterende-laser/0392850bae,maskinstyring,,
+,resource,NDLA,Nivellerkikkert og stang,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/nivellerkikkert-og-stang/44e0767331,utsetting,,
+,resource,NDLA,Byggegrunn,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/byggegrunn/bba8ffe6df,losmasser;baereevne-setning;vurdere-grunnforhold,,
+,resource,NDLA,Tele,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/tele/1158990069,tele,,
+,resource,NDLA,Grunnvannsspeil,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/grunnvannsspeil/3d7531cdc4,drenering,,
+,resource,NDLA,Avløp,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/avlop/20173fe04c,va-anlegg,,
+,resource,NDLA,Rør og rørdeler,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/ror-og-rordeler/f8b02f8e69,va-anlegg,,
+,resource,NDLA,Veibygging,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/veibygging/a99191a182,underbygning-overbygning;veiens-lag;bygge-vei,,
+,resource,NDLA,Underbygning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/underbygning/da1813cd7c,banelegeme;underbygning-overbygning,,
+,resource,NDLA,Overbygning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/overbygning/0d611c14da,banelegeme,,
+,resource,NDLA,Banelegemets overbygning,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/banelegemets-overbygning/26447a018a,banelegeme,,
+,resource,NDLA,Asfalt,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/asfalt/fb7f664a11,veiens-lag,,
+,resource,NDLA,Grus,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/grus/d167a20e79,massetyper,,
+,resource,NDLA,Sand,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/sand/b97ee63160,massetyper,,
+,resource,NDLA,Asfaltvals,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/asfaltvals/1795d9cf9e,komprimeringsutstyr,,
+,resource,NDLA,Å dokumentere i bygg- og anleggsbransjen,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/a-dokumentere-i-bygg--og-anleggsbransjen/04556fda8e,egenkontroll;dokumentere-komprimering,,
+,resource,NDLA,Ergonomiske prinsipper,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ergonomiske-prinsipper/cb4d3c6c67,ergonomi;arbeide-ergonomisk,,
+,resource,NDLA,Ergonomi,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ergonomi/105a102f02,ergonomi;arbeide-ergonomisk,,
+,resource,NDLA,Personlig verneutstyr,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/personlig-verneutstyr/6e601bad4b,personlig-verneutstyr,,
+,resource,NDLA,Former for kommunikasjon,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/former-for-kommunikasjon/48eb8d6d4a,kommunikasjon,,
+,resource,NDLA,Fagspråk i yrkesfagene,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/fagsprak-i-yrkesfagene/521a585af2,fagterminologi,,
+,resource,NDLA,Forklar et yrkesfaglig emne,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/forklar-et-yrkesfaglig-emne/300c044630,tilpasse-budskap,,
+,resource,NDLA,Bærekraftige materialer og produkter,https://ndla.no/r/praktisk-yrkesutovelse-ba-bat-vg1/barekraftige-materialer-og-produkter/a9cba44cc4,baerekraft;miljoavtrykk,,
+,resource,NDLA,Arbeidsmiljøloven,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsmiljoloven/4bc61b4137,arbeidsmiljoloven,,
+,resource,NDLA,Organisasjoner i arbeidslivet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/organisasjoner-i-arbeidslivet/96806004e4,partene-arbeidslivet,,
+,resource,NDLA,Hovedavtalen i arbeidslivet,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/hovedavtalen-i-arbeidslivet/9ba11670a8,tariffavtale,,
+,resource,NDLA,Arbeidsforhold,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/arbeidsforhold/8da12556d3,arbeidsavtale;rettigheter-plikter,,
+,resource,NDLA,Ferie og feriepenger,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/ferie-og-feriepenger/353a553dfb,rettigheter-plikter,,
+,resource,NDLA,Mobbing og trakassering,https://ndla.no/r/arbeidsmiljo-og-dokumentasjon-ba-bat-vg1/mobbing-og-trakassering/0725939e86,inkluderende-fellesskap;drofte-yrkesfellesskap,,
+,resource,Store norske leksikon,Risiko,https://snl.no/risiko,risiko,,
+,resource,Store norske leksikon,Risikoanalyse,https://snl.no/risikoanalyse,risikovurdering,,
+,resource,Store norske leksikon,Risikovurdering,https://snl.no/Risikovurdering,risikovurdering,,
+,resource,Store norske leksikon,Forskrift om utførelse av arbeid,https://snl.no/forskrift_om_utf%C3%B8relse_av_arbeid,sikkerhetsopplaering,,
+,resource,Store norske leksikon,Gravemaskin,https://snl.no/gravemaskin,masseforflytningsmaskiner,,
+,resource,Store norske leksikon,Hjullaster,https://snl.no/hjullaster,masseforflytningsmaskiner,,
+,resource,Store norske leksikon,Dumper,https://snl.no/dumper,masseforflytningsmaskiner,,
+,resource,Store norske leksikon,Tiltrotator,https://snl.no/tiltrotator,tilleggsutstyr,,
+,resource,Store norske leksikon,Akse - arkitektur,https://snl.no/akse_-_arkitektur,utsetting,,
+,resource,Store norske leksikon,Nivellering,https://snl.no/nivellering,utsetting,,
+,resource,Store norske leksikon,Landmåling,https://snl.no/landm%C3%A5ling,utsetting,,
+,resource,Store norske leksikon,GNSS,https://snl.no/GNSS,gnss-totalstasjon,,
+,resource,Store norske leksikon,Totalstasjon,https://snl.no/totalstasjon,gnss-totalstasjon,,
+,resource,Store norske leksikon,Lengdeprofil,https://snl.no/lengdeprofil,profiler,,
+,resource,Store norske leksikon,Pytagoras' setning,https://snl.no/Pytagoras'_setning,pytagoras-tangens,,
+,resource,Store norske leksikon,Trigonometri,https://snl.no/trigonometri,pytagoras-tangens,,
+,resource,Store norske leksikon,Volum,https://snl.no/volum,masse-volum,,
+,resource,Store norske leksikon,Veibygging,https://snl.no/veibygging,skraningshelning;underbygning-overbygning;skjaering-fylling;veiens-lag;bergsikring;sikringsmetoder,,
+,resource,Store norske leksikon,Løsmasser,https://snl.no/l%C3%B8smasser,losmasser,,
+,resource,Store norske leksikon,Morene,https://snl.no/morene,losmasser,,
+,resource,Store norske leksikon,Leire,https://snl.no/leire,kornstorrelser,,
+,resource,Store norske leksikon,Silt,https://snl.no/silt,kornstorrelser,,
+,resource,Store norske leksikon,Grus,https://snl.no/grus,kornstorrelser,,
+,resource,Store norske leksikon,Bergarter,https://snl.no/bergarter,bergarter,,
+,resource,Store norske leksikon,Tele,https://snl.no/tele,tele,,
+,resource,Store norske leksikon,Kvikkleire,https://snl.no/kvikkleire,kvikkleire,,
+,resource,Store norske leksikon,Fundament,https://snl.no/fundament,baereevne-setning;fundamentering,,
+,resource,Store norske leksikon,Geoteknikk,https://snl.no/geoteknikk,baereevne-setning,,
+,resource,Store norske leksikon,Grunnvann,https://snl.no/grunnvann,drenering,,
+,resource,Store norske leksikon,Drenering,https://snl.no/drenering,drenering,,
+,resource,Store norske leksikon,Avløp,https://snl.no/avl%C3%B8p,va-anlegg,,
+,resource,Store norske leksikon,Avløpsledninger,https://snl.no/avl%C3%B8psledninger,va-anlegg;ledningsgroft,,
+,resource,Store norske leksikon,Spillvann,https://snl.no/spillvann,va-anlegg,,
+,resource,Store norske leksikon,Kum,https://snl.no/kum,kum,,
+,resource,Store norske leksikon,Grøft,https://snl.no/gr%C3%B8ft,ledningsgroft,,
+,resource,Store norske leksikon,Vannledning,https://snl.no/vannledning,selvfall-trykk,,
+,resource,Store norske leksikon,Arbeidstegning – arkitektur,https://snl.no/arbeidstegning_-_arkitektur,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Arbeidstegning,https://snl.no/arbeidstegning,tegninger-beskrivelser,,
+,resource,Store norske leksikon,Overbygning – vei og jernbane,https://snl.no/overbygning_-_vei_og_jernbane,underbygning-overbygning,,
+,resource,Store norske leksikon,Asfaltdekker,https://snl.no/asfaltdekker,veiens-lag,,
+,resource,Store norske leksikon,Stikkrenne,https://snl.no/stikkrenne,stikkrenne,,
+,resource,Store norske leksikon,Kulvert,https://snl.no/kulvert,stikkrenne,,
+,resource,Store norske leksikon,Banelegeme,https://snl.no/banelegeme,banelegeme,,
+,resource,Store norske leksikon,Ballast – jernbane,https://snl.no/ballast_-_jernbane,banelegeme,,
+,resource,Store norske leksikon,Sprengstoff,https://snl.no/sprengstoff,sprengstoff,,
+,resource,Store norske leksikon,Eksplosiv,https://snl.no/eksplosiv,sprengstoff,,
+,resource,Store norske leksikon,ANFO,https://snl.no/ANFO,sprengstofftyper,,
+,resource,Store norske leksikon,Bergsprengning,https://snl.no/bergsprengning,sprengstofftyper;salve;borplan-begreper;sprengningsplan;farer-sprengning;sikringstiltak-salve,,
+,resource,Store norske leksikon,Sprenghette,https://snl.no/sprenghette,sprenghette,,
+,resource,Store norske leksikon,Brann- og eksplosjonsvernloven,https://snl.no/brann-_og_eksplosjonsvernloven,regelverk-eksplosiver,,
+,resource,Store norske leksikon,Direktoratet for samfunnssikkerhet og beredskap – DSB,https://snl.no/Direktoratet_for_samfunnssikkerhet_og_beredskap_-_DSB,regelverk-eksplosiver,,
+,resource,Store norske leksikon,Skytebas,https://snl.no/skytebas,regelverk-eksplosiver,,
+,resource,Store norske leksikon,Korngradering,https://snl.no/korngradering,korngradering,,
+,resource,Store norske leksikon,Pukk,https://snl.no/pukk,massetyper;knuseverk,,
+,resource,Store norske leksikon,Kult – knust steinmateriale,https://snl.no/kult_-_knust_steinmateriale,massetyper,,
+,resource,Store norske leksikon,Overvann,https://snl.no/overvann,overvann;overvann-krav,,
+,resource,Store norske leksikon,Overvannshåndtering,https://snl.no/overvannsh%C3%A5ndtering,overvann;tretrinn-tall;fellessystem-separatsystem,,
+,resource,Store norske leksikon,Klimaendringer,https://snl.no/klimaendringer,klimaendringer,,
+,resource,Store norske leksikon,Forurensningsloven,https://snl.no/forurensningsloven,overvann-krav,,
+,resource,Store norske leksikon,Intervallsprengning,https://snl.no/intervallsprengning,intervallsprengning,,
+,resource,Store norske leksikon,Forsager,https://snl.no/forsager,forsager,,
+,resource,Store norske leksikon,Sprøytebetong,https://snl.no/spr%C3%B8ytebetong,sikringsmetoder,,
+,resource,Store norske leksikon,Steinsprang,https://snl.no/steinsprang,steinsprang,,
+,resource,Store norske leksikon,Tunnel,https://snl.no/tunnel,tunnel,,
+,resource,Store norske leksikon,Knuser,https://snl.no/knuser,knuseverk;trinn-knusing,,
+,resource,Store norske leksikon,Borerigg,https://snl.no/borerigg,borerigg,,
+,resource,Store norske leksikon,Anleggsmaskiner,https://snl.no/anleggsmaskiner,borerigg,,
+,resource,Store norske leksikon,Vannboring,https://snl.no/vannboring,bronnboring,,
+,resource,Store norske leksikon,Pæler,https://snl.no/p%C3%A6ler,peler-spunt,,
+,resource,Store norske leksikon,Spuntvegg,https://snl.no/spuntvegg,peler-spunt,,
+,resource,Store norske leksikon,Verneutstyr,https://snl.no/verneutstyr,personlig-verneutstyr,,
+,resource,Store norske leksikon,Støy,https://snl.no/st%C3%B8y,stoy-vibrasjon-stov,,
+,resource,Store norske leksikon,Støv,https://snl.no/st%C3%B8v,stoy-vibrasjon-stov,,
+,resource,Store norske leksikon,Kommunikasjon,https://snl.no/kommunikasjon,kommunikasjon,,
+,resource,Store norske leksikon,Målgruppe,https://snl.no/m%C3%A5lgruppe,kommunikasjon,,
+,resource,Store norske leksikon,Fagspråk,https://snl.no/fagspr%C3%A5k,fagterminologi,,
+,resource,Store norske leksikon,Bærekraftig utvikling,https://snl.no/b%C3%A6rekraftig_utvikling,baerekraft,,
+,resource,Store norske leksikon,Klimagassutslipp,https://snl.no/klimagassutslipp,miljoavtrykk,,
+,resource,Store norske leksikon,Arbeidsmiljøloven,https://snl.no/arbeidsmilj%C3%B8loven,arbeidsmiljoloven;rettigheter-plikter,,
+,resource,Store norske leksikon,Arbeidsgiver,https://snl.no/arbeidsgiver,plikter-hms,,
+,resource,Store norske leksikon,Arbeidstaker,https://snl.no/arbeidstaker,plikter-hms,,
+,resource,Store norske leksikon,Fagforening,https://snl.no/fagforening,partene-arbeidslivet,,
+,resource,Store norske leksikon,Trepartssamarbeid,https://snl.no/trepartssamarbeid,partene-arbeidslivet,,
+,resource,Store norske leksikon,Tariffavtale,https://snl.no/tariffavtale,tariffavtale,,
+,resource,Store norske leksikon,Hovedavtale,https://snl.no/hovedavtale,tariffavtale,,
+,resource,Store norske leksikon,Arbeidsavtale,https://snl.no/arbeidsavtale,arbeidsavtale,,
+,resource,Store norske leksikon,Styringsrett,https://snl.no/styringsrett,rettigheter-plikter,,
+,resource,Store norske leksikon,Diskriminering,https://snl.no/diskriminering,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Trakassering,https://snl.no/trakassering,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Likestillings- og diskrimineringsloven,https://snl.no/likestillings-_og_diskrimineringsloven,inkluderende-fellesskap,,
+,resource,Store norske leksikon,Byggherre,https://snl.no/byggherre,byggherre-sha,,
+,resource,Store norske leksikon,Byggherreforskriften,https://snl.no/byggherreforskriften,byggherre-sha,,
+,resource,Store norske leksikon,Tiltakshaver,https://snl.no/tiltakshaver,byggherre-sha,,
+,resource,Store norske leksikon,Entreprise,https://snl.no/entreprise,entreprise,,
+,resource,Store norske leksikon,Anbud,https://snl.no/anbud,entreprise,,
+,resource,Store norske leksikon,Kontrakt – bygg og anlegg,https://snl.no/kontrakt_-_bygg_og_anlegg,entrepriseformer,,
+,resource,Store norske leksikon,Totalentreprise,https://snl.no/totalentreprise,entrepriseformer,,
+,resource,Store norske leksikon,Prosjekt,https://snl.no/prosjekt,prosjekt,,
+,resource,Store norske leksikon,Faste kostnader,https://snl.no/faste_kostnader,kostnader,,
+,resource,Store norske leksikon,Variable kostnader,https://snl.no/variable_kostnader,kostnader,,
+,resource,Store norske leksikon,Kalkulasjon,https://snl.no/kalkulasjon,kalkyle,,
+,resource,Store norske leksikon,Merverdiavgift,https://snl.no/merverdiavgift,kalkyle,,
+,resource,Store norske leksikon,Dekningsbidrag,https://snl.no/dekningsbidrag,lonnsomhet,,
+,resource,Store medisinske leksikon,Ergonomi,https://sml.snl.no/ergonomi,ergonomi,,
+,resource,Store medisinske leksikon,Arbeidsteknikk,https://sml.snl.no/arbeidsteknikk,ergonomi,,
+,resource,Store medisinske leksikon,Belastningssykdommer,https://sml.snl.no/belastningssykdommer,ergonomi,,
+,resource,Store medisinske leksikon,Hørselvern,https://sml.snl.no/h%C3%B8rselvern,personlig-verneutstyr,,
+,resource,Store medisinske leksikon,Vibrasjonsskader,https://sml.snl.no/vibrasjonsskader,stoy-vibrasjon-stov,,
+,resource,Store norske leksikon,DAK – IT,https://snl.no/DAK_-_IT,digital-modell,,
+,resource,Store norske leksikon,Avløpsvann,https://snl.no/avl%C3%B8psvann,fellessystem-separatsystem,,
+,resource,Store norske leksikon,Klimatilpasning,https://snl.no/klimatilpasning,klimaendringer,,
+,resource,Store norske leksikon,Gantt-diagram,https://snl.no/Gantt-diagram,prosjekt,,
+,resource,Store norske leksikon,Milepæl – prosjektledelse,https://snl.no/milep%C3%A6l_-_prosjektledelse,prosjekt,,
