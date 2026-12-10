@@ -6207,37 +6207,6 @@ function renderDetail(node) {
      dette repoet nettopp har ryddet vekk. Merkelappen i meta-raden over
      er klikkbar og åpner vinduet på riktig avsnitt. */
 
-  if (ancestors.length) {
-    const h3 = document.createElement('div');
-    h3.className = 'badge-type';
-    h3.style.marginBottom = '0.4rem';
-    h3.textContent = t('detail.prereqs');
-    inner.appendChild(h3);
-    const ul = document.createElement('ul');
-    ul.className = 'prereq-list';
-    ancestors.forEach(a => {
-      const li = document.createElement('li');
-      const aMastered = isNodeMastered(a, progress);
-      li.className = 'prereq-item' + (aMastered ? ' prereq-item-done' : '');
-      const check = document.createElement('span');
-      check.className = 'prereq-check';
-      check.textContent = aMastered ? '✓' : '○';
-      check.title = aMastered ? t('status.mastered') : t('status.notMastered');
-      li.appendChild(check);
-      const link = document.createElement('button');
-      link.type = 'button';
-      link.className = 'prereq-link';
-      link.textContent = a.name;
-      link.addEventListener('click', () => {
-        openDetail(a.id);
-        scrollNodeIntoView(a.id);
-      });
-      li.appendChild(link);
-      ul.appendChild(li);
-    });
-    inner.appendChild(ul);
-  }
-
   const actions = document.createElement('div');
   actions.className = 'instruction-actions';
 
@@ -6275,6 +6244,40 @@ function renderDetail(node) {
       textarea.select();
     });
   });
+
+  /* Forutsetningene står UNDER instruksjonsknappene (fra 0.45.1), etter
+     Vidars beskjed: i trær med mange forutsetninger måtte man ellers rulle
+     langt for å komme til «Kopier instruksjonen». */
+  if (ancestors.length) {
+    const h3 = document.createElement('div');
+    h3.className = 'badge-type';
+    h3.style.margin = '1.4rem 0 0.4rem';
+    h3.textContent = t('detail.prereqs');
+    inner.appendChild(h3);
+    const ul = document.createElement('ul');
+    ul.className = 'prereq-list';
+    ancestors.forEach(a => {
+      const li = document.createElement('li');
+      const aMastered = isNodeMastered(a, progress);
+      li.className = 'prereq-item' + (aMastered ? ' prereq-item-done' : '');
+      const check = document.createElement('span');
+      check.className = 'prereq-check';
+      check.textContent = aMastered ? '✓' : '○';
+      check.title = aMastered ? t('status.mastered') : t('status.notMastered');
+      li.appendChild(check);
+      const link = document.createElement('button');
+      link.type = 'button';
+      link.className = 'prereq-link';
+      link.textContent = a.name;
+      link.addEventListener('click', () => {
+        openDetail(a.id);
+        scrollNodeIntoView(a.id);
+      });
+      li.appendChild(link);
+      ul.appendChild(li);
+    });
+    inner.appendChild(ul);
+  }
 
   /* Én overskrift per gruppe, i den rekkefølgen gruppene først står i
      fila. En rad uten gruppe havner under «Ressurser». */
