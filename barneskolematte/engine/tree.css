@@ -2582,19 +2582,55 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
   pointer-events: none;
 }
 
+/* Knapperaden over en åpen celle (2026-12-10): hele cellens bredde, med
+   «Lukk» som en bred knapp og merk/fjern til høyre. Alle like høye og
+   stilt langs bunnen. */
 .stage-cell-actions {
   position: absolute;
   z-index: 3;
+  box-sizing: border-box;
   display: flex;
+  align-items: stretch;
+  gap: 0.35rem;
+}
+.stage-cell-actions .column-header-btn.bulk-btn {
+  padding: 0 0.55rem;
+}
+.stage-cell-actions .bulk-icon { height: 1.5rem; }
+
+.close-cell-btn.column-header-btn {
+  display: inline-flex;
   align-items: center;
-  gap: 0.25rem;
-  transform: translateX(-100%);
+  justify-content: center;
+  padding: 0;
+  line-height: 0;
+  border-radius: 7px;
+}
+.close-cell-btn .close-cell-icon {
+  width: 1.5rem;
+  height: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.stage-cell-close.close-cell-btn { flex: 1 1 auto; }
+.close-cell-btn:disabled,
+.close-cell-btn:disabled:hover {
+  opacity: 0.4;
+  cursor: default;
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--text-muted);
 }
 
-.stage-cell-close.nav-btn {
-  font-size: 0.8rem;
-  padding: 0.2rem 0.1rem;
-  margin-right: 0.35rem;
+/* «Lukk alle» i trinnkolonnen, under merk/fjern, like bred som de to. */
+.stage-rail-close.close-cell-btn {
+  align-self: center;
+  width: 6.4rem;
+  height: 1.9rem;
+  flex-shrink: 0;
 }
 
 .stage-divider-gap {

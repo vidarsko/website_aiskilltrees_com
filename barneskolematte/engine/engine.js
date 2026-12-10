@@ -139,7 +139,7 @@ let LAYOUT = {
   barycenterPasses: 4,
   // BARNESKOLEMATTE: stripen øverst i hvert trinnbånd (navn + ✓/✕ per tema)
   // og skillelinja nederst (knappene for alt til og med trinnet).
-  stageHeaderHeight: 28,   // 28 fra 2026-11-22: større trinnnavn
+  stageHeaderHeight: 40,   // 40 fra 2026-12-10: høyere knapperad over åpne celler (var 28)
   stageDividerHeight: 38,
   // BARNESKOLEMATTE: den fryste trinnkolonnen til venstre (2026-11-25):
   // trinnets navn, en figur og merk/fjern, og «Kartleggingsprøve» i
@@ -153,6 +153,8 @@ let LAYOUT = {
   cellBoxHeight: 124,
   cellRowGap: 20,
   cellBoxLift: 0,
+  stageContentTop: 14,     // BARNESKOLEMATTE: luft over de øverste kortene i et trinn (kompakt per trinn, 2026-12-10)
+  stageContentBottom: 26,  // BARNESKOLEMATTE: luft under de nederste kortene i et trinn
   compact: 0,              // 1: hvert kort så høyt opp som avhengighetene tillater
                            //    (fra 2026-11-11, se compactVertically); 0: faste rader.
                            //    BARNESKOLEMATTE: 0, fordi trinnbåndene bygger på faste rader.
@@ -364,6 +366,25 @@ const CONDITIONS = {
   simTasks:         ctx => !!ctx.sim && !!ctx.sim.tasks,
   simCritique:      ctx => !!ctx.sim && !!ctx.sim.critique,
   simExport:        ctx => !!ctx.sim && !!ctx.sim.export,
+  /* Og på kortet for diagnostiske spørsmål (fra 0.44.0). Se
+     prompts/diagnostic-questions.json. Standard: hengselspørsmål midt i
+     timen, tre spørsmål, tekst, ingen spørsmål først (Vidar, 2026-12-08).
+     Oppfølgingen for hvert galt svar er alltid med (fra 0.45.0).
+     Ved forkunnskapssjekk står forkunnskapene inne i `prior`, så de vanlige
+     forkunnskapsseksjonene faller bort. */
+  diagHinge:        ctx => !!ctx.diag && (ctx.diag.purpose || 'hinge') === 'hinge',
+  diagExit:         ctx => !!ctx.diag && ctx.diag.purpose === 'exit',
+  diagPrior:        ctx => !!ctx.diag && ctx.diag.purpose === 'prior' && !!(ctx.ancestors && ctx.ancestors.length),
+  diagPriorNone:    ctx => !!ctx.diag && ctx.diag.purpose === 'prior' && !(ctx.ancestors && ctx.ancestors.length),
+  diagOnGoals:      ctx => !!ctx.diag && ctx.diag.purpose !== 'prior',
+  diagHasPrerequisites: ctx => !!ctx.diag && ctx.diag.purpose !== 'prior' && !!(ctx.ancestors && ctx.ancestors.length),
+  diagNoPrerequisites:  ctx => !!ctx.diag && ctx.diag.purpose !== 'prior' && !(ctx.ancestors && ctx.ancestors.length),
+  diagAskFirst:     ctx => !!ctx.diag && ctx.diag.workflow === 'ask',
+  diagBuildNow:     ctx => !!ctx.diag && ctx.diag.workflow !== 'ask',
+  diagText:         ctx => !!ctx.diag && ctx.diag.format !== 'html',
+  diagHtml:         ctx => !!ctx.diag && ctx.diag.format === 'html',
+  diagCountOne:     ctx => !!ctx.diag && Number(ctx.diag.count) === 1,
+  diagCountMany:    ctx => !!ctx.diag && Number(ctx.diag.count) !== 1,
 };
 
 /* Betingelsen en seksjon har i en instruks, som navn, eller null. En
@@ -3994,6 +4015,7 @@ const RESOURCE_OPTIONS = {
   minutes: LESSON_DEFAULT_MINUTES,
   mini: { levels: 3, streak: 3, easyRead: true, readAloud: true, game: true, mixedTest: true },
   sim: { workflow: 'design', screen: 'laptop', tasks: true, critique: true, export: false },
+  diag: { purpose: 'hinge', count: 3, format: 'text', workflow: 'build' },
 };
 
 const LESSON_MINUTE_CHOICES = [30, 45, 60, 90];
@@ -4071,6 +4093,13 @@ function composeSimulationInstruction(nodes, opts) {
   return composePrompt('simulation', resourceContext(nodes, {
     sim: opts,
     vars: { goalList: resourceGoalList(nodes, false) },
+  }));
+}
+
+function composeDiagnosticInstruction(nodes, opts) {
+  return composePrompt('diagnostic', resourceContext(nodes, {
+    diag: opts,
+    vars: { goalList: resourceGoalList(nodes, false), questionCount: opts.count },
   }));
 }
 
@@ -4468,6 +4497,37 @@ function renderResourcePicker(picker, nodes) {
     }));
   }
 
+  /* 4. Diagnostiske spørsmål, etter Craig Barton. Reglene står fast i
+     instruksen; valgene her er hvordan spørsmålene brukes. */
+  if (CORE.prompts.diagnostic) {
+    const d = o.diag;
+    list.appendChild(resourceCard('diagnostic', {
+      title: t('make.diagnostic.title'),
+      desc: t('make.diagnostic.desc'),
+      fields: [
+        resourceField(t('make.diagnostic.purposeLabel'), segmented(t('make.diagnostic.purposeLabel'), [
+          { value: 'prior', label: t('make.diagnostic.prior') },
+          { value: 'hinge', label: t('make.diagnostic.hinge') },
+          { value: 'exit', label: t('make.diagnostic.exit') },
+        ], d.purpose, v => { d.purpose = v; })),
+        resourceField(t('make.diagnostic.countLabel'), chipStepper(t('make.diagnostic.countLabel'),
+          [1, 3, 5, 10], d.count, 1, 1, 20, v => String(v), v => { d.count = v; })),
+        resourceField(t('make.diagnostic.formatLabel'), segmented(t('make.diagnostic.formatLabel'), [
+          { value: 'text', label: t('make.diagnostic.text') },
+          { value: 'html', label: t('make.htmlBadge') },
+        ], d.format, v => { d.format = v; })),
+        resourceField(t('make.diagnostic.workflowLabel'), segmented(t('make.diagnostic.workflowLabel'), [
+          { value: 'build', label: t('make.diagnostic.build') },
+          { value: 'ask', label: t('make.diagnostic.ask') },
+        ], d.workflow, v => { d.workflow = v; })),
+      ],
+      copy: copyButton(t('make.copy'),
+        () => composeDiagnosticInstruction(getLessonSelectionNodes(), d),
+        () => trackCopy('diagnostic', { node_count: nodes.length, question_count: d.count })),
+      credit: t('make.diagnostic.credit'),
+    }));
+  }
+
   picker.appendChild(list);
 }
 
@@ -4508,7 +4568,7 @@ function segGlyph(name) {
    bilde ville måttet ligge i den nedlastede fila. Fargene er CSS-variabler,
    så illustrasjonene følger dag/natt og treets egne farger. Hver flate er
    samme farge med ulik dekkevne - det er det som gir det fasetterte. */
-const ART_HUE = { lesson: '--primary', minitree: '--amber', simulation: '--blue', exam: '--primary', motivation: '--primary' };
+const ART_HUE = { lesson: '--primary', minitree: '--amber', simulation: '--blue', diagnostic: '--primary', exam: '--primary', motivation: '--primary' };
 
 /* Deterministisk «tilfeldig», så bildet er likt hver gang. */
 function artRandom(seed) {
@@ -4621,6 +4681,16 @@ const ART_FOREGROUND = {
     facetBall(64, 64, 11, hue) +
     poly('0,96 30,84 52,92', '--primary', 0.55) + poly('52,92 78,82 96,96', '--amber', 0.6) +
     poly('30,84 52,92 0,96', '--primary', 0.35),
+  /* Fire svaralternativer der ett er valgt, og hender som rekker opp
+     fingre: hele klassen svarer på en gang. */
+  diagnostic: hue =>
+    poly('20,12 76,12 48,30', hue, 1) + poly('76,12 76,84 48,30', hue, 0.78) +
+    poly('76,84 20,84 48,30', hue, 0.64) + poly('20,84 20,12 48,30', hue, 0.88) +
+    '<g fill="none" style="stroke:var(--surface)" stroke-width="3" stroke-linecap="round" stroke-opacity="0.95">' +
+      '<circle cx="32" cy="27" r="4.5"/><circle cx="32" cy="44" r="4.5"/><circle cx="32" cy="61" r="4.5"/>' +
+      '<path d="M43 27h22M43 44h22M43 61h22M43 76h16"/></g>' +
+    '<circle cx="32" cy="76" r="4.5" style="fill:var(--surface)"/>' +
+    poly('70,58 90,58 80,72', '--amber', 1) + poly('80,72 90,58 92,66', '--amber', 0.7),
 };
 
 function resourceArt(kind) {
@@ -4629,7 +4699,7 @@ function resourceArt(kind) {
   svg.setAttribute('viewBox', '0 0 96 96');
   svg.setAttribute('aria-hidden', 'true');
   const hue = ART_HUE[kind] || '--primary';
-  const seed = { lesson: 7, minitree: 19, simulation: 31, exam: 43, motivation: 53 }[kind] || 3;
+  const seed = { lesson: 7, minitree: 19, simulation: 31, diagnostic: 61, exam: 43, motivation: 53 }[kind] || 3;
   svg.innerHTML = lowPolyBackground(hue, seed) + (ART_FOREGROUND[kind] ? ART_FOREGROUND[kind](hue) : '');
   return svg;
 }
@@ -5273,17 +5343,124 @@ function cellKey(stage, topic) {
   return stage + '|' + topic;
 }
 
-function setCellOpen(stage, topic, open) {
-  if (open) OPEN_CELLS.add(cellKey(stage, topic));
-  else OPEN_CELLS.delete(cellKey(stage, topic));
-  layoutAndRender();
+function setCellOpen(stage, topic, open, animate = true) {
+  const change = () => {
+    if (open) OPEN_CELLS.add(cellKey(stage, topic));
+    else OPEN_CELLS.delete(cellKey(stage, topic));
+    layoutAndRender();
+  };
+  if (animate) animateCellChange(change);
+  else change();
+}
+
+/* BARNESKOLEMATTE: lukker alle åpne celler på ett trinn (knappen under
+   merk/fjern i trinnkolonnen, Vidar 2026-12-10). */
+function closeStageCells(stage) {
+  const prefix = stage + '|';
+  if (![...OPEN_CELLS].some(k => k.startsWith(prefix))) return;
+  animateCellChange(() => {
+    [...OPEN_CELLS].forEach(k => { if (k.startsWith(prefix)) OPEN_CELLS.delete(k); });
+    layoutAndRender();
+  });
+}
+
+/* BARNESKOLEMATTE: en kort overgang når celler åpnes og lukkes (Vidar
+   2026-12-10: det skulle ikke hoppe så mye). FLIP: posisjonene til kort og
+   ruter leses av før og etter ny tegning, og hvert element glir fra det
+   gamle stedet til det nye med en transform. Kort i en celle som nettopp
+   ble åpnet, folder seg ut fra ruta; en rute som nettopp ble lukket, kommer
+   fra stedet der kortene sto. Strekene og knapperaden over cellen tones
+   inn etterpå. Bare transform og opacity, så nettleseren slipper ny
+   layout i hvert bilde. Av ved «reduser bevegelse». */
+const CELL_ANIM_MS = 450; // 280 til 2026-12-10 (Vidar: litt for rask)
+
+function cellAnimKey(el) {
+  if (el.dataset.nodeId) return 'n:' + el.dataset.nodeId;
+  if (el.dataset.cellKey) return 'c:' + el.dataset.cellKey;
+  return null;
+}
+
+function animateCellChange(change) {
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const layer = document.getElementById('nodes-layer');
+  if (reduce || !layer || !layer.children.length) { change(); return; }
+
+  const before = new Map();
+  const cellArea = new Map(); // cellKey → øverste venstre hjørne av det cellen fylte før
+  layer.querySelectorAll('[data-node-id], [data-cell-key]').forEach(el => {
+    const key = cellAnimKey(el);
+    const pos = { x: el.offsetLeft, y: el.offsetTop, w: el.offsetWidth, h: el.offsetHeight };
+    before.set(key, pos);
+    const node = el.dataset.nodeId ? nodesById.get(el.dataset.nodeId) : null;
+    const ck = el.dataset.cellKey || (node ? cellKey(node.stage, node.topic) : null);
+    if (!ck) return;
+    const a = cellArea.get(ck);
+    if (!a) cellArea.set(ck, { x: pos.x, y: pos.y, r: pos.x + pos.w, b: pos.y + pos.h });
+    else { a.x = Math.min(a.x, pos.x); a.y = Math.min(a.y, pos.y); a.r = Math.max(a.r, pos.x + pos.w); a.b = Math.max(a.b, pos.y + pos.h); }
+  });
+
+  change();
+
+  const moved = [];
+  layer.querySelectorAll('[data-node-id], [data-cell-key]').forEach(el => {
+    const key = cellAnimKey(el);
+    const x = el.offsetLeft, y = el.offsetTop;
+    const old = before.get(key);
+    if (old) {
+      const dx = old.x - x, dy = old.y - y;
+      if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return;
+      el.style.transition = 'none';
+      el.style.transform = `translate(${dx}px, ${dy}px)`;
+      moved.push(el);
+      return;
+    }
+    // Nytt element: et kort i en celle som ble åpnet, eller en rute for en
+    // celle som ble lukket. Det kommer fra det cellen fylte før.
+    const node = el.dataset.nodeId ? nodesById.get(el.dataset.nodeId) : null;
+    const ck = el.dataset.cellKey || (node ? cellKey(node.stage, node.topic) : null);
+    const area = ck && cellArea.get(ck);
+    let dx = 0, dy = 0, scale = 0.9;
+    if (area && node) {
+      // Fra midten av ruta, så kortene folder seg ut fra den.
+      dx = (area.x + area.r) / 2 - (x + el.offsetWidth / 2);
+      dy = (area.y + area.b) / 2 - (y + el.offsetHeight / 2);
+      scale = 0.55;
+    } else if (area) {
+      dx = area.x - x;
+      dy = area.y - y;
+    }
+    el.style.transition = 'none';
+    el.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
+    el.style.opacity = '0';
+    moved.push(el);
+  });
+
+  const fade = [document.getElementById('edges'),
+    ...document.querySelectorAll('.stage-cell-actions')].filter(Boolean);
+  fade.forEach(el => { el.style.transition = 'none'; el.style.opacity = '0'; });
+
+  void layer.offsetWidth; // tving reflow før overgangen starter
+  const ease = 'cubic-bezier(0.2, 0.7, 0.2, 1)';
+  moved.forEach(el => {
+    el.style.transition = `transform ${CELL_ANIM_MS}ms ${ease}, opacity ${CELL_ANIM_MS}ms ease`;
+    el.style.transform = '';
+    el.style.opacity = '';
+  });
+  fade.forEach(el => {
+    el.style.transition = `opacity ${Math.round(CELL_ANIM_MS * 0.7)}ms ease ${Math.round(CELL_ANIM_MS * 0.6)}ms`;
+    el.style.opacity = '';
+  });
+  setTimeout(() => {
+    moved.concat(fade).forEach(el => { el.style.transition = ''; });
+  }, CELL_ANIM_MS * 1.4);
 }
 
 /* Åpner cellen en node ligger i, så noden finnes i DOM-en. Kalles før en
    node vises eller åpnes fra søk, lister og detaljpanelet. */
 function ensureCellOpen(nodeId) {
   const node = nodesById.get(nodeId);
-  if (node && !OPEN_CELLS.has(cellKey(node.stage, node.topic))) setCellOpen(node.stage, node.topic, true);
+  // Uten overgang: kallet etterpå ruller til kortet og må finne det på plass.
+  if (node && !OPEN_CELLS.has(cellKey(node.stage, node.topic))) setCellOpen(node.stage, node.topic, true, false);
 }
 
 /* Det layouten legger ut i hver kolonne: nodene i åpne celler, og én boks
@@ -5561,50 +5738,87 @@ function layoutAndRender() {
     cursorX += colPixelWidth + LAYOUT.columnGap;
   });
 
-  /* BARNESKOLEMATTE: ett bånd per trinn. Båndene ligger kant i kant:
-     øverst en stripe med trinnets navn, så radene, og nederst skillelinja
-     med knappene for alt til og med trinnet. Hver rad er så høy som det
-     høyeste den inneholder, så et trinn med bare lukkede celler er lavt.
-     Den kompakte layouten og optimaliseringen fra maskineriet 0.40.0 er
-     slått av her (LAYOUT.compact/optimize), fordi de flytter kortene
-     fritt opp og til siden og ville sprengt trinnbåndene og cellene. */
-  const stages = stageList();
-  const maxRowCount = columnMeta.reduce((m, c) => Math.max(m, c.rowCount), 0);
-  const slotHeight = item => item.isCell
-    ? LAYOUT.cellBoxHeight + LAYOUT.cellRowGap
-    : LAYOUT.nodeHeight + LAYOUT.vGap;
-  const rowHeight = new Array(maxRowCount).fill(0);
-  columnMeta.forEach(c => c.visualRows.forEach((row, r) => {
-    row.forEach(item => { rowHeight[r] = Math.max(rowHeight[r], slotHeight(item)); });
-  }));
-  const rowTop = new Array(maxRowCount).fill(0);
-  let cursorY = LAYOUT.columnLabelHeight;
-  const stageMeta = stages.map((stage, i) => {
-    const firstRow = globalRowStart[STAGE_FIRST_LEVEL.get(stage)];
-    const nextStage = stages[i + 1];
-    const lastRow = nextStage !== undefined
-      ? globalRowStart[STAGE_FIRST_LEVEL.get(nextStage)] - 1
-      : maxRowCount - 1;
-    const top = cursorY;
-    cursorY += LAYOUT.stageHeaderHeight;
-    for (let r = firstRow; r <= lastRow; r++) { rowTop[r] = cursorY; cursorY += rowHeight[r]; }
-    cursorY += LAYOUT.stageDividerHeight;
-    return { stage, top, bottom: cursorY };
-  });
+  /* BARNESKOLEMATTE: ett bånd per trinn, kant i kant: øverst stripa med
+     knappene over åpne celler, så innholdet, og nederst skillelinja.
 
-  // Hvert element midt i raden sin, loddrett.
+     Kompakt layout per trinn (fra 2026-12-10, Vidar: en åpen celle var
+     mye høyere enn den trengte å være). Maskineriets compactVertically
+     (0.40.0) legger ut hele treet under ett og ville dratt kort opp i et
+     tidligere trinn, så her gjøres det samme innenfor hvert bånd: hvert
+     kort står så høyt som forutsetningene og kortene over det i samme
+     kolonne tillater, med compactGap luft, men aldri over toppen av sitt
+     eget trinn. Høyden er kortets egen, målt før layouten. Lukkede celler
+     står øverst i båndet som før, og et bånd er minst like høyt som et
+     bånd med bare lukkede celler (plass til trinnkolonnen). Den vannrette
+     plasseringen følger fortsatt radene. Optimaliseringen fra maskineriet
+     er fortsatt av (LAYOUT.optimize), og kodene regnes fra rutenettet. */
+  const stages = stageList();
+  measureVisibleNodes();
+
+  // Vannrett: hvert element midt i raden sin i kolonnen.
+  const itemsByStage = new Map(stages.map(st => [st, []]));
   columnMeta.forEach(c => {
     c.visualRows.forEach((row, r) => {
       let x = c.x + (c.width - row.reduce((w, n) => w + itemWidth(n), 0) - Math.max(0, row.length - 1) * LAYOUT.hGap) / 2;
       row.forEach(item => {
         item.x = x;
-        item.y = rowTop[r] + (rowHeight[r] - slotHeight(item)) / 2
-          + (item.isCell ? LAYOUT.cellRowGap / 2 : LAYOUT.vGap / 2);
         item.row = r;
         x += itemWidth(item) + LAYOUT.hGap;
+        if (itemsByStage.has(item.stage)) itemsByStage.get(item.stage).push(item);
       });
     });
     delete c.visualRows;
+  });
+
+  const gap = Number(LAYOUT.compactGap) || 44;
+  const span = item => {
+    if (item.isCell) return [item.x, item.x + LAYOUT.cellBoxWidth];
+    const w = item.w || LAYOUT.nodeWidth;
+    const left = item.x + (LAYOUT.nodeWidth - w) / 2;
+    return [left, left + w];
+  };
+  const minContent = LAYOUT.cellBoxHeight + LAYOUT.cellRowGap;
+  let cursorY = LAYOUT.columnLabelHeight;
+  const stageMeta = stages.map(stage => {
+    const top = cursorY;
+    const contentTop = top + LAYOUT.stageHeaderHeight;
+    const items = itemsByStage.get(stage) || [];
+    const boxOf = new Map(); // nodeId i en lukket celle → ruta
+    items.forEach(it => { if (it.isCell) it.nodes.forEach(n => boxOf.set(n.id, it)); });
+    let bottom = contentTop;
+    const placed = [];
+    items.filter(it => it.isCell).forEach(box => {
+      box.y = contentTop + LAYOUT.cellRowGap / 2;
+      placed.push(box);
+      bottom = Math.max(bottom, box.y + LAYOUT.cellBoxHeight + LAYOUT.cellRowGap / 2);
+    });
+    items.filter(it => !it.isCell)
+      .sort((a, b) => a.row - b.row || a.x - b.x)
+      .forEach(node => {
+        let y = contentTop + LAYOUT.stageContentTop;
+        // Under forutsetningene på samme trinn, eller ruta de står i.
+        node.depends_on.forEach(id => {
+          const dep = nodesById.get(id);
+          if (!dep || dep.stage !== stage) return;
+          const box = boxOf.get(id);
+          if (box) y = Math.max(y, box.y + LAYOUT.cellBoxHeight + gap);
+          else if (dep._placed) y = Math.max(y, dep.y + dep.h + gap);
+        });
+        // Under det som allerede står over i samme bredde.
+        const [l, r] = span(node);
+        placed.forEach(m => {
+          const [ml, mr] = span(m);
+          const mh = m.isCell ? LAYOUT.cellBoxHeight : m.h;
+          if (ml < r + 16 && l < mr + 16) y = Math.max(y, m.y + mh + gap);
+        });
+        node.y = y;
+        node._placed = true;
+        placed.push(node);
+        bottom = Math.max(bottom, y + node.h + LAYOUT.stageContentBottom);
+      });
+    items.forEach(it => { delete it._placed; });
+    cursorY = Math.max(bottom, contentTop + minContent) + LAYOUT.stageDividerHeight;
+    return { stage, top, bottom: cursorY };
   });
 
   const totalWidth = Math.max(0, cursorX - LAYOUT.columnGap) + LAYOUT.padding * 2;
@@ -5616,6 +5830,31 @@ function layoutAndRender() {
   container.style.height = totalHeight + 'px';
 
   renderGraph(columnMeta, stageMeta);
+}
+
+/* BARNESKOLEMATTE: kortene måles før layouten (kompakt per trinn), så
+   hvert kort får sin egen høyde (node.h) og bredde (node.w). De tegnes
+   midlertidig i nodelaget og fjernes igjen; renderGraph tegner dem på
+   nytt på riktig plass. */
+function measureVisibleNodes() {
+  const layer = document.getElementById('nodes-layer');
+  if (!layer) return;
+  const progress = getProgress();
+  const temp = [];
+  allNodes.forEach(node => {
+    if (!VISIBLE_IDS.has(node.id)) return;
+    const el = createNodeElement(node, progress);
+    el.style.visibility = 'hidden';
+    delete el.dataset.nodeId; // så overgangen ikke forveksler den med et ekte kort
+    layer.appendChild(el);
+    temp.push([node, el]);
+  });
+  temp.forEach(([, el]) => shrinkWrapNode(el));
+  temp.forEach(([node, el]) => {
+    node.w = el.offsetWidth || LAYOUT.nodeWidth;
+    node.h = el.offsetHeight || LAYOUT.nodeHeight;
+  });
+  temp.forEach(([, el]) => el.remove());
 }
 
 /* BARNESKOLEMATTE: emneoverskriftene står fast øverst når kartet rulles
@@ -5782,7 +6021,7 @@ function stageFigureSvg(stage, stageCount) {
 
 /* BARNESKOLEMATTE: trinnbåndene. For hvert trinn:
    - et bånd over hele bredden i trinnets farge (--stage-N i tree.css),
-   - en stripe øverst med «Lukk» og merk/fjern per tema over åpne celler,
+   - en stripe øverst med lukk-knappen og merk/fjern per tema over åpne celler,
      som bare gjelder det temaets noder på DETTE trinnet,
    - en skillelinje nederst,
    - og i den fryste kolonnen til venstre (fra 2026-11-25): trinnets navn,
@@ -5792,8 +6031,9 @@ function stageFigureSvg(stage, stageCount) {
      med kartet (Vidar: for rotete når både overskriften og
      mellomoverskriftene flytter på seg).
    Fargen bærer aldri betydningen alene: navnet står i kolonnen.
-   Merk/fjern bruker listeikonet fra maskineriet (prinsipp 14), og «Lukk» er
-   ren tekst (prinsipp 13). */
+   Merk/fjern bruker listeikonet fra maskineriet (prinsipp 14). Lukk var
+   ren tekst (prinsipp 13) til 2026-12-10, da Vidar ville ha en stor knapp
+   med et ikon som er lett å treffe (closeCellButton). */
 function renderStages(columnMeta, stageMeta, bandsLayer, headersLayer) {
   const fullWidth = columnMeta.length
     ? columnMeta[columnMeta.length - 1].x + columnMeta[columnMeta.length - 1].width + LAYOUT.columnGap
@@ -5817,19 +6057,17 @@ function renderStages(columnMeta, stageMeta, bandsLayer, headersLayer) {
     columnMeta.forEach(col => {
       const cellNodes = col.nodes.filter(n => n.stage === stage);
       if (!cellNodes.length || !OPEN_CELLS.has(cellKey(stage, col.topic))) return;
-      const actions = document.createElement('span');
+      // Fra 2026-12-10 dekker raden hele cellens bredde, og «Lukk» er en
+      // bred knapp med en pil opp som fyller det merk/fjern ikke tar
+      // (Vidar: lett å treffe). Alle tre er like høye.
+      const actions = document.createElement('div');
       actions.className = 'stage-cell-actions';
-      actions.style.left = (LAYOUT.padding + col.x + col.width) + 'px';
-      actions.style.top = (LAYOUT.padding + top + 1) + 'px';
-      {
-        const close = document.createElement('button');
-        close.type = 'button';
-        close.className = 'stage-cell-close nav-btn';
-        close.textContent = t('stage.closeCell');
-        close.title = t('stage.closeCellTitle', { topic: col.topic, n: stage });
-        close.addEventListener('click', () => setCellOpen(stage, col.topic, false));
-        actions.appendChild(close);
-      }
+      actions.style.left = (LAYOUT.padding + col.x) + 'px';
+      actions.style.width = col.width + 'px';
+      actions.style.top = (LAYOUT.padding + top + 5) + 'px';
+      actions.style.height = (LAYOUT.stageHeaderHeight - 9) + 'px';
+      actions.appendChild(closeCellButton(t('stage.closeCellTitle', { topic: col.topic, n: stage }), false,
+        () => setCellOpen(stage, col.topic, false), 'stage-cell-close'));
       actions.appendChild(bulkIconButton(t('stage.markCell', { topic: col.topic, n: stage }), true, false,
         () => bulkSetMastery(cellNodes, true)));
       actions.appendChild(bulkIconButton(t('stage.clearCell', { topic: col.topic, n: stage }), false, false,
@@ -5877,6 +6115,12 @@ function renderStages(columnMeta, stageMeta, bandsLayer, headersLayer) {
       if (window.confirm(t('stage.clearStageConfirm', { n: stage }))) bulkSetMastery(onStage(), false);
     }, 'goal-index-bulk-btn'));
     panel.appendChild(bulk);
+
+    // Lukk alle cellene på trinnet (2026-12-10). Grå når ingen er åpne.
+    const closeAll = closeCellButton(t('stage.closeStage', { n: stage }), true,
+      () => closeStageCells(stage), 'stage-rail-close');
+    closeAll.disabled = !allNodes.some(n => n.stage === stage && OPEN_CELLS.has(cellKey(stage, n.topic)));
+    panel.appendChild(closeAll);
     headersLayer.appendChild(panel);
 
     // Kartleggingsprøven i skillelinja under trinnet. Kopierer instruksen
@@ -5901,6 +6145,26 @@ function renderStages(columnMeta, stageMeta, bandsLayer, headersLayer) {
     corner.style.height = (LAYOUT.columnLabelHeight + 4) + 'px'; // like høyt som emneoverskriftene
     headersLayer.appendChild(corner);
   }
+}
+
+/* BARNESKOLEMATTE: knappen som lukker en celle, og den som lukker alle
+   på trinnet. En pil opp, to for «alle», i stedet for ordet «Lukk»
+   (Vidar 2026-12-10). Navnet står i title og aria-label. */
+function closeCellIcon(all) {
+  const chevron = y => `<path d="M6 ${y + 5}L12 ${y}l6 5"/>`;
+  return `<svg class="close-cell-icon" viewBox="0 0 24 18" aria-hidden="true" focusable="false">` +
+    (all ? chevron(3) + chevron(9) : chevron(6)) + `</svg>`;
+}
+
+function closeCellButton(title, all, onClick, extraClass) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'column-header-btn close-cell-btn' + (extraClass ? ' ' + extraClass : '');
+  btn.innerHTML = closeCellIcon(all);
+  btn.title = title;
+  btn.setAttribute('aria-label', title);
+  btn.addEventListener('click', onClick);
+  return btn;
 }
 
 /* BARNESKOLEMATTE: kartleggingsprøven er én knapp som kopierer
@@ -6298,6 +6562,7 @@ function createCellBox(box, progress) {
   const el = document.createElement('button');
   el.type = 'button';
   el.className = 'cell-box';
+  el.dataset.cellKey = cellKey(box.stage, box.topic); // til overgangen (animateCellChange)
   el.style.left = (LAYOUT.padding + box.x) + 'px';
   el.style.top = (LAYOUT.padding + itemTop(box)) + 'px';
   el.style.width = LAYOUT.cellBoxWidth + 'px';
@@ -6862,37 +7127,6 @@ function renderDetail(node) {
      dette repoet nettopp har ryddet vekk. Merkelappen i meta-raden over
      er klikkbar og åpner vinduet på riktig avsnitt. */
 
-  if (ancestors.length) {
-    const h3 = document.createElement('div');
-    h3.className = 'badge-type';
-    h3.style.marginBottom = '0.4rem';
-    h3.textContent = t('detail.prereqs');
-    inner.appendChild(h3);
-    const ul = document.createElement('ul');
-    ul.className = 'prereq-list';
-    ancestors.forEach(a => {
-      const li = document.createElement('li');
-      const aMastered = isNodeMastered(a, progress);
-      li.className = 'prereq-item' + (aMastered ? ' prereq-item-done' : '');
-      const check = document.createElement('span');
-      check.className = 'prereq-check';
-      check.textContent = aMastered ? '✓' : '○';
-      check.title = aMastered ? t('status.mastered') : t('status.notMastered');
-      li.appendChild(check);
-      const link = document.createElement('button');
-      link.type = 'button';
-      link.className = 'prereq-link';
-      link.textContent = a.name;
-      link.addEventListener('click', () => {
-        openDetail(a.id);
-        scrollNodeIntoView(a.id);
-      });
-      li.appendChild(link);
-      ul.appendChild(li);
-    });
-    inner.appendChild(ul);
-  }
-
   const actions = document.createElement('div');
   actions.className = 'instruction-actions';
 
@@ -6930,6 +7164,40 @@ function renderDetail(node) {
       textarea.select();
     });
   });
+
+  /* Forutsetningene står UNDER instruksjonsknappene (fra 0.45.1), etter
+     Vidars beskjed: i trær med mange forutsetninger måtte man ellers rulle
+     langt for å komme til «Kopier instruksjonen». */
+  if (ancestors.length) {
+    const h3 = document.createElement('div');
+    h3.className = 'badge-type';
+    h3.style.margin = '1.4rem 0 0.4rem';
+    h3.textContent = t('detail.prereqs');
+    inner.appendChild(h3);
+    const ul = document.createElement('ul');
+    ul.className = 'prereq-list';
+    ancestors.forEach(a => {
+      const li = document.createElement('li');
+      const aMastered = isNodeMastered(a, progress);
+      li.className = 'prereq-item' + (aMastered ? ' prereq-item-done' : '');
+      const check = document.createElement('span');
+      check.className = 'prereq-check';
+      check.textContent = aMastered ? '✓' : '○';
+      check.title = aMastered ? t('status.mastered') : t('status.notMastered');
+      li.appendChild(check);
+      const link = document.createElement('button');
+      link.type = 'button';
+      link.className = 'prereq-link';
+      link.textContent = a.name;
+      link.addEventListener('click', () => {
+        openDetail(a.id);
+        scrollNodeIntoView(a.id);
+      });
+      li.appendChild(link);
+      ul.appendChild(li);
+    });
+    inner.appendChild(ul);
+  }
 
   /* Én overskrift per gruppe, i den rekkefølgen gruppene først står i
      fila. En rad uten gruppe havner under «Ressurser». */

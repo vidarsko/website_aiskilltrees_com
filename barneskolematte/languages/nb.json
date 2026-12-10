@@ -85,7 +85,7 @@
         },
         {
           "heading": "Trinn",
-          "body": "Treet er delt i trinn, og hvert tema på et trinn er en lukket boks. Trykk på boksen for å åpne den, og på «Lukk» øverst i trinnet for å lukke den. Trinnene står i kolonnen til venstre, som står fast når du ruller sidelengs. Der kan du merke eller fjerne merkene for alt på trinnet, og under hvert trinn kopierer «Kartleggingsprøve» en KI-instruks for en prøve med 10 oppgaver på alt til og med trinnet.",
+          "body": "Treet er delt i trinn, og hvert tema på et trinn er en lukket boks. Trykk på boksen for å åpne den, og på knappen med pil opp over den for å lukke den. Trinnene står i kolonnen til venstre, som står fast når du ruller sidelengs. Der kan du merke eller fjerne merkene for alt på trinnet og lukke alle temaene på trinnet med den doble pila, og under hvert trinn kopierer «Kartleggingsprøve» en KI-instruks for en prøve med 10 oppgaver på alt til og med trinnet.",
           "figure": "stages"
         },
         {
@@ -321,6 +321,21 @@
         "export": "Dataeksport (CSV)",
         "credit": "Etter ledeteksten til Henning Vinjusveen Myhrehagen på skolesim.no."
       },
+      "diagnostic": {
+        "title": "Diagnostiske spørsmål",
+        "desc": "Flervalgsspørsmål der hvert galt svar avslører én bestemt misoppfatning, så hele klassen kan svare samtidig og du ser med en gang hva de tenker.",
+        "purposeLabel": "Bruk",
+        "prior": "Før: forkunnskaper",
+        "hinge": "Underveis i timen",
+        "exit": "Exit ticket",
+        "countLabel": "Antall spørsmål",
+        "formatLabel": "Form",
+        "text": "Tekst",
+        "workflowLabel": "Arbeidsform",
+        "build": "Lag med en gang",
+        "ask": "Spør meg først",
+        "credit": "Etter Craig Barton, How I Wish I'd Taught Maths (2018)."
+      },
       "less": "Mindre",
       "more": "Mer",
       "help": "Hver ressurs er en KI-instruks. Velg det du vil ha, trykk «Kopier instruksen» og lim den inn i en KI-chat, for eksempel ChatGPT eller Claude. Undervisningsopplegget blir en plan du kan lese fra mens du underviser. Minitreet og simuleringen blir en HTML-fil du lagrer, åpner i nettleseren og kan dele med elevene. Valgene lagres ikke.",
@@ -468,6 +483,7 @@
       "openCell": "Åpne «{topic}» på {n}. trinn",
       "closeCell": "▴ Lukk",
       "closeCellTitle": "Lukk «{topic}» på {n}. trinn",
+      "closeStage": "Lukk alle temaene på {n}. trinn",
       "cellCount": "{total} mål · {done} mestret",
       "markStage": "Marker alt på {n}. trinn som mestret",
       "clearStage": "Fjern mestret-merking for alt på {n}. trinn",
