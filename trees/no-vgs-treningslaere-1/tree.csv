@@ -1,0 +1,372 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Bevegelsesapparatet;Sirkulasjon og respirasjon;Energifrigjøring;Trening og treningsprinsipper;Treningsformer, treningsmetoder og øvelser;Oppvarming og treningens virkninger;Tester;Mål og analyse;Treningsplanlegging;Ernæring, restitusjon og livsstil;Idrettsskader;Kritisk vurdering av treningsinformasjon",,,
+,config,,title,Treningslære 1,,,
+,config,,description,"Kroppens bygning og funksjon, energifrigjøring, treningsprinsipper, treningsformer og tester, mål, analyser og treningsplaner, ernæring og restitusjon, idrettsskader og kritisk vurdering av treningsinformasjon — dekomponert i det elevene faktisk må kunne gjøre.",,,
+,config,,language,nb,,,
+,config,,subjectFamily,natural-sciences,,,
+,config,,storageKey,no-vgs-treningslaere-1-ferdighetstre-fullfort,,,
+,config,,features.motivation,true,,,
+,config,,slots.courseName,"treningslære 1, programfag i utdanningsprogram for idrettsfag (norsk videregående skole)",,,
+,config,,slots.motivationSubject,treningslære,,,
+,config,,slots.expressionFocus,"bruker «trening» og «fysisk aktivitet» om hverandre; skriver «kondisjon» eller «form» uten å si om det gjelder aerob utholdenhet, maksimalt oksygenopptak eller noe annet; oppgir intensitet som «hardt» eller «rolig» uten puls, sone eller opplevd anstrengelse; gir melkesyre skylden for stølhet; blander treningsform og treningsmetode; eller skriver om muskler og ledd uten å si hvilke",,,
+,config,,slots.courseSpecifics,"Eleven går på idrettsfag og har treningslære 1 som programfag over Vg1 og Vg2, med én standpunktkarakter. Eleven kan trekkes ut til en skriftlig eksamen, lokalt gitt, uten forberedelsesdel, så la eleven øve på å forklare og gjøre rede for med fagbegreper i egne ord. Hent eksemplene fra elevens egen idrett. Tall og anbefalinger kan endres; be eleven sjekke gjeldende tall hos riktig kilde, som Helsedirektoratet, Olympiatoppen, Antidoping Norge eller Store norske og Store medisinske leksikon. Du kan ikke se tester, øvelser eller trening, så praktiske noder hukes av først når eleven har gjort dem i virkeligheten; bruk samtalen til planlegging og etterarbeid.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,"Programfag, Vg1–Vg2 idrettsfag",,,
+,config,,curriculum,LK20,,,
+,config,,courseCode,IDR2026,,,
+,config,,country,NO,,,
+,config,,institution,vgs,,,
+,config,,division,vg2,,,
+,config,,subjectArea,physical-education,,,
+,config,,keywords,treningslære; idrettsfag; programfag; IDR02-03; IDR2025; IDR2026; anatomi; skjelett; muskler; nervesystemet; muskelarbeid; hjertet; sirkulasjon; respirasjon; maksimalt oksygenopptak; energifrigjøring; aerob; anaerob; ATP; laktat; melkesyre; treningsprinsipper; intensitetssoner; Olympiatoppen; utholdenhet; styrketrening; intervalltrening; hurtighet; bevegelighet; oppvarming; tester; arbeidskravsanalyse; kapasitetsanalyse; målsetting; treningsplan; periodisering; ernæring; restitusjon; søvn; idrettsskader; PRICE; kildekritikk; skriftlig eksamen,,,
+,config,,updated,2026-12-10,,,
+skjelettet,concept,Bevegelsesapparatet,Skjelettet,"Skjelettet: kroppens bærende rammeverk av 206 knokler, forbundet med ledd. Det gir kroppen form, beskytter indre organer, er feste for muskler, lagrer kalsium og lager blodceller i beinmargen.",,,
+skjelett-hoveddeler,fact,Bevegelsesapparatet,Skjelettets hoveddeler,"hodeskallen: beskytter hjernen
+ryggsøylen: virvlene fra nakken ned til korsbeinet
+brystkassen: ribbeina og brystbeinet
+skulderbuen: skulderbladene og kragebeina
+armen: overarmsbeinet, albuebeinet og spolebeinet
+bekkenet: hoftebeina og korsbeinet
+beinet: lårbeinet, kneskjellet, skinnebeinet og leggbeinet",skjelettet,,
+ledd,concept,Bevegelsesapparatet,Ledd,"Ledd: en forbindelse mellom to eller flere knokler.
+Ekte ledd: et bevegelig ledd der knokkelendene er dekket av leddbrusk, omgitt av en leddkapsel og har leddvæske mellom seg, som kneet og skulderen.
+Kuleledd: et ekte ledd som kan beveges i alle retninger, som skulderen og hofta.
+Hengselledd: et ekte ledd som bare kan bøyes og strekkes, som albuen.
+Leddbånd: seige bånd av bindevev som holder knoklene sammen og begrenser bevegelsen i leddet.",skjelettet,,
+leddbevegelser,concept,Bevegelsesapparatet,Bevegelser i ledd,"Fleksjon: bøying i et ledd, slik at vinkelen mellom knoklene blir mindre.
+Ekstensjon: strekking i et ledd, slik at vinkelen blir større.
+Abduksjon: å føre en kroppsdel ut fra kroppens midtlinje.
+Adduksjon: å føre en kroppsdel inn mot kroppens midtlinje.
+Rotasjon: å dreie en kroppsdel om sin egen lengdeakse.",ledd,,
+muskelvev,concept,Bevegelsesapparatet,Tre typer muskelvev,"Skjelettmuskulatur: tverrstripet muskulatur som fester seg til skjelettet og styres med viljen.
+Hjertemuskulatur: tverrstripet muskulatur i hjertet, som trekker seg sammen av seg selv.
+Glatt muskulatur: muskulatur i veggene i blodårer, tarm og andre indre organer, som ikke styres med viljen.",,,
+muskelbygning,concept,Bevegelsesapparatet,Muskelens oppbygning,"Sene: fast bindevev som fester muskelen til knokkelen.
+Muskelfiber: en lang muskelcelle; en muskel består av bunter av muskelfibre.
+Myofibriller: tynne tråder på langs inne i muskelfiberen, delt i små enheter (sarkomerer) som er det som trekker seg sammen.
+Aktin og myosin: proteintrådene i myofibrillene som glir inn mellom hverandre når muskelen trekker seg sammen.",muskelvev,,
+motorisk-enhet,concept,Bevegelsesapparatet,Nervesystemet og den motoriske enheten,"Sentralnervesystemet: hjernen og ryggmargen, som tar imot signaler fra kroppen og sender ut ordre til musklene.
+Det perifere nervesystemet: nervene utenfor hjernen og ryggmargen, med motoriske nerver som fører signaler ut til musklene og sensoriske nerver som fører signaler fra sanseorganer, muskler og ledd inn.
+Motorisk enhet: én motorisk nervecelle og alle muskelfibrene den styrer; alle fibrene i enheten trekker seg sammen samtidig.
+Rekruttering: at nervesystemet aktiverer flere motoriske enheter jo større kraft som trengs.",muskelbygning,,
+muskelkontraksjon,concept,Bevegelsesapparatet,Muskelkontraksjon,"Muskelkontraksjon: at muskelen utvikler kraft ved at myosin binder seg til aktintrådene og trekker dem inn mot midten av sarkomerene. Et nervesignal frigjør kalsium inne i muskelcellen, som gjør bindingen mulig, og energien kommer fra spalting av ATP.",motorisk-enhet;atp,,
+muskelfibertyper,concept,Bevegelsesapparatet,Muskelfibertyper,"Type I-fibre (langsomme fibre): muskelfibre som trekker seg sammen langsomt med liten kraft, har god blodforsyning og tåler langvarig arbeid.
+Type II-fibre (raske fibre): muskelfibre som trekker seg sammen raskt og kraftig, men blir fort slitne; de er særlig viktige for eksplosiv styrke og hurtighet.",muskelbygning,,
+muskelarbeidsformer,concept,Bevegelsesapparatet,"Konsentrisk, eksentrisk og isometrisk muskelarbeid","Konsentrisk muskelarbeid: muskelen forkortes mens den utvikler kraft, som i lårmusklene på vei opp i en knebøy.
+Eksentrisk muskelarbeid: muskelen forlenges mens den utvikler kraft og bremser bevegelsen, som i lårmusklene på vei ned i en knebøy.
+Isometrisk muskelarbeid: muskelen utvikler kraft uten at den endrer lengde og uten bevegelse i leddet, som i planken.",muskelkontraksjon,,
+agonist-antagonist,concept,Bevegelsesapparatet,"Agonist, antagonist og synergist","Agonist: muskelen som utfører en bevegelse.
+Antagonist: muskelen som virker motsatt vei over det samme leddet, og som slapper av eller bremser når agonisten arbeider.
+Synergist: en muskel som hjelper agonisten med bevegelsen.",leddbevegelser,,
+hovedmuskler,fact,Bevegelsesapparatet,Store muskler og hva de gjør,"firehodet lårmuskel (quadriceps): strekker kneet
+baksida av låret (hamstrings): bøyer kneet og strekker hofta
+store setemuskel (gluteus maximus): strekker hofta
+tohodet leggmuskel (gastrocnemius): strekker ankelen, som når man går på tå
+hoftebøyeren (iliopsoas): bøyer hofta
+store brystmuskel (pectoralis major): fører armen fram og inn mot kroppen
+den brede ryggmuskelen (latissimus dorsi): trekker armen ned og bakover
+deltamuskelen (deltoideus): løfter armen
+tohodet overarmsmuskel (biceps brachii): bøyer albuen
+trehodet overarmsmuskel (triceps brachii): strekker albuen
+rett bukmuskel (rectus abdominis): bøyer overkroppen framover
+ryggstrekkerne (erector spinae): strekker ryggen",leddbevegelser,,
+beskrive-bevegelsesapparatet,skill,Bevegelsesapparatet,"Beskrive bygningen og funksjonen til skjelett, muskler og nerver","beskrive hvordan skjelettet, leddene, musklene og nervesystemet er bygd opp, og hvilken oppgave hver del har når kroppen beveger seg.",skjelett-hoveddeler;ledd;muskelvev;muskelfibertyper;motorisk-enhet,,
+forklare-kontraksjon,skill,Bevegelsesapparatet,Forklare hvordan en muskel beveger skjelettet,"forklare hvordan et signal fra en motorisk nerve fører til at muskelfibrene trekker seg sammen, og hvordan muskelen via senen og leddet beveger skjelettet.",muskelkontraksjon;ledd,,
+analysere-muskelarbeid,skill,Bevegelsesapparatet,Analysere muskelarbeidet i en øvelse,"analysere en øvelse, som knebøy, armhevinger eller et sats, ved å dele den i faser og si hvilke ledd som beveger seg og hvordan, hvilke muskler som er agonister og antagonister, og om muskelarbeidet er konsentrisk, eksentrisk eller isometrisk i hver fase.",leddbevegelser;agonist-antagonist;muskelarbeidsformer;hovedmuskler,,"Gi én øvelse om gangen, gjerne fra elevens egen idrett, og be eleven dele den i faser før musklene navngis."
+hjertet,concept,Sirkulasjon og respirasjon,Hjertet,"Hjertet: en hul muskel som pumper blodet rundt i kroppen. Det er delt i en høyre og en venstre halvdel med hvert sitt forkammer og hjertekammer, til sammen fire kamre.",,,
+kretslop,concept,Sirkulasjon og respirasjon,Det store og det lille kretsløpet,"Det lille kretsløpet (lungekretsløpet): høyre hjertekammer pumper oksygenfattig blod til lungene, der det tar opp oksygen og avgir karbondioksid, og blodet går tilbake til venstre forkammer.
+Det store kretsløpet (kroppskretsløpet): venstre hjertekammer pumper oksygenrikt blod ut i hovedpulsåren og videre til alle organer, og oksygenfattig blod går tilbake til høyre forkammer.",hjertet;blodarer,,
+blodarer,concept,Sirkulasjon og respirasjon,"Arterier, kapillærer og vener","Arterie (pulsåre): blodåre som fører blod fra hjertet ut i kroppen.
+Kapillær (hårrørsåre): den tynneste blodåren, der oksygen, næringsstoffer og karbondioksid utveksles mellom blodet og cellene.
+Vene: blodåre som fører blod tilbake til hjertet.",,,
+blodet,concept,Sirkulasjon og respirasjon,Blodets oksygentransport,"Røde blodceller: blodcellene som frakter oksygen.
+Hemoglobin: et jernholdig protein i de røde blodcellene som binder oksygen; nesten alt oksygen i blodet fraktes bundet til hemoglobin.",,,
+puls,concept,Sirkulasjon og respirasjon,"Puls, hvilepuls og makspuls","Puls (hjertefrekvens): antall hjerteslag per minutt.
+Hvilepuls: pulsen i fullstendig hvile, best målt om morgenen.
+Makspuls: den høyeste pulsen man kan nå ved maksimal innsats; den er individuell og synker med alderen.",hjertet,,
+minuttvolum,concept,Sirkulasjon og respirasjon,Slagvolum og minuttvolum,"Slagvolum: blodmengden venstre hjertekammer pumper ut ved hvert slag, normalt 60–100 milliliter hos voksne i hvile.
+Minuttvolum: blodmengden hjertet pumper ut per minutt, regnet som slagvolum × hjertefrekvens; hos voksne 5–8 liter i hvile og opptil 20–30 liter ved store anstrengelser.",puls,,
+luftveier-lunger,concept,Sirkulasjon og respirasjon,Luftveiene og lungene,"Luftveiene: nese og munn, svelget, luftrøret og bronkiene, som leder lufta ned i lungene.
+Alveoler (lungeblærer): små blærer ytterst i luftveiene, omgitt av kapillærer, der gassutvekslingen mellom lufta og blodet skjer.
+Diffusjon: at et stoff beveger seg fra der konsentrasjonen er høy til der den er lav; slik går oksygen fra alveolene over i blodet og karbondioksid motsatt vei.
+Lungeventilasjon: lufta som pustes inn og ut per minutt; den øker ved arbeid ved at man puster både dypere og oftere.",blodarer,,
+vo2maks,concept,Sirkulasjon og respirasjon,Maksimalt oksygenopptak,"Maksimalt oksygenopptak (VO₂maks): den største mengden oksygen kroppen kan ta opp og bruke per minutt, oppgitt i liter per minutt eller i milliliter per kilo kroppsvekt per minutt. Det avhenger mest av hvor mye blod hjertet kan pumpe, og er et mål på evnen til å arbeide lenge med høy intensitet.",minuttvolum;blodet;luftveier-lunger,,
+oksygenets-vei,skill,Sirkulasjon og respirasjon,Forklare oksygenets vei fra lufta til muskelen,"forklare veien oksygenet tar fra lufta gjennom luftveiene, over i blodet i lungene, via hjertet og arteriene til kapillærene i en arbeidende muskel, og hvordan karbondioksid går tilbake og pustes ut.",kretslop;blodet;luftveier-lunger,,
+beregne-minuttvolum,skill,Sirkulasjon og respirasjon,Beregne minuttvolum og slagvolum,"regne ut minuttvolumet fra slagvolum og puls, og regne ut slagvolumet når minuttvolum og puls er kjent, med riktige enheter.",minuttvolum,,
+sirkulasjon-arbeid,skill,Sirkulasjon og respirasjon,Forklare hvordan sirkulasjon og respirasjon endres under arbeid,"forklare hvordan puls, slagvolum, minuttvolum, pust og blodstrømmen til musklene endres fra hvile til hardt arbeid, og hvorfor endringene trengs.",oksygenets-vei;minuttvolum,,
+atp,concept,Energifrigjøring,ATP,"ATP (adenosintrifosfat): cellenes energibærer. Når ATP spaltes til ADP og fosfat, frigjøres energi som blant annet musklene bruker når de trekker seg sammen. Muskelen har bare et lite lager av ATP, så nytt ATP må hele tiden lages.",,,
+glykogen-fett,concept,Energifrigjøring,Karbohydrat og fett som brensel,"Glykogen: lagringsformen for karbohydrat, i musklene og i leveren.
+Fett: lagret energi i fettvev og i muskelcellene, med et mye større lager enn glykogenet.
+Brensel og intensitet: jo høyere intensiteten er, desto større del av energien kommer fra karbohydrat; ved lav intensitet bidrar fett mer.",,,
+aerob-anaerob,concept,Energifrigjøring,Aerob og anaerob energifrigjøring,"Aerob energifrigjøring: nytt ATP lages ved at karbohydrat og fett brytes ned med oksygen i mitokondriene, cellenes energiverk, og karbondioksid og vann dannes. Den kan gi energi lenge, men ikke så raskt.
+Anaerob energifrigjøring: nytt ATP lages uten oksygen, fra kreatinfosfat eller ved at karbohydrat brytes ned til laktat. Den gir energi raskt, men bare i kort tid.",atp;glykogen-fett,,
+kreatinfosfat,concept,Energifrigjøring,Kreatinfosfat,"Kreatinfosfat: en energirik forbindelse lagret i muskelcellene, som raskt og uten oksygen gjør ADP om til ATP igjen. Lageret holder bare til om lag ti sekunder med maksimalt arbeid.",atp,,
+laktat,concept,Energifrigjøring,"Melkesyre, laktat og stølhet","Laktat (melkesyre): stoffet som dannes når karbohydrat brytes ned anaerobt. Ved hardt arbeid lages det mer laktat enn musklene rekker å fjerne, så det hoper seg opp. Laktat er ikke et avfallsstoff; det forbrennes som brensel, og nivået er raskt normalt igjen etter arbeidet.
+Stølhet: ømhet og stivhet i musklene etter hardt eller uvant arbeid, særlig eksentrisk, som er verst etter om lag 24–48 timer. Den skyldes små rifter i muskelfibrene, ikke melkesyre.",aerob-anaerob;muskelarbeidsformer,,
+anaerob-terskel,concept,Energifrigjøring,Anaerob terskel,"Anaerob terskel: den høyeste intensiteten der laktatet blir fjernet like fort som det lages i musklene. Over terskelen hoper laktatet seg opp, og arbeidet kan ikke holdes lenge.",laktat,,
+energisystemer-samspill,concept,Energifrigjøring,Samspillet mellom energisystemene,"Samspillet: alle måtene å lage ATP på er i gang samtidig, men hvilken som gir mest energi, avhenger av hvor hardt og hvor lenge man arbeider.
+Kortvarig, maksimalt arbeid: de første sekundene kommer energien mest fra kreatinfosfat, og i en 100-meter er om lag 95 prosent av energien anaerob.
+Langvarig arbeid: jo lengre arbeidet varer, desto mer av energien kommer aerobt; i et timelangt løp er om lag 95 prosent aerob.",kreatinfosfat;laktat,,
+beskrive-energifrigjoring,skill,Energifrigjøring,Beskrive aerob og anaerob energifrigjøring,"beskrive hvordan musklene lager nytt ATP aerobt og anaerobt, hva som brukes som brensel, hva som dannes, og hvor raskt og hvor lenge hver måte kan levere energi.",aerob-anaerob;kreatinfosfat;laktat,,
+energi-i-aktivitet,skill,Energifrigjøring,Vurdere hvilken energifrigjøring en aktivitet bruker,"vurdere om energien i en øvelse eller idrett, som en 100-meter, en håndballkamp eller et langrennsløp, mest kommer aerobt eller anaerobt, ut fra hvor hard og hvor lang innsatsen er og om den har pauser.",energisystemer-samspill;beskrive-energifrigjoring,,
+trening,concept,Trening og treningsprinsipper,Fysisk aktivitet og trening,"Fysisk aktivitet: all kroppslig bevegelse som skyldes at musklene arbeider, og som øker energiforbruket.
+Trening: planlagt, systematisk og regelmessig belastning av kroppen over tid for å bedre de fysiske, koordinative, psykiske eller sosiale forutsetningene for å prestere eller for helsen.",,,
+fysiske-egenskaper,concept,Trening og treningsprinsipper,Fysiske egenskaper,"Utholdenhet: evnen til å utføre muskelarbeid over tid.
+Styrke: evnen til å utvikle kraft med musklene.
+Hurtighet: evnen til å utføre en bevegelse eller forflytte seg så raskt som mulig.
+Bevegelighet: hvor langt et ledd eller en kjede av ledd kan beveges.
+Koordinasjon: evnen til å få muskler og kroppsdeler til å samarbeide i riktig rekkefølge, til rett tid og med passe kraft.",trening,,
+belastning,concept,Trening og treningsprinsipper,Belastning og intensitet,"Belastning: hvor mye trening kroppen utsettes for, bestemt av intensitet, varighet og hyppighet.
+Intensitet: hvor hardt man arbeider i øyeblikket, målt som fart, motstand, puls eller opplevd anstrengelse.
+Ytre belastning: det man faktisk gjør, som distanse, tid, fart og kilo.
+Indre belastning: hvordan kroppen reagerer på det, som puls og opplevd anstrengelse.",trening,,
+superkompensasjon,concept,Trening og treningsprinsipper,Restitusjon og superkompensasjon,"Restitusjon: hvilen etter belastning, der kroppen fyller opp energilagrene og reparerer små skader.
+Superkompensasjon: at kroppen etter en belastning og nok hvile bygger seg opp til et litt høyere nivå enn før.
+Overtrening: vedvarende tretthet og fall i prestasjon når belastningen over lang tid er større enn restitusjonen.",belastning,,
+treningsprinsipper,concept,Trening og treningsprinsipper,Treningsprinsippene,"Belastning og tilpasning: kroppen tilpasser seg bare når den belastes mer enn den er vant til og får hvile etterpå.
+Progresjon: belastningen økes gradvis etter hvert som kroppen tilpasser seg.
+Spesifisitet: man blir best på det man faktisk trener, så treningen må ligne det man vil bli god i.
+Variasjon: ulike øvelser, metoder og belastninger hindrer stillstand, ensidig slitasje og kjedsomhet.
+Individualitet: den samme treningen virker ulikt på ulike personer.
+Kontinuitet og reversibilitet: jevn trening over tid gir mest, og det man har bygd opp, går gradvis tapt når man slutter.
+Restitusjon: kroppen trenger hvile mellom belastningene for å bygge seg opp.
+Kontroll: treningen og utviklingen følges med tester og treningsdagbok, slik at treningen kan justeres.",superkompensasjon,,
+intensitetssoner,fact,Trening og treningsprinsipper,Olympiatoppens intensitetssoner,"I-1, veldig lett: om lag 55–72 % av makspuls
+I-2, nokså lett: om lag 72–82 % av makspuls
+I-3, behagelig anstrengende: om lag 82–87 % av makspuls
+I-4, anstrengende: om lag 87–92 % av makspuls
+I-5, veldig anstrengende: om lag 92–100 % av makspuls
+I-6 til I-8: anaerob trening og maksimal innsats, der pulsen ikke brukes til å styre intensiteten",puls;belastning,,
+borg,concept,Trening og treningsprinsipper,Opplevd anstrengelse,"Borgs skala: en skala fra 6 til 20 der man angir hvor anstrengende arbeidet kjennes, fra 6 (ingen anstrengelse) til 20 (maksimal anstrengelse). Den brukes når pulsen ikke kan måles, eller sammen med pulsen.",belastning,,
+beregne-pulssoner,skill,Trening og treningsprinsipper,Beregne pulssoner fra makspuls,"regne ut pulsområdet for hver intensitetssone fra en kjent makspuls, og avgjøre hvilken sone en gitt puls ligger i.",intensitetssoner,,
+styre-intensitet,skill,Trening og treningsprinsipper,Styre intensiteten i en økt,"styre intensiteten i en utholdenhetsøkt med puls, opplevd anstrengelse og pust, og forklare hvorfor pulsen kan avvike fra det man kjenner, som ved varme, sykdom, dårlig søvn eller i starten av et drag.",beregne-pulssoner;borg,,"Du kan ikke se eleven. La eleven gjennomføre økta med pulsklokke eller pulstelling først, og bruk samtalen til å sammenligne planlagt sone, målt puls og opplevd anstrengelse."
+gjore-rede-prinsipper,skill,Trening og treningsprinsipper,Gjøre rede for treningsprinsippene,"gjøre rede for hvert av treningsprinsippene med et eksempel fra egen idrett, og vise hva som skjer når et av dem brytes, som ved for rask progresjon eller for lite variasjon.",treningsprinsipper,,
+form-metode,concept,"Treningsformer, treningsmetoder og øvelser","Treningsform, treningsmetode og øvelse","Treningsform: hva slags trening man driver, ut fra hvilken egenskap som skal utvikles, som utholdenhetstrening, styrketrening, hurtighetstrening eller bevegelighetstrening.
+Treningsmetode: hvordan treningen innen en treningsform gjennomføres, som langkjøring eller intervalltrening i utholdenhetstrening.
+Øvelse: den konkrete bevegelsen som utføres, som knebøy eller løp i motbakke.",fysiske-egenskaper,,
+utholdenhet,concept,"Treningsformer, treningsmetoder og øvelser",Aerob og anaerob utholdenhet,"Aerob utholdenhet: evnen til å utføre langvarig arbeid med relativt høy intensitet, der musklene får nok oksygen.
+Anaerob utholdenhet: evnen til å utføre kortvarig arbeid med svært høy intensitet, der oksygentilførselen ikke dekker energibehovet, så mye av energien frigjøres anaerobt.",aerob-anaerob;fysiske-egenskaper,,
+utholdenhetsmetoder,concept,"Treningsformer, treningsmetoder og øvelser",Metoder i utholdenhetstrening,"Langkjøring (kontinuerlig trening): jevn innsats uten pauser over lang tid, oftest med lav til moderat intensitet.
+Terskeltrening: drag eller jevn innsats med intensitet rundt den anaerobe terskelen.
+Langintervaller: drag på om lag 2–8 minutter med høy intensitet og pauser mellom, som 4 × 4 minutter.
+Kortintervaller: korte drag på om lag 20 sekunder til 1 minutt med korte pauser, som 30/30.
+Fartslek: lekpreget veksling mellom rolig og raskt tempo etter terreng og dagsform.",utholdenhet;anaerob-terskel,,
+styrkeformer,concept,"Treningsformer, treningsmetoder og øvelser",Styrkeformer,"Maksimal styrke: den største kraften en muskel eller muskelgruppe kan utvikle.
+Eksplosiv styrke: evnen til å utvikle stor kraft på kort tid, som i hopp, kast og spurt.
+Muskulær utholdenhet: evnen til å utvikle en gitt kraft mange ganger.",fysiske-egenskaper,,
+rm,concept,"Treningsformer, treningsmetoder og øvelser",Repetisjonsmaksimum,"Repetisjonsmaksimum (RM): det største antallet repetisjoner man klarer med en gitt motstand; 1 RM er den tyngste vekten man klarer én gang, og 10 RM den man klarer nøyaktig ti ganger.
+Serie: et antall repetisjoner utført etter hverandre uten pause.",styrkeformer,,
+rm-soner,fact,"Treningsformer, treningsmetoder og øvelser",Belastning for ulike styrkemål,"maksimal styrke: 1–5 RM, med pauser på 3 minutter eller mer
+muskelvekst: 6–12 RM
+muskulær utholdenhet: 20 RM eller flere, med pauser på 0–2 minutter
+eksplosiv styrke: lett motstand, om lag 30–50 % av 1 RM, løftet så raskt som mulig",rm,,
+hurtighet,concept,"Treningsformer, treningsmetoder og øvelser",Hurtighet og hurtighetstrening,"Reaksjonshurtighet: hvor raskt man setter kroppen i bevegelse etter et signal.
+Akselerasjon: hvor raskt man øker farten.
+Maksimal hurtighet: den høyeste farten man kan oppnå; de fleste idrettsutøvere bruker 30–40 meter på å nå toppfarten.
+Hurtighetstrening: korte drag med maksimal innsats, utført uthvilt og med lange pauser, slik at hvert drag blir så raskt som mulig.",fysiske-egenskaper,,
+bevegelighet,concept,"Treningsformer, treningsmetoder og øvelser",Bevegelighetstrening,"Aktiv bevegelighet: utslaget man får i et ledd med egen muskelkraft.
+Passiv bevegelighet: utslaget man får med ytre hjelp, som kroppsvekt eller en partner.
+Dynamisk tøying: kontrollerte bevegelser som gradvis øker utslaget, ofte brukt i oppvarmingen.
+Statisk tøying: å holde en strekk i ro, gjerne 30 sekunder eller mer.",fysiske-egenskaper;ledd,,
+ovelsestyper,concept,"Treningsformer, treningsmetoder og øvelser",Generelle og spesifikke øvelser,"Generell øvelse: en øvelse som utvikler en egenskap bredt uten å ligne bevegelsene i idretten, som knebøy for en fotballspiller.
+Spesifikk øvelse: en øvelse som ligner bevegelsene, farten og muskelarbeidet i idretten, som raske retningsendringer for en fotballspiller.
+Flerleddsøvelse: en øvelse der flere ledd og store muskelgrupper arbeider sammen, som knebøy og markløft.",form-metode,,
+forklare-utholdenhetsmetoder,skill,"Treningsformer, treningsmetoder og øvelser",Forklare metoder for utholdenhetstrening,"forklare hvordan langkjøring, terskeltrening, langintervaller og kortintervaller gjennomføres, hvilke intensitetssoner de ligger i, og hva de utvikler.",utholdenhetsmetoder;intensitetssoner,,
+styrkeokt,skill,"Treningsformer, treningsmetoder og øvelser",Sette opp en styrkeøkt for et mål,"sette opp en styrkeøkt med øvelser, belastning i RM, repetisjoner, serier og pauser som passer et bestemt mål, som maksimal styrke eller muskulær utholdenhet, og begrunne valgene.",rm-soner;ovelsestyper;hovedmuskler,,
+utfore-styrkeovelser,skill,"Treningsformer, treningsmetoder og øvelser",Utføre grunnleggende styrkeøvelser med god teknikk,"utføre grunnleggende styrkeøvelser, som knebøy, utfall, markløft, roing og press, med god teknikk og kontrollert belastning, og rette egne feil ut fra filmopptak eller tilbakemelding.",ovelsestyper;analysere-muskelarbeid,,"Du kan ikke se eleven. La eleven beskrive hva som skjer i hver fase av løftet, eller hva et filmopptak viser, og hjelp eleven å vite hva de skal se etter. Noden hukes av etter øving i treningsrommet, gjerne med lærer eller trener til stede."
+velge-metode,skill,"Treningsformer, treningsmetoder og øvelser",Velge treningsform og metode for et mål,"velge treningsform, treningsmetode og øvelser som passer et konkret mål i egen idrett, og begrunne valget med treningsprinsippene.",forklare-utholdenhetsmetoder;styrkeokt;hurtighet;bevegelighet;treningsprinsipper,,
+oppvarming,concept,Oppvarming og treningens virkninger,Oppvarming,"Generell oppvarming: rolig aktivitet med store muskelgrupper som gradvis øker puls og kroppstemperatur.
+Spesifikk oppvarming: bevegelser som ligner dem som kommer i hoveddelen eller konkurransen, med gradvis økende fart og kraft.",,,
+oppvarming-virkninger,concept,Oppvarming og treningens virkninger,Virkninger av oppvarming,"Fysiske virkninger: varmere muskler arbeider raskere og mer kraftfullt, hemoglobinet avgir oksygen lettere, og puls, pust og blodstrøm til musklene er allerede økt når hoveddelen starter.
+Psykiske virkninger: bedre konsentrasjon, et passe spenningsnivå og tid til å forberede seg mentalt på oppgaven.",oppvarming;blodet,,
+tilpasning-utholdenhet,concept,Oppvarming og treningens virkninger,Tilpasning til utholdenhetstrening,"Tilpasning til utholdenhetstrening: hjertet pumper mer blod per slag, slik at hvilepulsen blir lavere, musklene får flere kapillærer og mitokondrier, og det maksimale oksygenopptaket øker.",minuttvolum;vo2maks;superkompensasjon,,
+tilpasning-styrke,concept,Oppvarming og treningens virkninger,Tilpasning til styrketrening,"Nevral tilpasning: nervesystemet lærer å rekruttere flere motoriske enheter og samordne musklene bedre; dette gir mye av framgangen tidlig i en treningsperiode.
+Muskelvekst (hypertrofi): at muskelfibrene blir tykkere, slik at muskelens tverrsnitt og maksimale styrke øker.",motorisk-enhet;superkompensasjon,,
+psykiske-virkninger,concept,Oppvarming og treningens virkninger,Psykiske virkninger av trening,"Psykisk helseeffekt: at fysisk aktivitet kan gi bedre humør, bedre søvn, mindre stress og uro og bedre konsentrasjon.
+Mestringsfølelse: opplevelsen av å klare noe man har jobbet for, som styrker troen på egne evner.",,,
+lage-oppvarming,skill,Oppvarming og treningens virkninger,Lage og lede en oppvarming for egen idrett,"lage en oppvarming for en økt eller konkurranse i egen idrett med en generell og en spesifikk del og gradvis økende intensitet, og lede den for andre.",oppvarming-virkninger,,Du kan ikke se eleven. Hjelp eleven å planlegge oppvarmingen og begrunne rekkefølgen. Noden hukes av når eleven har ledet oppvarmingen i praksis.
+forklare-virkninger,skill,Oppvarming og treningens virkninger,Forklare hvordan oppvarming og trening påvirker kroppen,"forklare hvordan oppvarming og ulike treningsformer påvirker kroppen fysisk og psykisk, både i selve økta og som tilpasning over uker og måneder.",oppvarming-virkninger;tilpasning-utholdenhet;tilpasning-styrke;psykiske-virkninger;form-metode,,
+fysisk-test,concept,Tester,Fysisk test,"Fysisk test: en standardisert måling av en fysisk egenskap, som utholdenhet, styrke, hurtighet eller bevegelighet.
+Standardisering: at testen gjennomføres likt hver gang, med samme oppvarming, underlag, utstyr, tidspunkt og regler, slik at resultatene kan sammenlignes.
+Testprotokoll: den skrevne beskrivelsen av hvordan testen skal gjennomføres og resultatet registreres.",fysiske-egenskaper,,
+validitet-reliabilitet,concept,Tester,Validitet og reliabilitet,"Validitet: om testen måler det den er ment å måle, som om en løpetest sier noe om utholdenheten til en svømmer.
+Reliabilitet: om testen gir samme resultat når den gjentas under like forhold; høy reliabilitet er nødvendig, men ikke nok, for høy validitet.",fysisk-test,,
+vanlige-tester,fact,Tester,Vanlige tester og hva de måler,"Coopers test, lengst mulig løping på 12 minutter: aerob utholdenhet
+beep-test, løping fram og tilbake på 20 meter i stadig høyere fart: aerob utholdenhet
+1 RM i knebøy eller benkpress: maksimal styrke
+svikthopp, hopp rett opp med nedsvikt: eksplosiv styrke i beina
+stille lengde: eksplosiv styrke i beina
+flest mulig armhevinger: muskulær utholdenhet i armer og overkropp
+30 meter sprint: akselerasjon og hurtighet
+sitt og strekk (sit and reach): bevegelighet i baksida av lårene og korsryggen",fysisk-test,,
+beskrive-test,skill,Tester,Beskrive en test,"beskrive en test innen en treningsform med formål, utstyr, oppvarming, gjennomføring, registrering av resultatet og de viktigste feilkildene.",vanlige-tester;validitet-reliabilitet,,
+gjennomfore-test,skill,Tester,Gjennomføre en test etter en testprotokoll,"gjennomføre en fysisk test, som utøver eller testleder, etter en skrevet testprotokoll, og registrere resultatet sammen med forhold som kan ha påvirket det, som dagsform, vær og underlag.",beskrive-test;oppvarming,,Du kan ikke se eleven. Hjelp eleven å lage eller lese testprotokollen før testen og å vurdere resultatet etterpå. Noden hukes av når testen er gjennomført i praksis.
+tolke-testresultater,skill,Tester,Tolke testresultater over tid,"sammenligne testresultater fra flere tidspunkter, vurdere om endringen er reell eller kan skyldes feilkilder, og knytte den til treningen som er gjort.",gjennomfore-test,,
+prestasjonsfaktorer,concept,Mål og analyse,Prestasjonsfaktorer,"Prestasjonsfaktorer: det en prestasjon i idrett bygger på, delt i fysiske faktorer (som utholdenhet og styrke), tekniske faktorer (hvor godt bevegelsene utføres), taktiske faktorer (hvilke valg utøveren tar), psykiske faktorer (som motivasjon, konsentrasjon og selvtillit) og sosiale faktorer (som samspill og støtte fra lag, trener og familie).",fysiske-egenskaper,,
+arbeidskravsanalyse,concept,Mål og analyse,Arbeidskravsanalyse,"Arbeidskravsanalyse: en beskrivelse av hva en idrett eller øvelse krever av utøveren for å prestere på et bestemt nivå: hvilke fysiske egenskaper, energisystemer og muskelgrupper som brukes, og hvilke tekniske, taktiske, psykiske og sosiale krav som stilles.",,,
+kapasitetsanalyse,concept,Mål og analyse,Kapasitetsanalyse,"Kapasitetsanalyse: en kartlegging av hvor god utøveren selv er på hvert av kravene i arbeidskravsanalysen, bygd på tester, treningsdagbok, resultater og egen og trenerens vurdering, slik at sterke og svake sider kommer fram.",arbeidskravsanalyse,,
+maltyper,concept,Mål og analyse,"Resultatmål, prestasjonsmål og prosessmål","Resultatmål: et mål om plassering eller utfall i forhold til andre, som å vinne kretsmesterskapet.
+Prestasjonsmål: et mål om egen prestasjon, uavhengig av andre, som å løpe 3000 meter på under 11 minutter.
+Prosessmål: et mål om det man skal gjøre for å komme dit, som å gjennomføre to intervalløkter i uka.",,,
+gode-mal,concept,Mål og analyse,Gode mål,"SMART-mål: et mål som er spesifikt, målbart, attraktivt, realistisk og tidsbestemt, slik at man i ettertid kan avgjøre om det er nådd.
+Hovedmål og delmål: hovedmålet er det langsiktige målet, og delmålene er etappemål på veien, som viser om man er i rute.",maltyper,,
+beskrive-arbeidskrav,skill,Mål og analyse,Beskrive en arbeidskravsanalyse for en idrett,"beskrive en arbeidskravsanalyse for en idrett eller en spillerposisjon, med de fysiske, tekniske, taktiske, psykiske og sosiale kravene og hvilken energifrigjøring og hvilke muskelgrupper som er viktigst.",arbeidskravsanalyse;prestasjonsfaktorer;energi-i-aktivitet;analysere-muskelarbeid,,
+beskrive-kapasitet,skill,Mål og analyse,Beskrive en kapasitetsanalyse av seg selv,"beskrive en kapasitetsanalyse av seg selv i egen idrett, med sterke og svake sider på hvert av kravene og hva vurderingen bygger på.",kapasitetsanalyse;beskrive-arbeidskrav;tolke-testresultater,,
+sette-mal,skill,Mål og analyse,Sette mål for egen prestasjonsutvikling,"sette seg resultat-, prestasjons- og prosessmål for egen prestasjonsutvikling, med hovedmål og delmål som er målbare og tidsbestemte, og begrunne dem ut fra hva kapasitetsanalysen viser at bør utvikles.",gode-mal;beskrive-kapasitet,,"Ikke sett målene for eleven. Spør hva eleven vil oppnå, og utfordre mål som ikke er målbare, ikke har en frist eller ikke henger sammen med kapasitetsanalysen."
+plannivaer,concept,Treningsplanlegging,"Øktplan, ukeplan og periodeplan","Øktplan: plan for én treningsøkt med mål, oppvarming, hoveddel og avslutning.
+Ukeplan: plan for øktene i én uke, med fordeling av harde og rolige økter og hviledager.
+Periodeplan: plan for flere uker eller måneder, med mål og hovedinnhold for perioden.
+Årsplan: oversikt over hele treningsåret med perioder og viktige konkurranser.",,,
+periodisering,concept,Treningsplanlegging,Periodisering,"Periodisering: å dele treningsåret inn i perioder med ulik vekt, slik at formen er best når det gjelder.
+Forberedelsesperiode: periode med mye grunntrening og stor treningsmengde.
+Konkurranseperiode: periode med konkurranser, mer spesifikk trening og mindre mengde.
+Overgangsperiode: en rolig periode med hvile og variert aktivitet etter sesongen.",plannivaer,,
+treningsdagbok,concept,Treningsplanlegging,Treningsdagbok,"Treningsdagbok: en løpende oversikt over gjennomførte økter med innhold, varighet, intensitet og hvordan kropp og humør var, som gjør det mulig å se sammenhengen mellom treningen og utviklingen.",,,
+lage-oktplan,skill,Treningsplanlegging,Lage en øktplan,"lage en øktplan med mål for økta, oppvarming, hoveddel med øvelser, intensitet og varighet eller repetisjoner, og avslutning, som passer målet og treningsprinsippene.",plannivaer;velge-metode;lage-oppvarming,,
+lage-ukeplan,skill,Treningsplanlegging,Lage en ukeplan,"lage en ukeplan som fordeler harde og rolige økter, ulike treningsformer og hvile slik at restitusjonen blir god nok, og som tar hensyn til skole og annen belastning.",lage-oktplan;superkompensasjon,,
+lage-periodeplan,skill,Treningsplanlegging,Lage en periodeplan,"lage en periodeplan over flere uker med mål, hovedinnhold og progresjon, lettere uker innimellom og tester som viser om planen virker.",lage-ukeplan;periodisering;sette-mal,,
+reflektere-planer,skill,Treningsplanlegging,Reflektere over betydningen av treningsplaner,"reflektere over hvorfor økt-, uke- og periodeplaner har betydning for prestasjonsutvikling og for å unngå skader og overtrening, og vurdere og justere en gjennomført plan ut fra treningsdagboka.",lage-periodeplan;treningsdagbok,,"Be eleven ta med en plan eleven har fulgt og notater fra treningsdagboka, og spør hva som gikk som planlagt, hva som ikke gjorde det, og hvorfor."
+naeringsstoffer,concept,"Ernæring, restitusjon og livsstil",Næringsstoffene,"Karbohydrat: den viktigste energikilden ved hard trening, fra matvarer som brød, korn, poteter, ris og frukt.
+Fett: energikilde med mye energi per gram, som betyr mest ved rolig og langvarig arbeid.
+Protein: byggestoff for muskler og annet vev; behovet hos idrettsutøvere dekkes vanligvis av et variert kosthold.
+Vitaminer og mineraler: stoffer kroppen trenger i små mengder, som jern til hemoglobinet.",glykogen-fett,,
+energiinnhold,fact,"Ernæring, restitusjon og livsstil",Energi i næringsstoffene,"karbohydrat: 17 kJ (4 kcal) per gram
+protein: 17 kJ (4 kcal) per gram
+fett: 38 kJ (9 kcal) per gram
+alkohol: 29 kJ (7 kcal) per gram",naeringsstoffer,,
+energibalanse,concept,"Ernæring, restitusjon og livsstil",Energibalanse og energimangel,"Energibalanse: at energien man får i seg gjennom maten, er like stor som energien kroppen bruker, slik at kroppsvekten holder seg stabil.
+Relativ energimangel (RED-S): at en utøver over tid får i seg for lite energi i forhold til treningsmengden, noe som kan svekke helse og prestasjon, med følger som flere skader, svakere skjelett og forstyrret menstruasjon.",naeringsstoffer,,
+maltidsrytme,concept,"Ernæring, restitusjon og livsstil","Mat før, under og etter trening","Før konkurranse: det bør vanligvis gå 2–3 timer fra et måltid til konkurransen starter.
+Under langvarig innsats: varer en hard konkurranse mer enn om lag én time, bør man få i seg karbohydrat underveis.
+Etter trening: mat med karbohydrat og protein bidrar til å fylle opp glykogenlagrene og bygge opp musklene igjen.",naeringsstoffer,,
+vaeske,concept,"Ernæring, restitusjon og livsstil",Væskebalanse,"Væskebalanse: balansen mellom vannet kroppen får i seg, og vannet den taper, blant annet gjennom svette og urin.
+Dehydrering: at kroppen har tapt mer vann enn den har fått i seg; ved trening svekker det prestasjonen, og ved store tap også helsen.",,,
+sovn,concept,"Ernæring, restitusjon og livsstil",Søvn,"Søvn: den viktigste delen av restitusjonen, der kroppen blant annet sparer energi, styrker immunforsvaret og bearbeider det man har lært. Voksne trenger vanligvis sju til åtte timer per natt, og barn og unge mer.",,,
+levevaner,concept,"Ernæring, restitusjon og livsstil",Livsstil og levevaner,"Levevane: noe man gjør jevnlig som påvirker helsen, som fysisk aktivitet, kosthold, søvn, rus og skjermbruk.
+Livsstil: summen av levevanene, som over tid påvirker både helse og prestasjonsutvikling.",,,
+ernaering-prestasjon,skill,"Ernæring, restitusjon og livsstil",Gjøre rede for hvordan ernæring påvirker helse og prestasjon,"gjøre rede for hvordan energiinntak, næringsstoffer, måltidsrytme og væske påvirker treningen, restitusjonen og helsen til en idrettsutøver.",energibalanse;maltidsrytme;vaeske,,
+planlegge-kosthold,skill,"Ernæring, restitusjon og livsstil",Planlegge måltidene for en treningsdag,"planlegge måltidene for en dag med trening eller konkurranse, med tidspunkt og innhold før og etter økta, og begrunne valgene.",maltidsrytme;energiinnhold,,"Ikke spør eleven om egen vekt eller hva eleven spiser til vanlig. Arbeid med en oppdiktet utøver eller en typisk treningsdag, og henvis til helsesykepleier hvis eleven selv forteller om noe som tyder på at hen har det vanskelig med mat."
+restitusjon-livsstil,skill,"Ernæring, restitusjon og livsstil",Gjøre rede for hvordan restitusjon og livsstil påvirker utviklingen,"gjøre rede for hvordan søvn, hvile, belastning utenom treningen og levevaner som alkohol, røyk og skjermbruk påvirker helse og prestasjonsutvikling, med eksempler fra en utøvers hverdag.",sovn;levevaner;superkompensasjon,,
+akutt-belastningsskade,concept,Idrettsskader,Akutt skade og belastningsskade,"Akutt skade: en skade som oppstår plutselig ved et støt, et fall eller en vridning, som en ankelforstuing eller et hamstringstrekk.
+Belastningsskade: en skade som utvikler seg gradvis når en kroppsdel belastes ensidig og gjentatt over lang tid uten å rekke å hele seg, som en akillessenelidelse eller tennisalbue.",belastning,,
+bloetdelsskader,concept,Idrettsskader,Bløtdelsskader,"Bløtdelsskade: skade på muskler, sener, leddbånd eller annet bløtvev, den vanligste typen idrettsskade.
+Forstuing: skade når et ledd blir overstrukket, med rifter i leddkapselen og ofte i leddbåndene, som ved et overtråkk.
+Muskelstrekk: at muskelfibre rives over ved en kraftig strekk eller sammentrekning.
+Lårhøne: blødning i lårmuskelen etter et direkte slag eller spark.",akutt-belastningsskade;muskelbygning;ledd,,
+risikofaktorer,concept,Idrettsskader,Risikofaktorer for skade,"Indre risikofaktor: forhold ved utøveren selv, som en tidligere skade, lav styrke, tretthet eller dårlig teknikk.
+Ytre risikofaktor: forhold rundt utøveren, som underlag, utstyr, vær, regler og motstandernes spill.",,,
+forebygging,concept,Idrettsskader,Skadeforebygging,"Skadeforebygging: tiltak som senker risikoen for skade, som god oppvarming, gradvis økning av treningsmengden, god restitusjon, riktig teknikk, beskyttelsesutstyr og egne øvelser for styrke og balanse.",risikofaktorer,,
+price,concept,Idrettsskader,PRICE-prinsippet,"PRICE: tiltakene ved en akutt bløtdelsskade for å begrense blødning og hevelse: beskyttelse (protection), avlastning og ro (rest), kulde (ice), kompresjon (compression) og heving av skadestedet (elevation). Kompresjon regnes som det viktigste tiltaket.",bloetdelsskader,,
+hjernerystelse,concept,Idrettsskader,Hjernerystelse,"Hjernerystelse: en forbigående forstyrrelse av hjernens funksjon etter et slag mot hodet eller kroppen, med tegn som hodepine, svimmelhet, forvirring, kvalme og hukommelsestap. Den som kan ha fått hjernerystelse, skal ut av aktiviteten og ikke tilbake samme dag.",,,
+rehabilitering,concept,Idrettsskader,Rehabilitering,"Rehabilitering: opptreningen tilbake til ønsket aktivitetsnivå etter en skade. Den går i tre faser som glir over i hverandre: akuttfasen, der målet er å unngå at skaden blir verre, rehabiliteringsfasen, der bevegelighet, styrke og stabilitet trenes opp igjen, og treningsfasen, der utøveren trener seg tilbake til full belastning i idretten. Det er framgangen, ikke tiden, som avgjør når man går videre.",bloetdelsskader;price,,
+gi-price,skill,Idrettsskader,Gi førstehjelp ved en akutt bløtdelsskade,"gi førstehjelp ved en akutt bløtdelsskade, som en ankelforstuing, etter PRICE-prinsippet, med kompresjonsbandasje og kulde uten å skade huden, og avgjøre når den skadde må til lege.",price,,Du kan ikke se eleven. Gå gjennom tiltakene i rekkefølge og spør hvorfor hvert av dem gjøres. Noden hukes av når eleven har øvd på å legge en kompresjonsbandasje på en medelev.
+forebygge-idrett,skill,Idrettsskader,Foreslå skadeforebyggende tiltak for egen idrett,"gjøre rede for de vanligste skadene i egen idrett og hva som gir risiko for dem, og foreslå konkrete forebyggende tiltak i oppvarming, trening og utstyr.",forebygging;akutt-belastningsskade;hjernerystelse;lage-oppvarming,,
+behandling-opptrening,skill,Idrettsskader,Gjøre rede for behandling og opptrening etter en skade,"gjøre rede for hvordan en akutt skade og en belastningsskade behandles, og hvordan en utøver trener seg tilbake gjennom fasene i rehabiliteringen, med alternativ trening som ikke belaster skadestedet.",rehabilitering;akutt-belastningsskade,,Gi eleven et oppdiktet skadetilfelle. Ikke still diagnoser eller gi behandlingsråd om elevens egne plager; be eleven heller kontakte lege eller fysioterapeut.
+redegjore-drofte,concept,Kritisk vurdering av treningsinformasjon,"Å gjøre rede for, drøfte og vurdere","Å gjøre rede for: å forklare noe ordnet og sakkyndig, uten å ta stilling.
+Å drøfte: å belyse en problemstilling fra flere sider, med argumenter for og mot, og komme fram til en begrunnet konklusjon.
+Å vurdere: å veie styrker og svakheter ved noe og ende i en begrunnet dom om det.",,,
+kildekritikk,concept,Kritisk vurdering av treningsinformasjon,Kildekritikk,"Kildekritikk: å vurdere hvor troverdig og relevant en kilde er, ved å spørre hvem som står bak, hvorfor den er laget, når den ble laget og hva påstandene bygger på.",,,
+kunnskapstyper,concept,Kritisk vurdering av treningsinformasjon,Forskningsbasert og erfaringsbasert kunnskap,"Forskningsbasert kunnskap: kunnskap fra systematiske undersøkelser som er beskrevet slik at andre kan etterprøve dem, og som oftest er vurdert av andre forskere før publisering.
+Erfaringsbasert kunnskap: kunnskap fra egne eller andres erfaringer, som en treners eller en utøvers, som kan være verdifull, men ikke er etterprøvd.",,,
+korrelasjon-kausalitet,concept,Kritisk vurdering av treningsinformasjon,Sammenheng og årsak,"Korrelasjon: at to ting henger sammen, slik at den ene ofte er høy når den andre er det.
+Kausalitet: at den ene tingen faktisk er årsak til den andre; en korrelasjon alene viser ikke kausalitet.
+Placeboeffekt: en virkning som kommer av at man tror et tiltak virker, og ikke av tiltaket selv.",,,
+interesser,concept,Kritisk vurdering av treningsinformasjon,Kommersielle interesser,"Kommersiell interesse: at den som gir informasjon om trening, kosttilskudd eller utstyr, tjener penger på at du tror på den, som ved reklame, sponsede innlegg og produsentenes egne undersøkelser.",,,
+vurdere-pastand,skill,Kritisk vurdering av treningsinformasjon,Vurdere en påstand om trening,"vurdere en påstand om trening, kosthold eller kosttilskudd fra reklame, sosiale medier eller en avis ved å finne ut hvem som står bak, hva påstanden bygger på, og om forskning støtter den.",kildekritikk;kunnskapstyper;korrelasjon-kausalitet;interesser,,"Lag korte, oppdiktede påstander i stil med et reklameinnlegg eller et innlegg fra en influenser, og si tydelig at de er laget for oppgaven."
+finne-kilde,skill,Kritisk vurdering av treningsinformasjon,Finne pålitelig informasjon om trening,"finne pålitelig informasjon om et treningsspørsmål hos kilder som Helsedirektoratet, Olympiatoppen og Store norske og Store medisinske leksikon, og bruke den til å kontrollere en påstand.",kildekritikk,,
+drofte-informasjon,skill,Kritisk vurdering av treningsinformasjon,Drøfte informasjon om trening kritisk,"drøfte et spørsmål der det finnes motstridende informasjon om trening, som om tøying forebygger skader eller om man trenger proteintilskudd, ved å veie kildene og argumentene mot hverandre og komme fram til en begrunnet konklusjon.",vurdere-pastand;finne-kilde;redegjore-drofte,,"Ikke skriv drøftingen for eleven. Be eleven legge fram argumentene og kildene, og pek på steder der eleven bare gjør rede for ett syn eller konkluderer med mer enn kildene bærer."
+,resource,Store medisinske leksikon,Skjelettet,https://sml.snl.no/skjelettet,skjelettet;skjelett-hoveddeler,,
+,resource,Store medisinske leksikon,Ledd – anatomi,https://sml.snl.no/ledd_-_anatomi,ledd,,
+,resource,Store medisinske leksikon,Kuleledd,https://sml.snl.no/kuleledd,ledd,,
+,resource,Store medisinske leksikon,Hengselledd,https://sml.snl.no/hengselledd,ledd,,
+,resource,Store medisinske leksikon,Fleksjon – anatomi,https://sml.snl.no/fleksjon_-_anatomi,leddbevegelser,,
+,resource,Store medisinske leksikon,Abduksjon – anatomi,https://sml.snl.no/abduksjon_-_anatomi,leddbevegelser,,
+,resource,Store medisinske leksikon,Muskelvev,https://sml.snl.no/muskelvev,muskelvev;muskelkontraksjon,,
+,resource,Store medisinske leksikon,Glatt muskulatur,https://sml.snl.no/glatt_muskulatur,muskelvev,,
+,resource,Store medisinske leksikon,Musklene,https://sml.snl.no/musklene,muskelbygning,,
+,resource,Store medisinske leksikon,Muskelfiber,https://sml.snl.no/muskelfiber,muskelbygning,,
+,resource,Store medisinske leksikon,Sene,https://sml.snl.no/sene,muskelbygning,,
+,resource,Store medisinske leksikon,Motorisk enhet,https://sml.snl.no/motorisk_enhet,motorisk-enhet,,
+,resource,Store medisinske leksikon,Sentralnervesystemet,https://sml.snl.no/sentralnervesystemet,motorisk-enhet,,
+,resource,Store medisinske leksikon,Det perifere nervesystemet,https://sml.snl.no/det_perifere_nervesystemet,motorisk-enhet,,
+,resource,Store medisinske leksikon,Myosin,https://sml.snl.no/myosin,muskelkontraksjon,,
+,resource,Store medisinske leksikon,Aktin,https://sml.snl.no/aktin,muskelkontraksjon,,
+,resource,Store medisinske leksikon,Styrketrening,https://sml.snl.no/styrketrening,muskelfibertyper;styrkeformer;rm;rm-soner;tilpasning-styrke,,
+,resource,Store medisinske leksikon,Konsentrisk trening,https://sml.snl.no/konsentrisk_trening,muskelarbeidsformer,,
+,resource,Store medisinske leksikon,Eksentrisk trening,https://sml.snl.no/eksentrisk_trening,muskelarbeidsformer,,
+,resource,Store medisinske leksikon,Isometrisk trening,https://sml.snl.no/isometrisk_trening,muskelarbeidsformer,,
+,resource,Store medisinske leksikon,Agonist – anatomi,https://sml.snl.no/agonist_-_anatomi,agonist-antagonist,,
+,resource,Store medisinske leksikon,Synergist,https://sml.snl.no/synergist,agonist-antagonist,,
+,resource,Store medisinske leksikon,Quadriceps,https://sml.snl.no/quadriceps,hovedmuskler,,
+,resource,Store medisinske leksikon,Hamstrings,https://sml.snl.no/hamstrings,hovedmuskler,,
+,resource,Store medisinske leksikon,Musculus gastrocnemius,https://sml.snl.no/musculus_gastrocnemius,hovedmuskler,,
+,resource,Store medisinske leksikon,Hjertet,https://sml.snl.no/hjertet,hjertet;kretslop,,
+,resource,Store medisinske leksikon,Arterier,https://sml.snl.no/arterier,blodarer,,
+,resource,Store medisinske leksikon,Kapillærer,https://sml.snl.no/kapill%C3%A6rer,blodarer,,
+,resource,Store medisinske leksikon,Vener,https://sml.snl.no/vener,blodarer,,
+,resource,Store medisinske leksikon,Hemoglobin,https://sml.snl.no/hemoglobin,blodet,,
+,resource,Store medisinske leksikon,Oksygentransport i blodet,https://sml.snl.no/oksygentransport_i_blodet,blodet,,
+,resource,Store medisinske leksikon,Puls,https://sml.snl.no/puls,puls,,
+,resource,Store medisinske leksikon,Minuttvolum,https://sml.snl.no/minuttvolum,minuttvolum,,
+,resource,Store medisinske leksikon,Slagvolum – hjertet,https://sml.snl.no/slagvolum_-_hjertet,minuttvolum,,
+,resource,Store medisinske leksikon,Alveoler,https://sml.snl.no/alveoler,luftveier-lunger,,
+,resource,Store medisinske leksikon,Respirasjon – menneskekroppen,https://sml.snl.no/respirasjon_-_menneskekroppen,luftveier-lunger;kretslop,,
+,resource,Store norske leksikon,Diffusjon,https://snl.no/diffusjon,luftveier-lunger,,
+,resource,Store medisinske leksikon,Arbeid – fysiologi,https://sml.snl.no/arbeid_-_fysiologi,vo2maks;energisystemer-samspill;oppvarming-virkninger,,
+,resource,Store medisinske leksikon,Aerob kapasitet,https://sml.snl.no/aerob_kapasitet,vo2maks;utholdenhet,,
+,resource,Store medisinske leksikon,ATP,https://sml.snl.no/ATP,atp,,
+,resource,Store norske leksikon,Glykogen,https://snl.no/glykogen,glykogen-fett,,
+,resource,Store medisinske leksikon,Idrettsernæring,https://sml.snl.no/idrettsern%C3%A6ring,glykogen-fett;maltidsrytme,,
+,resource,Store norske leksikon,Celleånding,https://snl.no/celle%C3%A5nding,aerob-anaerob,,
+,resource,Store norske leksikon,Glykolyse,https://snl.no/glykolyse,aerob-anaerob,,
+,resource,Store medisinske leksikon,Mitokondrie,https://sml.snl.no/mitokondrie,aerob-anaerob,,
+,resource,Store medisinske leksikon,Kreatin,https://sml.snl.no/kreatin,kreatinfosfat,,
+,resource,Store medisinske leksikon,Laktat,https://sml.snl.no/laktat,laktat,,
+,resource,Store medisinske leksikon,Stølhet,https://sml.snl.no/st%C3%B8lhet,laktat,,
+,resource,Store norske leksikon,Melkesyre,https://snl.no/melkesyre,laktat,,
+,resource,Store medisinske leksikon,Anaerob terskel,https://sml.snl.no/anaerob_terskel,anaerob-terskel,,
+,resource,Store medisinske leksikon,Trening,https://sml.snl.no/trening,trening;treningsprinsipper,,
+,resource,Store medisinske leksikon,Fysisk aktivitet,https://sml.snl.no/fysisk_aktivitet,trening;psykiske-virkninger,,
+,resource,Store medisinske leksikon,Fysisk form,https://sml.snl.no/fysisk_form,fysiske-egenskaper,,
+,resource,Store medisinske leksikon,Utholdenhet – kondisjon,https://sml.snl.no/utholdenhet_-_kondisjon,fysiske-egenskaper;utholdenhet,,
+,resource,Store medisinske leksikon,Koordinasjon,https://sml.snl.no/koordinasjon,fysiske-egenskaper,,
+,resource,Store medisinske leksikon,Treningsbelastning,https://sml.snl.no/treningsbelastning,belastning;superkompensasjon,,
+,resource,Store medisinske leksikon,Restitusjon,https://sml.snl.no/restitusjon,superkompensasjon,,
+,resource,Store medisinske leksikon,Treningsformer,https://sml.snl.no/treningsformer,form-metode,,
+,resource,Store medisinske leksikon,Treningsmetoder,https://sml.snl.no/treningsmetoder,form-metode;utholdenhetsmetoder,,
+,resource,Store medisinske leksikon,Anaerob kapasitet,https://sml.snl.no/anaerob_kapasitet,utholdenhet,,
+,resource,Store medisinske leksikon,Intervalltrening,https://sml.snl.no/intervalltrening,utholdenhetsmetoder,,
+,resource,Store medisinske leksikon,Utholdenhetstrening,https://sml.snl.no/utholdenhetstrening,utholdenhetsmetoder;tilpasning-utholdenhet,,
+,resource,Store medisinske leksikon,Muskelstyrke,https://sml.snl.no/muskelstyrke,styrkeformer,,
+,resource,Store medisinske leksikon,Hurtighet i løp,https://sml.snl.no/hurtighet_i_l%C3%B8p,hurtighet,,
+,resource,Store medisinske leksikon,Bevegelighetstrening,https://sml.snl.no/bevegelighetstrening,bevegelighet,,
+,resource,Store medisinske leksikon,Bevegelighet,https://sml.snl.no/bevegelighet,bevegelighet,,
+,resource,Store medisinske leksikon,Funksjonell trening,https://sml.snl.no/funksjonell_trening,ovelsestyper,,
+,resource,Store medisinske leksikon,Hypertrofi,https://sml.snl.no/hypertrofi,tilpasning-styrke,,
+,resource,Store norske leksikon,Validitet,https://snl.no/validitet,validitet-reliabilitet,,
+,resource,Store norske leksikon,Reliabilitet,https://snl.no/reliabilitet,validitet-reliabilitet,,
+,resource,Store medisinske leksikon,Næringsstoffer,https://sml.snl.no/n%C3%A6ringsstoffer,naeringsstoffer,,
+,resource,Store medisinske leksikon,Karbohydrater – ernæring,https://sml.snl.no/karbohydrater_-_ern%C3%A6ring,naeringsstoffer,,
+,resource,Store medisinske leksikon,Proteiner – ernæring,https://sml.snl.no/proteiner_-_ern%C3%A6ring,naeringsstoffer,,
+,resource,Store medisinske leksikon,Energi i matvarer,https://sml.snl.no/energi_i_matvarer,energiinnhold,,
+,resource,Store medisinske leksikon,Energibalansen,https://sml.snl.no/energibalansen,energibalanse,,
+,resource,Store medisinske leksikon,Dehydrering – medisin,https://sml.snl.no/dehydrering_-_medisin,vaeske,,
+,resource,Store medisinske leksikon,Vann – i kroppen,https://sml.snl.no/vann_-_i_kroppen,vaeske,,
+,resource,Store medisinske leksikon,Søvn,https://sml.snl.no/s%C3%B8vn,sovn,,
+,resource,Store medisinske leksikon,Livsstilsfaktorer,https://sml.snl.no/livsstilsfaktorer,levevaner,,
+,resource,Store medisinske leksikon,Idrettsskade,https://sml.snl.no/idrettsskade,akutt-belastningsskade;risikofaktorer;forebygging,,
+,resource,Store medisinske leksikon,Forstuing,https://sml.snl.no/forstuing,bloetdelsskader,,
+,resource,Store medisinske leksikon,Lårhøne,https://sml.snl.no/l%C3%A5rh%C3%B8ne,bloetdelsskader,,
+,resource,Store medisinske leksikon,Behandling av idrettsskader,https://sml.snl.no/behandling_av_idrettsskader,price;akutt-belastningsskade,,
+,resource,Store medisinske leksikon,Hjernerystelse,https://sml.snl.no/hjernerystelse,hjernerystelse,,
+,resource,Store medisinske leksikon,Rehabilitering av idrettsskader,https://sml.snl.no/rehabilitering_av_idrettsskader,rehabilitering,,
+,resource,Store norske leksikon,Kildekritikk,https://snl.no/kildekritikk,kildekritikk,,
+,resource,Store norske leksikon,Fagfellevurdering,https://snl.no/fagfellevurdering,kunnskapstyper,,
+,resource,Store norske leksikon,Vitenskapelig artikkel,https://snl.no/vitenskapelig_artikkel,kunnskapstyper,,
+,resource,Store norske leksikon,Korrelasjon,https://snl.no/korrelasjon,korrelasjon-kausalitet,,
+,resource,Store norske leksikon,Kausalitet,https://snl.no/kausalitet,korrelasjon-kausalitet,,
+,resource,Store medisinske leksikon,Placebo,https://sml.snl.no/placebo,korrelasjon-kausalitet,,
