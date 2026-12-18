@@ -291,17 +291,34 @@ header {
   text-decoration: none;
 }
 
+/* «3/44» over linja, tomme ringer til venstre og grønne haker til høyre
+   (buildProgressRow i engine.js, 2026-12-18). */
 .progress-row {
   display: flex;
   align-items: center;
-  gap: 0.9rem;
+  gap: 0.7rem;
   padding-bottom: 0.6rem;
   border-bottom: 1px solid var(--border);
 }
 
-.progress-bar {
+.progress-mid {
   flex: 1;
-  max-width: 420px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.progress-end {
+  flex-shrink: 0;
+  display: flex;
+  color: var(--text-muted);
+}
+.progress-end .bulk-icon { height: 1.5rem; }
+
+.progress-bar {
+  width: 100%;
   height: 8px;
   background: var(--border);
   border-radius: 4px;
@@ -316,8 +333,11 @@ header {
 }
 
 .progress-label {
-  font-size: 0.82rem;
-  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
   white-space: nowrap;
 }
 
@@ -333,68 +353,119 @@ header {
 
 #error-banner.visible { display: block; }
 
-/* Øverste linje: fagnavnet, og veien videre for den som vil lage sitt eget.
+/* Øverste linje (fra 2026-12-18): pil tilbake, fagnavnet som knapp for
+   «Om faget», og varseltrekanten for «Sikkerhet». I den nedlastede
+   enkeltfila står «Lag ditt eget tre: aiskilltrees.com» etter dem.
    Den ligger i flex-kolonnen FØR <main>, så grafen mister nøyaktig høyden
-   linja tar og ingenting legger seg oppå noe annet. Venstremargen er den
-   samme som #graph-scroll har, slik at teksten står rett over den første
-   kolonneoverskriften. Størrelsen er kolonneoverskriftens, men uten
-   versalene og sperringen: dette er en setning, ikke en etikett. */
+   linja tar og ingenting legger seg oppå noe annet. En mørk strek skiller
+   den fra treet. Venstremargen er den samme som #graph-scroll har. */
 .made-with {
   flex: 0 0 auto;
   margin: 0;
-  /* line-height: 1 fjerner den halve linjeavstanden som ellers ligger under
-     teksten. De 5px ned til første emneoverskrift lages IKKE her: se
-     #graph-container, som trekker lerretet opp inne i rullefeltet i
-     stedet. Linja skal beholde hele sin egen høyde, ellers rulles grafen
-     opp i teksten. */
-  padding: 0.5rem 2rem 0;
-  font-size: 0.7rem;
-  line-height: 1;
+  padding: 0.35rem 2rem;
+  border-bottom: 1px solid var(--text);
+  font-size: 0.75rem;
+  line-height: 1.2;
   color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.7rem;
 }
 
-/* Fagnavnet er det eneste som skal stikke seg ut: det sier hvilket tre dette
-   er. Resten av linja er en invitasjon, og den kan ligge stille. */
-.made-with strong {
-  font-weight: 600;
+/* De tre knappene har ALLTID samme bredde, satt etter en vanlig mobil
+   (Vidar, 2026-12-18): da ser linja lik ut på telefon og på stor skjerm,
+   og fagnavnet får en fast flate å fylles inn i (fitSubjectTitle i
+   engine.js). Smalere skjermer krymper den. */
+.made-with__icons {
+  flex: 0 0 auto;
+  width: min(20rem, 100%);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.made-with__text { min-width: 0; }
+
+@media (max-width: 720px) {
+  .made-with { padding-left: 1rem; padding-right: 1rem; }
+}
+
+/* Tilbake og «Sikkerhet»: menyens lavpoly-ikoner i en ring i ikonets farge
+   (--circle-hue, satt av circleButton i engine.js). */
+.circle-btn {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 2px solid var(--circle-hue);
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--surface);
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.circle-btn .menu-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+}
+.circle-btn:hover {
+  border-color: var(--circle-hue);
+  transform: scale(1.06);
+}
+.circle-btn:focus-visible {
+  outline: 2px solid var(--circle-hue);
+  outline-offset: 2px;
+}
+
+/* Fagnavnet som knapp for «Om faget»: samme høyde og ring som ikonene, og
+   resten av bredden mellom dem. Navnet står midt i, og skriftstørrelsen
+   settes av fitSubjectTitle: én linje, eller to når det gir større skrift.
+   Linjeklippet er bare en nødbrems for et navn som ikke får plass selv i
+   minste størrelse. */
+.circle-btn.subject-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.75rem;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--circle-hue) 8%, var(--surface));
+  font: inherit;
+  font-weight: 700;
   color: var(--text);
 }
+.subject-btn__text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  max-width: 100%;
+  font-size: 0.85rem;
+  line-height: 1.12;
+  text-align: center;
+}
+.circle-btn.subject-btn:hover { transform: none; }
 
-.made-with a {
+/* Lenka i «Lag ditt eget tre: aiskilltrees.com». Bare den: en regel for
+   alle lenker i linja ga pila tilbake en gjennomsiktig underkant, så ringen
+   rundt den manglet nederst. */
+.made-with__text a {
   color: var(--accent);
   text-decoration: none;
   border-bottom: 1px solid transparent;
 }
 
-.made-with a:hover,
-.made-with a:focus-visible {
+.made-with__text a:hover,
+.made-with__text a:focus-visible {
   border-bottom-color: var(--accent);
 }
 
-/* «⚠ Sikkerhet» sist i linja. Rød, fordi den skal ses før man tar treet i
-   bruk; en knapp og ikke en lenke, fordi den åpner et vindu på sida. */
-.made-with__safety {
-  display: inline;
-  padding: 0;
-  border: 0;
-  border-bottom: 1px solid transparent;
-  background: none;
-  font: inherit;
-  font-weight: 600;
-  line-height: inherit;
-  color: var(--danger-text);
-  cursor: pointer;
-}
-.made-with__safety:hover,
-.made-with__safety:focus-visible {
-  border-bottom-color: var(--danger-text);
-}
-.warning-icon {
-  width: 1.1em;
-  height: 1.1em;
-  margin-right: 0.25em;
-  vertical-align: -0.2em;
-}
 
 main {
   flex: 1;
@@ -1315,6 +1386,17 @@ main {
   color: var(--text-muted);
 }
 #course-info-body > h3:first-child { margin-top: 0; }
+/* Fagnavnet øverst i «Om faget» (2026-12-18): en tittel, ikke en etikett
+   som de andre h3-ene. */
+#course-info-body h3.course-info__title {
+  margin: 0 0 0.9rem;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  text-transform: none;
+  color: var(--text);
+}
 #course-info-aids h3 { margin-top: 1.6rem; }
 
 /* Står nå ETTER faktatabellen, så den trenger luft over seg. */
@@ -2373,28 +2455,6 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
   transform: rotate(45deg);
 }
 
-/* Kryss øverst til høyre i menyen. */
-#action-menu-panel { padding-top: 0.8rem; }
-.menu-close-btn {
-  position: absolute;
-  top: 0.45rem;
-  right: 0.45rem;
-  width: 2rem;
-  height: 2rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  border: none;
-  border-radius: 50%;
-  background: none;
-  color: var(--text-muted);
-  cursor: pointer;
-  z-index: 1;
-}
-.menu-close-btn svg { width: 18px; height: 18px; }
-.menu-close-btn:hover, .menu-close-btn:focus-visible { color: var(--text); background: var(--surface-hover); }
-#menu-nav-row { padding-right: 2.2rem; min-height: 2rem; }
 
 /* Hurtigtasten står til høyre i menyvalget. */
 .menu-kbd {

@@ -1135,7 +1135,7 @@ function applyPageChrome() {
   set('header h1', t('pageTitle', { title: title }));
   set('.back-link', t('backLink'));
   set('.tagline', t('tagline'));
-  set('#progress-label', t('progressLabel', { done: 0, total: 0 }));
+  set('#progress-label', '0/0');
   set('#detail-empty', t('detail.empty'));
 
   /* Fagnavnet øverst, og veien videre for den som ser et tre og lurer på om
@@ -1144,38 +1144,65 @@ function applyPageChrome() {
      veien tilbake til metoden. Domenet er ikke oversatt — det er en adresse,
      ikke en tekst — så det legges på som et eget element framfor å ligge i
      språkfila. */
+  /* Fra 2026-12-18 (Vidar) er linja tre runde ikoner framfor tekst:
+     tilbake til katalogen, «Om faget» og «Sikkerhet». Teksten står i
+     title og aria-label. Fagnavnet står etter ikonene. «Lag ditt eget tre»
+     står bare i enkeltfila en lærer har lastet ned: på nettstedet er
+     katalogen ett trykk unna, i fila er lenka den eneste veien tilbake. */
   const madeWith = document.getElementById('made-with');
   if (madeWith) {
-    /* Fagnavnet står i fet skrift, resten av setningen ikke. Setningen
-       hentes derfor UFYLT fra språkfila - `fill()` lar en plassholder uten
-       verdi stå - og deles på plassholderen. Det er bedre enn to nøkler:
-       språket beholder ordstillingen sin, og en oversettelse står fritt til
-       å legge fagnavnet et annet sted i setningen. */
     madeWith.textContent = '';
-    t('makeYourOwn').split('{subject}').forEach((chunk, i) => {
-      if (i > 0) {
-        const strong = document.createElement('strong');
-        strong.textContent = title;
-        madeWith.appendChild(strong);
-      }
-      madeWith.appendChild(document.createTextNode(chunk));
-    });
-    const link = document.createElement('a');
-    link.href = 'https://aiskilltrees.com/make-your-own/';
-    link.textContent = 'aiskilltrees.com';
-    link.rel = 'noopener';
-    madeWith.appendChild(document.createTextNode(' '));
-    madeWith.appendChild(link);
+    const bundled = !!window.AIST_BUNDLE;
+    const icons = makeEl('span', 'made-with__icons');
+
+    const headerBack = document.querySelector('.back-link');
+    const back = document.createElement('a');
+    back.href = bundled ? 'https://aiskilltrees.com/trees/'
+      : ((headerBack && headerBack.getAttribute('href')) || '/trees/');
+    if (bundled) back.rel = 'noopener';
+    icons.appendChild(circleButton(back, 'back', '--primary', t('backLink').replace(/^←\s*/, '')));
+
+    /* Fagnavnet ER knappen for «Om faget» (Vidar, 2026-12-18): en pille i
+       samme ring som ikonene, i Om-gruppas blå. */
+    const info = document.createElement('button');
+    info.type = 'button';
+    info.className = 'circle-btn subject-btn';
+    info.style.setProperty('--circle-hue', 'var(--blue)');
+    info.appendChild(makeEl('span', 'subject-btn__text', title));
+    info.title = t('courseInfo.button');
+    info.addEventListener('click', () => openCourseInfoModal());
+    icons.appendChild(info);
 
     const safety = document.createElement('button');
     safety.type = 'button';
-    safety.className = 'made-with__safety';
-    safety.appendChild(warningIcon());
-    safety.appendChild(document.createTextNode(t('safety.label')));
     safety.addEventListener('click', openSafetyModal);
-    madeWith.appendChild(document.createTextNode('. '));
-    madeWith.appendChild(safety);
+    icons.appendChild(circleButton(safety, 'warning', '--danger', t('safety.label')));
+    madeWith.appendChild(icons);
+
+    /* Fagnavnet står i knappen over, så setningen hentes UFYLT fra
+       språkfila (`fill()` lar en plassholder uten verdi stå), og
+       plassholderen og skilletegnet etter den skrelles av. Alle språkfilene
+       begynner setningen med «{subject}.». */
+    if (bundled) {
+      const text = makeEl('span', 'made-with__text');
+      text.appendChild(document.createTextNode(
+        t('makeYourOwn').replace(/^\{subject\}[\s.։:]*/, '').replace('{subject}', title)));
+      const link = document.createElement('a');
+      link.href = 'https://aiskilltrees.com/make-your-own/';
+      link.textContent = 'aiskilltrees.com';
+      link.rel = 'noopener';
+      text.appendChild(document.createTextNode(' '));
+      text.appendChild(link);
+      madeWith.appendChild(text);
+    }
+
+    const fit = () => fitSubjectTitle(info);
+    fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    if (window.ResizeObserver) new ResizeObserver(fit).observe(info);
   }
+
+  buildProgressRow();
 
   const desc = document.querySelector('meta[name="description"]');
   if (desc && CONFIG.description) desc.setAttribute('content', CONFIG.description);
@@ -1363,23 +1390,17 @@ function ensureActionMenu() {
   panel.id = 'action-menu-panel';
   wrap.appendChild(panel);
 
-  /* Kryss øverst til høyre i menyen (Vidar, 2026-11-11), som i alle andre
-     vinduer. Menyen lukkes også av et trykk utenfor og av Esc. */
-  const menuClose = makeEl('button', 'menu-close-btn');
-  menuClose.type = 'button';
-  menuClose.setAttribute('aria-label', t('close'));
-  menuClose.title = t('close');
-  menuClose.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-  menuClose.addEventListener('click', closeActionMenu);
-  panel.appendChild(menuClose);
+  /* Menyen har ikke lenger et kryss (Vidar, 2026-12-18): den lukkes av et
+     trykk utenfor, av Esc og av menyknappen, slik folk er vant til. */
 
   // Tilbake-lenke + dag/natt-knapp på samme rad øverst i panelet - akkurat
   // som de lå side om side i den gamle headeren.
   const navRow = document.createElement('div');
   navRow.id = 'menu-nav-row';
-  const backLink = headerInner.querySelector('.back-link');
+  /* «← Alle trær» står ikke lenger her (2026-12-18): tilbake er den første
+     runde knappen øverst på sida. Lenka blir liggende i den skjulte
+     headeren, der den øverste linja henter adressen sin. */
   const themeToggle = headerInner.querySelector('.theme-toggle');
-  if (backLink) navRow.appendChild(backLink);
   if (themeToggle) navRow.appendChild(themeToggle);
   if (navRow.children.length) panel.appendChild(navRow);
 
@@ -1391,9 +1412,7 @@ function ensureActionMenu() {
   /* Tittelen («Ferdighetstre for …») og ingressen står ikke lenger i
      menyen (2026-11-11): fagnavnet står allerede øverst på sida, og
      ingressen forklarte det kartet viser selv. De blir liggende i den
-     skjulte headeren. Tilbake-lenka får samme form som alle andre
-     tilbake-knapper. */
-  if (backLink) backLink.classList.add('back-btn');
+     skjulte headeren. */
 
   document.addEventListener('click', e => {
     if (!panel.classList.contains('open')) return;
@@ -1437,7 +1456,54 @@ const MENU_GLYPHS = {
   print: '<path d="M32 38V20h32v18"/><path d="M22 38h52v26H22z"/><path d="M32 54h32v22H32z"/>',
   info: '<circle cx="48" cy="48" r="28"/><path d="M48 44v20"/><circle cx="48" cy="33" r="1.5"/>',
   question: '<circle cx="48" cy="48" r="28"/><path d="M39 40a9 9 0 1 1 13 8c-3 2-4 4-4 8"/><circle cx="48" cy="65" r="1.5"/>',
+  /* De runde knappene øverst på sida (circleButton): selve knappen er
+     ringen. */
+  back: '<path d="M70 48H28M44 31L27 48l17 17"/>',
+  warning: '<path d="M48 22L75 70H21z"/><path d="M48 40v13"/><circle cx="48" cy="61" r="1.5"/>',
 };
+
+/* Fagnavnet i knappen øverst (Vidar, 2026-12-18): knappen har fast
+   størrelse, og navnet får den største skriften som får plass, enten på én
+   linje eller på to. Fra største størrelse og nedover prøves én linje
+   først og så to, så det første som passer er det største. Et navn som
+   ikke får plass selv i minste størrelse, klippes etter to linjer av CSS. */
+function fitSubjectTitle(btn) {
+  const span = btn && btn.querySelector('.subject-btn__text');
+  if (!span || !btn.clientWidth) return;
+  const cs = getComputedStyle(btn);
+  const W = btn.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const H = btn.clientHeight - 2;
+  const LINE = 1.12, MAX = 15, MIN = 9;
+  /* Mål uten linjeklippet, ellers skjuler det det som ikke får plass. */
+  span.style.display = 'block';
+  span.style.webkitLineClamp = 'unset';
+  span.style.overflow = 'visible';
+  let size = MIN, nowrap = false;
+  for (let px = MAX; px >= MIN; px -= 0.5) {
+    span.style.fontSize = px + 'px';
+    span.style.whiteSpace = 'nowrap';
+    if (span.scrollWidth <= W + 0.5 && px * LINE <= H) { size = px; nowrap = true; break; }
+    span.style.whiteSpace = 'normal';
+    if (span.scrollWidth <= W + 0.5 && span.scrollHeight <= Math.min(H, px * LINE * 2 + 1)) { size = px; break; }
+  }
+  span.style.display = '';
+  span.style.webkitLineClamp = '';
+  span.style.overflow = '';
+  span.style.fontSize = size + 'px';
+  span.style.whiteSpace = nowrap ? 'nowrap' : 'normal';
+}
+
+/* Rund ikonknapp på den øverste linja (2026-12-18): samme lavpoly-ikon som
+   i menyen, i en ring i ikonets farge. `el` er en <a> eller <button> som
+   allerede vet hva den gjør; teksten står i title og aria-label. */
+function circleButton(el, glyph, hue, label) {
+  el.className = 'circle-btn';
+  el.style.setProperty('--circle-hue', 'var(' + hue + ')');
+  el.title = label;
+  el.setAttribute('aria-label', label);
+  el.appendChild(menuIcon(glyph, hue, glyph.length * 5));
+  return el;
+}
 
 function menuIcon(name, hue, seed) {
   const ns = 'http://www.w3.org/2000/svg';
@@ -2355,6 +2421,10 @@ function renderCourseInfoBody(body) {
                                   CONFIG.decompositionVersion ? 'v' + String(CONFIG.decompositionVersion).replace(/^v/, '') : null],
   ].filter(row => row[1]);
 
+  /* Fagnavnet øverst, over tabellen (Vidar, 2026-12-18): vinduet åpnes nå
+     fra fagnavnet på toppen av sida, og skal si hvilket fag det gjelder. */
+  if (m.title) body.appendChild(makeEl('h3', 'course-info__title', m.title));
+
   if (facts.length) {
     const dl = document.createElement('dl');
     dl.className = 'course-info__facts';
@@ -2661,21 +2731,6 @@ function renderSafetyBody(body) {
 
 function openSafetyModal() {
   ensureTextModal('safety', t('safety.heading'), renderSafetyBody).classList.add('open');
-}
-
-/* Varseltrekant som SVG framfor tegnet ⚠: tegnet blir en farget emoji på
-   mange maskiner og tar ikke fargen fra teksten. */
-function warningIcon() {
-  const ns = 'http://www.w3.org/2000/svg';
-  const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 24 24');
-  svg.setAttribute('aria-hidden', 'true');
-  svg.setAttribute('class', 'warning-icon');
-  const path = document.createElementNS(ns, 'path');
-  path.setAttribute('d', 'M12 2.5 1 21.5h22L12 2.5Zm-1 7h2v6h-2v-6Zm0 8h2v2h-2v-2Z');
-  path.setAttribute('fill', 'currentColor');
-  svg.appendChild(path);
-  return svg;
 }
 
 function composeGoalIndexText() {
@@ -6034,7 +6089,39 @@ function updateProgressUI() {
   const done = allNodes.filter(n => isNodeMastered(n, progress)).length;
   const pct = total ? Math.round((done / total) * 100) : 0;
   document.getElementById('progress-fill').style.width = pct + '%';
-  document.getElementById('progress-label').textContent = t('progressLabel', { done: done, total: total });
+  document.getElementById('progress-label').textContent = done + '/' + total;
+  const row = document.querySelector('.progress-row');
+  if (row) {
+    const full = t('progressLabel', { done: done, total: total });
+    row.title = full;
+    row.setAttribute('aria-label', full);
+  }
+}
+
+/* Framdriften i menyen (2026-12-18, Vidar): ingen setning, bare «3/44»
+   over linja, med lista med tomme ringer til venstre og lista med grønne
+   haker til høyre — de samme ikonene som «fjern alle» og «merk alle». Hele
+   setningen står i title og aria-label. index.html er lik for alle trær,
+   så raden bygges om her. */
+function buildProgressRow() {
+  const row = document.querySelector('.progress-row');
+  const bar = row && row.querySelector('.progress-bar');
+  const label = row && row.querySelector('.progress-label');
+  if (!bar || !label || row.querySelector('.progress-mid')) return;
+  row.setAttribute('role', 'img');
+  const end = on => {
+    const s = makeEl('span', 'progress-end' + (on ? ' on' : ''));
+    s.innerHTML = bulkIcon(on, false);
+    return s;
+  };
+  const mid = makeEl('div', 'progress-mid');
+  label.setAttribute('aria-hidden', 'true');
+  mid.appendChild(label);
+  mid.appendChild(bar);
+  row.textContent = '';
+  row.appendChild(end(false));
+  row.appendChild(mid);
+  row.appendChild(end(true));
 }
 
 /* ------------------------------------------------------------------ */
