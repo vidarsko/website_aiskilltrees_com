@@ -141,42 +141,42 @@
     "safety": {
       "label": "Saugumas",
       "heading": "Saugumas",
-      "lead": "Įgūdžių medį kuria mokytojas, tačiau bet kas gali sukurti failą, kuris atrodo kaip medis. Perskaityk tai, kol dar nepradėjai naudoti medžio, kurį tau kas nors atsiuntė.",
+      "lead": "Bet kas gali sukurti failą, kuris atrodo kaip įgūdžių medis. Patikrink šiuos dalykus prieš naudodamasis medžiu, kurį tau kažkas atsiuntė.",
       "sections": [
         {
           "id": "personal",
-          "heading": "Įgūdžių medis niekada neprašo asmens duomenų",
-          "body": "Medis neturi prisijungimo, ir jam nieko apie tave nereikia. Jis niekada neprašo tavo vardo, slaptažodžio, mokyklos paskyros, asmens kodo, adreso ar telefono numerio ir neklausia, kurioje mokykloje mokaisi. Tavo pažanga saugoma tik šio įrenginio naršyklėje. Jei puslapis, atrodantis kaip įgūdžių medis, prašo ko nors iš to, jis netikras. Uždaryk jį ir pasakyk mokytojui."
+          "heading": "Niekada asmens duomenų",
+          "body": "Įgūdžių medis neturi prisijungimo. Jis niekada neprašo tavo vardo, slaptažodžio, mokyklos prisijungimo, asmens kodo, adreso ar telefono numerio, o tavo pažanga lieka šioje naršyklėje. Jei „medis“ prašo ko nors iš to, uždaryk jį ir pasakyk mokytojui."
         },
         {
           "id": "sender",
-          "heading": "Kas tau atsiuntė medį?",
-          "body": "Svarbiausias klausimas – iš kur medis atkeliavo. Medžiu iš aiskilltrees.com arba tokiu, kurį mokytojas įkėlė ten, kur paprastai gauni mokymosi medžiagą, gali pasitikėti tiek pat, kiek pasitiki mokytoju. Jei failą gavai el. paštu, pokalbyje ar socialiniuose tinkluose iš nepažįstamo žmogaus arba visai netikėtai, elkis atsargiai, net jei viskas atrodo gerai."
+          "heading": "Kas jį atsiuntė?",
+          "body": "Medžiu svetainėje aiskilltrees.com, arba tuo, kurį mokytojas paskelbė ten, kur paprastai randi mokymosi medžiagą, gali pasitikėti tiek, kiek pasitiki mokytoju. Būk atsargus su failu iš nepažįstamojo ar netikėtai gautu, net jei jis atrodo tinkamas."
         },
         {
           "id": "html",
-          "heading": "HTML failas yra tinklalapis, o ne dokumentas",
-          "body": "Kai kas nors bendrina medį kaip .html failą, gauni ne dokumentą, kaip PDF ar Word failą. Gauni visą tinklalapį su kodu, kuris pasileidžia, kai jį atidarai. Naršyklė neleidžia jam skaityti tavo failų ar ką nors įdiegti kompiuteryje, bet jis gali rodyti bet ką: netikrą prisijungimo puslapį, mygtuką, kuris kažką atsisiunčia, ar nuorodas į kitas svetaines. Ką failas daro, sprendžia tas, kas jį sukūrė. Tai, kad jis atrodo kaip įgūdžių medis, dar nereiškia, kad jis toks yra. Niekada nesijunk ir nieko nesisiųsk iš puslapio, kurį atidarei iš failo."
+          "heading": "HTML failas yra tinklalapis",
+          "body": "Medis, pasidalytas kaip .html failas, nėra dokumentas kaip PDF. Tai tinklalapis su kodu, kuris paleidžiamas jį atidarius. Jis negali skaityti tavo failų, bet gali rodyti bet ką: netikrą prisijungimą, atsisiuntimo mygtuką, nuorodas kitur. Niekada neprisijunk ir nieko nesisiųsk iš puslapio, kurį atidarei iš failo."
         },
         {
           "id": "links",
-          "heading": "Pirma patikrink nuorodą, tada spausk",
-          "body": "Medžio ištekliai gali vesti į vaizdo įrašus, pratimus ir vadovėlius. Užvesk pelę ant nuorodos arba ilgai ją paspausk ir pirma pažiūrėk, kur ji veda. Jei svetainės neatpažįsti ar adresas atrodo keistai, geriau jos neatidaryk."
+          "heading": "Pirma patikrink nuorodas",
+          "body": "Užvesk pelę ant nuorodos arba ilgai ją palaikyk, kad pamatytum, kur ji veda. Jei svetainės nepažįsti ar adresas atrodo keistai, neik."
         },
         {
           "id": "injection",
-          "heading": "Instrukcijas galima suklastoti",
-          "body": "DI instrukcija, kurią kopijuoji, yra tekstas, kurį parašė medžio kūrėjas, o tu ją įklijuoji tiesiai į DI pokalbį. Medžio kūrėjas gali į ją įrašyti bet ką, net nurodymus, dėl kurių pokalbis elgsis kitaip, nei tikiesi: duos neteisingus atsakymus, nusiųs tave į kitą svetainę ar klausinės apie dalykus, kurie jam visai neturėtų rūpėti. Tai vadinama raginimo injekcija (angl. prompt injection). Prieš įklijuojant tekstą verta jį peržvelgti, ir nepasitikėk pokalbiu aklai."
+          "heading": "Instrukcija gali būti suklastota",
+          "body": "DI instrukcija yra tekstas, kurį parašė medžio autorius. Joje gali būti paslėptų komandų, dėl kurių DI pateikia klaidingus atsakymus, nukreipia tave kitur ar klausia apie tai, kas jam nerūpi (prompt injection). Peržvelk ją prieš įklijuodamas ir aklai nepasitikėk DI."
         },
         {
           "id": "chat",
           "heading": "Tu sprendi, ką pasakoji DI",
-          "body": "Kai kurios instrukcijos prašo DI geriau tave pažinti, pavyzdžiui, ką manai apie dalyką ir kas tau sekasi. Gali atsakyti tiek, kiek nori. Bet jokiai instrukcijai nereikia tavo vardo, kontaktų ar slaptažodžių. Jei pokalbis ko nors tokio prašo, neatsakinėk ir pasakyk mokytojui. Taip pat atmink, kad tai, ką rašai DI pokalbyje, saugo pokalbį valdanti įmonė. Tavo mokykla dažnai turi prieigą prie DI paslaugos, kurioje tavo privatumas apsaugotas. Paklausk mokytojo ir naudokis ja, jei tokią turite."
+          "body": "Atsakyk tiek, kiek nori. Jokiai instrukcijai nereikia tavo vardo, kontaktų ar slaptažodžių: jei DI jų prašo, neatsakyk ir pasakyk mokytojui. Tai, ką rašai, saugo pokalbių paslaugą teikianti įmonė, todėl naudokis mokyklos DI paslauga, jei ji yra."
         },
         {
           "id": "teachers",
           "heading": "Mokytojams: medis iš kolegos",
-          "body": "Jei medį gavai iš kito žmogaus, dėl viso pikto pirma atidaryk jį kūrimo įrankyje adresu aiskilltrees.com/make-your-own/ ir tik tada bendrink su mokiniais. Įrankis iš failo paima tik skaičiuoklę ir iš jos sukuria naują, švarų failą, o ten gali perskaityti kiekvieną instrukciją, kurią naudoja medis."
+          "body": "Prieš dalydamasis, atidaryk jį įrankyje adresu aiskilltrees.com/make-your-own/. Įrankis iš failo paima tik skaičiuoklę, sukuria naują švarų failą ir parodo kiekvieną medžio naudojamą instrukciją."
         }
       ]
     },

@@ -141,42 +141,42 @@
     "safety": {
       "label": "Sigurnost",
       "heading": "Sigurnost",
-      "lead": "Stablo vještina izrađuje učitelj, ali svatko može napraviti datoteku koja izgleda kao stablo. Pročitaj ovo prije nego što upotrijebiš stablo koje ti je netko poslao.",
+      "lead": "Svatko može napraviti datoteku koja izgleda kao stablo vještina. Prije nego što upotrijebiš stablo koje ti je netko poslao, provjeri ove stvari.",
       "sections": [
         {
           "id": "personal",
-          "heading": "Stablo vještina nikad ne traži osobne podatke",
-          "body": "Stablo nema prijavu i ne treba ništa o tebi. Nikad ne traži tvoje ime, lozinku, školski korisnički račun (AAI@EduHr), OIB, adresu, broj mobitela ni koju školu pohađaš. Tvoj napredak sprema se samo u pregledniku na ovom uređaju. Ako stranica koja izgleda kao stablo vještina traži išta od toga, nije prava. Zatvori je i reci učitelju."
+          "heading": "Nikad osobni podaci",
+          "body": "Stablo vještina nema prijavu. Nikad ne traži tvoje ime, lozinku, školsku prijavu, OIB, adresu ni broj telefona, a tvoj napredak ostaje u ovom pregledniku. Ako „stablo” traži nešto od toga, zatvori ga i reci nastavniku."
         },
         {
           "id": "sender",
-          "heading": "Tko ti je poslao stablo?",
-          "body": "Najvažnije je pitanje odakle stablo dolazi. Stablu na aiskilltrees.com, ili stablu koje je tvoj učitelj objavio ondje gdje inače dobivaš materijale za nastavu (npr. u Teamsu ili na Loomenu), možeš vjerovati onoliko koliko vjeruješ svom učitelju. Ako je datoteka stigla e-poštom, u chatu ili na društvenim mrežama od nekoga koga ne poznaješ, ili je stigla neočekivano, budi na oprezu, čak i ako izgleda ispravno."
+          "heading": "Tko ga je poslao?",
+          "body": "Stablu na aiskilltrees.com, ili stablu koje je nastavnik objavio ondje gdje inače nalaziš nastavne materijale, možeš vjerovati koliko i nastavniku. Budi oprezan s datotekom od neznanca ili onom koja je stigla neočekivano, čak i ako izgleda ispravno."
         },
         {
           "id": "html",
-          "heading": "HTML datoteka je web-stranica, a ne dokument",
-          "body": "Kad se stablo dijeli kao datoteka .html, ne dobivaš dokument poput PDF-a ili Wordove datoteke. Dobivaš cijelu web-stranicu s kodom koji se pokreće kad je otvoriš. Preglednik mu ne dopušta da čita tvoje datoteke ili instalira bilo što na računalo, ali on može prikazati bilo što: lažnu stranicu za prijavu, gumb koji nešto preuzima ili poveznice na druge web-stranice. Što datoteka radi, odlučuje onaj tko ju je napravio. To što izgleda kao stablo vještina ne znači da to i jest. Nikad se ne prijavljuj i ništa ne preuzimaj sa stranice otvorene iz datoteke."
+          "heading": "HTML datoteka je web-stranica",
+          "body": "Stablo podijeljeno kao datoteka .html nije dokument poput PDF-a. To je web-stranica s kodom koji se pokreće kad je otvoriš. Ne može čitati tvoje datoteke, ali može prikazati bilo što: lažnu prijavu, gumb za preuzimanje, poveznice drugamo. Nikad se ne prijavljuj i ništa ne preuzimaj sa stranice koju si otvorio iz datoteke."
         },
         {
           "id": "links",
-          "heading": "Provjeri poveznice prije nego što klikneš",
-          "body": "Materijali u stablu mogu voditi na videozapise, zadatke i udžbenike. Postavi pokazivač miša na poveznicu, ili je pritisni i drži, pa pogledaj kamo vodi prije nego što klikneš. Ako ne prepoznaješ web-stranicu ili adresa izgleda čudno, nemoj je otvarati."
+          "heading": "Najprije provjeri poveznice",
+          "body": "Prijeđi mišem preko poveznice ili je zadrži prstom da vidiš kamo vodi. Ako ne prepoznaješ stranicu ili adresa izgleda čudno, ne idi tamo."
         },
         {
           "id": "injection",
-          "heading": "Upute mogu biti podmetnute",
-          "body": "Uputu za UI koju kopiraš napisao je onaj tko je izradio stablo, a ti je lijepiš ravno u chat s UI-jem. Tko izrađuje stablo, može u nju napisati bilo što, pa i naredbe zbog kojih se chat ponaša drukčije nego što očekuješ: daje ti pogrešne odgovore, šalje te na drugu web-stranicu ili pita stvari koje ga se ne tiču. To se zove umetanje uputa (engl. prompt injection). Dobro je preletjeti tekst prije nego što ga zalijepiš, a chatu ne treba slijepo vjerovati."
+          "heading": "Uputa može biti izmijenjena",
+          "body": "Uputa za AI tekst je koji je napisao autor stabla. Može skrivati naredbe zbog kojih chat daje pogrešne odgovore, šalje te drugamo ili pita o stvarima koje ga se ne tiču (prompt injection). Preleti je prije nego što je zalijepiš i ne vjeruj chatu slijepo."
         },
         {
           "id": "chat",
           "heading": "Ti odlučuješ što ćeš reći chatu",
-          "body": "Neke upute traže od chata da te upozna, primjerice kako se osjećaš u vezi s predmetom i što ti dobro ide. Možeš odgovoriti koliko god želiš, malo ili mnogo. No nijedna uputa ne treba tvoje ime, kontaktne podatke ni lozinke. Ako chat traži nešto takvo, nemoj odgovoriti i reci učitelju. Zapamti i da sve što napišeš u chatu s UI-jem sprema tvrtka koja vodi taj chat. Tvoja škola često ima pristup usluzi UI-ja koja štiti tvoju privatnost. Pitaj učitelja i koristi je ako je imate."
+          "body": "Odgovori koliko god želiš. Nijedna uputa ne treba tvoje ime, kontakt ni lozinke: ako ih chat traži, ne odgovaraj i reci nastavniku. Ono što napišeš sprema tvrtka iza chata, zato koristi školsku AI uslugu ako je škola ima."
         },
         {
           "id": "teachers",
-          "heading": "Za učitelje: stablo od kolege",
-          "body": "Ako je stablo stiglo od nekoga drugog, možeš ga za svaki slučaj otvoriti u alatu za izradu na aiskilltrees.com/make-your-own/ prije nego što ga podijeliš s učenicima. Alat iz datoteke izvadi samo tablicu i od nje napravi novu, čistu datoteku, a ondje možeš pročitati svaku uputu koju stablo koristi."
+          "heading": "Za nastavnike: stablo od kolege",
+          "body": "Prije nego što ga podijeliš, otvori ga u alatu na aiskilltrees.com/make-your-own/. Alat iz datoteke uzima samo tablicu, izrađuje novu, čistu datoteku i prikazuje svaku uputu koju stablo koristi."
         }
       ]
     },

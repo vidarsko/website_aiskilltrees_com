@@ -141,42 +141,42 @@
     "safety": {
       "label": "Varnost",
       "heading": "Varnost",
-      "lead": "Drevo veščin pripravi učitelj, vendar lahko kdorkoli naredi datoteko, ki je videti kot drevo. To preberi, preden uporabiš drevo, ki ti ga je nekdo poslal.",
+      "lead": "Kdorkoli lahko naredi datoteko, ki je videti kot drevo veščin. Preden uporabiš drevo, ki ti ga je nekdo poslal, preveri te stvari.",
       "sections": [
         {
           "id": "personal",
-          "heading": "Drevo veščin nikoli ne zahteva osebnih podatkov",
-          "body": "Drevo nima prijave in o tebi ne potrebuje ničesar. Nikoli ne zahteva tvojega imena, gesla, šolske prijave (npr. Arnes AAI), številke EMŠO, naslova, telefonske številke ali tega, na katero šolo hodiš. Tvoj napredek se shrani samo v brskalniku na tej napravi. Če stran, ki je videti kot drevo veščin, zahteva kaj od tega, ni prava. Zapri jo in povej učitelju."
+          "heading": "Nikoli osebni podatki",
+          "body": "Drevo veščin nima prijave. Nikoli ne vpraša za tvoje ime, geslo, šolsko prijavo, EMŠO, naslov ali telefonsko številko, tvoj napredek pa ostane v tem brskalniku. Če »drevo« zahteva kaj od tega, ga zapri in povej učitelju."
         },
         {
           "id": "sender",
-          "heading": "Kdo ti je poslal drevo?",
-          "body": "Najpomembnejše vprašanje je, od kod drevo prihaja. Drevesu na aiskilltrees.com ali drevesu, ki ga je učitelj objavil tam, kjer običajno dobivaš učna gradiva, lahko zaupaš toliko kot svojemu učitelju. Če ti je datoteka prišla po e-pošti, v klepetu ali na družbenih omrežjih od nekoga, ki ga ne poznaš, ali povsem nepričakovano, pazi, tudi če je videti v redu."
+          "heading": "Kdo ga je poslal?",
+          "body": "Drevesu na aiskilltrees.com, ali drevesu, ki ga je učitelj objavil tam, kjer običajno najdeš gradivo za predmet, lahko zaupaš toliko kot učitelju. Bodi nezaupljiv do datoteke od neznanca ali take, ki je prišla nepričakovano, tudi če je videti prav."
         },
         {
           "id": "html",
-          "heading": "Datoteka HTML je spletna stran, ne dokument",
-          "body": "Ko nekdo deli drevo kot datoteko .html, ne dobiš dokumenta, kot je PDF ali datoteka Word. Dobiš celo spletno stran s kodo, ki se zažene, ko jo odpreš. Brskalnik ji ne dovoli brati tvojih datotek ali česa nameščati v računalnik, lahko pa prikaže karkoli: lažno stran za prijavo, gumb, ki nekaj prenese, ali povezave na druga spletna mesta. Kaj datoteka počne, odloča tisti, ki jo je naredil. To, da je videti kot drevo veščin, še ne pomeni, da to tudi je. Na strani, ki jo odpreš iz datoteke, se nikoli ne prijavljaj in z nje ničesar ne prenašaj."
+          "heading": "Datoteka HTML je spletna stran",
+          "body": "Drevo, deljeno kot datoteka .html, ni dokument kot PDF. Je spletna stran s kodo, ki se zažene, ko jo odpreš. Ne more brati tvojih datotek, lahko pa pokaže karkoli: lažno prijavo, gumb za prenos, povezave drugam. Nikoli se ne prijavi in nič ne prenesi s strani, ki si jo odprl iz datoteke."
         },
         {
           "id": "links",
-          "heading": "Preden klikneš, preveri povezavo",
-          "body": "Viri v drevesu lahko vodijo do videov, vaj in učbenikov. Z miško pojdi nad povezavo ali nanjo pridrži prst in poglej, kam vodi, preden klikneš. Če spletnega mesta ne poznaš ali je naslov videti čuden, ga pusti pri miru."
+          "heading": "Najprej preveri povezave",
+          "body": "Z miško pojdi nad povezavo ali jo pridrži s prstom, da vidiš, kam vodi. Če strani ne poznaš ali je naslov čuden, ne hodi tja."
         },
         {
           "id": "injection",
           "heading": "Navodilo je lahko prirejeno",
-          "body": "Navodilo za UI, ki ga kopiraš, je besedilo, ki ga je napisal avtor drevesa, ti pa ga prilepiš naravnost v klepet z UI. Kdor naredi drevo, lahko vanj napiše karkoli, tudi ukaze, zaradi katerih se klepet obnaša drugače, kot pričakuješ: ti da napačne odgovore, te pošlje na drugo spletno stran ali sprašuje o stvareh, ki ga ne zadevajo. Temu se reče prompt injection (vrivanje ukazov). Besedilo je dobro pred lepljenjem vsaj preleteti, klepetu pa ne zaupaj slepo."
+          "body": "Navodilo za UI je besedilo, ki ga je napisal avtor drevesa. Lahko skriva ukaze, zaradi katerih klepet daje napačne odgovore, te pošlje drugam ali sprašuje o stvareh, ki se ga ne tičejo (prompt injection). Preden ga prilepiš, ga preleti in klepetu ne zaupaj slepo."
         },
         {
           "id": "chat",
           "heading": "Ti odločaš, kaj poveš klepetu",
-          "body": "Nekatera navodila prosijo klepet, naj te spozna, na primer kaj si misliš o predmetu in kaj ti gre dobro. Odgovoriš lahko toliko, kolikor želiš. Nobeno navodilo pa ne potrebuje tvojega imena, kontaktnih podatkov ali gesel. Če klepet prosi za kaj takega, ne odgovori in povej učitelju. Zapomni si tudi, da to, kar napišeš v klepet z UI, shrani podjetje, ki klepet upravlja. Tvoja šola ima pogosto dostop do storitve UI, kjer je tvoja zasebnost zaščitena. Vprašaj učitelja in jo uporabljaj, če jo imaš."
+          "body": "Odgovori toliko, kolikor želiš. Nobeno navodilo ne potrebuje tvojega imena, kontaktnih podatkov ali gesel: če jih klepet zahteva, ne odgovori in povej učitelju. Kar napišeš, shrani podjetje za klepetom, zato uporabljaj šolsko storitev UI, če jo šola ima."
         },
         {
           "id": "teachers",
           "heading": "Za učitelje: drevo od kolega",
-          "body": "Če je drevo prišlo od nekoga drugega, ga lahko za vsak primer odpreš v urejevalniku na aiskilltrees.com/make-your-own/, preden ga deliš z učenci. Urejevalnik iz datoteke vzame samo preglednico in iz nje naredi novo, čisto datoteko, tam pa lahko prebereš vsako navodilo, ki ga drevo uporablja."
+          "body": "Preden ga deliš, ga odpri v orodju na aiskilltrees.com/make-your-own/. Orodje iz datoteke vzame samo preglednico, naredi novo, čisto datoteko in pokaže vsa navodila, ki jih drevo uporablja."
         }
       ]
     },

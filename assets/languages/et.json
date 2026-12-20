@@ -141,42 +141,42 @@
     "safety": {
       "label": "Turvalisus",
       "heading": "Turvalisus",
-      "lead": "Oskuste puu teeb õpetaja, aga igaüks võib teha faili, mis näeb välja nagu oskuste puu. Loe seda enne, kui kasutad puud, mille keegi sulle saatis.",
+      "lead": "Igaüks võib teha faili, mis näeb välja nagu oskuste puu. Kontrolli neid asju, enne kui kasutad puud, mille keegi sulle saatis.",
       "sections": [
         {
           "id": "personal",
-          "heading": "Oskuste puu ei küsi kunagi isikuandmeid",
-          "body": "Puul pole sisselogimist ja see ei vaja sinu kohta midagi. See ei küsi kunagi sinu nime, parooli, kooli kasutajakontot, isikukoodi, aadressi, telefoninumbrit ega seda, millises koolis sa käid. Sinu edusammud salvestuvad ainult selle seadme brauserisse. Kui leht, mis näeb välja nagu oskuste puu, küsib midagi sellist, pole see ehtne. Sulge see ja räägi oma õpetajale."
+          "heading": "Mitte kunagi isikuandmeid",
+          "body": "Oskuste puul pole sisselogimist. See ei küsi kunagi sinu nime, parooli, kooli kasutajat, isikukoodi, aadressi ega telefoninumbrit ning sinu edenemine jääb sellesse brauserisse. Kui „puu“ küsib midagi sellest, sulge see ja ütle oma õpetajale."
         },
         {
           "id": "sender",
-          "heading": "Kes sulle puu saatis?",
-          "body": "Kõige tähtsam küsimus on, kust puu tuli. Puud aadressil aiskilltrees.com või puud, mille su õpetaja on pannud sinna, kust sa tavaliselt õppematerjale saad, võid usaldada sama palju kui oma õpetajat. Kui said faili e-kirjaga, vestluses või sotsiaalmeedias kelleltki, keda sa ei tunne, või see tuli ootamatult, ole ettevaatlik, isegi kui see näeb õige välja."
+          "heading": "Kes selle saatis?",
+          "body": "Puud aiskilltrees.com-is, või puud, mille õpetaja on avaldanud seal, kus sa tavaliselt õppematerjali leiad, võid usaldada sama palju kui õpetajat. Ole umbusklik võõralt saadud või ootamatult saabunud faili suhtes, isegi kui see näeb õige välja."
         },
         {
           "id": "html",
-          "heading": "HTML-fail on veebileht, mitte dokument",
-          "body": "Kui puud jagatakse .html-failina, ei saa sa dokumenti nagu PDF- või Wordi fail. Sa saad terve veebilehe koodiga, mis käivitub, kui selle avad. Brauser ei lase sel lugeda sinu faile ega arvutisse midagi installida, aga see võib näidata ükskõik mida: võltsitud sisselogimislehte, nuppu, mis laadib midagi alla, või linke teistele veebilehtedele. Faili tegija otsustab, mida see teeb. Kui see näeb välja nagu oskuste puu, ei tähenda see veel, et see on oskuste puu. Ära kunagi logi sisse ega laadi midagi alla lehelt, mille avasid failist."
+          "heading": "HTML-fail on veebileht",
+          "body": "Puu, mida jagatakse .html-failina, ei ole dokument nagu PDF. See on veebileht koodiga, mis käivitub, kui selle avad. See ei saa lugeda sinu faile, kuid võib näidata mida iganes: võltsitud sisselogimist, allalaadimisnuppu, linke mujale. Ära kunagi logi sisse ega laadi midagi alla lehelt, mille avasid failist."
         },
         {
           "id": "links",
-          "heading": "Kontrolli linke enne klõpsamist",
-          "body": "Puu materjalid võivad viia videote, ülesannete ja õpikute juurde. Hoia kursorit lingi kohal või vajuta lingile ja hoia sõrme peal ning vaata enne klõpsamist, kuhu see viib. Kui sa veebilehte ei tunne või aadress tundub kummaline, jäta see vahele."
+          "heading": "Kontrolli kõigepealt linke",
+          "body": "Hoia hiirt lingi kohal või vajuta sellele pikalt, et näha, kuhu see viib. Kui sa veebisaiti ei tunne või aadress tundub kummaline, jäta see."
         },
         {
           "id": "injection",
-          "heading": "Juhiseid saab võltsida",
-          "body": "TI-juhis, mida kopeerid, on tekst, mille kirjutas puu tegija, ja sa kleebid selle otse TI-vestlusesse. Puu tegija võib sinna kirjutada mida tahes, ka käske, mis panevad vestluse käituma teisiti, kui ootad: andma valesid vastuseid, saatma sind teisele veebilehele või küsima asju, mis teda ei puuduta. Seda nimetatakse viibasüstiks (inglise keeles prompt injection). Võid teksti enne kleepimist kiiresti üle lugeda, ja ära usalda vestlust pimesi."
+          "heading": "Juhist võidakse olla muudetud",
+          "body": "Tehisintellekti juhis on tekst, mille kirjutas puu tegija. Sellesse võib olla peidetud käske, mis panevad vestluse andma valesid vastuseid, saatma sind mujale või küsima asju, mis teda ei puuduta (prompt injection). Silmitse seda enne kleepimist ja ära usalda vestlust pimesi."
         },
         {
           "id": "chat",
           "heading": "Sina otsustad, mida vestlusele räägid",
-          "body": "Mõni juhis palub vestlusel sind tundma õppida, näiteks kuidas sa ainesse suhtud ja milles oled hea. Võid vastata nii palju või vähe, kui tahad. Aga ükski juhis ei vaja sinu nime, kontaktandmeid ega paroole. Kui vestlus küsib midagi sellist, ära vasta ja räägi oma õpetajale. Pea ka meeles, et seda, mida TI-vestlusesse kirjutad, hoiab alles ettevõte, mis vestlust pakub. Sinu koolil on sageli ligipääs TI-teenusele, kus su privaatsus on kaitstud. Küsi õpetajalt ja kasuta seda, kui see on olemas."
+          "body": "Vasta nii palju või vähe, kui tahad. Ükski juhis ei vaja sinu nime, kontaktandmeid ega paroole: kui vestlus neid küsib, ära vasta ja ütle õpetajale. Mida kirjutad, salvestab vestluse taga olev ettevõte, seega kasuta kooli tehisintellekti teenust, kui see on olemas."
         },
         {
           "id": "teachers",
-          "heading": "Õpetajale: puu kolleegilt",
-          "body": "Kui said puu kelleltki teiselt, võid selle enne õpilastega jagamist kindluse mõttes avada koostajas aadressil aiskilltrees.com/make-your-own/. Koostaja võtab failist ainult tabeli ja teeb sellest uue, puhta faili, ning seal saad lugeda iga juhist, mida puu kasutab."
+          "heading": "Õpetajatele: puu kolleegilt",
+          "body": "Enne jagamist ava see tööriistas aadressil aiskilltrees.com/make-your-own/. Tööriist võtab failist ainult tabeli, teeb uue puhta faili ja näitab iga juhist, mida puu kasutab."
         }
       ]
     },

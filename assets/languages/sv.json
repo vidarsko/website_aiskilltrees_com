@@ -141,42 +141,42 @@
     "safety": {
       "label": "Säkerhet",
       "heading": "Säkerhet",
-      "lead": "Ett färdighetsträd är gjort av en lärare, men vem som helst kan göra en fil som ser ut som ett. Läs det här innan du använder ett träd som du har fått skickat till dig.",
+      "lead": "Vem som helst kan göra en fil som ser ut som ett färdighetsträd. Kontrollera det här innan du använder ett träd som någon har skickat till dig.",
       "sections": [
         {
           "id": "personal",
-          "heading": "Ett färdighetsträd ber aldrig om personuppgifter",
-          "body": "Trädet har ingen inloggning och behöver ingenting om dig. Det ber aldrig om namn, lösenord, skolinloggning, personnummer, adress, telefonnummer eller vilken skola du går på. Dina framsteg sparas bara i webbläsaren på den här enheten. Om en sida som liknar ett färdighetsträd ber om något av detta är den inte äkta. Stäng den och säg till din lärare."
+          "heading": "Aldrig personuppgifter",
+          "body": "Ett färdighetsträd har ingen inloggning. Det ber aldrig om namn, lösenord, skolinloggning, personnummer, adress eller telefonnummer, och dina framsteg stannar i den här webbläsaren. Ber ett ”träd” om något av detta, stäng det och säg till din lärare."
         },
         {
           "id": "sender",
-          "heading": "Vem skickade trädet till dig?",
-          "body": "Den viktigaste frågan är var trädet kommer ifrån. Ett träd på aiskilltrees.com, eller ett träd som din lärare har lagt upp där ni brukar få kursmaterial, kan du lita på lika mycket som du litar på läraren. Har du fått en fil via e-post, i en chatt eller i sociala medier från någon du inte känner, eller kom den oväntat, bör du vara skeptisk, även om den ser rätt ut."
+          "heading": "Vem skickade det?",
+          "body": "Ett träd på aiskilltrees.com, eller ett som din lärare har lagt upp där du brukar hitta kursmaterial, kan du lita på lika mycket som du litar på din lärare. Var skeptisk mot en fil från någon du inte känner, eller en som kom oväntat, även om den ser rätt ut."
         },
         {
           "id": "html",
-          "heading": "En HTML-fil är en webbsida, inte ett dokument",
-          "body": "När ett träd delas som en .html-fil får du inte ett dokument som en PDF eller en Word-fil. Du får en hel webbsida med kod som körs när du öppnar den. Webbläsaren hindrar den från att läsa dina filer eller installera något på datorn, men den kan visa vad som helst: en falsk inloggningssida, en knapp som laddar ner något eller länkar vidare till andra webbplatser. Den som gjorde filen bestämmer vad den gör. Att den ser ut som ett färdighetsträd betyder inte att den är det. Logga aldrig in och ladda aldrig ner något från en sida du har öppnat från en fil."
+          "heading": "En HTML-fil är en webbsida",
+          "body": "Ett träd som delas som .html-fil är inte ett dokument som en PDF. Det är en webbsida med kod som körs när du öppnar den. Den kan inte läsa dina filer, men den kan visa vad som helst: en falsk inloggning, en nedladdningsknapp, länkar vidare. Logga aldrig in och ladda aldrig ner något från en sida du öppnade från en fil."
         },
         {
           "id": "links",
-          "heading": "Kontrollera länkarna innan du klickar",
-          "body": "Resurserna i trädet kan länka till videor, uppgifter och läroböcker. Håll muspekaren över en länk, eller håll fingret på den, och se vart den går innan du klickar. Känner du inte igen webbplatsen, eller ser adressen konstig ut, så låt bli."
+          "heading": "Kontrollera länkar först",
+          "body": "Håll muspekaren över en länk, eller tryck och håll, för att se vart den leder. Känner du inte igen webbplatsen, eller ser adressen konstig ut, låt bli."
         },
         {
           "id": "injection",
-          "heading": "Instruktionerna kan vara manipulerade",
-          "body": "AI-instruktionen du kopierar är text skriven av den som gjorde trädet, och du klistrar in den direkt i en AI-chatt. Den som gör ett träd kan skriva vad som helst i den, också order som får chatten att bete sig annorlunda än du tror: ge dig fel svar, skicka dig till en annan webbplats eller fråga om saker den inte har med att göra. Det kallas promptinjektion. Du kan gärna skumma igenom texten innan du klistrar in den, och du bör inte lita blint på det chatten säger."
+          "heading": "Instruktionen kan vara manipulerad",
+          "body": "AI-instruktionen är text skriven av den som gjorde trädet. Den kan gömma order som får chatten att ge fel svar, skicka dig vidare eller fråga om saker den inte har med att göra (prompt injection). Skumma igenom den innan du klistrar in den, och lita inte blint på chatten."
         },
         {
           "id": "chat",
           "heading": "Du bestämmer vad du berättar för chatten",
-          "body": "Vissa instruktioner ber chatten att lära känna dig, till exempel vad du tycker om ämnet och vad du är bra på. Det kan du svara på så mycket eller lite du vill. Men ingen instruktion behöver ditt namn, dina kontaktuppgifter eller lösenord. Ber chatten om sådant, svara inte, och säg till din lärare. Kom också ihåg att det du skriver i en AI-chatt sparas hos företaget som driver chatten. Din skola har ofta tillgång till en AI-tjänst där din integritet är skyddad. Fråga din lärare, och använd den om ni har en."
+          "body": "Svara så mycket eller lite du vill. Ingen instruktion behöver ditt namn, dina kontaktuppgifter eller lösenord: frågar chatten, svara inte, och säg till din lärare. Det du skriver sparas av företaget bakom chatten, så använd skolans AI-tjänst om den har en."
         },
         {
           "id": "teachers",
           "heading": "För lärare: ett träd från en kollega",
-          "body": "Har du fått ett träd från någon annan kan du öppna det i byggaren på aiskilltrees.com/make-your-own/ innan du delar det med eleverna, för att vara säker. Byggaren tar bara ut kalkylarket ur filen och gör en ny, ren fil av det, och där kan du läsa varje instruktion som trädet använder."
+          "body": "Innan du delar det, öppna det i verktyget på aiskilltrees.com/make-your-own/. Verktyget tar bara ut kalkylarket ur filen, gör en ny och ren fil och visar alla instruktioner som trädet använder."
         }
       ]
     },

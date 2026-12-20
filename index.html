@@ -17,6 +17,7 @@
   <script src="/js/i18n.js" defer></script>
   <script src="/js/header.js" defer></script>
   <script src="/js/footer.js" defer></script>
+  <script src="/js/random-tree.js" defer></script>
 
   <!--
     The translation dictionary for THIS page. English is the source: the
@@ -47,6 +48,9 @@
       },
       "hero-cta-all": {
           "en": "See all trees"
+      },
+      "hero-cta-random": {
+          "en": "Open a random tree"
       },
       "hero-cta-make": {
           "en": "Make your own"
@@ -170,6 +174,10 @@
           <a class="btn btn--primary" href="/how-it-works/" data-track-cta="hero-how-it-works" data-i18n="hero-cta-primary">See how it works</a>
           <a class="golink" href="/trees/" data-track-cta="hero-all-trees" data-i18n="hero-cta-all">See all trees</a>
           <a class="golink" href="/make-your-own/" data-track-cta="hero-make-your-own" data-i18n="hero-cta-make">Make your own</a>
+          <!-- «Åpne et tilfeldig tre» tilbake på forsida 2026-12-20 (Vidar),
+               som fjerde valg etter de tre. En ekte lenke til katalogen;
+               js/random-tree.js bytter den med et tre på leserens språk. -->
+          <a class="golink" href="/trees/" data-random-tree data-track-cta="hero-random-tree" data-i18n="hero-cta-random">Open a random tree</a>
         </div>
       </div>
     </section>

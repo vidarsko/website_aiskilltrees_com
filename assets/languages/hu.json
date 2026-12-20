@@ -141,42 +141,42 @@
     "safety": {
       "label": "Biztonság",
       "heading": "Biztonság",
-      "lead": "A készségfát egy tanár készíti, de bárki készíthet olyan fájlt, amely úgy néz ki, mint egy készségfa. Olvasd el ezt, mielőtt olyan fát használsz, amelyet valaki elküldött neked.",
+      "lead": "Bárki készíthet olyan fájlt, amely készségfának látszik. Ellenőrizd ezeket, mielőtt használsz egy fát, amit valaki küldött neked.",
       "sections": [
         {
           "id": "personal",
-          "heading": "A készségfa soha nem kér személyes adatokat",
-          "body": "A fához nem kell bejelentkezni, és semmit nem kell tudnia rólad. Soha nem kéri a nevedet, jelszót, az iskolai belépésedet, személyi számot, a címedet, a telefonszámodat, és azt sem, melyik iskolába jársz. A haladásodat csak ezen az eszközön, a böngészőben tárolja. Ha egy készségfának látszó oldal ezek közül bármit kér, az nem valódi. Zárd be, és szólj a tanárodnak."
+          "heading": "Soha nem kér személyes adatot",
+          "body": "A készségfának nincs bejelentkezése. Soha nem kéri a neved, jelszót, iskolai belépést, személyi számot, címet vagy telefonszámot, és a haladásod ebben a böngészőben marad. Ha egy „fa” ezek közül bármit kér, zárd be, és szólj a tanárodnak."
         },
         {
           "id": "sender",
-          "heading": "Ki küldte neked a fát?",
-          "body": "A legfontosabb kérdés, honnan jön a fa. Az aiskilltrees.com oldalon lévő fában, vagy abban, amelyet a tanárod oda tett fel, ahonnan a tananyagot szoktad kapni, annyira bízhatsz, amennyire a tanárodban. Ha e-mailben, csetben vagy közösségi médián kaptál fájlt valakitől, akit nem ismersz, vagy váratlanul jött, légy gyanakvó, még ha jónak látszik is."
+          "heading": "Ki küldte?",
+          "body": "Egy aiskilltrees.com-on lévő fában, vagy amelyet a tanárod ott tett közzé, ahol a tananyagot szoktad találni, annyira bízhatsz, mint a tanárodban. Légy gyanakvó egy idegentől kapott vagy váratlanul érkezett fájllal, még ha jól is néz ki."
         },
         {
           "id": "html",
-          "heading": "A HTML-fájl weboldal, nem dokumentum",
-          "body": "Ha egy fát .html fájlként osztanak meg, nem olyan dokumentumot kapsz, mint egy PDF vagy egy Word-fájl. Egy egész weboldalt kapsz, benne kóddal, amely megnyitáskor lefut. A böngésző nem engedi, hogy a fájljaidat olvassa vagy bármit telepítsen a gépre, de bármit megmutathat: hamis bejelentkezési oldalt, egy gombot, amely letölt valamit, vagy hivatkozásokat más oldalakra. Azt, hogy mit csinál, a fájl készítője dönti el. Attól, hogy készségfának látszik, még nem az. Soha ne jelentkezz be és ne tölts le semmit egy fájlból megnyitott oldalról."
+          "heading": "A HTML-fájl weboldal",
+          "body": "A .html fájlként megosztott fa nem olyan dokumentum, mint egy PDF. Ez egy weboldal, amelynek kódja megnyitáskor lefut. A fájljaidat nem tudja olvasni, de bármit megjeleníthet: hamis bejelentkezést, letöltés gombot, máshová vivő linkeket. Soha ne jelentkezz be és ne tölts le semmit fájlból megnyitott oldalról."
         },
         {
           "id": "links",
-          "heading": "Nézd meg a hivatkozást, mielőtt rákattintasz",
-          "body": "A fában lévő források videókra, feladatokra és tankönyvekre mutathatnak. Vidd az egeret a hivatkozás fölé, vagy nyomd meg és tartsd rajta az ujjad, és nézd meg, hová visz, mielőtt rákattintasz. Ha nem ismered fel az oldalt, vagy furcsa a cím, hagyd."
+          "heading": "Először nézd meg a linkeket",
+          "body": "Vidd az egeret a link fölé, vagy tartsd rajta az ujjad, hogy lásd, hová visz. Ha nem ismered a webhelyet, vagy furcsa a cím, hagyd."
         },
         {
           "id": "injection",
-          "heading": "Az utasításokat meg lehet hamisítani",
-          "body": "Az MI-utasítás, amelyet kimásolsz, olyan szöveg, amelyet a fa készítője írt, és te egyenesen egy MI-csevegőbe másolod. Aki fát készít, bármit beleírhat, olyan parancsokat is, amelyek miatt a csevegő másképp viselkedik, mint várnád: rossz válaszokat ad, más oldalra küld, vagy olyasmiről kérdez, amihez semmi köze. Ezt prompt injectionnek (utasításbefecskendezésnek) hívják. Érdemes átfutnod a szöveget, mielőtt bemásolod, és ne bízz vakon a csevegőben."
+          "heading": "Az utasítást meghamisíthatták",
+          "body": "Az MI-utasítás a fa készítője által írt szöveg. Elrejthet olyan parancsokat, amelyektől a csevegő rossz válaszokat ad, máshová küld, vagy olyasmiről kérdez, ami nem tartozik rá (prompt injection). Fusd át beillesztés előtt, és ne bízz vakon a csevegőben."
         },
         {
           "id": "chat",
           "heading": "Te döntöd el, mit mondasz el a csevegőnek",
-          "body": "Néhány utasítás arra kéri a csevegőt, hogy ismerjen meg téged, például hogy mit érzel a tantárgy iránt, és miben vagy jó. Annyit válaszolsz, amennyit akarsz. De egyik utasításhoz sem kell a neved, az elérhetőséged vagy a jelszavad. Ha a csevegő ilyesmit kér, ne válaszolj, és szólj a tanárodnak. Ne feledd azt sem, hogy amit egy MI-csevegőbe írsz, azt a csevegőt üzemeltető cég tárolja. Az iskoládnak gyakran van olyan MI-szolgáltatása, amely védi a magánszférádat. Kérdezd meg a tanárodat, és ha van ilyen, azt használd."
+          "body": "Válaszolj annyit, amennyit szeretnél. Egyik utasításnak sincs szüksége a nevedre, elérhetőségedre vagy jelszavakra: ha a csevegő ilyet kér, ne válaszolj, és szólj a tanárodnak. Amit írsz, azt a csevegő mögötti cég tárolja, ezért használd az iskolád MI-szolgáltatását, ha van."
         },
         {
           "id": "teachers",
           "heading": "Tanároknak: fa egy kollégától",
-          "body": "Ha valaki mástól kaptál fát, a biztonság kedvéért megnyithatod a szerkesztőben az aiskilltrees.com/make-your-own/ oldalon, mielőtt megosztod a tanulóiddal. A szerkesztő csak a táblázatot veszi ki a fájlból, és új, tiszta fájlt készít belőle, ott pedig elolvashatod a fa összes utasítását."
+          "body": "Mielőtt megosztod, nyisd meg a szerkesztőben az aiskilltrees.com/make-your-own/ címen. A szerkesztő csak a táblázatot veszi ki a fájlból, új, tiszta fájlt készít, és megmutatja a fa összes utasítását."
         }
       ]
     },

@@ -141,42 +141,42 @@
     "safety": {
       "label": "Xavfsizlik",
       "heading": "Xavfsizlik",
-      "lead": "Koʻnikmalar daraxtini oʻqituvchi tuzadi, lekin unga oʻxshagan faylni istalgan odam yasashi mumkin. Kimdir yuborgan daraxtdan foydalanishdan oldin buni oʻqi.",
+      "lead": "Istalgan odam koʻnikmalar daraxtiga oʻxshagan fayl yasashi mumkin. Kimdir senga yuborgan daraxtdan foydalanishdan oldin quyidagilarni tekshir.",
       "sections": [
         {
           "id": "personal",
-          "heading": "Koʻnikmalar daraxti hech qachon shaxsiy maʼlumot soʻramaydi",
-          "body": "Daraxtda tizimga kirish (login) yoʻq va unga sen haqingda hech qanday maʼlumot kerak emas. U hech qachon ismingni, parolingni, maktab akkauntingni, shaxsiy raqamingni, manzilingni, telefon raqamingni yoki qaysi maktabda oʻqishingni soʻramaydi. Natijalaring faqat shu qurilmadagi brauzerda saqlanadi. Agar koʻnikmalar daraxtiga oʻxshagan sahifa shulardan birortasini soʻrasa, u haqiqiy emas. Uni yop va oʻqituvchingga ayt."
+          "heading": "Hech qachon shaxsiy maʼlumot yoʻq",
+          "body": "Koʻnikmalar daraxtida kirish yoʻq. U hech qachon isming, parol, maktab logini, JSHSHIR, manzil yoki telefon raqamingni soʻramaydi, rivojlanishing esa shu brauzerda qoladi. Agar „daraxt“ bulardan birini soʻrasa, uni yop va oʻqituvchingga ayt."
         },
         {
           "id": "sender",
-          "heading": "Daraxtni senga kim yubordi?",
-          "body": "Eng muhim savol — daraxt qayerdan kelgani. aiskilltrees.com saytidagi daraxtga yoki oʻqituvching odatda oʻquv materiallarini joylaydigan joyga qoʻygan daraxtga oʻqituvchingga qanchalik ishonsang, shunchalik ishonishing mumkin. Agar faylni notanish odamdan elektron pochta, chat yoki ijtimoiy tarmoq orqali olgan boʻlsang yoki u kutilmaganda kelgan boʻlsa, toʻgʻri koʻrinsa ham, unga shubha bilan qara."
+          "heading": "Uni kim yubordi?",
+          "body": "aiskilltrees.com dagi daraxtga, yoki oʻqituvching odatda dars materiallarini topadigan joyingda eʼlon qilgan daraxtga oʻqituvchingga ishonganingdek ishonishing mumkin. Notanish odamdan yoki kutilmaganda kelgan faylga, toʻgʻri koʻrinsa ham, shubha bilan qara."
         },
         {
           "id": "html",
-          "heading": "HTML fayl — hujjat emas, veb-sahifa",
-          "body": "Daraxt .html fayl sifatida yuborilganda, sen PDF yoki Word fayl kabi hujjat olmaysan. Sen ochganingda ishga tushadigan kodi bor butun bir veb-sahifani olasan. Brauzer unga fayllaringni oʻqish yoki kompyuterga biror narsa oʻrnatishga yoʻl qoʻymaydi, lekin u istalgan narsani koʻrsatishi mumkin: soxta kirish sahifasini, nimanidir yuklab oladigan tugmani yoki boshqa saytlarga havolalarni. Fayl nima qilishini uni yasagan odam hal qiladi. Koʻnikmalar daraxtiga oʻxshagani bilan u daraxt boʻlib qolmaydi. Fayldan ochilgan sahifada hech qachon tizimga kirma va hech narsa yuklab olma."
+          "heading": "HTML fayl — bu veb-sahifa",
+          "body": ".html fayl sifatida ulashilgan daraxt PDF kabi hujjat emas. Bu ochilganda ishga tushadigan kodli veb-sahifa. U fayllaringni oʻqiy olmaydi, lekin istalgan narsani koʻrsata oladi: soxta kirish, yuklab olish tugmasi, boshqa joyga havolalar. Fayldan ochgan sahifangda hech qachon kirma va hech narsa yuklab olma."
         },
         {
           "id": "links",
-          "heading": "Bosishdan oldin havolalarni tekshir",
-          "body": "Daraxtdagi resurslar videolar, mashqlar va darsliklarga olib borishi mumkin. Sichqonchani havola ustiga olib bor yoki havolani bosib tur va bosishdan oldin u qayerga olib borishini koʻr. Saytni tanimasang yoki manzil gʻalati koʻrinsa, uni ochma."
+          "heading": "Avval havolalarni tekshir",
+          "body": "Havola qayerga olib borishini koʻrish uchun sichqonchani ustiga olib bor yoki bosib tur. Saytni tanimasang yoki manzil gʻalati koʻrinsa, ochma."
         },
         {
           "id": "injection",
-          "heading": "Koʻrsatmaga yashirin buyruq qoʻshish mumkin",
-          "body": "Sen nusxa oladigan SI koʻrsatmasi — daraxtni tuzgan odam yozgan matn, sen esa uni toʻgʻridan-toʻgʻri SI chatiga joylaysan. Daraxt muallifi unga istalgan narsani yozishi mumkin, jumladan chatni sen kutganingdan boshqacha ishlashga majbur qiladigan buyruqlarni ham: notoʻgʻri javob berish, seni boshqa saytga yuborish yoki uning ishi boʻlmagan narsalarni soʻrash. Bu prompt injection deb ataladi. Joylashdan oldin matnni koʻzdan kechirib chiqqan maʼqul, chatga esa koʻr-koʻrona ishonma."
+          "heading": "Koʻrsatma oʻzgartirilgan boʻlishi mumkin",
+          "body": "SI koʻrsatmasi daraxtni yasagan odam yozgan matn. Unda chatning notoʻgʻri javob berishiga, seni boshqa joyga yuborishiga yoki oʻziga aloqasi yoʻq narsalarni soʻrashiga olib keladigan yashirin buyruqlar boʻlishi mumkin (prompt injection). Joylashtirishdan oldin koʻz yugurtirib chiq va chatga koʻr-koʻrona ishonma."
         },
         {
           "id": "chat",
           "heading": "Chatga nimani aytishni oʻzing hal qilasan",
-          "body": "Baʼzi koʻrsatmalar chatdan sen bilan tanishishni soʻraydi, masalan, fanga munosabating va nimada kuchli ekaningni bilishni. Xohlaganingcha koʻp yoki oz javob berishing mumkin. Lekin hech bir koʻrsatmaga isming, aloqa maʼlumotlaring yoki parollaring kerak emas. Agar chat shunday narsani soʻrasa, javob berma va oʻqituvchingga ayt. Shuni ham yodda tut: SI chatiga yozganlaring chatni yuritadigan kompaniyada saqlanadi. Koʻpincha maktabingda shaxsiy maʼlumotlaring himoyalangan SI xizmati boʻladi. Oʻqituvchingdan soʻra va agar bor boʻlsa, undan foydalan."
+          "body": "Xohlaganingcha kam yoki koʻp javob ber. Hech bir koʻrsatmaga isming, aloqa maʼlumotlaring yoki parollaring kerak emas: chat ularni soʻrasa, javob berma va oʻqituvchingga ayt. Yozganlaringni chat ortidagi kompaniya saqlaydi, shuning uchun maktabingning SI xizmati boʻlsa, undan foydalan."
         },
         {
           "id": "teachers",
-          "heading": "Oʻqituvchilar uchun: hamkasbdan kelgan daraxt",
-          "body": "Agar daraxtni boshqa birovdan olgan boʻlsang, ishonch hosil qilish uchun uni oʻquvchilaringga ulashishdan oldin aiskilltrees.com/make-your-own/ sahifasidagi konstruktorda ochishing mumkin. Konstruktor fayldan faqat jadvalni oladi va undan yangi, toza fayl yasaydi; u yerda daraxt foydalanadigan har bir koʻrsatmani oʻqib chiqishing mumkin."
+          "heading": "Oʻqituvchilar uchun: hamkasbdan daraxt",
+          "body": "Ulashishdan oldin uni aiskilltrees.com/make-your-own/ manzilidagi vositada och. Vosita fayldan faqat jadvalni oladi, yangi toza fayl yaratadi va daraxt ishlatadigan har bir koʻrsatmani koʻrsatadi."
         }
       ]
     },

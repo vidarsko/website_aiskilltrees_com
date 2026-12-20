@@ -141,42 +141,42 @@
     "safety": {
       "label": "Drošība",
       "heading": "Drošība",
-      "lead": "Prasmju koku veido skolotājs, bet ikviens var izveidot failu, kas izskatās pēc prasmju koka. Izlasi šo, pirms izmanto koku, ko kāds tev atsūtījis.",
+      "lead": "Ikviens var izveidot failu, kas izskatās pēc prasmju koka. Pārbaudi šīs lietas, pirms izmanto koku, ko kāds tev atsūtījis.",
       "sections": [
         {
           "id": "personal",
-          "heading": "Prasmju koks nekad neprasa personas datus",
-          "body": "Kokam nav pieteikšanās, un tam par tevi nekas nav vajadzīgs. Tas nekad neprasa tavu vārdu, paroli, skolas lietotājvārdu, personas kodu, adresi, tālruņa numuru vai to, kurā skolā tu mācies. Tavs progress saglabājas tikai šīs ierīces pārlūkā. Ja lapa, kas izskatās pēc prasmju koka, prasa kaut ko no tā, tā nav īsta. Aizver to un pastāsti skolotājam."
+          "heading": "Nekad personas dati",
+          "body": "Prasmju kokam nav pieteikšanās. Tas nekad neprasa tavu vārdu, paroli, skolas lietotāju, personas kodu, adresi vai tālruņa numuru, un tavs progress paliek šajā pārlūkā. Ja „koks“ prasa kaut ko no tā, aizver to un pasaki skolotājam."
         },
         {
           "id": "sender",
-          "heading": "Kas tev atsūtīja koku?",
-          "body": "Svarīgākais jautājums ir, no kurienes koks nācis. Kokam vietnē aiskilltrees.com vai kokam, ko tavs skolotājs ielicis tur, kur tu parasti saņem mācību materiālus, vari uzticēties tikpat, cik uzticies savam skolotājam. Ja fails atnāca e-pastā, tērzēšanā vai sociālajos tīklos no kāda, ko nepazīsti, vai pienāca negaidīti, izturies pret to piesardzīgi, pat ja tas izskatās pareizs."
+          "heading": "Kas to atsūtīja?",
+          "body": "Kokam vietnē aiskilltrees.com, vai kokam, ko skolotājs publicējis tur, kur parasti atrodi mācību materiālus, vari uzticēties tikpat, cik skolotājam. Esi piesardzīgs ar failu no svešinieka vai tādu, kas pienācis negaidīti, pat ja tas izskatās pareizs."
         },
         {
           "id": "html",
-          "heading": "HTML fails ir tīmekļa lapa, nevis dokuments",
-          "body": "Kad koku kopīgo kā .html failu, tu nesaņem dokumentu kā PDF vai Word failu. Tu saņem veselu tīmekļa lapu ar kodu, kas darbojas, kad to atver. Pārlūks neļauj tai lasīt tavus failus vai kaut ko instalēt datorā, bet tā var parādīt jebko: viltotu pieteikšanās lapu, pogu, kas kaut ko lejupielādē, vai saites uz citām vietnēm. Faila veidotājs izlemj, ko tā dara. Tas, ka lapa izskatās pēc prasmju koka, nenozīmē, ka tā tāda ir. Nekad nepiesakies un neko nelejupielādē lapā, ko atvēri no faila."
+          "heading": "HTML fails ir tīmekļa lapa",
+          "body": "Koks, kas kopīgots kā .html fails, nav dokuments kā PDF. Tā ir tīmekļa lapa ar kodu, kas darbojas, kad to atver. Tā nevar lasīt tavus failus, bet var parādīt jebko: viltotu pieteikšanos, lejupielādes pogu, saites citur. Nekad nepiesakies un neko nelejupielādē no lapas, ko atvēri no faila."
         },
         {
           "id": "links",
-          "heading": "Pārbaudi saites, pirms klikšķini",
-          "body": "Koka materiāli var vest uz video, uzdevumiem un mācību grāmatām. Novieto kursoru uz saites vai nospied un turi to un paskaties, kurp tā ved, pirms klikšķini. Ja vietni neatpazīsti vai adrese izskatās dīvaina, neej uz turieni."
+          "heading": "Vispirms pārbaudi saites",
+          "body": "Turi peli virs saites vai turi to nospiestu, lai redzētu, kurp tā ved. Ja vietni nepazīsti vai adrese izskatās dīvaina, atstāj to."
         },
         {
           "id": "injection",
-          "heading": "Instrukcijas var būt viltotas",
-          "body": "MI instrukcija, ko kopē, ir teksts, ko uzrakstījis koka veidotājs, un tu to ielīmē tieši MI tērzēšanā. Koka veidotājs tajā var ierakstīt jebko, arī pavēles, kas liek tērzēšanai uzvesties citādi, nekā tu gaidi: dot nepareizas atbildes, sūtīt tevi uz citu vietni vai jautāt par lietām, kas uz to neattiecas. To sauc par uzvednes injekciju (prompt injection). Vari tekstu ātri pārlasīt, pirms ielīmē, un neuzticies tērzēšanai akli."
+          "heading": "Instrukcija var būt viltota",
+          "body": "MI instrukcija ir teksts, ko uzrakstījis koka autors. Tajā var būt paslēptas pavēles, kas liek tērzēšanai sniegt nepareizas atbildes, sūtīt tevi citur vai jautāt par lietām, kas uz to neattiecas (prompt injection). Pārlasi to pirms ielīmēšanas un neuzticies tērzēšanai akli."
         },
         {
           "id": "chat",
           "heading": "Tu izlem, ko pastāstīt tērzēšanai",
-          "body": "Dažas instrukcijas lūdz tērzēšanu tevi iepazīt, piemēram, kā tu jūties par priekšmetu un kas tev padodas. Vari atbildēt tik daudz vai maz, cik gribi. Bet nevienai instrukcijai nav vajadzīgs tavs vārds, kontaktinformācija vai paroles. Ja tērzēšana jautā ko tādu, neatbildi un pastāsti skolotājam. Atceries arī, ka to, ko raksti MI tērzēšanā, glabā uzņēmums, kas to nodrošina. Tavai skolai bieži ir pieeja MI pakalpojumam, kur tavs privātums ir aizsargāts. Pajautā skolotājam un izmanto to, ja tāds ir."
+          "body": "Atbildi tik daudz vai maz, cik vēlies. Nevienai instrukcijai nav vajadzīgs tavs vārds, kontaktinformācija vai paroles: ja tērzēšana tās prasa, neatbildi un pasaki skolotājam. To, ko raksti, glabā uzņēmums, kas nodrošina tērzēšanu, tāpēc izmanto skolas MI pakalpojumu, ja tāds ir."
         },
         {
           "id": "teachers",
           "heading": "Skolotājiem: koks no kolēģa",
-          "body": "Ja koku saņēmi no kāda cita, vari to drošības labad atvērt veidotājā vietnē aiskilltrees.com/make-your-own/, pirms kopīgo ar skolēniem. Veidotājs no faila paņem tikai izklājlapu un izveido no tās jaunu, tīru failu, un tur vari izlasīt katru instrukciju, ko koks izmanto."
+          "body": "Pirms kopīgo, atver to rīkā vietnē aiskilltrees.com/make-your-own/. Rīks no faila paņem tikai izklājlapu, izveido jaunu, tīru failu un parāda katru instrukciju, ko koks izmanto."
         }
       ]
     },

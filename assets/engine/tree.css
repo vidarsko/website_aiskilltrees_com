@@ -2612,3 +2612,94 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
   background: var(--surface-hover);
 }
 
+
+/* ------------------------------------------------------------------ */
+/* 2026-12-20 (Vidar): tre tilstander på haken, panelet med mindre      */
+/* tekst, ikonknapper for instruksen og «tilfeldig tre» øverst.          */
+/* ------------------------------------------------------------------ */
+
+
+/* Låst: hengelås i den grå ringen. Haken ligger skjult under og vises når
+   målet merkes som mestret. */
+.mastery-check .mc-lock { display: none; }
+.mastery-check.locked:not([aria-pressed="true"]) .mc-check { display: none; }
+.mastery-check.locked:not([aria-pressed="true"]) .mc-lock { display: block; }
+.mastery-check .mc-lock rect { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; }
+.mastery-check .mc-lock path { stroke-width: 1.5; }
+
+/* Haken på kortet er litt større enn før. */
+.node-name .mastery-check { width: 1.45rem; height: 1.45rem; }
+
+/* Panelet: tittel og lukkering på én linje, typen og haken under. */
+.detail-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-bottom: 0.7rem;
+}
+.detail-head h2 { flex: 1 1 auto; margin: 0 !important; font-size: 1.45rem !important; line-height: 1.25; }
+
+.icon-ring-btn {
+  flex: 0 0 auto;
+  width: 2.2rem;
+  height: 2.2rem;
+  padding: 0;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.icon-ring-btn svg { width: 100%; height: 100%; display: block; }
+.icon-ring-btn path { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.icon-ring-btn:hover, .icon-ring-btn:focus-visible { color: var(--text); border-color: var(--text); }
+#detail-close.icon-ring-btn { float: none; }
+
+#detail-meta { align-items: center; gap: 0.55rem; margin-bottom: 1.3rem; }
+#detail-meta .type-chip,
+#detail-meta .aidtag {
+  box-sizing: border-box;
+  height: 2.7rem;
+  display: inline-flex;
+  align-items: center;
+  font-size: 1.08rem;
+  padding: 0 1rem;
+}
+.mastery-check.detail-check {
+  position: static;
+  width: 2.7rem;
+  height: 2.7rem;
+  opacity: 0.55;
+}
+.mastery-check.detail-check[aria-pressed="true"] { opacity: 1; }
+
+/* Instruksen: to runde ikonknapper. Kopier er hovedhandlingen (fylt). */
+.instruction-actions { gap: 0.7rem; align-items: center; margin-bottom: 1rem; }
+.icon-action {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  padding: 0.7rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+}
+.icon-action svg { grid-area: 1 / 1; width: 100%; height: 100%; }
+.icon-action path, .icon-action rect, .icon-action circle {
+  fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round;
+}
+.icon-action .ib-1 { visibility: hidden; }
+.icon-action[data-state="1"] .ib-0 { visibility: hidden; }
+.icon-action[data-state="1"] .ib-1 { visibility: visible; }
+.icon-action.primary { border: none; background: var(--accent-grad); color: var(--ink-inverse); }
+.icon-action.primary:hover { transform: translateY(-1px); opacity: 0.92; }
+.icon-action.secondary { border: 1.5px solid var(--border-strong); background: var(--surface); color: var(--text); }
+.icon-action.secondary:hover { border-color: var(--text); background: var(--surface-hover); }
+.icon-action:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Sikkerhet som Hjelp: figur til venstre, kort tekst til høyre. */
+.safety-fig svg { width: 4.6rem; height: auto; display: block; }
+#detail-close.icon-ring-btn { border: 1.5px solid var(--border-strong); border-radius: 50%; padding: 0; width: 2.2rem; height: 2.2rem; }
+#detail-close.icon-ring-btn:hover, #detail-close.icon-ring-btn:focus-visible { border-color: var(--text); }
+.mastery-check .mc-lock path, .mastery-check .mc-lock rect { stroke-width: 1.7; }

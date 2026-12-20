@@ -141,42 +141,42 @@
     "safety": {
       "label": "Güvenlik",
       "heading": "Güvenlik",
-      "lead": "Bir beceri ağacını bir öğretmen hazırlar, ama herkes ona benzeyen bir dosya yapabilir. Birinin sana gönderdiği bir ağacı kullanmadan önce bunu oku.",
+      "lead": "Herkes beceri ağacına benzeyen bir dosya yapabilir. Birinin sana gönderdiği bir ağacı kullanmadan önce bunları kontrol et.",
       "sections": [
         {
           "id": "personal",
-          "heading": "Bir beceri ağacı asla kişisel bilgi istemez",
-          "body": "Ağaçta giriş yapılmaz ve ağacın senin hakkında hiçbir bilgiye ihtiyacı yok. Asla adını, bir şifreyi, okul hesabının giriş bilgilerini, kimlik numaranı, adresini, telefon numaranı ya da hangi okula gittiğini sormaz. İlerlemen yalnızca bu cihazdaki tarayıcıda saklanır. Beceri ağacına benzeyen bir sayfa bunlardan birini isterse, o sayfa gerçek değildir. Sayfayı kapat ve öğretmenine haber ver."
+          "heading": "Asla kişisel bilgi yok",
+          "body": "Beceri ağacının girişi yoktur. Asla adını, şifreni, okul girişini, kimlik numaranı, adresini veya telefon numaranı istemez; ilerlemen bu tarayıcıda kalır. Bir “ağaç” bunlardan birini isterse kapat ve öğretmenine söyle."
         },
         {
           "id": "sender",
-          "heading": "Ağacı sana kim gönderdi?",
-          "body": "En önemli soru, ağacın nereden geldiği. aiskilltrees.com'daki bir ağaca ya da öğretmeninin ders materyallerini genelde paylaştığı yere koyduğu bir ağaca, öğretmenine güvendiğin kadar güvenebilirsin. Dosyayı tanımadığın birinden e-postayla, bir sohbette ya da sosyal medyada aldıysan ya da dosya beklenmedik bir anda geldiyse, doğru görünse bile şüpheyle yaklaş."
+          "heading": "Kim gönderdi?",
+          "body": "aiskilltrees.com’daki bir ağaca, ya da öğretmeninin ders materyallerini genelde bulduğun yerde paylaştığı bir ağaca, öğretmenine güvendiğin kadar güvenebilirsin. Tanımadığın birinden gelen veya beklenmedik şekilde gelen bir dosyaya, doğru görünse bile şüpheyle yaklaş."
         },
         {
           "id": "html",
-          "heading": "HTML dosyası bir belge değil, bir web sayfasıdır",
-          "body": "Bir ağaç .html dosyası olarak paylaşıldığında, PDF ya da Word dosyası gibi bir belge almıyorsun. Açtığında çalışan kodu olan koca bir web sayfası alıyorsun. Tarayıcı bu kodun dosyalarını okumasını ya da bilgisayara bir şey kurmasını engeller, ama sayfa her şeyi gösterebilir: sahte bir giriş sayfası, bir şey indiren bir düğme ya da başka web sitelerine giden bağlantılar. Dosyanın ne yapacağına onu yapan kişi karar verir. Beceri ağacına benzemesi, onu beceri ağacı yapmaz. Bir dosyadan açtığın sayfada asla giriş yapma ve hiçbir şey indirme."
+          "heading": "HTML dosyası bir web sayfasıdır",
+          "body": ".html dosyası olarak paylaşılan bir ağaç, PDF gibi bir belge değildir. Açtığında çalışan kodu olan bir web sayfasıdır. Dosyalarını okuyamaz ama her şeyi gösterebilir: sahte giriş, indirme düğmesi, başka yerlere bağlantılar. Bir dosyadan açtığın sayfada asla giriş yapma ve hiçbir şey indirme."
         },
         {
           "id": "links",
-          "heading": "Tıklamadan önce bağlantıları kontrol et",
-          "body": "Ağaçtaki kaynaklar videolara, alıştırmalara ve ders kitaplarına bağlantı verebilir. Tıklamadan önce imleci bağlantının üzerine getir ya da bağlantıya basılı tut ve nereye gittiğine bak. Web sitesini tanımıyorsan ya da adres tuhaf görünüyorsa, açma."
+          "heading": "Önce bağlantıları kontrol et",
+          "body": "Nereye gittiğini görmek için fareyi bağlantının üzerine getir veya üzerine basılı tut. Siteyi tanımıyorsan ya da adres tuhaf görünüyorsa, açma."
         },
         {
           "id": "injection",
-          "heading": "Talimatlar değiştirilmiş olabilir",
-          "body": "Kopyaladığın yapay zekâ talimatı, ağacı yapan kişinin yazdığı bir metin ve sen onu doğrudan bir yapay zekâ sohbetine yapıştırıyorsun. Ağacı yapan kişi içine her şeyi yazabilir; sohbetin beklediğinden farklı davranmasına yol açan komutları da: sana yanlış cevaplar vermesi, seni başka bir siteye göndermesi ya da onu ilgilendirmeyen şeyleri sorması gibi. Buna istem enjeksiyonu (prompt injection) denir. Yapıştırmadan önce metne göz atmak isteyebilirsin; sohbete de körü körüne güvenme."
+          "heading": "Talimat değiştirilmiş olabilir",
+          "body": "Yapay zekâ talimatı, ağacı yapan kişinin yazdığı metindir. Sohbetin yanlış cevaplar vermesine, seni başka yere yönlendirmesine veya kendisini ilgilendirmeyen şeyleri sormasına yol açan gizli komutlar içerebilir (prompt injection). Yapıştırmadan önce göz gezdir ve sohbete körü körüne güvenme."
         },
         {
           "id": "chat",
           "heading": "Sohbete ne anlatacağına sen karar verirsin",
-          "body": "Bazı talimatlar sohbetten seni tanımasını ister; örneğin dersle ilgili ne hissettiğini ve nelerde iyi olduğunu. İstediğin kadar az ya da çok cevap verebilirsin. Ama hiçbir talimatın adına, iletişim bilgilerine ya da şifrelerine ihtiyacı yok. Sohbet böyle bir şey sorarsa cevap verme ve öğretmenine haber ver. Bir yapay zekâ sohbetine yazdıklarını sohbeti işleten şirketin sakladığını da unutma. Okulunun çoğu zaman gizliliğinin korunduğu bir yapay zekâ hizmetine erişimi vardır. Öğretmenine sor, varsa onu kullan."
+          "body": "İstediğin kadar az ya da çok cevap ver. Hiçbir talimatın adına, iletişim bilgilerine veya şifrelerine ihtiyacı yoktur: sohbet bunları sorarsa cevap verme ve öğretmenine söyle. Yazdıklarını sohbetin arkasındaki şirket saklar; okulunun bir yapay zekâ hizmeti varsa onu kullan."
         },
         {
           "id": "teachers",
-          "heading": "Öğretmenler için: bir meslektaştan gelen ağaç",
-          "body": "Başka birinden bir ağaç aldıysan, emin olmak için öğrencilerinle paylaşmadan önce onu aiskilltrees.com/make-your-own/ adresindeki oluşturucuda açabilirsin. Oluşturucu dosyadan yalnızca tabloyu alır ve ondan yeni, temiz bir dosya yapar; orada ağacın kullandığı her talimatı okuyabilirsin."
+          "heading": "Öğretmenler için: bir meslektaştan ağaç",
+          "body": "Paylaşmadan önce aiskilltrees.com/make-your-own/ adresindeki araçta aç. Araç dosyadan yalnızca tabloyu alır, yeni ve temiz bir dosya oluşturur ve ağacın kullandığı her talimatı gösterir."
         }
       ]
     },

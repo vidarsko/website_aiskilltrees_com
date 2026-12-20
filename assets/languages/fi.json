@@ -141,42 +141,42 @@
     "safety": {
       "label": "Turvallisuus",
       "heading": "Turvallisuus",
-      "lead": "Taitopuun tekee opettaja, mutta kuka tahansa voi tehdä tiedoston, joka näyttää taitopuulta. Lue tämä ennen kuin käytät puuta, jonka joku on lähettänyt sinulle.",
+      "lead": "Kuka tahansa voi tehdä tiedoston, joka näyttää taitopuulta. Tarkista nämä asiat ennen kuin käytät puuta, jonka joku on lähettänyt sinulle.",
       "sections": [
         {
           "id": "personal",
-          "heading": "Taitopuu ei koskaan pyydä henkilötietoja",
-          "body": "Puussa ei ole kirjautumista, eikä se tarvitse sinusta mitään tietoja. Se ei koskaan pyydä nimeäsi, salasanaa, koulun tunnuksiasi, henkilötunnusta, osoitettasi, puhelinnumeroasi tai tietoa siitä, missä koulussa käyt. Edistymisesi tallentuu vain tämän laitteen selaimeen. Jos taitopuulta näyttävä sivu pyytää jotain näistä, se ei ole aito. Sulje se ja kerro opettajallesi."
+          "heading": "Ei koskaan henkilötietoja",
+          "body": "Taitopuussa ei ole kirjautumista. Se ei koskaan kysy nimeäsi, salasanaa, koulun tunnuksia, henkilötunnusta, osoitetta tai puhelinnumeroa, ja edistymisesi pysyy tässä selaimessa. Jos ”puu” kysyy jotain näistä, sulje se ja kerro opettajallesi."
         },
         {
           "id": "sender",
-          "heading": "Kuka lähetti sinulle puun?",
-          "body": "Tärkein kysymys on, mistä puu on peräisin. Puuhun, joka on osoitteessa aiskilltrees.com, tai puuhun, jonka opettajasi on julkaissut siellä, mistä saatte yleensä kurssimateriaalit, voit luottaa yhtä paljon kuin luotat opettajaasi. Jos sait tiedoston sähköpostilla, chatissa tai somessa joltakulta, jota et tunne, tai se tuli odottamatta, suhtaudu siihen epäillen, vaikka se näyttäisi oikealta."
+          "heading": "Kuka sen lähetti?",
+          "body": "Puuhun aiskilltrees.comissa, tai opettajasi julkaisemaan puuhun siellä, mistä tavallisesti löydät kurssimateriaalin, voit luottaa yhtä paljon kuin opettajaasi. Suhtaudu epäillen tuntemattoman lähettämään tai yllättäen saapuneeseen tiedostoon, vaikka se näyttäisi oikealta."
         },
         {
           "id": "html",
-          "heading": "HTML-tiedosto on verkkosivu, ei asiakirja",
-          "body": "Kun joku jakaa puun .html-tiedostona, et saa asiakirjaa kuten PDF- tai Word-tiedostoa. Saat kokonaisen verkkosivun, jossa on koodia, joka käynnistyy, kun avaat sen. Selain estää sitä lukemasta tiedostojasi tai asentamasta mitään tietokoneelle, mutta se voi näyttää mitä tahansa: väärennetyn kirjautumissivun, painikkeen, joka lataa jotain, tai linkkejä muille sivustoille. Tiedoston tekijä päättää, mitä se tekee. Vaikka tiedosto näyttää taitopuulta, se ei välttämättä ole taitopuu. Älä koskaan kirjaudu sisään tai lataa mitään sivulta, jonka avasit tiedostosta."
+          "heading": "HTML-tiedosto on verkkosivu",
+          "body": "Puu, joka jaetaan .html-tiedostona, ei ole asiakirja kuten PDF. Se on verkkosivu, jonka koodi suoritetaan, kun avaat sen. Se ei voi lukea tiedostojasi, mutta se voi näyttää mitä tahansa: väärennetyn kirjautumisen, latauspainikkeen, linkkejä muualle. Älä koskaan kirjaudu sisään äläkä lataa mitään sivulta, jonka avasit tiedostosta."
         },
         {
           "id": "links",
-          "heading": "Tarkista linkit ennen kuin klikkaat",
-          "body": "Puun materiaalit voivat linkittää videoihin, tehtäviin ja oppikirjoihin. Vie hiiri linkin päälle tai paina sitä pitkään ja katso, minne se vie, ennen kuin klikkaat. Jos et tunnista sivustoa tai osoite näyttää oudolta, jätä se väliin."
+          "heading": "Tarkista linkit ensin",
+          "body": "Vie hiiri linkin päälle tai paina sitä pitkään nähdäksesi, minne se vie. Jos et tunnista sivustoa tai osoite näyttää oudolta, jätä se."
         },
         {
           "id": "injection",
-          "heading": "Ohjeita voi peukaloida",
-          "body": "Kopioimasi tekoälyohje on puun tekijän kirjoittamaa tekstiä, ja liität sen suoraan tekoälychattiin. Puun tekijä voi kirjoittaa siihen mitä tahansa, myös käskyjä, jotka saavat chatin toimimaan eri tavalla kuin odotat: antamaan vääriä vastauksia, ohjaamaan sinut toiselle sivustolle tai kyselemään asioita, jotka eivät sille kuulu. Tätä kutsutaan kehoteinjektioksi (prompt injection). Voit silmäillä tekstin ennen kuin liität sen, äläkä luota chattiin sokeasti."
+          "heading": "Ohjetta on voitu peukaloida",
+          "body": "Tekoälyohje on puun tekijän kirjoittamaa tekstiä. Siihen voi olla piilotettu käskyjä, jotka saavat keskustelun antamaan vääriä vastauksia, ohjaamaan sinut muualle tai kyselemään asioita, jotka eivät sille kuulu (kehotteen injektio). Silmäile ohje ennen kuin liität sen, äläkä luota keskusteluun sokeasti."
         },
         {
           "id": "chat",
-          "heading": "Sinä päätät, mitä kerrot chatille",
-          "body": "Jotkin ohjeet pyytävät chattia tutustumaan sinuun, esimerkiksi siihen, mitä ajattelet aineesta ja missä olet hyvä. Voit vastata niin paljon tai vähän kuin haluat. Mikään ohje ei kuitenkaan tarvitse nimeäsi, yhteystietojasi tai salasanojasi. Jos chatti kysyy jotain sellaista, älä vastaa, ja kerro opettajallesi. Muista myös, että chatin ylläpitäjä tallentaa sen, mitä kirjoitat tekoälychattiin. Koulullasi on usein käytössä tekoälypalvelu, jossa yksityisyytesi on suojattu. Kysy opettajaltasi ja käytä sitä, jos teillä on sellainen."
+          "heading": "Sinä päätät, mitä kerrot keskustelulle",
+          "body": "Vastaa niin paljon tai vähän kuin haluat. Mikään ohje ei tarvitse nimeäsi, yhteystietojasi tai salasanoja: jos keskustelu kysyy niitä, älä vastaa ja kerro opettajallesi. Kirjoittamasi tallentaa keskustelun takana oleva yritys, joten käytä koulusi tekoälypalvelua, jos sellainen on."
         },
         {
           "id": "teachers",
           "heading": "Opettajille: puu kollegalta",
-          "body": "Jos sait puun joltakulta muulta, voit varmuuden vuoksi avata sen rakentajassa osoitteessa aiskilltrees.com/make-your-own/ ennen kuin jaat sen oppilaillesi. Rakentaja ottaa tiedostosta vain taulukon ja tekee siitä uuden, puhtaan tiedoston, ja siellä voit lukea jokaisen ohjeen, jota puu käyttää."
+          "body": "Avaa se ennen jakamista työkalussa osoitteessa aiskilltrees.com/make-your-own/. Työkalu ottaa tiedostosta vain taulukon, tekee uuden puhtaan tiedoston ja näyttää jokaisen ohjeen, jota puu käyttää."
         }
       ]
     },

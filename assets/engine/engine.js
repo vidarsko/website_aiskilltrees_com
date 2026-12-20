@@ -1177,6 +1177,7 @@ function applyPageChrome() {
     safety.type = 'button';
     safety.addEventListener('click', openSafetyModal);
     icons.appendChild(circleButton(safety, 'warning', '--danger', t('safety.label')));
+
     madeWith.appendChild(icons);
 
     /* Fagnavnet står i knappen over, så setningen hentes UFYLT fra
@@ -2720,13 +2721,81 @@ function openHelpModal() {
    ber om innlogging skiller seg ut. Lenken står i topplinja, ikke i
    menyen: den skal ses før man har begynt å bruke treet. Teksten står i
    språkfila (ui.safety). */
+/* Fra 2026-12-20 (Vidar) er Sikkerhet bygget som Hjelp: en figur til
+   venstre for hver korte forklaring. Figuren velges av seksjonens `id`, så
+   språkfilene bare har tekst. */
+function safetyFigure(id) {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 96 64');
+  svg.setAttribute('aria-hidden', 'true');
+  const S = 'style="stroke:var(--text-muted)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"';
+  const RED = 'style="stroke:var(--danger)" fill="none" stroke-width="2.4" stroke-linecap="round"';
+  const GREEN = 'style="stroke:var(--success)" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"';
+  const sheet = (x, y, w, h) => `<path d="M${x} ${y}h${w - 9}l9 9v${h - 9}h-${w}z" style="fill:var(--surface);stroke:var(--border-strong)" stroke-width="1.4" stroke-linejoin="round"/><path d="M${x + w - 9} ${y}v9h9" style="stroke:var(--border-strong)" fill="none" stroke-width="1.4" stroke-linejoin="round"/>`;
+  const txt = (x, y, ws) => ws.map((w, i) => `<path d="M${x} ${y + i * 7}h${w}" ${S} opacity="0.6"/>`).join('');
+  const lockAt = (x, y, hue) => `<path d="M${x - 4} ${y}v-3a4 4 0 0 1 8 0v3" style="stroke:var(${hue})" fill="none" stroke-width="1.8"/><rect x="${x - 6.5}" y="${y}" width="13" height="10" rx="2" style="fill:var(${hue})"/>`;
+  const art = {
+    personal:
+      `<rect x="18" y="6" width="60" height="52" rx="5" style="fill:var(--surface);stroke:var(--border-strong)" stroke-width="1.4"/>` +
+      `<path d="M27 16h26" style="stroke:var(--text)" stroke-width="2.6" stroke-linecap="round"/>` +
+      `<rect x="27" y="23" width="42" height="9" rx="2" ${S}/><rect x="27" y="37" width="42" height="9" rx="2" ${S}/>` +
+      `<path d="M31 41.5h1M36 41.5h1M41 41.5h1M46 41.5h1" style="stroke:var(--text-muted)" stroke-width="2.6" stroke-linecap="round"/>` +
+      `<circle cx="48" cy="32" r="29" ${RED}/><path d="M27.5 52.5L68.5 11.5" ${RED}/>`,
+    sender:
+      `<rect x="12" y="14" width="54" height="38" rx="4" style="fill:var(--surface);stroke:var(--border-strong)" stroke-width="1.4"/>` +
+      `<path d="M13 16l26 20 26-20" style="stroke:var(--border-strong)" fill="none" stroke-width="1.4" stroke-linejoin="round"/>` +
+      `<circle cx="72" cy="20" r="13" style="fill:var(--amber)"/>` +
+      `<path d="M68 16.5a4.2 4.2 0 1 1 6 3.8c-1.4.8-2 1.7-2 3.3" style="stroke:var(--surface)" fill="none" stroke-width="2.4" stroke-linecap="round"/><circle cx="72" cy="28" r="1.5" style="fill:var(--surface)"/>`,
+    html:
+      sheet(26, 4, 44, 56) +
+      `<path d="M39 26l-7 7 7 7M57 26l7 7-7 7M51 23l-6 20" style="stroke:var(--amber)" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>` +
+      txt(33, 50, [24]),
+    links:
+      `<rect x="14" y="4" width="64" height="16" rx="4" style="fill:var(--surface);stroke:var(--border-strong)" stroke-width="1.4"/>` +
+      `<path d="M22 12h42" ${S}/><circle cx="70" cy="12" r="3" style="fill:var(--amber)"/>` +
+      `<path d="M38 20l6 6 6-6" style="fill:var(--surface);stroke:var(--border-strong)" stroke-width="1.4" stroke-linejoin="round"/>` +
+      `<path d="M14 40h50" style="stroke:var(--primary)" stroke-width="2.6" stroke-linecap="round"/><path d="M14 45h50" style="stroke:var(--primary)" stroke-width="1.2" opacity="0.6"/>` +
+      `<path d="M48 34l0 22 5-5 4 9 4-2-4-9 7 0z" style="fill:var(--surface);stroke:var(--text)" stroke-width="1.6" stroke-linejoin="round"/>`,
+    injection:
+      sheet(18, 4, 48, 56) +
+      txt(25, 18, [30, 26, 32]) +
+      `<path d="M25 39h32" style="stroke:var(--danger)" stroke-width="2.6" stroke-linecap="round"/>` +
+      txt(25, 46, [28, 20]) +
+      `<path d="M88 39H66M72 33l-6 6 6 6" style="stroke:var(--danger)" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>`,
+    chat:
+      `<path d="M8 8h48a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H22l-9 8v-8H8a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z" style="fill:var(--primary-tint);stroke:var(--primary)" stroke-opacity="0.5" stroke-width="1.4" stroke-linejoin="round"/>` +
+      txt(12, 17, [36, 26]) +
+      `<path d="M40 34h44a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-3v7l-8-7H40a4 4 0 0 1-4-4V38a4 4 0 0 1 4-4z" style="fill:var(--surface);stroke:var(--border-strong)" stroke-width="1.4" stroke-linejoin="round"/>` +
+      txt(44, 42, [18]) + lockAt(74, 42, '--text-muted'),
+    teachers:
+      sheet(4, 12, 30, 40) + txt(9, 28, [18, 14, 18]) +
+      `<path d="M38 32h18M51 27l5 5-5 5" ${S}/>` +
+      sheet(60, 12, 30, 40) + txt(65, 28, [18, 14]) +
+      `<circle cx="84" cy="46" r="9" style="fill:var(--success)"/><path d="M80 46l3 3 5-6" style="stroke:var(--surface)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`,
+  };
+  if (!art[id]) return null;
+  svg.innerHTML = art[id];
+  return svg;
+}
+
 function renderSafetyBody(body) {
   body.innerHTML = '';
   const lead = document.createElement('p');
   lead.className = 'text-modal-lead';
   lead.textContent = t('safety.lead');
   body.appendChild(lead);
-  (LANG.ui.safety.sections || []).forEach(sec => helpSection(body, sec.heading, sec.body));
+  (LANG.ui.safety.sections || []).forEach(sec => {
+    const item = makeEl('div', 'help-item');
+    const fig = makeEl('div', 'help-fig safety-fig');
+    const drawn = safetyFigure(sec.id);
+    if (drawn) fig.appendChild(drawn);
+    item.appendChild(fig);
+    const text = makeEl('div', 'help-text');
+    helpSection(text, sec.heading, sec.body);
+    item.appendChild(text);
+    body.appendChild(item);
+  });
 }
 
 function openSafetyModal() {
@@ -5934,14 +6003,21 @@ function goalTagList(nodes, label) {
    komponent på kortet i treet og i læringsmål-lista (fra 2026-11-11, i
    stedet for en avkrysningsboks). En knapp med aria-pressed, så den virker
    med tastatur og skjermleser. */
-const CHECK_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.5"/><path d="M6 10.3l2.7 2.7 5.4-5.8"/></svg>';
-function masteryCheck(on, label, onChange) {
-  const b = makeEl('button', 'mastery-check');
+/* Tre tilstander fra 2026-12-20 (Vidar): låst (forutsetningene er ikke
+   mestret) er en grå hengelås i ringen, tilgjengelig er den grå haken, og
+   mestret er den grønne. Statuslinja og «Marker som mestret» i panelet er
+   borte; ikonet sier det samme. Et låst mål kan fortsatt merkes som
+   mestret: et trykk på låsen gir den grønne haken. */
+const CHECK_SVG = '<svg class="mc-check" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.5"/><path d="M6 10.3l2.7 2.7 5.4-5.8"/></svg>';
+const LOCK_SVG = '<svg class="mc-lock" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.5"/><path d="M7.7 9.3V7.9a2.3 2.3 0 0 1 4.6 0v1.4"/><rect x="6.4" y="9.3" width="7.2" height="5.4" rx="1.1"/></svg>';
+function masteryCheck(on, label, onChange, locked) {
+  const b = makeEl('button', 'mastery-check' + (locked ? ' locked' : ''));
   b.type = 'button';
   b.setAttribute('aria-pressed', String(!!on));
+  if (locked && !on) label = t('detail.locked') + '. ' + label;
   b.setAttribute('aria-label', label);
   b.title = label;
-  b.innerHTML = CHECK_SVG;
+  b.innerHTML = CHECK_SVG + (locked ? LOCK_SVG : '');
   b.addEventListener('click', e => {
     e.stopPropagation();
     const now = b.getAttribute('aria-pressed') !== 'true';
@@ -5988,7 +6064,7 @@ function createNodeElement(node, progress) {
      var så bredt som teksten (Vidar, 2026-11-11: «ser rar ut»). */
   const entry = progress[node.id] || {};
   name.appendChild(masteryCheck(!!entry.mastered, t('node.markMastered'),
-    on => setNodeProgress(node.id, 'mastered', on)));
+    on => setNodeProgress(node.id, 'mastered', on), !available && !mastered));
   topRow.appendChild(name);
 
   el.appendChild(topRow);
@@ -6219,16 +6295,23 @@ function renderDetail(node) {
 
   inner.innerHTML = '';
 
+  /* Lukk er en ring med et kryss (Vidar, 2026-12-20), uten tekst. */
   const closeBtn = document.createElement('button');
   closeBtn.id = 'detail-close';
-  closeBtn.className = 'nav-btn';
-  closeBtn.textContent = t('closeLower');
+  closeBtn.type = 'button';
+  closeBtn.className = 'icon-ring-btn';
+  const closeLabel = t('closeLower').replace(/^✕\s*/, '');
+  closeBtn.title = closeLabel;
+  closeBtn.setAttribute('aria-label', closeLabel);
+  closeBtn.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 6.5l7 7M13.5 6.5l-7 7"/></svg>';
   closeBtn.addEventListener('click', closeDetail);
-  inner.appendChild(closeBtn);
 
+  const head = makeEl('div', 'detail-head');
   const h2 = document.createElement('h2');
   h2.textContent = `${node.goalIndex}) ${node.name}`;
-  inner.appendChild(h2);
+  head.appendChild(h2);
+  head.appendChild(closeBtn);
+  inner.appendChild(head);
 
   const meta = document.createElement('div');
   meta.id = 'detail-meta';
@@ -6238,21 +6321,14 @@ function renderDetail(node) {
   const typeBadge = document.createElement('span');
   typeBadge.className = 'type-chip goal-tag type-' + node.type;
   typeBadge.textContent = typeLabelText(node.type);
+  /* Haken står først, så typen, på samme linje og like høye (Vidar,
+     2026-12-20). */
+  const check = masteryCheck(!!entry.mastered, t('node.markMastered'),
+    on => setNodeProgress(node.id, 'mastered', on), !available && !mastered);
+  check.classList.add('detail-check');
+  meta.insertBefore(check, meta.firstChild);
   meta.appendChild(typeBadge);
   inner.appendChild(meta);
-
-  const status = document.createElement('div');
-  status.id = 'detail-status';
-  status.textContent = mastered
-    ? t('detail.mastered')
-    : available ? t('detail.available') : t('detail.locked');
-  if (available && !mastered) status.classList.add('available');
-  inner.appendChild(status);
-
-  const toggles = document.createElement('div');
-  toggles.className = 'mastery-toggles';
-  toggles.appendChild(createMasteryToggle(t('node.markMastered'), entry.mastered, checked => setNodeProgress(node.id, 'mastered', checked)));
-  inner.appendChild(toggles);
 
   /* Ledeteksten står FORAN beskrivelsen, ikke i den: «Eleven kan:» på egen
      linje, og under den det noden faktisk krever. Se learnerLeadIn(). */
@@ -6297,15 +6373,37 @@ function renderDetail(node) {
   const actions = document.createElement('div');
   actions.className = 'instruction-actions';
 
+  /* Ikoner i stedet for tekst (Vidar, 2026-12-20): et øye for å vise
+     instruksen (strek over når den vises) og to ark for å kopiere den
+     (en hake når den er kopiert). Teksten står i title og aria-label.
+     Begge ikonene ligger i knappen hele tiden, så den ikke endrer
+     størrelse (prinsipp 12). */
+  const iconSwap = (btn, labels, svgs) => {
+    btn.innerHTML = svgs.map((g, i) => `<svg viewBox="0 0 24 24" aria-hidden="true" class="ib-${i}">${g}</svg>`).join('');
+    const set = i => {
+      btn.dataset.state = String(i);
+      btn.title = labels[i];
+      btn.setAttribute('aria-label', labels[i]);
+    };
+    set(0);
+    return set;
+  };
+  const EYE = '<path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>';
+  const EYE_OFF = EYE + '<path d="M4 20L20 4"/>';
+  const COPY = '<rect x="8.5" y="8.5" width="11" height="12" rx="2"/><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"/>';
+  const DONE = '<path d="M5 12.5l4.5 4.5L19 7.5"/>';
+
   const showBtn = document.createElement('button');
-  showBtn.className = 'btn secondary';
-  const showLabel = swapLabel(showBtn, [t('detail.show'), t('detail.hide')]);
-  actions.appendChild(showBtn);
+  showBtn.type = 'button';
+  showBtn.className = 'icon-action secondary';
+  const showLabel = iconSwap(showBtn, [t('detail.show'), t('detail.hide')], [EYE, EYE_OFF]);
 
   const copyBtn = document.createElement('button');
-  copyBtn.className = 'btn';
-  const copyLabel = swapLabel(copyBtn, [t('detail.copy'), t('copied')]);
+  copyBtn.type = 'button';
+  copyBtn.className = 'icon-action primary';
+  const copyLabel = iconSwap(copyBtn, [t('detail.copy'), t('copied')], [COPY, DONE]);
   actions.appendChild(copyBtn);
+  actions.appendChild(showBtn);
 
   inner.appendChild(actions);
 
