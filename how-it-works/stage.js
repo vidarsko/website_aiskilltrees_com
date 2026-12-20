@@ -121,7 +121,7 @@
      fills the stage at its own size, so its pixels are the stage's. */
   var BOX = {
     tree: { target: 'TGT', 'types*': 'SEED0, SEED1, TGT' },
-    panel: { copy: '#detail-panel button.btn:not(.secondary)', 'master*': '#detail-panel .mastery-check, #detail-panel .mastered-toggle-text' },
+    panel: { copy: '#detail-panel .icon-action.primary', 'master*': '#detail-panel .detail-check' },
     ticked: { close: '#detail-close' },
     mastered: { menu: '#menu-toggle-btn', target: 'TGT' },
     menu: { test: '#exam-btn' },
@@ -152,6 +152,8 @@
   /* The «Copied!» label the engine itself shows after a copy. */
   function markCopied(name, sel) {
     var b = inPic(name, sel); if (!b) return;
+    /* The panel's icon button (from machinery 0.47.0) swaps the two sheets for a tick. */
+    if (b.dataset.state != null) { b.dataset.state = '1'; return; }
     var spans = b.querySelectorAll('span');
     if (spans.length > 1) { spans[0].style.visibility = 'hidden'; spans[1].style.visibility = ''; }
   }
@@ -371,7 +373,7 @@
     await look(2200);
 
     await step({ click: true, target: rectOf('panel', 'copy') });
-    markCopied('panel', '#detail-panel button.btn:not(.secondary)');
+    markCopied('panel', '#detail-panel .icon-action.primary');
     await look(1200);
 
     /* Any AI service will do; the demo uses a pretend one. */
