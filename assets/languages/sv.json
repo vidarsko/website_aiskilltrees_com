@@ -28,7 +28,6 @@
     "zoomOut": "Zooma ut",
     "fitToView": "Visa hela trädet",
     "fitToViewTitle": "Visa hela trädet (Ctrl+scroll för att zooma)",
-    "close": "✕ Stäng",
     "closeLower": "✕ Stäng",
     "copied": "Kopierat!",
     "copyFallback": "Det gick inte att kopiera automatiskt - kopiera texten nedan manuellt:",
@@ -57,11 +56,6 @@
       "skill": "färdighet",
       "concept": "begrepp",
       "fact": "fakta"
-    },
-    "badges": {
-      "del1": "Del 1",
-      "del2": "Del 2",
-      "begge": "Del 1+2"
     },
     "status": {
       "mastered": "Avklarad",
@@ -229,7 +223,7 @@
       "title": "Kopiera en AI-instruktion för ett samtal om varför det är värt att lära sig ämnet",
       "heading": "Motivation",
       "desc": "Ett kort samtal med en AI om varför ämnet är värt att lära sig. AI:n frågar och lyssnar, och ni kommer fram till svaret tillsammans.",
-      "help": "Tryck på ”Kopiera instruktionen” och klistra in den i en AI-chatt. Samtalet börjar där du säger att du är, och AI:n ställer en fråga i taget. Inget av det du skriver sparas här.",
+      "help": "Tryck på {copyIcon} och klistra in den i en AI-chatt. Samtalet börjar där du säger att du är, och AI:n ställer en fråga i taget. Inget av det du skriver sparas här.",
       "startLabel": "Hur känner du inför ämnet?",
       "start": {
         "unknown": "Vet inte",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Skapa lektionsplanering (för lärare)",
-      "title": "Kopiera en AI-instruktion för en färdig lektion om de lärandemål du kryssat i",
       "typeLabel": "Typ av lektion",
       "typeAria": "Vilken sorts lektion detta är",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Annat"
       },
       "minutesLabel": "Längd",
-      "minutesAria": "Lektionens längd i minuter",
       "includeAria": "Ta med «{name}» i lektionsplaneringen",
-      "selectedNone": "Inga lärandemål valda",
-      "selectedOne": "1 lärandemål valt",
-      "selectedMany": "{n} lärandemål valda"
+      "selectedNone": "Inga lärandemål valda"
     },
     "make": {
       "button": "Skapa resurs →",
       "buttonTitle": "Välj vad du vill skapa till de lärandemål du har kryssat i",
       "heading": "Vad vill du skapa?",
       "back": "← Lärandemålen",
-      "forOne": "Till 1 lärandemål:",
-      "forMany": "Till {n} lärandemål:",
-      "copy": "Kopiera instruktionen",
       "htmlBadge": "HTML-fil",
-      "htmlAfter": "Klistra in i en AI-chatt. Svaret är en HTML-fil du sparar och öppnar i webbläsaren, och kan dela med eleverna.",
       "lesson": {
         "title": "Lektionsplanering",
         "desc": "En färdig plan för en lektion, med minutmarkering, det som ska stå på tavlan och facit till alla uppgifter.",
         "minutes": "min",
-        "shorter": "Kortare",
-        "longer": "Längre",
-        "after": "Klistra in i en AI-chatt. Svaret är en planering du kan läsa från medan du undervisar.",
         "typeHints": {
           "intro": "Nya lärandemål: en startuppgift, genomgångna exempel i omgångar, en diagnostisk fråga per mål och återhämtning på slutet.",
           "practice": "Mål eleverna nyss har lärt sig: en kort påminnelse, sedan uppgiftsserier med små variationer och mindre och mindre stöd.",
@@ -314,7 +296,11 @@
         "tasks": "Elevuppgifter",
         "critique": "Modellkritik",
         "export": "Dataexport (CSV)",
-        "credit": "Efter instruktionen av Henning Vinjusveen Myhrehagen på skolesim.no."
+        "credit": "Efter instruktionen av Henning Vinjusveen Myhrehagen på skolesim.no.",
+        "workflowHints": {
+          "design": "AI:n stämmer av fenomen och modell med dig innan den börjar programmera.",
+          "build": "AI:n gör en första prototyp direkt och sammanfattar modellen kort."
+        }
       },
       "diagnostic": {
         "title": "Diagnostiska frågor",
@@ -329,25 +315,27 @@
         "workflowLabel": "Arbetssätt",
         "build": "Skriv direkt",
         "ask": "Fråga mig först",
-        "credit": "Efter Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "Efter Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "I början av lektionen: kollar förkunskaperna som målen bygger på.",
+          "hinge": "Mitt i lektionen, där du avgör om klassen kan gå vidare.",
+          "exit": "I slutet av lektionen, så att du ser vad du ska börja med nästa gång."
+        },
+        "workflowHints": {
+          "build": "AI:n skriver frågorna direkt, utifrån vanliga missuppfattningar på den här nivån.",
+          "ask": "AI:n frågar dig först vilka fel du ser hos eleverna och vad klassen har arbetat med."
+        }
       },
       "less": "Mindre",
       "more": "Mer",
-      "help": "Varje resurs är en AI-instruktion. Välj det du vill ha, tryck på ”Kopiera instruktionen” och klistra in den i en AI-chatt, till exempel ChatGPT eller Claude. Lektionsplaneringen blir en plan du kan läsa från medan du undervisar. Miniträdet och simuleringen blir en HTML-fil du sparar, öppnar i webbläsaren och kan dela med eleverna. Valen sparas inte.",
-      "forLabel": "Till:"
+      "help": "Varje resurs är en AI-instruktion. Välj det du vill ha, tryck på {copyIcon} och klistra in den i en AI-chatt, till exempel ChatGPT eller Claude. Lektionsplaneringen blir en plan du kan läsa från medan du undervisar. Miniträdet och simuleringen blir en HTML-fil du sparar, öppnar i webbläsaren och kan dela med eleverna. Valen sparas inte."
     },
     "exam": {
       "button": "Prov",
       "title": "Skapa en AI-instruktion för ett prov på det du har markerat som avklarat",
-      "none": "Inga avklarade lärandemål än",
       "countLabel": "Antal uppgifter",
-      "countAria": "Antal uppgifter i provet",
       "heading": "Prov",
-      "desc": "Ett skriftligt prov på det du har markerat som avklarat, med facit när du ber om det.",
-      "help": "Provet bygger på de lärandemål du har markerat som avklarade i trädet. Välj svårighetsgrad, antal uppgifter och uppgiftsform, tryck på ”Kopiera instruktionen” och klistra in den i en AI-chatt. AI:n visar bara uppgifterna först, och ger facit och bedömning när du ber om det.",
-      "covers": "Provet täcker {n} avklarade lärandemål:",
-      "coversOne": "Provet täcker 1 avklarat lärandemål:",
-      "noneHint": "Du har inte markerat några lärandemål som avklarade ännu. Kryssa i det du kan i trädet, så kan du skapa ett prov.",
+      "help": "Provet bygger på de lärandemål du har markerat som avklarade i trädet. Välj svårighetsgrad, antal uppgifter och uppgiftsform, tryck på {copyIcon} och klistra in den i en AI-chatt. AI:n visar bara uppgifterna först, och ger facit och bedömning när du ber om det.",
       "showAll": "Visa alla lärandemål",
       "showSelected": "Visa bara de valda lärandemålen",
       "difficultyLabel": "Svårighetsgrad",
@@ -371,8 +359,7 @@
         "closed": "Flerval eller korta svar som kan kontrolleras mot facit.",
         "open": "Du visar uträkningen eller förklarar med egna ord.",
         "mixed": "Ungefär hälften av varje."
-      },
-      "coversLabel": "Provet täcker:"
+      }
     },
     "node": {
       "markMastered": "Markera som avklarad"
@@ -387,8 +374,6 @@
       "copy": "Kopiera instruktionen",
       "prereqs": "Förkunskaper",
       "resources": "Resurser",
-      "mastered": "✓ Avklarad",
-      "available": "Tillgänglig — förkunskaperna är uppfyllda",
       "locked": "Låst — saknar förkunskaper",
       "empty": "Klicka på en nod i kartan för att se detaljer."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Hjälpmedel",
       "tagTitle": "Se vad du får använda på den här nivån",
-      "multipleNote": "Det här lärandemålet hör till flera nivåer. Du bör klara den under den striktaste av dem — alltså med minst hjälpmedel.",
       "multipleNoteGeneral": "Ett lärandemål kan höra till flera nivåer. Märkningen är då delad i flera färger, och du bör klara lärandemålet under den striktaste av nivåerna — alltså med minst hjälpmedel."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Ringar att bocka av",
       "legend": "Teckenförklaring",
-      "download": "Ladda ner PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Ladda ner PDF"
     },
     "restoreView": "Tillbaka till vyn du hade"
   },

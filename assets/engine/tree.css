@@ -1898,7 +1898,8 @@ main {
 .btn:hover { transform: translateY(-1px); opacity: 0.92; }
 .btn.secondary:hover { border-color: var(--border-strong); background: var(--surface-hover); transform: none; opacity: 1; }
 
-#instruction-text {
+#instruction-text,
+.instruction-text {
   display: none;
   width: 100%;
   min-height: 220px;
@@ -1914,7 +1915,8 @@ main {
   margin-bottom: 1.4rem;
 }
 
-#instruction-text.visible { display: block; }
+#instruction-text.visible,
+.instruction-text.visible { display: block; }
 
 .resource-list {
   list-style: none;
@@ -2484,8 +2486,6 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
 }
 
 /* Knapper som bytter tekst er alltid så brede som den lengste teksten. */
-.swap-label { display: inline-grid; justify-items: center; align-items: center; }
-.swap-label > span { grid-area: 1 / 1; }
 
 /* Vinduene står fast øverst i stedet for midt på skjermen. Et sentrert
    vindu som vokser (et valg som viser et felt til), flytter seg opp, og da
@@ -2494,8 +2494,6 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
   align-items: flex-start;
   padding-top: max(2rem, 6vh);
 }
-.swap-hint { display: grid; }
-.swap-hint > span { grid-area: 1 / 1; }
 
 /* Hurtigtasten vises ikke på berøringsskjermer, der det ikke finnes tastatur. */
 @media (hover: none) { .menu-kbd { display: none; } }
@@ -2596,7 +2594,6 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
   box-shadow: var(--shadow-float);
 }
 .print-canvas.gray { filter: grayscale(1); }
-.print-caption { margin: 0; font-size: 0.8rem; color: var(--text-muted); }
 @media (max-width: 720px) {
   .print-layout { grid-template-columns: 1fr; }
   .print-sheet { min-height: 0; }
@@ -2695,9 +2692,10 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
 .icon-action path, .icon-action rect, .icon-action circle {
   fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round;
 }
-.icon-action .ib-1 { visibility: hidden; }
-.icon-action[data-state="1"] .ib-0 { visibility: hidden; }
-.icon-action[data-state="1"] .ib-1 { visibility: visible; }
+.icon-action svg { visibility: hidden; }
+.icon-action[data-state="0"] .ib-0,
+.icon-action[data-state="1"] .ib-1,
+.icon-action[data-state="2"] .ib-2 { visibility: visible; }
 .icon-action.primary { border: none; background: var(--accent-grad); color: var(--ink-inverse); }
 .icon-action.primary:hover { transform: translateY(-1px); opacity: 0.92; }
 .icon-action.secondary { border: 1.5px solid var(--border-strong); background: var(--surface); color: var(--text); }
@@ -2709,3 +2707,63 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
 #detail-close.icon-ring-btn { border: 1.5px solid var(--border-strong); border-radius: 50%; padding: 0; width: 2.2rem; height: 2.2rem; }
 #detail-close.icon-ring-btn:hover, #detail-close.icon-ring-btn:focus-visible { border-color: var(--text); }
 .mastery-check .mc-lock path, .mastery-check .mc-lock rect { stroke-width: 1.7; }
+
+/* ---- 2026-12-21: kontroller er symboler (designprinsipp 2) ------------ */
+
+/* Ikonknappene i et kort tar kortets farge, som tekstknappen gjorde. */
+.resource-card .icon-action.primary { background: var(--card-hue); }
+.resource-card .instruction-actions { margin-bottom: 0; }
+.resource-card .instruction-text { margin: 0.8rem 0 0; min-height: 180px; }
+.icon-action:disabled,
+.icon-action:disabled:hover { opacity: 0.4; cursor: default; transform: none; }
+/* Kopier alle i headeren: like stor som «?» og lukk. */
+.icon-action.small { width: 2.2rem; height: 2.2rem; padding: 0.45rem; }
+
+/* Lukk: ringen med kryss i alle vinduer. */
+.close-btn.icon-ring-btn { border: 1.5px solid var(--border-strong); }
+
+/* Et valg med bare symbol: rund knapp, like høy som de med tekst. */
+.seg-btn.icon-only { padding: 0.38rem 0.75rem; min-width: 2.9rem; justify-content: center; }
+.seg-btn.icon-only svg { width: 1.15rem; height: 1.15rem; }
+
+
+/* Statusen i søket er ringen fra kortet, ikke en setning. */
+.mastery-check.search-item-status {
+  position: static;
+  display: inline-block;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  opacity: 0.55;
+  cursor: default;
+  vertical-align: middle;
+}
+.mastery-check.search-item-status:hover { transform: none; }
+.mastery-check.is-on { color: var(--success); opacity: 1; }
+.mastery-check.is-on circle { fill: var(--success); stroke: var(--success); }
+.mastery-check.is-on path { stroke: var(--surface); }
+
+/* Kopier-ikonet inne i en hjelpetekst. */
+.inline-icon {
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  vertical-align: -0.15em;
+  color: var(--accent);
+}
+.inline-icon svg { width: 100%; height: 100%; display: block; }
+.inline-icon rect, .inline-icon path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Tilbake i «Lag ressurs» er den runde pila fra toppen av sida. */
+.resource-top .circle-btn { width: 2.2rem; height: 2.2rem; }
+/* Last ned i Skriv ut tar vinduets farge, som knappen gjorde før. */
+.icon-action.primary.print-download { background: var(--card-hue, var(--accent)); }
+/* En skjult ikonknapp skal være skjult: display: grid over vinner ellers over [hidden]. */
+.icon-action[hidden] { display: none; }
+
+/* «?» ved tittelen på et kort og ved et felt («Type time»). */
+.resource-title .help-toggle,
+.resource-field-head .help-toggle { width: 1.6rem; height: 1.6rem; font-size: 0.8rem; }
+.resource-field-head { display: inline-flex; align-items: center; gap: 0.45rem; }
+.aist-help.type-help p { margin: 0 0 0.45rem; }
+.aist-help.type-help p:last-child { margin-bottom: 0; }

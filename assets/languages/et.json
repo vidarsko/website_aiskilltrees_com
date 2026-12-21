@@ -28,7 +28,6 @@
     "zoomOut": "Vähenda",
     "fitToView": "Näita kogu puud",
     "fitToViewTitle": "Näita kogu puud (Ctrl + kerimine suumib)",
-    "close": "✕ Sulge",
     "closeLower": "✕ Sulge",
     "copied": "Kopeeritud!",
     "copyFallback": "Automaatne kopeerimine ei õnnestunud — kopeeri allolev tekst käsitsi:",
@@ -57,11 +56,6 @@
       "skill": "oskus",
       "concept": "mõiste",
       "fact": "faktid"
-    },
-    "badges": {
-      "del1": "1. osa",
-      "del2": "2. osa",
-      "begge": "1.+2. osa"
     },
     "status": {
       "mastered": "Omandatud",
@@ -229,7 +223,7 @@
       "title": "Kopeeri TI-juhis vestluseks sellest, miks seda ainet tasub õppida",
       "heading": "Motivatsioon",
       "desc": "Lühike vestlus TI-ga sellest, miks seda ainet tasub õppida. TI küsib ja kuulab ning te leiate vastuse koos.",
-      "help": "Vajuta „Kopeeri juhis“ ja kleebi see TI-vestlusesse. Vestlus algab sealt, kus sa ütled end olevat, ja TI küsib korraga ühe küsimuse. Siia ei salvestu midagi, mida kirjutad.",
+      "help": "Vajuta {copyIcon} ja kleebi see TI-vestlusesse. Vestlus algab sealt, kus sa ütled end olevat, ja TI küsib korraga ühe küsimuse. Siia ei salvestu midagi, mida kirjutad.",
       "startLabel": "Kuidas sa ainesse suhtud?",
       "start": {
         "unknown": "Ei tea",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Koosta tunnikava (õpetajale)",
-      "title": "Kopeeri TI-juhis terve tunni jaoks, mis katab märgitud õpieesmärgid",
       "typeLabel": "Tunni tüüp",
       "typeAria": "Mis tüüpi tund see on",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Muu"
       },
       "minutesLabel": "Pikkus",
-      "minutesAria": "Tunni pikkus minutites",
       "includeAria": "Lisa „{name}“ tunnikavasse",
-      "selectedNone": "Õpieesmärke pole valitud",
-      "selectedOne": "1 õpieesmärk valitud",
-      "selectedMany": "{n} õpieesmärki valitud"
+      "selectedNone": "Õpieesmärke pole valitud"
     },
     "make": {
       "button": "Tee materjal →",
       "buttonTitle": "Vali, mida märgitud õpieesmärkide jaoks teha",
       "heading": "Mida tahad teha?",
       "back": "← Õpieesmärgid",
-      "forOne": "1 õpieesmärgi jaoks:",
-      "forMany": "{n} õpieesmärgi jaoks:",
-      "copy": "Kopeeri juhis",
       "htmlBadge": "HTML-fail",
-      "htmlAfter": "Kleebi see TI-vestlusesse. Vastuseks saad HTML-faili, mille salvestad, avad brauseris ja saad õpilastega jagada.",
       "lesson": {
         "title": "Tunnikava",
         "desc": "Terve tunni plaan minutite kaupa: mis läheb tahvlile ja kõigi ülesannete vastused.",
         "minutes": "min",
-        "shorter": "Lühem",
-        "longer": "Pikem",
-        "after": "Kleebi see TI-vestlusesse. Vastuseks saad plaani, mille järgi saad tundi andes lugeda.",
         "typeHints": {
           "intro": "Uued õpieesmärgid: sissejuhatav ülesanne, lahendatud näited voorudena, diagnostiline küsimus iga õpieesmärgi kohta ja meenutamine lõpus.",
           "practice": "Hiljuti õpitud õpieesmärgid: lühike meeldetuletus, siis ülesandeseeriad väikeste muudatustega ja üha väiksema toega.",
@@ -314,7 +296,11 @@
         "tasks": "Ülesanded õpilastele",
         "critique": "Mudeli kriitika",
         "export": "Andmete eksport (CSV)",
-        "credit": "Henning Vinjusveen Myhrehageni prompti põhjal saidilt skolesim.no."
+        "credit": "Henning Vinjusveen Myhrehageni prompti põhjal saidilt skolesim.no.",
+        "workflowHints": {
+          "design": "TI lepib sinuga nähtuse ja mudeli kokku enne, kui hakkab programmeerima.",
+          "build": "TI teeb kohe esimese prototüübi ja võtab mudeli lühidalt kokku."
+        }
       },
       "diagnostic": {
         "title": "Diagnostilised küsimused",
@@ -329,25 +315,27 @@
         "workflowLabel": "Töökäik",
         "build": "Kirjuta kohe",
         "ask": "Küsi minult enne",
-        "credit": "Craig Bartoni järgi, How I Wish I'd Taught Maths (2018)."
+        "credit": "Craig Bartoni järgi, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Tunni alguses: kontrollib eelteadmisi, millele eesmärgid tuginevad.",
+          "hinge": "Tunni keskel, kui otsustad, kas klass saab edasi minna.",
+          "exit": "Tunni lõpus, et näeksid, millest järgmine kord alustada."
+        },
+        "workflowHints": {
+          "build": "TI kirjutab küsimused kohe, lähtudes sellel tasemel levinud väärarusaamadest.",
+          "ask": "TI küsib sinult kõigepealt, milliseid vigu õpilastel näed ja millega klass on tegelenud."
+        }
       },
       "less": "Vähem",
       "more": "Rohkem",
-      "help": "Iga materjal on TI-juhis. Vali, mida tahad, vajuta „Kopeeri juhis“ ja kleebi see TI-vestlusesse, näiteks ChatGPT-sse või Claude'i. Tunnikavast saab plaan, mille järgi saad tundi andes lugeda. Minipuust ja simulatsioonist saab HTML-fail, mille salvestad, avad brauseris ja saad õpilastega jagada. Valikud ei salvestu.",
-      "forLabel": "Õpieesmärgid:"
+      "help": "Iga materjal on TI-juhis. Vali, mida tahad, vajuta {copyIcon} ja kleebi see TI-vestlusesse, näiteks ChatGPT-sse või Claude'i. Tunnikavast saab plaan, mille järgi saad tundi andes lugeda. Minipuust ja simulatsioonist saab HTML-fail, mille salvestad, avad brauseris ja saad õpilastega jagada. Valikud ei salvestu."
     },
     "exam": {
       "button": "Test",
       "title": "Tee TI-juhis testiks selle kohta, mille oled märkinud omandatuks",
-      "none": "Omandatud õpieesmärke veel pole",
       "countLabel": "Ülesannete arv",
-      "countAria": "Ülesannete arv testis",
       "heading": "Test",
-      "desc": "Kirjalik test selle kohta, mille oled märkinud omandatuks, vastustega siis, kui neid küsid.",
-      "help": "Test tuleb õpieesmärkidest, mille oled puus omandatuks märkinud. Vali raskusaste, ülesannete arv ja vorm, vajuta „Kopeeri juhis“ ja kleebi see TI-vestlusesse. TI näitab alguses ainult ülesandeid ning annab vastused ja hinnangu, kui neid küsid.",
-      "covers": "Test hõlmab {n} omandatud õpieesmärki:",
-      "coversOne": "Test hõlmab 1 omandatud õpieesmärki:",
-      "noneHint": "Sa pole veel ühtegi õpieesmärki omandatuks märkinud. Märgi puus ära, mida oskad, ja siis saad teha testi.",
+      "help": "Test tuleb õpieesmärkidest, mille oled puus omandatuks märkinud. Vali raskusaste, ülesannete arv ja vorm, vajuta {copyIcon} ja kleebi see TI-vestlusesse. TI näitab alguses ainult ülesandeid ning annab vastused ja hinnangu, kui neid küsid.",
       "showAll": "Näita kõiki õpieesmärke",
       "showSelected": "Näita ainult valitud õpieesmärke",
       "difficultyLabel": "Raskusaste",
@@ -371,8 +359,7 @@
         "closed": "Valikvastused või lühivastused, mida saab võtme järgi kontrollida.",
         "open": "Näitad oma lahenduskäiku või selgitad oma sõnadega.",
         "mixed": "Umbes pooleks mõlemat."
-      },
-      "coversLabel": "Test hõlmab:"
+      }
     },
     "node": {
       "markMastered": "Märgi omandatuks"
@@ -387,8 +374,6 @@
       "copy": "Kopeeri juhis",
       "prereqs": "Eeldused",
       "resources": "Materjalid",
-      "mastered": "✓ Omandatud",
-      "available": "Saadaval — eeldused on täidetud",
       "locked": "Lukus — eeldused on puudu",
       "empty": "Klõpsa kaardil sõlmel, et näha üksikasju."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Abivahendid",
       "tagTitle": "Vaata, mida sellel tasemel tohib kasutada",
-      "multipleNote": "See õpieesmärk kuulub mitmele tasemele. Sa peaksid sellega hakkama saama neist kõige rangemal — see tähendab kõige vähemate abivahenditega.",
       "multipleNoteGeneral": "Õpieesmärk võib kuuluda mitmele tasemele. Siis on selle silt jagatud mitmeks värviks ja sa peaksid õpieesmärgiga hakkama saama neist tasemetest kõige rangemal — see tähendab kõige vähemate abivahenditega."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Märkimisrõngad",
       "legend": "Legend",
-      "download": "Laadi PDF alla",
-      "caption": "{paper}, {orientation}"
+      "download": "Laadi PDF alla"
     },
     "restoreView": "Tagasi eelmise vaate juurde"
   },

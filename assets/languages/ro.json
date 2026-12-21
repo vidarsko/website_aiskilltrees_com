@@ -28,7 +28,6 @@
     "zoomOut": "Micșorează",
     "fitToView": "Tot arborele",
     "fitToViewTitle": "Arată tot arborele (Ctrl + rotița mouse-ului pentru zoom)",
-    "close": "✕ Închide",
     "closeLower": "✕ Închide",
     "copied": "Copiat!",
     "copyFallback": "Copierea automată nu a reușit — copiază manual textul de mai jos:",
@@ -57,11 +56,6 @@
       "skill": "abilitate",
       "concept": "concept",
       "fact": "fapte"
-    },
-    "badges": {
-      "del1": "Partea 1",
-      "del2": "Partea 2",
-      "begge": "Partea 1+2"
     },
     "status": {
       "mastered": "Stăpânit",
@@ -229,7 +223,7 @@
       "title": "Copiază o instrucțiune pentru IA pentru o conversație despre de ce merită să înveți materia",
       "heading": "Motivație",
       "desc": "O scurtă conversație cu IA despre de ce merită să înveți materia. IA întreabă și ascultă, iar voi doi găsiți răspunsul împreună.",
-      "help": "Apasă „Copiază instrucțiunea” și lipește-o într-un chat cu IA. Conversația pornește de unde spui că te afli, iar IA pune câte o întrebare pe rând. Nimic din ce scrii nu se salvează aici.",
+      "help": "Apasă {copyIcon} și lipește-o într-un chat cu IA. Conversația pornește de unde spui că te afli, iar IA pune câte o întrebare pe rând. Nimic din ce scrii nu se salvează aici.",
       "startLabel": "Ce simți față de materie?",
       "start": {
         "unknown": "Nu știu",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Fă un plan de lecție (pentru profesori)",
-      "title": "Copiază o instrucțiune pentru IA pentru o lecție completă pe obiectivele bifate",
       "typeLabel": "Tipul lecției",
       "typeAria": "Ce fel de lecție este",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Altceva"
       },
       "minutesLabel": "Durată",
-      "minutesAria": "Durata lecției în minute",
       "includeAria": "Include „{name}” în planul de lecție",
-      "selectedNone": "Niciun obiectiv de învățare selectat",
-      "selectedOne": "1 obiectiv de învățare selectat",
-      "selectedMany": "Obiective selectate: {n}"
+      "selectedNone": "Niciun obiectiv de învățare selectat"
     },
     "make": {
       "button": "Creează o resursă →",
       "buttonTitle": "Alege ce să faci pentru obiectivele de învățare bifate",
       "heading": "Ce vrei să faci?",
       "back": "← Obiectivele de învățare",
-      "forOne": "Pentru 1 obiectiv de învățare:",
-      "forMany": "Pentru obiectivele de învățare ({n}):",
-      "copy": "Copiază instrucțiunea",
       "htmlBadge": "Fișier HTML",
-      "htmlAfter": "Lipește-o într-un chat cu IA. Răspunsul este un fișier HTML pe care îl salvezi, îl deschizi în browser și îl poți da elevilor.",
       "lesson": {
         "title": "Plan de lecție",
         "desc": "Un plan complet pentru o lecție, cu minutaj, ce scrii pe tablă și răspunsuri la toate exercițiile.",
         "minutes": "min",
-        "shorter": "Mai scurt",
-        "longer": "Mai lung",
-        "after": "Lipește-o într-un chat cu IA. Răspunsul este un plan după care poți citi în timp ce predai.",
         "typeHints": {
           "intro": "Obiective noi: o sarcină de început, exemple rezolvate pe runde, o întrebare de diagnostic pentru fiecare obiectiv și reactualizare la final.",
           "practice": "Obiective învățate de curând: o scurtă reamintire, apoi seturi de exerciții cu mici variații și tot mai puțin sprijin.",
@@ -314,7 +296,11 @@
         "tasks": "Sarcini pentru elevi",
         "critique": "Critica modelului",
         "export": "Export de date (CSV)",
-        "credit": "După promptul lui Henning Vinjusveen Myhrehagen de pe skolesim.no."
+        "credit": "După promptul lui Henning Vinjusveen Myhrehagen de pe skolesim.no.",
+        "workflowHints": {
+          "design": "IA stabilește cu tine fenomenul și modelul înainte să programeze.",
+          "build": "IA face imediat un prim prototip și rezumă pe scurt modelul."
+        }
       },
       "diagnostic": {
         "title": "Întrebări diagnostice",
@@ -329,25 +315,27 @@
         "workflowLabel": "Mod de lucru",
         "build": "Scrie imediat",
         "ask": "Întreabă-mă mai întâi",
-        "credit": "După Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "După Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "La începutul lecției: verifică cunoștințele anterioare pe care se bazează obiectivele.",
+          "hinge": "La mijlocul lecției, când decizi dacă clasa poate merge mai departe.",
+          "exit": "La sfârșitul lecției, ca să vezi cu ce începi data viitoare."
+        },
+        "workflowHints": {
+          "build": "IA scrie întrebările imediat, pornind de la concepții greșite frecvente la acest nivel.",
+          "ask": "IA te întreabă mai întâi ce greșeli vezi la elevi și la ce a lucrat clasa."
+        }
       },
       "less": "Mai puțin",
       "more": "Mai mult",
-      "help": "Fiecare resursă este o instrucțiune pentru IA. Alege ce vrei, apasă „Copiază instrucțiunea” și lipește-o într-un chat cu IA, de exemplu ChatGPT sau Claude. Planul de lecție devine un plan după care poți citi în timp ce predai. Mini-arborele și simularea devin un fișier HTML pe care îl salvezi, îl deschizi în browser și îl poți da elevilor. Alegerile nu se salvează.",
-      "forLabel": "Pentru:"
+      "help": "Fiecare resursă este o instrucțiune pentru IA. Alege ce vrei, apasă {copyIcon} și lipește-o într-un chat cu IA, de exemplu ChatGPT sau Claude. Planul de lecție devine un plan după care poți citi în timp ce predai. Mini-arborele și simularea devin un fișier HTML pe care îl salvezi, îl deschizi în browser și îl poți da elevilor. Alegerile nu se salvează."
     },
     "exam": {
       "button": "Test",
       "title": "Fă o instrucțiune pentru IA pentru un test din ce ai marcat ca stăpânit",
-      "none": "Încă niciun obiectiv stăpânit",
       "countLabel": "Număr de exerciții",
-      "countAria": "Numărul de exerciții din test",
       "heading": "Test",
-      "desc": "Un test scris din ce ai marcat ca stăpânit, cu răspunsuri când le ceri.",
-      "help": "Testul se face din obiectivele de învățare pe care le-ai marcat ca stăpânite în arbore. Alege dificultatea, numărul de exerciții și forma lor, apasă „Copiază instrucțiunea” și lipește-o într-un chat cu IA. IA arată mai întâi doar exercițiile și îți dă răspunsurile și o evaluare când le ceri.",
-      "covers": "Testul acoperă obiectivele stăpânite ({n}):",
-      "coversOne": "Testul acoperă 1 obiectiv stăpânit:",
-      "noneHint": "Nu ai marcat încă niciun obiectiv de învățare ca stăpânit. Bifează în arbore ce știi să faci și apoi poți face un test.",
+      "help": "Testul se face din obiectivele de învățare pe care le-ai marcat ca stăpânite în arbore. Alege dificultatea, numărul de exerciții și forma lor, apasă {copyIcon} și lipește-o într-un chat cu IA. IA arată mai întâi doar exercițiile și îți dă răspunsurile și o evaluare când le ceri.",
       "showAll": "Arată toate obiectivele de învățare",
       "showSelected": "Arată doar obiectivele selectate",
       "difficultyLabel": "Dificultate",
@@ -371,8 +359,7 @@
         "closed": "Alegere multiplă sau răspunsuri scurte care pot fi verificate după barem.",
         "open": "Îți arăți rezolvarea sau explici cu cuvintele tale.",
         "mixed": "Cam jumătate din fiecare."
-      },
-      "coversLabel": "Testul acoperă:"
+      }
     },
     "node": {
       "markMastered": "Marchează ca stăpânit"
@@ -387,8 +374,6 @@
       "copy": "Copiază instrucțiunea",
       "prereqs": "Cerințe prealabile",
       "resources": "Resurse",
-      "mastered": "✓ Stăpânit",
-      "available": "Disponibil — cerințele prealabile sunt îndeplinite",
       "locked": "Blocat — lipsesc cerințe prealabile",
       "empty": "Dă clic pe un nod de pe hartă ca să vezi detaliile."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Materiale permise",
       "tagTitle": "Vezi ce ai voie să folosești la acest nivel",
-      "multipleNote": "Acest obiectiv de învățare ține de mai multe niveluri. Ar trebui să-l poți face la cel mai strict dintre ele — adică cu cele mai puține materiale permise.",
       "multipleNoteGeneral": "Un obiectiv de învățare poate ține de mai multe niveluri. Atunci eticheta lui e împărțită în mai multe culori, iar tu ar trebui să-l poți face la cel mai strict dintre aceste niveluri — adică cu cele mai puține materiale permise."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Cercuri de bifat",
       "legend": "Legendă",
-      "download": "Descarcă PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Descarcă PDF"
     },
     "restoreView": "Înapoi la vederea anterioară"
   },

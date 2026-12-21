@@ -28,7 +28,6 @@
     "zoomOut": "Oddálit",
     "fitToView": "Zobrazit celý strom",
     "fitToViewTitle": "Zobrazit celý strom (Ctrl + kolečko myši přibližuje)",
-    "close": "✕ Zavřít",
     "closeLower": "✕ Zavřít",
     "copied": "Zkopírováno!",
     "copyFallback": "Automaticky zkopírovat nešlo — zkopíruj text níže ručně:",
@@ -57,11 +56,6 @@
       "skill": "dovednost",
       "concept": "pojem",
       "fact": "fakta"
-    },
-    "badges": {
-      "del1": "Část 1",
-      "del2": "Část 2",
-      "begge": "Část 1+2"
     },
     "status": {
       "mastered": "Zvládnuto",
@@ -229,7 +223,7 @@
       "title": "Zkopírovat instrukci pro AI k rozhovoru o tom, proč stojí za to se předmět učit",
       "heading": "Motivace",
       "desc": "Krátký rozhovor s AI o tom, proč stojí za to se ten předmět učit. AI se ptá, poslouchá a hledá odpověď spolu s tebou.",
-      "help": "Klepni na „Zkopírovat instrukci“ a vlož ji do chatu s AI. Rozhovor začne tam, kde podle sebe jsi, a AI klade vždy jen jednu otázku. Nic z toho, co napíšeš, se tady neukládá.",
+      "help": "Klepni na {copyIcon} a vlož ji do chatu s AI. Rozhovor začne tam, kde podle sebe jsi, a AI klade vždy jen jednu otázku. Nic z toho, co napíšeš, se tady neukládá.",
       "startLabel": "Jak to máš s tím předmětem?",
       "start": {
         "unknown": "Nevím",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Vytvořit přípravu na hodinu (pro učitele)",
-      "title": "Zkopírovat instrukci pro AI k celé vyučovací hodině o zaškrtnutých cílech",
       "typeLabel": "Typ hodiny",
       "typeAria": "Jaký typ hodiny to je",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Jiné"
       },
       "minutesLabel": "Délka",
-      "minutesAria": "Délka hodiny v minutách",
       "includeAria": "Zahrnout „{name}“ do přípravy na hodinu",
-      "selectedNone": "Není vybraný žádný cíl",
-      "selectedOne": "1 vybraný učební cíl",
-      "selectedMany": "Vybrané cíle: {n}"
+      "selectedNone": "Není vybraný žádný cíl"
     },
     "make": {
       "button": "Vytvořit materiál →",
       "buttonTitle": "Vyber, co vytvořit k zaškrtnutým učebním cílům",
       "heading": "Co chceš vytvořit?",
       "back": "← Učební cíle",
-      "forOne": "Pro 1 učební cíl:",
-      "forMany": "Pro vybrané cíle ({n}):",
-      "copy": "Zkopírovat instrukci",
       "htmlBadge": "Soubor HTML",
-      "htmlAfter": "Vlož ji do chatu s AI. Odpovědí bude soubor HTML, který si uložíš, otevřeš v prohlížeči a můžeš ho sdílet se žáky.",
       "lesson": {
         "title": "Příprava na hodinu",
         "desc": "Hotový plán jedné hodiny s rozpisem po minutách, tím, co bude na tabuli, a řešeními všech úloh.",
         "minutes": "min",
-        "shorter": "Kratší",
-        "longer": "Delší",
-        "after": "Vlož ji do chatu s AI. Odpovědí bude plán, podle kterého můžeš učit.",
         "typeHints": {
           "intro": "Nové cíle: úvodní úloha, řešené příklady v kolech, diagnostická otázka ke každému cíli a vybavování z paměti na konci.",
           "practice": "Cíle, které žáci nedávno probrali: krátké připomenutí, pak sady úloh s malými obměnami a čím dál menší podporou.",
@@ -314,7 +296,11 @@
         "tasks": "Úlohy pro žáky",
         "critique": "Kritika modelu",
         "export": "Export dat (CSV)",
-        "credit": "Podle promptu Henninga Vinjusveena Myhrehagena ze skolesim.no."
+        "credit": "Podle promptu Henninga Vinjusveena Myhrehagena ze skolesim.no.",
+        "workflowHints": {
+          "design": "AI si s tebou nejdřív ujasní jev a model, než začne programovat.",
+          "build": "AI hned vytvoří první prototyp a stručně shrne model."
+        }
       },
       "diagnostic": {
         "title": "Diagnostické otázky",
@@ -329,25 +315,27 @@
         "workflowLabel": "Způsob práce",
         "build": "Napiš hned",
         "ask": "Nejdřív se mě zeptej",
-        "credit": "Podle Craiga Bartona, How I Wish I'd Taught Maths (2018)."
+        "credit": "Podle Craiga Bartona, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Na začátku hodiny: ověří předchozí znalosti, na kterých cíle stavějí.",
+          "hinge": "Uprostřed hodiny, když rozhoduješ, jestli třída může pokračovat.",
+          "exit": "Na konci hodiny, aby bylo vidět, čím začít příště."
+        },
+        "workflowHints": {
+          "build": "AI napíše otázky hned, podle běžných miskoncepcí na této úrovni.",
+          "ask": "AI se tě nejdřív zeptá, jaké chyby u žáků vídáš a na čem třída pracovala."
+        }
       },
       "less": "Méně",
       "more": "Více",
-      "help": "Každý materiál je instrukce pro AI. Vyber, co chceš, klepni na „Zkopírovat instrukci“ a vlož ji do chatu s AI, například ChatGPT nebo Claude. Z přípravy na hodinu bude plán, podle kterého můžeš učit. Z ministromu a simulace bude soubor HTML, který si uložíš, otevřeš v prohlížeči a můžeš ho sdílet se žáky. Volby se neukládají.",
-      "forLabel": "Pro:"
+      "help": "Každý materiál je instrukce pro AI. Vyber, co chceš, klepni na {copyIcon} a vlož ji do chatu s AI, například ChatGPT nebo Claude. Z přípravy na hodinu bude plán, podle kterého můžeš učit. Z ministromu a simulace bude soubor HTML, který si uložíš, otevřeš v prohlížeči a můžeš ho sdílet se žáky. Volby se neukládají."
     },
     "exam": {
       "button": "Test",
       "title": "Vytvořit instrukci pro AI k testu z toho, co máš označené jako zvládnuté",
-      "none": "Zatím žádné zvládnuté cíle",
       "countLabel": "Počet úloh",
-      "countAria": "Počet úloh v testu",
       "heading": "Test",
-      "desc": "Písemný test z toho, co máš označené jako zvládnuté, s řešením, když si o něj řekneš.",
-      "help": "Test vychází z učebních cílů, které máš ve stromu označené jako zvládnuté. Vyber obtížnost, počet úloh a jejich typ, klepni na „Zkopírovat instrukci“ a vlož ji do chatu s AI. AI nejdřív ukáže jen úlohy a řešení s hodnocením přidá, až si o ně řekneš.",
-      "covers": "Zvládnuté cíle v testu ({n}):",
-      "coversOne": "Test pokrývá 1 zvládnutý cíl:",
-      "noneHint": "Zatím nemáš žádný cíl označený jako zvládnutý. Ve stromu označ, co umíš, a pak můžeš vytvořit test.",
+      "help": "Test vychází z učebních cílů, které máš ve stromu označené jako zvládnuté. Vyber obtížnost, počet úloh a jejich typ, klepni na {copyIcon} a vlož ji do chatu s AI. AI nejdřív ukáže jen úlohy a řešení s hodnocením přidá, až si o ně řekneš.",
       "showAll": "Zobrazit všechny cíle",
       "showSelected": "Zobrazit jen vybrané cíle",
       "difficultyLabel": "Obtížnost",
@@ -371,8 +359,7 @@
         "closed": "Výběr z možností nebo krátké odpovědi, které jde zkontrolovat podle klíče.",
         "open": "Ukazuješ postup nebo vysvětluješ vlastními slovy.",
         "mixed": "Zhruba půl na půl."
-      },
-      "coversLabel": "Test pokrývá:"
+      }
     },
     "node": {
       "markMastered": "Označit jako zvládnuté"
@@ -387,8 +374,6 @@
       "copy": "Zkopírovat instrukci",
       "prereqs": "Předpoklady",
       "resources": "Zdroje",
-      "mastered": "✓ Zvládnuto",
-      "available": "Dostupné — předpoklady jsou splněné",
       "locked": "Zamčené — chybí předpoklady",
       "empty": "Klikni na uzel v mapě a uvidíš podrobnosti."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Povolené pomůcky",
       "tagTitle": "Podívej se, co smíš na této úrovni používat",
-      "multipleNote": "Tento cíl patří do několika úrovní. Je potřeba ho zvládnout na té nejpřísnější z nich — tedy s nejméně pomůckami.",
       "multipleNoteGeneral": "Učební cíl může patřit do několika úrovní. Jeho štítek je pak rozdělený do několika barev a cíl je potřeba zvládnout na té nejpřísnější z těch úrovní — tedy s nejméně pomůckami."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Kroužky k odškrtnutí",
       "legend": "Legenda",
-      "download": "Stáhnout PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Stáhnout PDF"
     },
     "restoreView": "Zpět na předchozí zobrazení"
   },

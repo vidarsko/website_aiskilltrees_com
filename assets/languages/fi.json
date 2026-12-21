@@ -28,7 +28,6 @@
     "zoomOut": "Loitonna",
     "fitToView": "Näytä koko puu",
     "fitToViewTitle": "Näytä koko puu (zoomaa Ctrl + rullalla)",
-    "close": "✕ Sulje",
     "closeLower": "✕ Sulje",
     "copied": "Kopioitu!",
     "copyFallback": "Automaattinen kopiointi ei onnistunut — kopioi alla oleva teksti käsin:",
@@ -57,11 +56,6 @@
       "skill": "taito",
       "concept": "käsite",
       "fact": "faktat"
-    },
-    "badges": {
-      "del1": "Osa 1",
-      "del2": "Osa 2",
-      "begge": "Osa 1+2"
     },
     "status": {
       "mastered": "Osattu",
@@ -229,7 +223,7 @@
       "title": "Kopioi tekoälyohje keskusteluun siitä, miksi ainetta kannattaa opiskella",
       "heading": "Motivaatio",
       "desc": "Lyhyt keskustelu tekoälyn kanssa siitä, miksi ainetta kannattaa opiskella. Tekoäly kysyy ja kuuntelee, ja löydätte vastauksen yhdessä.",
-      "help": "Paina ”Kopioi ohje” ja liitä se tekoälychattiin. Keskustelu alkaa siitä, missä sanot olevasi, ja tekoäly kysyy yhden kysymyksen kerrallaan. Mitään kirjoittamaasi ei tallenneta tänne.",
+      "help": "Paina {copyIcon} ja liitä se tekoälychattiin. Keskustelu alkaa siitä, missä sanot olevasi, ja tekoäly kysyy yhden kysymyksen kerrallaan. Mitään kirjoittamaasi ei tallenneta tänne.",
       "startLabel": "Miltä aine sinusta tuntuu?",
       "start": {
         "unknown": "En tiedä",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Tee tuntisuunnitelma (opettajille)",
-      "title": "Kopioi tekoälyohje kokonaiseen oppituntiin rastittamistasi tavoitteista",
       "typeLabel": "Tunnin tyyppi",
       "typeAria": "Millainen oppitunti on kyseessä",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Muu"
       },
       "minutesLabel": "Pituus",
-      "minutesAria": "Oppitunnin pituus minuutteina",
       "includeAria": "Ota tavoite ”{name}” mukaan tuntisuunnitelmaan",
-      "selectedNone": "Ei valittuja oppimistavoitteita",
-      "selectedOne": "1 oppimistavoite valittu",
-      "selectedMany": "{n} oppimistavoitetta valittu"
+      "selectedNone": "Ei valittuja oppimistavoitteita"
     },
     "make": {
       "button": "Tee materiaali →",
       "buttonTitle": "Valitse, mitä teet rastittamillesi oppimistavoitteille",
       "heading": "Mitä haluat tehdä?",
       "back": "← Oppimistavoitteet",
-      "forOne": "1 oppimistavoitteelle:",
-      "forMany": "{n} oppimistavoitteelle:",
-      "copy": "Kopioi ohje",
       "htmlBadge": "HTML-tiedosto",
-      "htmlAfter": "Liitä se tekoälychattiin. Vastaus on HTML-tiedosto, jonka tallennat ja avaat selaimessa ja voit jakaa oppilaillesi.",
       "lesson": {
         "title": "Tuntisuunnitelma",
         "desc": "Valmis suunnitelma yhdelle oppitunnille: minuuttiaikataulu, taululle tulevat asiat ja vastaukset kaikkiin tehtäviin.",
         "minutes": "min",
-        "shorter": "Lyhyempi",
-        "longer": "Pidempi",
-        "after": "Liitä se tekoälychattiin. Vastaus on suunnitelma, jota voit seurata opettaessasi.",
         "typeHints": {
           "intro": "Uudet oppimistavoitteet: aloitustehtävä, malliesimerkit kierroksittain, diagnostinen kysymys jokaisesta tavoitteesta ja lopuksi mieleen palauttaminen.",
           "practice": "Äskettäin opitut tavoitteet: lyhyt muistutus ja sitten tehtäväsarjoja, joissa on pieniä muunnelmia ja yhä vähemmän tukea.",
@@ -314,7 +296,11 @@
         "tasks": "Oppilastehtävät",
         "critique": "Mallin arviointi",
         "export": "Datan vienti (CSV)",
-        "credit": "Henning Vinjusveen Myhrehagenin ohjeen pohjalta (skolesim.no)."
+        "credit": "Henning Vinjusveen Myhrehagenin ohjeen pohjalta (skolesim.no).",
+        "workflowHints": {
+          "design": "Tekoäly sopii kanssasi ilmiöstä ja mallista ennen kuin se alkaa ohjelmoida.",
+          "build": "Tekoäly tekee heti ensimmäisen prototyypin ja tiivistää mallin lyhyesti."
+        }
       },
       "diagnostic": {
         "title": "Diagnostiset kysymykset",
@@ -329,25 +315,27 @@
         "workflowLabel": "Työtapa",
         "build": "Kirjoita heti",
         "ask": "Kysy minulta ensin",
-        "credit": "Craig Bartonin mukaan, How I Wish I'd Taught Maths (2018)."
+        "credit": "Craig Bartonin mukaan, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Tunnin alussa: tarkistaa esitiedot, joihin tavoitteet perustuvat.",
+          "hinge": "Kesken tunnin, kun päätät, voiko luokka edetä.",
+          "exit": "Tunnin lopussa, jotta näet, mistä aloittaa seuraavalla kerralla."
+        },
+        "workflowHints": {
+          "build": "Tekoäly kirjoittaa kysymykset heti tällä tasolla yleisten virhekäsitysten pohjalta.",
+          "ask": "Tekoäly kysyy sinulta ensin, mitä virheitä näet oppilailla ja mitä luokka on tehnyt."
+        }
       },
       "less": "Vähemmän",
       "more": "Enemmän",
-      "help": "Jokainen materiaali on tekoälyohje. Valitse, mitä haluat, paina ”Kopioi ohje” ja liitä se tekoälychattiin, kuten ChatGPT:hen tai Claudeen. Tuntisuunnitelmasta tulee suunnitelma, jota voit seurata opettaessasi. Minipuusta ja simulaatiosta tulee HTML-tiedosto, jonka tallennat, avaat selaimessa ja voit jakaa oppilaillesi. Valintoja ei tallenneta.",
-      "forLabel": "Tavoitteet:"
+      "help": "Jokainen materiaali on tekoälyohje. Valitse, mitä haluat, paina {copyIcon} ja liitä se tekoälychattiin, kuten ChatGPT:hen tai Claudeen. Tuntisuunnitelmasta tulee suunnitelma, jota voit seurata opettaessasi. Minipuusta ja simulaatiosta tulee HTML-tiedosto, jonka tallennat, avaat selaimessa ja voit jakaa oppilaillesi. Valintoja ei tallenneta."
     },
     "exam": {
       "button": "Koe",
       "title": "Tee tekoälyohje kokeeseen siitä, minkä olet merkinnyt osatuksi",
-      "none": "Ei vielä osattuja oppimistavoitteita",
       "countLabel": "Tehtävien määrä",
-      "countAria": "Kokeen tehtävien määrä",
       "heading": "Koe",
-      "desc": "Kirjallinen koe siitä, minkä olet merkinnyt osatuksi, ja vastaukset, kun pyydät niitä.",
-      "help": "Koe perustuu oppimistavoitteisiin, jotka olet merkinnyt puussa osatuiksi. Valitse vaikeustaso, tehtävien määrä ja muoto, paina ”Kopioi ohje” ja liitä se tekoälychattiin. Tekoäly näyttää ensin vain tehtävät ja antaa vastaukset ja arvion, kun pyydät.",
-      "covers": "Koe kattaa {n} osattua oppimistavoitetta:",
-      "coversOne": "Koe kattaa 1 osatun oppimistavoitteen:",
-      "noneHint": "Et ole vielä merkinnyt yhtään oppimistavoitetta osatuksi. Rastita puussa se, minkä osaat, niin voit tehdä kokeen.",
+      "help": "Koe perustuu oppimistavoitteisiin, jotka olet merkinnyt puussa osatuiksi. Valitse vaikeustaso, tehtävien määrä ja muoto, paina {copyIcon} ja liitä se tekoälychattiin. Tekoäly näyttää ensin vain tehtävät ja antaa vastaukset ja arvion, kun pyydät.",
       "showAll": "Näytä kaikki oppimistavoitteet",
       "showSelected": "Näytä vain valitut oppimistavoitteet",
       "difficultyLabel": "Vaikeustaso",
@@ -371,8 +359,7 @@
         "closed": "Monivalintoja tai lyhyitä vastauksia, jotka voi tarkistaa mallivastauksista.",
         "open": "Näytät välivaiheet tai selität omin sanoin.",
         "mixed": "Suunnilleen puolet kumpaakin."
-      },
-      "coversLabel": "Koe kattaa:"
+      }
     },
     "node": {
       "markMastered": "Merkitse osatuksi"
@@ -387,8 +374,6 @@
       "copy": "Kopioi ohje",
       "prereqs": "Esitiedot",
       "resources": "Materiaalit",
-      "mastered": "✓ Osattu",
-      "available": "Avoinna — esitiedot ovat kunnossa",
       "locked": "Lukittu — esitietoja puuttuu",
       "empty": "Napsauta kartan solmua, niin näet tiedot."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Apuvälineet",
       "tagTitle": "Katso, mitä saat käyttää tällä tasolla",
-      "multipleNote": "Tämä oppimistavoite kuuluu useampaan tasoon. Sinun pitäisi osata se niistä tiukimmalla — eli vähimmillä apuvälineillä.",
       "multipleNoteGeneral": "Oppimistavoite voi kuulua useampaan tasoon. Silloin sen merkintä on jaettu useaan väriin, ja sinun pitäisi osata tavoite tasoista tiukimmalla — eli vähimmillä apuvälineillä."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Rastitettavat renkaat",
       "legend": "Selite",
-      "download": "Lataa PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Lataa PDF"
     },
     "restoreView": "Takaisin aiempaan näkymään"
   },

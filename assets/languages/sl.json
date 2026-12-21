@@ -28,7 +28,6 @@
     "zoomOut": "Pomanjšaj",
     "fitToView": "Pokaži celo drevo",
     "fitToViewTitle": "Pokaži celo drevo (Ctrl + kolešček miške povečuje)",
-    "close": "✕ Zapri",
     "closeLower": "✕ Zapri",
     "copied": "Kopirano!",
     "copyFallback": "Samodejno kopiranje ni uspelo — spodnje besedilo kopiraj ročno:",
@@ -57,11 +56,6 @@
       "skill": "veščina",
       "concept": "pojem",
       "fact": "dejstva"
-    },
-    "badges": {
-      "del1": "Del 1",
-      "del2": "Del 2",
-      "begge": "Del 1+2"
     },
     "status": {
       "mastered": "Obvladano",
@@ -229,7 +223,7 @@
       "title": "Kopiraj navodilo za UI za pogovor o tem, zakaj se predmet splača učiti",
       "heading": "Motivacija",
       "desc": "Kratek pogovor z UI o tem, zakaj se predmet splača učiti. UI sprašuje in posluša, odgovor pa poiščeta skupaj.",
-      "help": "Pritisni »Kopiraj navodilo« in ga prilepi v klepet z UI. Pogovor se začne tam, kjer praviš, da si, UI pa postavi eno vprašanje naenkrat. Nič, kar napišeš, se tukaj ne shrani.",
+      "help": "Pritisni {copyIcon} in ga prilepi v klepet z UI. Pogovor se začne tam, kjer praviš, da si, UI pa postavi eno vprašanje naenkrat. Nič, kar napišeš, se tukaj ne shrani.",
       "startLabel": "Kako ti gre pri tem predmetu?",
       "start": {
         "unknown": "Ne vem",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Ustvari učno pripravo (za učitelje)",
-      "title": "Kopiraj navodilo za UI za celo učno uro o odkljukanih ciljih",
       "typeLabel": "Vrsta ure",
       "typeAria": "Kakšna ura je to",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Drugo"
       },
       "minutesLabel": "Dolžina",
-      "minutesAria": "Dolžina ure v minutah",
       "includeAria": "Vključi »{name}« v učno pripravo",
-      "selectedNone": "Izbran ni noben cilj",
-      "selectedOne": "1 izbran učni cilj",
-      "selectedMany": "Izbrani cilji: {n}"
+      "selectedNone": "Izbran ni noben cilj"
     },
     "make": {
       "button": "Ustvari gradivo →",
       "buttonTitle": "Izberi, kaj ustvariti za odkljukane učne cilje",
       "heading": "Kaj želiš ustvariti?",
       "back": "← Učni cilji",
-      "forOne": "Za 1 učni cilj:",
-      "forMany": "Za izbrane cilje ({n}):",
-      "copy": "Kopiraj navodilo",
       "htmlBadge": "Datoteka HTML",
-      "htmlAfter": "Prilepi ga v klepet z UI. Odgovor bo datoteka HTML, ki jo shraniš, odpreš v brskalniku in lahko deliš z učenci.",
       "lesson": {
         "title": "Učna priprava",
         "desc": "Celoten načrt ene ure z razporedom po minutah, tem, kar bo na tabli, in rešitvami vseh nalog.",
         "minutes": "min",
-        "shorter": "Krajša",
-        "longer": "Daljša",
-        "after": "Prilepi ga v klepet z UI. Odgovor bo načrt, po katerem lahko poučuješ.",
         "typeHints": {
           "intro": "Novi cilji: uvodna naloga, rešeni primeri v krogih, diagnostično vprašanje za vsak cilj in priklic iz spomina na koncu.",
           "practice": "Cilji, ki so jih učenci pred kratkim obravnavali: kratka osvežitev, nato nizi nalog z majhnimi spremembami in vse manj pomoči.",
@@ -314,7 +296,11 @@
         "tasks": "Naloge za učence",
         "critique": "Kritika modela",
         "export": "Izvoz podatkov (CSV)",
-        "credit": "Po pozivu Henninga Vinjusveena Myhrehagena na skolesim.no."
+        "credit": "Po pozivu Henninga Vinjusveena Myhrehagena na skolesim.no.",
+        "workflowHints": {
+          "design": "UI se s tabo dogovori o pojavu in modelu, preden začne programirati.",
+          "build": "UI takoj naredi prvi prototip in na kratko povzame model."
+        }
       },
       "diagnostic": {
         "title": "Diagnostična vprašanja",
@@ -329,25 +315,27 @@
         "workflowLabel": "Način dela",
         "build": "Napiši takoj",
         "ask": "Najprej me vprašaj",
-        "credit": "Po Craigu Bartonu, How I Wish I'd Taught Maths (2018)."
+        "credit": "Po Craigu Bartonu, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Na začetku ure: preveri predznanje, na katerem gradijo cilji.",
+          "hinge": "Sredi ure, ko se odločaš, ali lahko razred nadaljuje.",
+          "exit": "Na koncu ure, da je jasno, s čim začeti naslednjič."
+        },
+        "workflowHints": {
+          "build": "UI takoj napiše vprašanja, izhajajoč iz pogostih napačnih predstav na tej ravni.",
+          "ask": "UI te najprej vpraša, katere napake opažaš pri učencih in s čim se je razred ukvarjal."
+        }
       },
       "less": "Manj",
       "more": "Več",
-      "help": "Vsako gradivo je navodilo za UI. Izberi, kar želiš, pritisni »Kopiraj navodilo« in ga prilepi v klepet z UI, na primer ChatGPT ali Claude. Iz učne priprave nastane načrt, po katerem lahko poučuješ. Iz mini drevesa in simulacije nastane datoteka HTML, ki jo shraniš, odpreš v brskalniku in lahko deliš z učenci. Izbire se ne shranijo.",
-      "forLabel": "Za:"
+      "help": "Vsako gradivo je navodilo za UI. Izberi, kar želiš, pritisni {copyIcon} in ga prilepi v klepet z UI, na primer ChatGPT ali Claude. Iz učne priprave nastane načrt, po katerem lahko poučuješ. Iz mini drevesa in simulacije nastane datoteka HTML, ki jo shraniš, odpreš v brskalniku in lahko deliš z učenci. Izbire se ne shranijo."
     },
     "exam": {
       "button": "Preizkus",
       "title": "Ustvari navodilo za UI za preizkus iz tega, kar imaš označeno kot obvladano",
-      "none": "Še ni obvladanih ciljev",
       "countLabel": "Število nalog",
-      "countAria": "Število nalog v preizkusu",
       "heading": "Preizkus",
-      "desc": "Pisni preizkus iz tega, kar imaš označeno kot obvladano, z rešitvami, ko jih zahtevaš.",
-      "help": "Preizkus temelji na učnih ciljih, ki jih imaš v drevesu označene kot obvladane. Izberi težavnost, število nalog in njihovo vrsto, pritisni »Kopiraj navodilo« in ga prilepi v klepet z UI. UI najprej pokaže samo naloge, rešitve in oceno pa doda, ko jih zahtevaš.",
-      "covers": "Obvladani cilji v preizkusu ({n}):",
-      "coversOne": "Preizkus zajema 1 obvladan cilj:",
-      "noneHint": "Še nimaš nobenega cilja, označenega kot obvladanega. V drevesu označi, kar znaš, in nato lahko ustvariš preizkus.",
+      "help": "Preizkus temelji na učnih ciljih, ki jih imaš v drevesu označene kot obvladane. Izberi težavnost, število nalog in njihovo vrsto, pritisni {copyIcon} in ga prilepi v klepet z UI. UI najprej pokaže samo naloge, rešitve in oceno pa doda, ko jih zahtevaš.",
       "showAll": "Pokaži vse cilje",
       "showSelected": "Pokaži samo izbrane cilje",
       "difficultyLabel": "Težavnost",
@@ -371,8 +359,7 @@
         "closed": "Izbirne naloge ali kratki odgovori, ki jih lahko preveriš po ključu.",
         "open": "Pokažeš postopek ali razložiš s svojimi besedami.",
         "mixed": "Približno pol pol."
-      },
-      "coversLabel": "Preizkus zajema:"
+      }
     },
     "node": {
       "markMastered": "Označi kot obvladano"
@@ -387,8 +374,6 @@
       "copy": "Kopiraj navodilo",
       "prereqs": "Predznanje",
       "resources": "Viri",
-      "mastered": "✓ Obvladano",
-      "available": "Na voljo — predznanje je izpolnjeno",
       "locked": "Zaklenjeno — manjka predznanje",
       "empty": "Klikni vozlišče na zemljevidu, da vidiš podrobnosti."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Dovoljeni pripomočki",
       "tagTitle": "Poglej, kaj lahko uporabljaš na tej ravni",
-      "multipleNote": "Ta cilj spada v več ravni. Obvladati ga je treba na najstrožji med njimi — torej z najmanj pripomočki.",
       "multipleNoteGeneral": "Učni cilj lahko spada v več ravni. Njegova oznaka je takrat razdeljena na več barv, cilj pa je treba obvladati na najstrožji od teh ravni — torej z najmanj pripomočki."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Krogci za kljukice",
       "legend": "Legenda",
-      "download": "Prenesi PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Prenesi PDF"
     },
     "restoreView": "Nazaj na prejšnji pogled"
   },

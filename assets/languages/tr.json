@@ -28,7 +28,6 @@
     "zoomOut": "Uzaklaştır",
     "fitToView": "Tüm ağacı göster",
     "fitToViewTitle": "Tüm ağacı göster (yakınlaştırmak için Ctrl+kaydırma)",
-    "close": "✕ Kapat",
     "closeLower": "✕ Kapat",
     "copied": "Kopyalandı!",
     "copyFallback": "Otomatik kopyalanamadı — aşağıdaki metni elle kopyala:",
@@ -57,11 +56,6 @@
       "skill": "beceri",
       "concept": "kavram",
       "fact": "bilgiler"
-    },
-    "badges": {
-      "del1": "1. Bölüm",
-      "del2": "2. Bölüm",
-      "begge": "1+2. Bölüm"
     },
     "status": {
       "mastered": "Öğrenildi",
@@ -229,7 +223,7 @@
       "title": "Bu dersin neden öğrenmeye değer olduğu üzerine bir sohbet için yapay zekâ talimatı kopyala",
       "heading": "Motivasyon",
       "desc": "Bu dersin neden öğrenmeye değer olduğu üzerine bir yapay zekâyla kısa bir sohbet. Yapay zekâ sorar ve dinler, cevabı birlikte bulursunuz.",
-      "help": "“Talimatı kopyala” düğmesine bas ve bir yapay zekâ sohbetine yapıştır. Sohbet, kendini nerede gördüğünü söylediğin yerden başlar ve yapay zekâ her seferinde tek bir soru sorar. Yazdığın hiçbir şey burada kaydedilmez.",
+      "help": "{copyIcon} düğmesine bas ve bir yapay zekâ sohbetine yapıştır. Sohbet, kendini nerede gördüğünü söylediğin yerden başlar ve yapay zekâ her seferinde tek bir soru sorar. Yazdığın hiçbir şey burada kaydedilmez.",
       "startLabel": "Bu ders hakkında ne hissediyorsun?",
       "start": {
         "unknown": "Bilmiyorum",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Ders planı hazırla (öğretmenler için)",
-      "title": "İşaretlediğin hedefleri kapsayan eksiksiz bir ders için yapay zekâ talimatı kopyala",
       "typeLabel": "Ders türü",
       "typeAria": "Bu dersin türü",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Diğer"
       },
       "minutesLabel": "Süre",
-      "minutesAria": "Dersin dakika cinsinden süresi",
       "includeAria": "“{name}” hedefini ders planına ekle",
-      "selectedNone": "Seçili öğrenme hedefi yok",
-      "selectedOne": "1 öğrenme hedefi seçildi",
-      "selectedMany": "{n} öğrenme hedefi seçildi"
+      "selectedNone": "Seçili öğrenme hedefi yok"
     },
     "make": {
       "button": "Kaynak oluştur →",
       "buttonTitle": "İşaretlediğin öğrenme hedefleri için ne hazırlayacağını seç",
       "heading": "Ne hazırlamak istiyorsun?",
       "back": "← Öğrenme hedefleri",
-      "forOne": "1 öğrenme hedefi için:",
-      "forMany": "{n} öğrenme hedefi için:",
-      "copy": "Talimatı kopyala",
       "htmlBadge": "HTML dosyası",
-      "htmlAfter": "Bir yapay zekâ sohbetine yapıştır. Cevap, kaydedip tarayıcıda açacağın ve öğrencilerinle paylaşabileceğin bir HTML dosyası olur.",
       "lesson": {
         "title": "Ders planı",
         "desc": "Tek bir ders için eksiksiz bir plan: dakika dakika akış, tahtaya yazılacaklar ve tüm soruların cevapları.",
         "minutes": "dk",
-        "shorter": "Daha kısa",
-        "longer": "Daha uzun",
-        "after": "Bir yapay zekâ sohbetine yapıştır. Cevap, ders anlatırken bakarak ilerleyebileceğin bir plan olur.",
         "typeHints": {
           "intro": "Yeni öğrenme hedefleri: bir ısınma sorusu, turlar halinde çözümlü örnekler, her hedef için bir tanılayıcı soru ve sonda hatırlama çalışması.",
           "practice": "Öğrencilerin yakın zamanda öğrendiği hedefler: kısa bir hatırlatma, ardından küçük farklarla ilerleyen ve giderek daha az destek veren soru setleri.",
@@ -314,7 +296,11 @@
         "tasks": "Öğrenci görevleri",
         "critique": "Model eleştirisi",
         "export": "Veri dışa aktarma (CSV)",
-        "credit": "Henning Vinjusveen Myhrehagen'in skolesim.no'daki istemine dayanır."
+        "credit": "Henning Vinjusveen Myhrehagen'in skolesim.no'daki istemine dayanır.",
+        "workflowHints": {
+          "design": "Yapay zekâ programlamaya başlamadan önce olguyu ve modeli seninle netleştirir.",
+          "build": "Yapay zekâ hemen ilk bir prototip yapar ve modeli kısaca özetler."
+        }
       },
       "diagnostic": {
         "title": "Tanılayıcı sorular",
@@ -329,25 +315,27 @@
         "workflowLabel": "Çalışma biçimi",
         "build": "Hemen yaz",
         "ask": "Önce bana sor",
-        "credit": "Craig Barton'a göre, How I Wish I'd Taught Maths (2018)."
+        "credit": "Craig Barton'a göre, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Ders başında: hedeflerin dayandığı ön bilgileri yoklar.",
+          "hinge": "Dersin ortasında, sınıfın devam edip edemeyeceğine karar verdiğin anda.",
+          "exit": "Ders sonunda, bir dahaki sefere nereden başlayacağını görmen için."
+        },
+        "workflowHints": {
+          "build": "Yapay zekâ soruları hemen, bu düzeyde yaygın kavram yanılgılarından yola çıkarak yazar.",
+          "ask": "Yapay zekâ önce öğrencilerde hangi hataları gördüğünü ve sınıfın neler çalıştığını sorar."
+        }
       },
       "less": "Daha az",
       "more": "Daha fazla",
-      "help": "Her kaynak bir yapay zekâ talimatıdır. İstediğini seç, “Talimatı kopyala” düğmesine bas ve ChatGPT ya da Claude gibi bir yapay zekâ sohbetine yapıştır. Ders planı, ders anlatırken bakarak ilerleyebileceğin bir plana dönüşür. Mini ağaç ve simülasyon, kaydedip tarayıcıda açabileceğin ve öğrencilerinle paylaşabileceğin bir HTML dosyasına dönüşür. Seçimler kaydedilmez.",
-      "forLabel": "Hedefler:"
+      "help": "Her kaynak bir yapay zekâ talimatıdır. İstediğini seç, {copyIcon} düğmesine bas ve ChatGPT ya da Claude gibi bir yapay zekâ sohbetine yapıştır. Ders planı, ders anlatırken bakarak ilerleyebileceğin bir plana dönüşür. Mini ağaç ve simülasyon, kaydedip tarayıcıda açabileceğin ve öğrencilerinle paylaşabileceğin bir HTML dosyasına dönüşür. Seçimler kaydedilmez."
     },
     "exam": {
       "button": "Sınav",
       "title": "Öğrenildi olarak işaretlediklerinden bir sınav için yapay zekâ talimatı hazırla",
-      "none": "Henüz öğrenilen hedef yok",
       "countLabel": "Soru sayısı",
-      "countAria": "Sınavdaki soru sayısı",
       "heading": "Sınav",
-      "desc": "Öğrenildi olarak işaretlediklerinden yazılı bir sınav; cevapları istediğinde alırsın.",
-      "help": "Sınav, ağaçta öğrenildi olarak işaretlediğin hedeflerden oluşur. Zorluğu, soru sayısını ve soruların biçimini seç, “Talimatı kopyala” düğmesine bas ve bir yapay zekâ sohbetine yapıştır. Yapay zekâ önce yalnızca soruları gösterir; cevapları ve değerlendirmeyi sen istediğinde verir.",
-      "covers": "Sınav, öğrenilen {n} hedefi kapsıyor:",
-      "coversOne": "Sınav, öğrenilen 1 hedefi kapsıyor:",
-      "noneHint": "Henüz hiçbir öğrenme hedefini öğrenildi olarak işaretlemedin. Ağaçta yapabildiklerini işaretle, sonra bir sınav hazırlayabilirsin.",
+      "help": "Sınav, ağaçta öğrenildi olarak işaretlediğin hedeflerden oluşur. Zorluğu, soru sayısını ve soruların biçimini seç, {copyIcon} düğmesine bas ve bir yapay zekâ sohbetine yapıştır. Yapay zekâ önce yalnızca soruları gösterir; cevapları ve değerlendirmeyi sen istediğinde verir.",
       "showAll": "Tüm öğrenme hedeflerini göster",
       "showSelected": "Yalnızca seçili öğrenme hedeflerini göster",
       "difficultyLabel": "Zorluk",
@@ -371,8 +359,7 @@
         "closed": "Çoktan seçmeli ya da cevap anahtarıyla kontrol edilebilen kısa cevaplı sorular.",
         "open": "Çözüm yolunu gösterirsin ya da kendi sözlerinle açıklarsın.",
         "mixed": "Aşağı yukarı yarı yarıya."
-      },
-      "coversLabel": "Sınavın kapsamı:"
+      }
     },
     "node": {
       "markMastered": "Öğrenildi olarak işaretle"
@@ -387,8 +374,6 @@
       "copy": "Talimatı kopyala",
       "prereqs": "Ön koşullar",
       "resources": "Kaynaklar",
-      "mastered": "✓ Öğrenildi",
-      "available": "Hazır — ön koşullar karşılandı",
       "locked": "Kilitli — eksik ön koşullar var",
       "empty": "Ayrıntıları görmek için haritada bir düğüme tıkla."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Yardımcı araçlar",
       "tagTitle": "Bu seviyede neleri kullanabileceğini gör",
-      "multipleNote": "Bu öğrenme hedefi birden fazla seviyeye ait. Onu bu seviyelerin en kısıtlayıcısında, yani en az yardımcı araçla başarabilmelisin.",
       "multipleNoteGeneral": "Bir öğrenme hedefi birden fazla seviyeye ait olabilir. O zaman etiketi birkaç renge bölünür ve hedefi bu seviyelerin en kısıtlayıcısında, yani en az yardımcı araçla başarabilmelisin."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "İşaretleme halkaları",
       "legend": "Lejant",
-      "download": "PDF indir",
-      "caption": "{paper}, {orientation}"
+      "download": "PDF indir"
     },
     "restoreView": "Önceki görünüme dön"
   },

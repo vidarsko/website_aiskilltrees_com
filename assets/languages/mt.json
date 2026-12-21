@@ -28,7 +28,6 @@
     "zoomOut": "Ċekken",
     "fitToView": "Uri s-siġra kollha",
     "fitToViewTitle": "Uri s-siġra kollha (Ctrl + scroll biex tkabbar u ċċekken)",
-    "close": "✕ Agħlaq",
     "closeLower": "✕ Agħlaq",
     "copied": "Ikkopjat!",
     "copyFallback": "L-ikkopjar awtomatiku ma rnexxiex — ikkopja t-test hawn taħt int stess:",
@@ -57,11 +56,6 @@
       "skill": "ħila",
       "concept": "kunċett",
       "fact": "fatti"
-    },
-    "badges": {
-      "del1": "Parti 1",
-      "del2": "Parti 2",
-      "begge": "Parti 1+2"
     },
     "status": {
       "mastered": "Tafu",
@@ -229,7 +223,7 @@
       "title": "Ikkopja struzzjoni tal-IA għal konversazzjoni dwar għaliex is-suġġett jiswa li titgħallmu",
       "heading": "Motivazzjoni",
       "desc": "Konversazzjoni qasira mal-IA dwar għaliex is-suġġett jiswa li titgħallmu. L-IA tistaqsi u tisma', u flimkien issibu t-tweġiba.",
-      "help": "Agħfas “Ikkopja l-istruzzjoni” u waħħalha f'chat tal-IA. Il-konversazzjoni tibda minn fejn tgħid li int, u l-IA tistaqsi mistoqsija waħda kull darba. Xejn minn dak li tikteb ma jinħażen hawn.",
+      "help": "Agħfas {copyIcon} u waħħalha f'chat tal-IA. Il-konversazzjoni tibda minn fejn tgħid li int, u l-IA tistaqsi mistoqsija waħda kull darba. Xejn minn dak li tikteb ma jinħażen hawn.",
       "startLabel": "Kif tħossok dwar is-suġġett?",
       "start": {
         "unknown": "Ma nafx",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Agħmel pjan tal-lezzjoni (għall-għalliema)",
-      "title": "Ikkopja struzzjoni tal-IA għal lezzjoni sħiħa fuq l-għanijiet li mmarkajt",
       "typeLabel": "Tip ta' lezzjoni",
       "typeAria": "X'tip ta' lezzjoni hija",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Oħra"
       },
       "minutesLabel": "Tul",
-      "minutesAria": "Tul tal-lezzjoni f'minuti",
       "includeAria": "Inkludi “{name}” fil-pjan tal-lezzjoni",
-      "selectedNone": "L-ebda għan tat-tagħlim magħżul",
-      "selectedOne": "Għan tat-tagħlim wieħed magħżul",
-      "selectedMany": "Għanijiet magħżula: {n}"
+      "selectedNone": "L-ebda għan tat-tagħlim magħżul"
     },
     "make": {
       "button": "Agħmel riżorsa →",
       "buttonTitle": "Agħżel x'tagħmel għall-għanijiet tat-tagħlim li mmarkajt",
       "heading": "X'trid tagħmel?",
       "back": "← L-għanijiet tat-tagħlim",
-      "forOne": "Għal għan tat-tagħlim wieħed:",
-      "forMany": "Għall-għanijiet magħżula ({n}):",
-      "copy": "Ikkopja l-istruzzjoni",
       "htmlBadge": "Fajl HTML",
-      "htmlAfter": "Waħħalha f'chat tal-IA. It-tweġiba hija fajl HTML li tissejvja u tiftaħ f'browser, u li tista' taqsam mal-istudenti tiegħek.",
       "lesson": {
         "title": "Pjan tal-lezzjoni",
         "desc": "Pjan sħiħ għal lezzjoni waħda, bil-minuti, x'imur fuq il-bord u t-tweġibiet għall-problemi kollha.",
         "minutes": "min",
-        "shorter": "Iqsar",
-        "longer": "Itwal",
-        "after": "Waħħalha f'chat tal-IA. It-tweġiba hija pjan li tista' taqra minnu waqt li tgħallem.",
         "typeHints": {
           "intro": "Għanijiet ġodda: attività tal-bidu, eżempji maħdumin f'diversi rawnds, mistoqsija dijanjostika għal kull għan, u tiftakir fl-aħħar.",
           "practice": "Għanijiet li l-istudenti tgħallmu reċentement: tfakkira qasira, imbagħad settijiet ta' problemi b'varjazzjonijiet żgħar u b'inqas u inqas għajnuna.",
@@ -314,7 +296,11 @@
         "tasks": "Kompiti għall-istudenti",
         "critique": "Kritika tal-mudell",
         "export": "Esportazzjoni tad-data (CSV)",
-        "credit": "Ibbażat fuq il-prompt ta' Henning Vinjusveen Myhrehagen fuq skolesim.no."
+        "credit": "Ibbażat fuq il-prompt ta' Henning Vinjusveen Myhrehagen fuq skolesim.no.",
+        "workflowHints": {
+          "design": "L-IA tiftiehem miegħek dwar il-fenomenu u l-mudell qabel tibda tipprogramma.",
+          "build": "L-IA tagħmel l-ewwel prototip minnufih u tiġbor fil-qosor il-mudell."
+        }
       },
       "diagnostic": {
         "title": "Mistoqsijiet dijanjostiċi",
@@ -329,25 +315,27 @@
         "workflowLabel": "Kif taħdem",
         "build": "Ikteb minnufih",
         "ask": "L-ewwel staqsini",
-        "credit": "Skont Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "Skont Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Fil-bidu tal-lezzjoni: tiċċekkja l-għarfien minn qabel li fuqu jibnu l-għanijiet.",
+          "hinge": "F'nofs il-lezzjoni, meta tiddeċiedi jekk il-klassi tistax timxi 'l quddiem.",
+          "exit": "Fl-aħħar tal-lezzjoni, biex tara minn fejn tibda d-darba li jmiss."
+        },
+        "workflowHints": {
+          "build": "L-IA tikteb il-mistoqsijiet minnufih, abbażi ta' kunċetti żbaljati komuni f'dan il-livell.",
+          "ask": "L-IA l-ewwel tistaqsik liema żbalji tara fl-istudenti u fuq xiex ħadmet il-klassi."
+        }
       },
       "less": "Inqas",
       "more": "Aktar",
-      "help": "Kull riżorsa hija struzzjoni tal-IA. Agħżel dak li trid, agħfas “Ikkopja l-istruzzjoni” u waħħalha f'chat tal-IA bħal ChatGPT jew Claude. Il-pjan tal-lezzjoni jsir pjan li tista' taqra minnu waqt li tgħallem. Is-siġra żgħira u s-simulazzjoni jsiru fajl HTML li tissejvja, tiftaħ f'browser u tista' taqsam mal-istudenti tiegħek. L-għażliet ma jinħażnux.",
-      "forLabel": "Għanijiet:"
+      "help": "Kull riżorsa hija struzzjoni tal-IA. Agħżel dak li trid, agħfas {copyIcon} u waħħalha f'chat tal-IA bħal ChatGPT jew Claude. Il-pjan tal-lezzjoni jsir pjan li tista' taqra minnu waqt li tgħallem. Is-siġra żgħira u s-simulazzjoni jsiru fajl HTML li tissejvja, tiftaħ f'browser u tista' taqsam mal-istudenti tiegħek. L-għażliet ma jinħażnux."
     },
     "exam": {
       "button": "Test",
       "title": "Agħmel struzzjoni tal-IA għal test fuq dak li mmarkajt li taf",
-      "none": "Għadek ma mmarkajt l-ebda għan",
       "countLabel": "Numru ta' mistoqsijiet",
-      "countAria": "Numru ta' mistoqsijiet fit-test",
       "heading": "Test",
-      "desc": "Test bil-miktub fuq dak li mmarkajt li taf, bit-tweġibiet meta titlobhom.",
-      "help": "It-test jinbena mill-għanijiet tat-tagħlim li mmarkajt fis-siġra li taf. Agħżel id-diffikultà, in-numru u l-forma tal-mistoqsijiet, agħfas “Ikkopja l-istruzzjoni” u waħħalha f'chat tal-IA. L-IA turi l-ewwel il-mistoqsijiet biss, u tagħti t-tweġibiet u valutazzjoni meta titlobhom.",
-      "covers": "It-test ikopri l-għanijiet li taf ({n}):",
-      "coversOne": "It-test ikopri għan wieħed li taf:",
-      "noneHint": "Għadek ma mmarkajt l-ebda għan tat-tagħlim li taf. Immarka fis-siġra dak li taf, u mbagħad tista' tagħmel test.",
+      "help": "It-test jinbena mill-għanijiet tat-tagħlim li mmarkajt fis-siġra li taf. Agħżel id-diffikultà, in-numru u l-forma tal-mistoqsijiet, agħfas {copyIcon} u waħħalha f'chat tal-IA. L-IA turi l-ewwel il-mistoqsijiet biss, u tagħti t-tweġibiet u valutazzjoni meta titlobhom.",
       "showAll": "Uri l-għanijiet tat-tagħlim kollha",
       "showSelected": "Uri biss l-għanijiet magħżula",
       "difficultyLabel": "Diffikultà",
@@ -371,8 +359,7 @@
         "closed": "Għażla multipla jew tweġibiet qosra li jistgħu jiġu ċċekkjati ma' ċavetta.",
         "open": "Turi l-ħidma tiegħek jew tispjega b'kliemek.",
         "mixed": "Bejn wieħed u ieħor nofs u nofs."
-      },
-      "coversLabel": "It-test ikopri:"
+      }
     },
     "node": {
       "markMastered": "Immarka li tafu"
@@ -387,8 +374,6 @@
       "copy": "Ikkopja l-istruzzjoni",
       "prereqs": "Prerekwiżiti",
       "resources": "Riżorsi",
-      "mastered": "✓ Tafu",
-      "available": "Miftuħ — għandek il-prerekwiżiti kollha",
       "locked": "Imsakkar — jonqsu prerekwiżiti",
       "empty": "Ikklikkja nodu fil-mappa biex tara d-dettalji."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Għajnuniet",
       "tagTitle": "Ara x'tista' tuża f'dan il-livell",
-      "multipleNote": "Dan l-għan tat-tagħlim jappartjeni għal diversi livelli. Għandek tlaħħaq miegħu fl-iktar wieħed strett minnhom — jiġifieri bl-inqas għajnuniet.",
       "multipleNoteGeneral": "Għan tat-tagħlim jista' jappartjeni għal diversi livelli. Imbagħad it-tikketta tiegħu tinqasam f'diversi kuluri, u għandek tlaħħaq miegħu fl-iktar livell strett minnhom — jiġifieri bl-inqas għajnuniet."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Ċrieki biex timmarka",
       "legend": "Leġġenda",
-      "download": "Niżżel il-PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Niżżel il-PDF"
     },
     "restoreView": "Lura għall-veduta li kellek"
   },

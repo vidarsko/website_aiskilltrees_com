@@ -28,7 +28,6 @@
     "zoomOut": "Afastar",
     "fitToView": "Ver a árvore toda",
     "fitToViewTitle": "Ver a árvore toda (Ctrl+scroll para fazer zoom)",
-    "close": "✕ Fechar",
     "closeLower": "✕ Fechar",
     "copied": "Copiado!",
     "copyFallback": "Não foi possível copiar automaticamente — copia à mão o texto abaixo:",
@@ -57,11 +56,6 @@
       "skill": "capacidade",
       "concept": "conceito",
       "fact": "factos"
-    },
-    "badges": {
-      "del1": "Parte 1",
-      "del2": "Parte 2",
-      "begge": "Parte 1+2"
     },
     "status": {
       "mastered": "Dominado",
@@ -229,7 +223,7 @@
       "title": "Copiar uma instrução de IA para uma conversa sobre porque vale a pena aprender a disciplina",
       "heading": "Motivação",
       "desc": "Uma conversa curta com uma IA sobre porque vale a pena aprender a disciplina. A IA pergunta e ouve, e chegas à resposta com ela.",
-      "help": "Carrega em «Copiar a instrução» e cola-a num chat de IA. A conversa começa onde tu dizes que estás, e a IA faz uma pergunta de cada vez. Nada do que escreves fica guardado aqui.",
+      "help": "Carrega em {copyIcon} e cola-a num chat de IA. A conversa começa onde tu dizes que estás, e a IA faz uma pergunta de cada vez. Nada do que escreves fica guardado aqui.",
       "startLabel": "Como te sentes em relação à disciplina?",
       "start": {
         "unknown": "Não sei",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Criar plano de aula (para professores)",
-      "title": "Copiar uma instrução de IA para uma aula completa sobre os objetivos que assinalaste",
       "typeLabel": "Tipo de aula",
       "typeAria": "Que tipo de aula é esta",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Outra"
       },
       "minutesLabel": "Duração",
-      "minutesAria": "Duração da aula em minutos",
       "includeAria": "Incluir «{name}» no plano de aula",
-      "selectedNone": "Nenhum objetivo selecionado",
-      "selectedOne": "1 objetivo selecionado",
-      "selectedMany": "{n} objetivos selecionados"
+      "selectedNone": "Nenhum objetivo selecionado"
     },
     "make": {
       "button": "Criar recurso →",
       "buttonTitle": "Escolher o que criar para os objetivos que assinalaste",
       "heading": "O que queres criar?",
       "back": "← Os objetivos",
-      "forOne": "Para 1 objetivo:",
-      "forMany": "Para {n} objetivos:",
-      "copy": "Copiar a instrução",
       "htmlBadge": "Ficheiro HTML",
-      "htmlAfter": "Cola-a num chat de IA. A resposta é um ficheiro HTML que guardas e abres num navegador, e que podes partilhar com os teus alunos.",
       "lesson": {
         "title": "Plano de aula",
         "desc": "Um plano completo para uma aula, com os minutos marcados, o que vai para o quadro e as soluções de todos os exercícios.",
         "minutes": "min",
-        "shorter": "Mais curta",
-        "longer": "Mais longa",
-        "after": "Cola-a num chat de IA. A resposta é um plano que podes ir lendo enquanto dás a aula.",
         "typeHints": {
           "intro": "Objetivos novos: uma tarefa de arranque, exemplos resolvidos por etapas, uma pergunta de diagnóstico por objetivo e um momento de evocação no fim.",
           "practice": "Objetivos que os alunos aprenderam há pouco: uma breve recordação e depois séries de exercícios com pequenas variações e cada vez menos apoio.",
@@ -314,7 +296,11 @@
         "tasks": "Tarefas para os alunos",
         "critique": "Crítica do modelo",
         "export": "Exportar dados (CSV)",
-        "credit": "A partir da instrução de Henning Vinjusveen Myhrehagen em skolesim.no."
+        "credit": "A partir da instrução de Henning Vinjusveen Myhrehagen em skolesim.no.",
+        "workflowHints": {
+          "design": "A IA combina contigo o fenómeno e o modelo antes de programar.",
+          "build": "A IA faz logo um primeiro protótipo e resume o modelo em poucas linhas."
+        }
       },
       "diagnostic": {
         "title": "Perguntas diagnósticas",
@@ -329,25 +315,27 @@
         "workflowLabel": "Forma de trabalhar",
         "build": "Escrever já",
         "ask": "Pergunta-me primeiro",
-        "credit": "Segundo Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "Segundo Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "No início da aula: verifica os pré-requisitos em que os objetivos assentam.",
+          "hinge": "A meio da aula, quando decides se a turma pode avançar.",
+          "exit": "No fim da aula, para veres por onde começar da próxima vez."
+        },
+        "workflowHints": {
+          "build": "A IA escreve as perguntas já, a partir de conceções erradas comuns neste nível.",
+          "ask": "A IA pergunta-te primeiro que erros vês nos teus alunos e o que a turma trabalhou."
+        }
       },
       "less": "Menos",
       "more": "Mais",
-      "help": "Cada recurso é uma instrução de IA. Escolhe o que queres, carrega em «Copiar a instrução» e cola-a num chat de IA, como o ChatGPT ou o Claude. O plano de aula torna-se um plano que podes ir lendo enquanto dás a aula. A miniárvore e a simulação tornam-se um ficheiro HTML que guardas, abres num navegador e podes partilhar com os teus alunos. As escolhas não ficam guardadas.",
-      "forLabel": "Para:"
+      "help": "Cada recurso é uma instrução de IA. Escolhe o que queres, carrega em {copyIcon} e cola-a num chat de IA, como o ChatGPT ou o Claude. O plano de aula torna-se um plano que podes ir lendo enquanto dás a aula. A miniárvore e a simulação tornam-se um ficheiro HTML que guardas, abres num navegador e podes partilhar com os teus alunos. As escolhas não ficam guardadas."
     },
     "exam": {
       "button": "Teste",
       "title": "Criar uma instrução de IA para um teste sobre o que marcaste como dominado",
-      "none": "Ainda não há objetivos dominados",
       "countLabel": "Número de questões",
-      "countAria": "Número de questões do teste",
       "heading": "Teste",
-      "desc": "Um teste escrito sobre o que marcaste como dominado, com as soluções quando as pedires.",
-      "help": "O teste parte dos objetivos que marcaste como dominados na árvore. Escolhe a dificuldade, o número de questões e o tipo de questões, carrega em «Copiar a instrução» e cola-a num chat de IA. Primeiro a IA mostra só as questões, e dá as soluções e uma avaliação quando as pedires.",
-      "covers": "O teste abrange {n} objetivos dominados:",
-      "coversOne": "O teste abrange 1 objetivo dominado:",
-      "noneHint": "Ainda não marcaste nenhum objetivo como dominado. Assinala na árvore o que já sabes fazer, e depois podes criar um teste.",
+      "help": "O teste parte dos objetivos que marcaste como dominados na árvore. Escolhe a dificuldade, o número de questões e o tipo de questões, carrega em {copyIcon} e cola-a num chat de IA. Primeiro a IA mostra só as questões, e dá as soluções e uma avaliação quando as pedires.",
       "showAll": "Mostrar todos os objetivos",
       "showSelected": "Mostrar só os objetivos escolhidos",
       "difficultyLabel": "Dificuldade",
@@ -371,8 +359,7 @@
         "closed": "Escolha múltipla ou respostas curtas que se confirmam com as soluções.",
         "open": "Mostras os cálculos ou explicas por palavras tuas.",
         "mixed": "Mais ou menos metade de cada."
-      },
-      "coversLabel": "O teste abrange:"
+      }
     },
     "node": {
       "markMastered": "Marcar como dominado"
@@ -387,8 +374,6 @@
       "copy": "Copiar a instrução",
       "prereqs": "Pré-requisitos",
       "resources": "Recursos",
-      "mastered": "✓ Dominado",
-      "available": "Disponível — os pré-requisitos estão cumpridos",
       "locked": "Bloqueado — faltam pré-requisitos",
       "empty": "Clica num nó do mapa para ver os detalhes."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Materiais permitidos",
       "tagTitle": "Vê o que podes usar neste nível",
-      "multipleNote": "Este objetivo pertence a vários níveis. Deves conseguir resolvê-lo no mais exigente deles — ou seja, com menos materiais.",
       "multipleNoteGeneral": "Um objetivo pode pertencer a vários níveis. A etiqueta fica então dividida em várias cores, e deves conseguir resolver o objetivo no mais exigente desses níveis — ou seja, com menos materiais."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Círculos para assinalar",
       "legend": "Legenda",
-      "download": "Descarregar PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Descarregar PDF"
     },
     "restoreView": "Voltar à vista que tinhas"
   },

@@ -28,7 +28,6 @@
     "zoomOut": "Nutolinti",
     "fitToView": "Rodyti visą medį",
     "fitToViewTitle": "Rodyti visą medį (Ctrl + pelės ratukas keičia mastelį)",
-    "close": "✕ Uždaryti",
     "closeLower": "✕ Uždaryti",
     "copied": "Nukopijuota!",
     "copyFallback": "Nepavyko nukopijuoti automatiškai — nukopijuok žemiau esantį tekstą rankiniu būdu:",
@@ -57,11 +56,6 @@
       "skill": "įgūdis",
       "concept": "sąvoka",
       "fact": "faktai"
-    },
-    "badges": {
-      "del1": "1 dalis",
-      "del2": "2 dalis",
-      "begge": "1+2 dalys"
     },
     "status": {
       "mastered": "Išmokta",
@@ -229,7 +223,7 @@
       "title": "Nukopijuok DI instrukciją pokalbiui apie tai, kodėl verta mokytis šio dalyko",
       "heading": "Motyvacija",
       "desc": "Trumpas pokalbis su DI apie tai, kodėl verta mokytis šio dalyko. DI klausia ir klausosi, o atsakymą randate kartu.",
-      "help": "Paspausk „Kopijuoti instrukciją“ ir įklijuok ją į DI pokalbį. Pokalbis prasideda nuo to, ką pasirinksi, o DI užduoda po vieną klausimą. Niekas, ką parašai, čia neišsaugoma.",
+      "help": "Paspausk {copyIcon} ir įklijuok ją į DI pokalbį. Pokalbis prasideda nuo to, ką pasirinksi, o DI užduoda po vieną klausimą. Niekas, ką parašai, čia neišsaugoma.",
       "startLabel": "Ką manai apie šį dalyką?",
       "start": {
         "unknown": "Nežinau",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Kurti pamokos planą (mokytojams)",
-      "title": "Nukopijuok DI instrukciją visai pamokai apie pažymėtus tikslus",
       "typeLabel": "Pamokos tipas",
       "typeAria": "Kokia tai pamoka",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Kita"
       },
       "minutesLabel": "Trukmė",
-      "minutesAria": "Pamokos trukmė minutėmis",
       "includeAria": "Įtraukti „{name}“ į pamokos planą",
-      "selectedNone": "Nepasirinkta nė vieno tikslo",
-      "selectedOne": "Pasirinktas 1 tikslas",
-      "selectedMany": "Pasirinkta tikslų: {n}"
+      "selectedNone": "Nepasirinkta nė vieno tikslo"
     },
     "make": {
       "button": "Kurti medžiagą →",
       "buttonTitle": "Pasirink, ką kurti pažymėtiems tikslams",
       "heading": "Ką nori sukurti?",
       "back": "← Mokymosi tikslai",
-      "forOne": "1 tikslui:",
-      "forMany": "Tikslams ({n}):",
-      "copy": "Kopijuoti instrukciją",
       "htmlBadge": "HTML failas",
-      "htmlAfter": "Įklijuok ją į DI pokalbį. Atsakymas bus HTML failas, kurį išsaugai, atidarai naršyklėje ir gali pasidalyti su mokiniais.",
       "lesson": {
         "title": "Pamokos planas",
         "desc": "Išsamus vienos pamokos planas su laiku minutėmis, tuo, kas rašoma ant lentos, ir visų užduočių atsakymais.",
         "minutes": "min.",
-        "shorter": "Trumpiau",
-        "longer": "Ilgiau",
-        "after": "Įklijuok ją į DI pokalbį. Atsakymas bus planas, kuriuo gali vadovautis per pamoką.",
         "typeHints": {
           "intro": "Nauji tikslai: pradinė užduotis, išspręsti pavyzdžiai keliais etapais, diagnostinis klausimas kiekvienam tikslui ir prisiminimas pabaigoje.",
           "practice": "Neseniai išmokti tikslai: trumpas priminimas, tada užduočių serijos su nedideliais pakeitimais ir vis mažesne pagalba.",
@@ -314,7 +296,11 @@
         "tasks": "Užduotys mokiniams",
         "critique": "Modelio kritika",
         "export": "Duomenų eksportas (CSV)",
-        "credit": "Pagal Henningo Vinjusveeno Myhrehageno instrukciją svetainėje skolesim.no."
+        "credit": "Pagal Henningo Vinjusveeno Myhrehageno instrukciją svetainėje skolesim.no.",
+        "workflowHints": {
+          "design": "DI su tavimi susitaria dėl reiškinio ir modelio prieš pradėdamas programuoti.",
+          "build": "DI iškart sukuria pirmą prototipą ir trumpai apibendrina modelį."
+        }
       },
       "diagnostic": {
         "title": "Diagnostiniai klausimai",
@@ -329,25 +315,27 @@
         "workflowLabel": "Darbo būdas",
         "build": "Rašyk iškart",
         "ask": "Pirmiausia paklausk manęs",
-        "credit": "Pagal Craigą Bartoną, How I Wish I'd Taught Maths (2018)."
+        "credit": "Pagal Craigą Bartoną, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Pamokos pradžioje: patikrina išankstines žinias, kuriomis remiasi tikslai.",
+          "hinge": "Pamokos viduryje, kai sprendi, ar klasė gali eiti toliau.",
+          "exit": "Pamokos pabaigoje, kad matytum, nuo ko pradėti kitą kartą."
+        },
+        "workflowHints": {
+          "build": "DI iškart parašo klausimus pagal šiam lygiui būdingas klaidingas sampratas.",
+          "ask": "DI pirmiausia paklausia tavęs, kokias klaidas matai mokiniams ir ką klasė jau nagrinėjo."
+        }
       },
       "less": "Mažiau",
       "more": "Daugiau",
-      "help": "Kiekviena medžiaga yra DI instrukcija. Pasirink, ko nori, paspausk „Kopijuoti instrukciją“ ir įklijuok ją į DI pokalbį, pavyzdžiui, ChatGPT ar Claude. Pamokos planas taps planu, kuriuo gali vadovautis per pamoką. Mini medis ir simuliacija taps HTML failu, kurį išsaugai, atidarai naršyklėje ir gali pasidalyti su mokiniais. Pasirinkimai neišsaugomi.",
-      "forLabel": "Tikslai:"
+      "help": "Kiekviena medžiaga yra DI instrukcija. Pasirink, ko nori, paspausk {copyIcon} ir įklijuok ją į DI pokalbį, pavyzdžiui, ChatGPT ar Claude. Pamokos planas taps planu, kuriuo gali vadovautis per pamoką. Mini medis ir simuliacija taps HTML failu, kurį išsaugai, atidarai naršyklėje ir gali pasidalyti su mokiniais. Pasirinkimai neišsaugomi."
     },
     "exam": {
       "button": "Testas",
       "title": "Sukurk DI instrukciją testui iš to, ką pažymėjai kaip išmokta",
-      "none": "Dar nėra išmoktų tikslų",
       "countLabel": "Užduočių skaičius",
-      "countAria": "Užduočių skaičius teste",
       "heading": "Testas",
-      "desc": "Rašto testas iš to, ką pažymėjai kaip išmokta, su atsakymais, kai jų paprašysi.",
-      "help": "Testas sudaromas iš tikslų, kuriuos medyje pažymėjai kaip išmoktus. Pasirink sunkumą, užduočių skaičių ir formą, paspausk „Kopijuoti instrukciją“ ir įklijuok ją į DI pokalbį. DI iš pradžių parodo tik užduotis, o atsakymus ir įvertinimą pateikia, kai paprašai.",
-      "covers": "Testas apima išmoktus tikslus ({n}):",
-      "coversOne": "Testas apima 1 išmoktą tikslą:",
-      "noneHint": "Dar nepažymėjai nė vieno tikslo kaip išmokto. Pažymėk medyje, ką moki, ir tada galėsi sukurti testą.",
+      "help": "Testas sudaromas iš tikslų, kuriuos medyje pažymėjai kaip išmoktus. Pasirink sunkumą, užduočių skaičių ir formą, paspausk {copyIcon} ir įklijuok ją į DI pokalbį. DI iš pradžių parodo tik užduotis, o atsakymus ir įvertinimą pateikia, kai paprašai.",
       "showAll": "Rodyti visus tikslus",
       "showSelected": "Rodyti tik pasirinktus tikslus",
       "difficultyLabel": "Sunkumas",
@@ -371,8 +359,7 @@
         "closed": "Pasirenkamojo ar trumpo atsakymo užduotys, kurias galima patikrinti pagal atsakymus.",
         "open": "Parodai sprendimą arba paaiškini savais žodžiais.",
         "mixed": "Maždaug pusė vienų ir pusė kitų."
-      },
-      "coversLabel": "Testas apima:"
+      }
     },
     "node": {
       "markMastered": "Pažymėti kaip išmoktą"
@@ -387,8 +374,6 @@
       "copy": "Kopijuoti instrukciją",
       "prereqs": "Būtinos žinios",
       "resources": "Ištekliai",
-      "mastered": "✓ Išmokta",
-      "available": "Prieinama — būtinos žinios yra",
       "locked": "Užrakinta — trūksta būtinų žinių",
       "empty": "Spustelėk mazgą žemėlapyje, kad pamatytum daugiau."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Pagalbinės priemonės",
       "tagTitle": "Pažiūrėk, ką šiame lygyje galima naudoti",
-      "multipleNote": "Šis tikslas priklauso keliems lygiams. Jį reikia įveikti griežčiausio iš jų sąlygomis — tai yra su mažiausiai pagalbinių priemonių.",
       "multipleNoteGeneral": "Tikslas gali priklausyti keliems lygiams. Tada jo žymė būna kelių spalvų, o tikslą reikia įveikti griežčiausio iš tų lygių sąlygomis — tai yra su mažiausiai pagalbinių priemonių."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Apskritimai žymėti",
       "legend": "Legenda",
-      "download": "Atsisiųsti PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Atsisiųsti PDF"
     },
     "restoreView": "Grįžti į ankstesnį vaizdą"
   },

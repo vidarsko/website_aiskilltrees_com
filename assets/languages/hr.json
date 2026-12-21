@@ -28,7 +28,6 @@
     "zoomOut": "Smanji",
     "fitToView": "Prikaži cijelo stablo",
     "fitToViewTitle": "Prikaži cijelo stablo (Ctrl + kotačić miša za zumiranje)",
-    "close": "✕ Zatvori",
     "closeLower": "✕ Zatvori",
     "copied": "Kopirano!",
     "copyFallback": "Automatsko kopiranje nije uspjelo — kopiraj tekst ispod ručno:",
@@ -57,11 +56,6 @@
       "skill": "vještina",
       "concept": "pojam",
       "fact": "činjenice"
-    },
-    "badges": {
-      "del1": "1. dio",
-      "del2": "2. dio",
-      "begge": "1. + 2. dio"
     },
     "status": {
       "mastered": "Svladano",
@@ -229,7 +223,7 @@
       "title": "Kopiraj uputu za UI za razgovor o tome zašto se isplati učiti predmet",
       "heading": "Motivacija",
       "desc": "Kratak razgovor s UI-jem o tome zašto se isplati učiti taj predmet. UI pita i sluša, a odgovor pronalazite zajedno.",
-      "help": "Pritisni „Kopiraj uputu“ i zalijepi je u chat s UI-jem. Razgovor počinje od onoga što kažeš o sebi, a UI postavlja jedno po jedno pitanje. Ništa što napišeš ne sprema se ovdje.",
+      "help": "Pritisni {copyIcon} i zalijepi je u chat s UI-jem. Razgovor počinje od onoga što kažeš o sebi, a UI postavlja jedno po jedno pitanje. Ništa što napišeš ne sprema se ovdje.",
       "startLabel": "Kako ti je s tim predmetom?",
       "start": {
         "unknown": "Ne znam",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Izradi pripremu za sat (za učitelje)",
-      "title": "Kopiraj uputu za UI za cijeli nastavni sat s označenim ishodima učenja",
       "typeLabel": "Vrsta sata",
       "typeAria": "Kakav je ovo sat",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Ostalo"
       },
       "minutesLabel": "Trajanje",
-      "minutesAria": "Trajanje sata u minutama",
       "includeAria": "Uključi „{name}“ u pripremu za sat",
-      "selectedNone": "Nije odabran nijedan ishod učenja",
-      "selectedOne": "Odabran je 1 ishod učenja",
-      "selectedMany": "Odabrano ishoda učenja: {n}"
+      "selectedNone": "Nije odabran nijedan ishod učenja"
     },
     "make": {
       "button": "Izradi materijal →",
       "buttonTitle": "Odaberi što ćeš izraditi za označene ishode učenja",
       "heading": "Što želiš izraditi?",
       "back": "← Ishodi učenja",
-      "forOne": "Za 1 ishod učenja:",
-      "forMany": "Za ishode učenja ({n}):",
-      "copy": "Kopiraj uputu",
       "htmlBadge": "HTML datoteka",
-      "htmlAfter": "Zalijepi je u chat s UI-jem. Odgovor je HTML datoteka koju spremiš i otvoriš u pregledniku, a možeš je i podijeliti s učenicima.",
       "lesson": {
         "title": "Priprema za sat",
         "desc": "Cjelovita priprema za jedan sat, s rasporedom po minutama, onim što ide na ploču i rješenjima svih zadataka.",
         "minutes": "min",
-        "shorter": "Kraće",
-        "longer": "Dulje",
-        "after": "Zalijepi je u chat s UI-jem. Odgovor je priprema iz koje možeš čitati dok predaješ.",
         "typeHints": {
           "intro": "Novi ishodi učenja: uvodni zadatak, riješeni primjeri u krugovima, dijagnostičko pitanje za svaki ishod i prisjećanje na kraju.",
           "practice": "Ishodi koje su učenici nedavno učili: kratak podsjetnik, a zatim nizovi zadataka s malim varijacijama i sve manje pomoći.",
@@ -314,7 +296,11 @@
         "tasks": "Zadaci za učenike",
         "critique": "Kritika modela",
         "export": "Izvoz podataka (CSV)",
-        "credit": "Prema promptu koji je Henning Vinjusveen Myhrehagen objavio na skolesim.no."
+        "credit": "Prema promptu koji je Henning Vinjusveen Myhrehagen objavio na skolesim.no.",
+        "workflowHints": {
+          "design": "UI s tobom dogovori pojavu i model prije nego što počne programirati.",
+          "build": "UI odmah izradi prvi prototip i ukratko sažme model."
+        }
       },
       "diagnostic": {
         "title": "Dijagnostička pitanja",
@@ -329,25 +315,27 @@
         "workflowLabel": "Način rada",
         "build": "Napiši odmah",
         "ask": "Prvo me pitaj",
-        "credit": "Prema Craigu Bartonu, How I Wish I'd Taught Maths (2018)."
+        "credit": "Prema Craigu Bartonu, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Na početku sata: provjerava predznanje na kojem se ciljevi temelje.",
+          "hinge": "Usred sata, kad odlučuješ može li razred dalje.",
+          "exit": "Na kraju sata, da se vidi čime početi sljedeći put."
+        },
+        "workflowHints": {
+          "build": "UI odmah piše pitanja, na temelju čestih miskoncepcija na ovoj razini.",
+          "ask": "UI te najprije pita koje pogreške primjećuješ kod učenika i na čemu je razred radio."
+        }
       },
       "less": "Manje",
       "more": "Više",
-      "help": "Svaki materijal je uputa za UI. Odaberi što želiš, pritisni „Kopiraj uputu“ i zalijepi je u chat s UI-jem, npr. ChatGPT ili Claude. Priprema za sat postaje plan iz kojeg možeš čitati dok predaješ. Mini stablo i simulacija postaju HTML datoteka koju spremiš, otvoriš u pregledniku i možeš podijeliti s učenicima. Odabiri se ne spremaju.",
-      "forLabel": "Za:"
+      "help": "Svaki materijal je uputa za UI. Odaberi što želiš, pritisni {copyIcon} i zalijepi je u chat s UI-jem, npr. ChatGPT ili Claude. Priprema za sat postaje plan iz kojeg možeš čitati dok predaješ. Mini stablo i simulacija postaju HTML datoteka koju spremiš, otvoriš u pregledniku i možeš podijeliti s učenicima. Odabiri se ne spremaju."
     },
     "exam": {
       "button": "Provjera",
       "title": "Izradi uputu za UI za provjeru znanja iz ishoda označenih kao svladani",
-      "none": "Još nema svladanih ishoda učenja",
       "countLabel": "Broj zadataka",
-      "countAria": "Broj zadataka u provjeri",
       "heading": "Provjera",
-      "desc": "Pisana provjera znanja iz onoga što je označeno kao svladano, s rješenjima kad ih zatražiš.",
-      "help": "Provjera obuhvaća ishode učenja koji su u stablu označeni kao svladani. Odaberi težinu, broj zadataka i vrstu zadataka, pritisni „Kopiraj uputu“ i zalijepi je u chat s UI-jem. UI najprije pokazuje samo zadatke, a rješenja i procjenu daje kad ih zatražiš.",
-      "covers": "Provjera obuhvaća svladane ishode učenja ({n}):",
-      "coversOne": "Provjera obuhvaća 1 svladan ishod učenja:",
-      "noneHint": "Još nijedan ishod učenja nije označen kao svladan. Označi u stablu ono što znaš, a onda možeš izraditi provjeru.",
+      "help": "Provjera obuhvaća ishode učenja koji su u stablu označeni kao svladani. Odaberi težinu, broj zadataka i vrstu zadataka, pritisni {copyIcon} i zalijepi je u chat s UI-jem. UI najprije pokazuje samo zadatke, a rješenja i procjenu daje kad ih zatražiš.",
       "showAll": "Prikaži sve ishode učenja",
       "showSelected": "Prikaži samo odabrane ishode učenja",
       "difficultyLabel": "Težina",
@@ -371,8 +359,7 @@
         "closed": "Višestruki izbor ili kratki odgovori koji se mogu provjeriti prema ključu.",
         "open": "Pokazuješ postupak ili objašnjavaš svojim riječima.",
         "mixed": "Otprilike pola-pola."
-      },
-      "coversLabel": "Provjera obuhvaća:"
+      }
     },
     "node": {
       "markMastered": "Označi kao svladano"
@@ -387,8 +374,6 @@
       "copy": "Kopiraj uputu",
       "prereqs": "Preduvjeti",
       "resources": "Materijali",
-      "mastered": "✓ Svladano",
-      "available": "Dostupno — preduvjeti su ispunjeni",
       "locked": "Zaključano — nedostaju preduvjeti",
       "empty": "Klikni na čvor na karti da vidiš pojedinosti."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Dopuštena pomagala",
       "tagTitle": "Pogledaj što smiješ koristiti na ovoj razini",
-      "multipleNote": "Ovaj se ishod učenja nalazi na više razina. Trebaš ga znati i na najstrožoj od njih — dakle s najmanje pomagala.",
       "multipleNoteGeneral": "Ishod učenja može se nalaziti na više razina. Njegova je oznaka tada podijeljena u više boja, a ishod trebaš znati i na najstrožoj od tih razina — dakle s najmanje pomagala."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Kružići za označavanje",
       "legend": "Legenda",
-      "download": "Preuzmi PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Preuzmi PDF"
     },
     "restoreView": "Natrag na prethodni prikaz"
   },

@@ -28,7 +28,6 @@
     "zoomOut": "Zoom out",
     "fitToView": "Show the whole tree",
     "fitToViewTitle": "Show the whole tree (Ctrl+scroll to zoom)",
-    "close": "✕ Close",
     "closeLower": "✕ Close",
     "copied": "Copied!",
     "copyFallback": "Could not copy automatically — copy the text below manually:",
@@ -57,11 +56,6 @@
       "skill": "skill",
       "concept": "concept",
       "fact": "facts"
-    },
-    "badges": {
-      "del1": "Part 1",
-      "del2": "Part 2",
-      "begge": "Part 1+2"
     },
     "status": {
       "mastered": "Mastered",
@@ -229,7 +223,7 @@
       "title": "Copy an AI instruction for a conversation about why the subject is worth learning",
       "heading": "Motivation",
       "desc": "A short conversation with an AI about why the subject is worth learning. The AI asks and listens, and you work out the answer together.",
-      "help": "Press “Copy the instruction” and paste it into an AI chat. The conversation starts where you say you are, and the AI asks one question at a time. Nothing you write is saved here.",
+      "help": "Press {copyIcon} and paste it into an AI chat. The conversation starts where you say you are, and the AI asks one question at a time. Nothing you write is saved here.",
       "startLabel": "How do you feel about the subject?",
       "start": {
         "unknown": "Don't know",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Build a lesson plan (for teachers)",
-      "title": "Copy an AI instruction for a complete lesson covering the goals you have ticked",
       "typeLabel": "Lesson type",
       "typeAria": "What kind of lesson this is",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Other"
       },
       "minutesLabel": "Length",
-      "minutesAria": "Length of the lesson in minutes",
       "includeAria": "Include “{name}” in the lesson plan",
-      "selectedNone": "No learning goals selected",
-      "selectedOne": "1 learning goal selected",
-      "selectedMany": "{n} learning goals selected"
+      "selectedNone": "No learning goals selected"
     },
     "make": {
       "button": "Make a resource →",
       "buttonTitle": "Choose what to make for the learning goals you have ticked",
       "heading": "What do you want to make?",
       "back": "← The learning goals",
-      "forOne": "For 1 learning goal:",
-      "forMany": "For {n} learning goals:",
-      "copy": "Copy the instruction",
       "htmlBadge": "HTML file",
-      "htmlAfter": "Paste it into an AI chat. The answer is an HTML file you save and open in a browser, and can share with your students.",
       "lesson": {
         "title": "Lesson plan",
         "desc": "A complete plan for one lesson, with minute markings, what goes on the board and answers to every problem.",
         "minutes": "min",
-        "shorter": "Shorter",
-        "longer": "Longer",
-        "after": "Paste it into an AI chat. The answer is a plan you can read from while you teach.",
         "typeHints": {
           "intro": "New learning goals: a starter task, worked examples in rounds, a diagnostic question per goal and retrieval at the end.",
           "practice": "Goals the students learnt recently: a short reminder, then problem sets with small variations and less and less support.",
@@ -314,7 +296,11 @@
         "tasks": "Student tasks",
         "critique": "Model critique",
         "export": "Data export (CSV)",
-        "credit": "After the prompt by Henning Vinjusveen Myhrehagen on skolesim.no."
+        "credit": "After the prompt by Henning Vinjusveen Myhrehagen on skolesim.no.",
+        "workflowHints": {
+          "design": "The AI agrees the phenomenon and the model with you before it starts programming.",
+          "build": "The AI makes a first prototype at once and sums up the model briefly."
+        }
       },
       "diagnostic": {
         "title": "Diagnostic questions",
@@ -329,25 +315,27 @@
         "workflowLabel": "Way of working",
         "build": "Write straight away",
         "ask": "Ask me first",
-        "credit": "After Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "After Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "At the start of the lesson: checks the prerequisites the goals build on.",
+          "hinge": "In the middle of the lesson, where you decide whether the class can move on.",
+          "exit": "At the end of the lesson, to show what to start with next time."
+        },
+        "workflowHints": {
+          "build": "The AI writes the questions at once, from misconceptions common at this level.",
+          "ask": "The AI first asks you which mistakes you see in your students and what the class has worked on."
+        }
       },
       "less": "Less",
       "more": "More",
-      "help": "Each resource is an AI instruction. Choose what you want, press “Copy the instruction” and paste it into an AI chat such as ChatGPT or Claude. The lesson plan becomes a plan you can read from while you teach. The mini tree and the simulation become an HTML file you save, open in a browser and can share with your students. The choices are not saved.",
-      "forLabel": "For:"
+      "help": "Each resource is an AI instruction. Choose what you want, press {copyIcon} and paste it into an AI chat such as ChatGPT or Claude. The lesson plan becomes a plan you can read from while you teach. The mini tree and the simulation become an HTML file you save, open in a browser and can share with your students. The choices are not saved."
     },
     "exam": {
       "button": "Test",
       "title": "Make an AI instruction for a test on what you have marked as mastered",
-      "none": "No mastered learning goals yet",
       "countLabel": "Number of tasks",
-      "countAria": "Number of tasks in the test",
       "heading": "Test",
-      "desc": "A written test on what you have marked as mastered, with answers when you ask for them.",
-      "help": "The test is built from the learning goals you have marked as mastered in the tree. Choose the difficulty, the number of tasks and the form of the tasks, press “Copy the instruction” and paste it into an AI chat. The AI shows only the tasks at first, and gives the answers and an assessment when you ask.",
-      "covers": "The test covers {n} mastered learning goals:",
-      "coversOne": "The test covers 1 mastered learning goal:",
-      "noneHint": "You have not marked any learning goals as mastered yet. Tick what you can do in the tree, and then you can make a test.",
+      "help": "The test is built from the learning goals you have marked as mastered in the tree. Choose the difficulty, the number of tasks and the form of the tasks, press {copyIcon} and paste it into an AI chat. The AI shows only the tasks at first, and gives the answers and an assessment when you ask.",
       "showAll": "Show all learning goals",
       "showSelected": "Show only the selected learning goals",
       "difficultyLabel": "Difficulty",
@@ -371,8 +359,7 @@
         "closed": "Multiple choice or short answers that can be checked against a key.",
         "open": "You show your working or explain in your own words.",
         "mixed": "Roughly half of each."
-      },
-      "coversLabel": "The test covers:"
+      }
     },
     "node": {
       "markMastered": "Mark as mastered"
@@ -387,8 +374,6 @@
       "copy": "Copy the instruction",
       "prereqs": "Prerequisites",
       "resources": "Resources",
-      "mastered": "✓ Mastered",
-      "available": "Available — prerequisites are met",
       "locked": "Locked — prerequisites missing",
       "empty": "Click a node in the map to see details."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Aids",
       "tagTitle": "See what you may use at this level",
-      "multipleNote": "This learning goal belongs to several levels. You should be able to manage it under the most restrictive of them — that is, with the fewest aids.",
       "multipleNoteGeneral": "A learning goal can belong to several levels. Its tag is then split into several colours, and you should be able to manage the learning goal under the most restrictive of those levels — that is, with the fewest aids."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Rings to tick",
       "legend": "Legend",
-      "download": "Download PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Download PDF"
     },
     "restoreView": "Back to the view you had"
   },

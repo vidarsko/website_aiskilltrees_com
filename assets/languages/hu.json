@@ -28,7 +28,6 @@
     "zoomOut": "Kicsinyítés",
     "fitToView": "Az egész fa",
     "fitToViewTitle": "Az egész fa megjelenítése (Ctrl + görgetés: nagyítás)",
-    "close": "✕ Bezárás",
     "closeLower": "✕ Bezárás",
     "copied": "Kimásolva!",
     "copyFallback": "Nem sikerült automatikusan másolni — másold ki kézzel az alábbi szöveget:",
@@ -57,11 +56,6 @@
       "skill": "készség",
       "concept": "fogalom",
       "fact": "tények"
-    },
-    "badges": {
-      "del1": "1. rész",
-      "del2": "2. rész",
-      "begge": "1+2. rész"
     },
     "status": {
       "mastered": "Elsajátítva",
@@ -229,7 +223,7 @@
       "title": "Másolj ki egy MI-utasítást egy beszélgetéshez arról, miért érdemes megtanulni a tantárgyat",
       "heading": "Motiváció",
       "desc": "Rövid beszélgetés egy MI-vel arról, miért érdemes megtanulni a tantárgyat. Az MI kérdez és figyel, a választ pedig együtt találjátok meg.",
-      "help": "Nyomd meg az „Utasítás másolása” gombot, és másold be egy MI-csevegőbe. A beszélgetés onnan indul, ahol most vagy, és az MI egyszerre egy kérdést tesz fel. Semmi nem mentődik el itt abból, amit írsz.",
+      "help": "Nyomd meg az {copyIcon} gombot, és másold be egy MI-csevegőbe. A beszélgetés onnan indul, ahol most vagy, és az MI egyszerre egy kérdést tesz fel. Semmi nem mentődik el itt abból, amit írsz.",
       "startLabel": "Mit érzel a tantárgy iránt?",
       "start": {
         "unknown": "Nem tudom",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Óraterv készítése (tanároknak)",
-      "title": "Másolj ki egy MI-utasítást egy teljes órához a kipipált célokból",
       "typeLabel": "Az óra típusa",
       "typeAria": "Milyen típusú óra ez",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Egyéb"
       },
       "minutesLabel": "Hossz",
-      "minutesAria": "Az óra hossza percben",
       "includeAria": "Felvétel az óratervbe: „{name}”",
-      "selectedNone": "Nincs kijelölt tanulási cél",
-      "selectedOne": "1 tanulási cél kijelölve",
-      "selectedMany": "{n} tanulási cél kijelölve"
+      "selectedNone": "Nincs kijelölt tanulási cél"
     },
     "make": {
       "button": "Tananyag készítése →",
       "buttonTitle": "Válaszd ki, mit készítesz a kipipált tanulási célokhoz",
       "heading": "Mit szeretnél készíteni?",
       "back": "← A tanulási célok",
-      "forOne": "1 tanulási célhoz:",
-      "forMany": "{n} tanulási célhoz:",
-      "copy": "Utasítás másolása",
       "htmlBadge": "HTML-fájl",
-      "htmlAfter": "Másold be egy MI-csevegőbe. A válasz egy HTML-fájl, amelyet elmentesz, megnyitsz a böngészőben, és megoszthatsz a tanulóiddal.",
       "lesson": {
         "title": "Óraterv",
         "desc": "Teljes terv egy tanórához, percbeosztással, táblaképpel és az összes feladat megoldásával.",
         "minutes": "perc",
-        "shorter": "Rövidebb",
-        "longer": "Hosszabb",
-        "after": "Másold be egy MI-csevegőbe. A válasz egy terv, amelyből tanítás közben olvashatsz.",
         "typeHints": {
           "intro": "Új tanulási célok: ráhangoló feladat, kidolgozott példák körökben, célonként egy diagnosztikus kérdés, a végén felidézés.",
           "practice": "Nemrég tanult célok: rövid emlékeztető, aztán feladatsorok kis változtatásokkal és egyre kevesebb segítséggel.",
@@ -314,7 +296,11 @@
         "tasks": "Feladatok a tanulóknak",
         "critique": "A modell kritikája",
         "export": "Adatexport (CSV)",
-        "credit": "Henning Vinjusveen Myhrehagen promptja alapján a skolesim.no oldalról."
+        "credit": "Henning Vinjusveen Myhrehagen promptja alapján a skolesim.no oldalról.",
+        "workflowHints": {
+          "design": "Az MI veled egyezteti a jelenséget és a modellt, mielőtt programozni kezd.",
+          "build": "Az MI rögtön elkészít egy első prototípust, és röviden összefoglalja a modellt."
+        }
       },
       "diagnostic": {
         "title": "Diagnosztikus kérdések",
@@ -329,25 +315,27 @@
         "workflowLabel": "Munkamód",
         "build": "Írd meg rögtön",
         "ask": "Előbb kérdezz meg",
-        "credit": "Craig Barton nyomán, How I Wish I'd Taught Maths (2018)."
+        "credit": "Craig Barton nyomán, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Az óra elején: ellenőrzi az előzetes tudást, amelyre a célok épülnek.",
+          "hinge": "Az óra közepén, amikor eldöntöd, haladhat-e tovább az osztály.",
+          "exit": "Az óra végén, hogy lásd, mivel kezdj legközelebb."
+        },
+        "workflowHints": {
+          "build": "Az MI rögtön megírja a kérdéseket az ezen a szinten gyakori tévképzetek alapján.",
+          "ask": "Az MI előbb megkérdezi, milyen hibákat látsz a tanulóknál, és min dolgozott az osztály."
+        }
       },
       "less": "Kevesebb",
       "more": "Több",
-      "help": "Minden tananyag egy MI-utasítás. Válaszd ki, mit szeretnél, nyomd meg az „Utasítás másolása” gombot, és másold be egy MI-csevegőbe, például a ChatGPT-be vagy a Claude-ba. Az óraterv olyan terv lesz, amelyből tanítás közben olvashatsz. A minifa és a szimuláció HTML-fájl lesz, amelyet elmentesz, megnyitsz a böngészőben, és megoszthatsz a tanulóiddal. A választásaid nem mentődnek el.",
-      "forLabel": "Ehhez:"
+      "help": "Minden tananyag egy MI-utasítás. Válaszd ki, mit szeretnél, nyomd meg az {copyIcon} gombot, és másold be egy MI-csevegőbe, például a ChatGPT-be vagy a Claude-ba. Az óraterv olyan terv lesz, amelyből tanítás közben olvashatsz. A minifa és a szimuláció HTML-fájl lesz, amelyet elmentesz, megnyitsz a böngészőben, és megoszthatsz a tanulóiddal. A választásaid nem mentődnek el."
     },
     "exam": {
       "button": "Dolgozat",
       "title": "MI-utasítás egy dolgozathoz abból, amit elsajátítottnak jelöltél",
-      "none": "Még nincs elsajátított tanulási cél",
       "countLabel": "Feladatok száma",
-      "countAria": "A dolgozat feladatainak száma",
       "heading": "Dolgozat",
-      "desc": "Írásbeli dolgozat abból, amit elsajátítottnak jelöltél, megoldásokkal, amikor kéred őket.",
-      "help": "A dolgozat azokból a tanulási célokból készül, amelyeket a fában elsajátítottnak jelöltél. Válaszd ki a nehézséget, a feladatok számát és formáját, nyomd meg az „Utasítás másolása” gombot, és másold be egy MI-csevegőbe. Az MI előbb csak a feladatokat mutatja, a megoldásokat és az értékelést akkor adja meg, amikor kéred.",
-      "covers": "A dolgozat {n} elsajátított tanulási célt fed le:",
-      "coversOne": "A dolgozat 1 elsajátított tanulási célt fed le:",
-      "noneHint": "Még nem jelöltél egyetlen tanulási célt sem elsajátítottnak. Pipáld ki a fában, amit tudsz, és utána készíthetsz dolgozatot.",
+      "help": "A dolgozat azokból a tanulási célokból készül, amelyeket a fában elsajátítottnak jelöltél. Válaszd ki a nehézséget, a feladatok számát és formáját, nyomd meg az {copyIcon} gombot, és másold be egy MI-csevegőbe. Az MI előbb csak a feladatokat mutatja, a megoldásokat és az értékelést akkor adja meg, amikor kéred.",
       "showAll": "Az összes tanulási cél",
       "showSelected": "Csak a kijelölt tanulási célok",
       "difficultyLabel": "Nehézség",
@@ -371,8 +359,7 @@
         "closed": "Feleletválasztós vagy rövid válaszos feladatok, amelyeket kulcs alapján lehet ellenőrizni.",
         "open": "Leírod a megoldás menetét, vagy a saját szavaiddal magyarázol.",
         "mixed": "Nagyjából fele-fele."
-      },
-      "coversLabel": "A dolgozat ezeket fedi le:"
+      }
     },
     "node": {
       "markMastered": "Megjelölés elsajátítottként"
@@ -387,8 +374,6 @@
       "copy": "Utasítás másolása",
       "prereqs": "Előfeltételek",
       "resources": "Források",
-      "mastered": "✓ Elsajátítva",
-      "available": "Elérhető — az előfeltételek teljesülnek",
       "locked": "Zárolva — hiányoznak előfeltételek",
       "empty": "Kattints egy csomópontra a térképen a részletekért."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Segédeszközök",
       "tagTitle": "Nézd meg, mit használhatsz ezen a szinten",
-      "multipleNote": "Ez a tanulási cél több szinthez is tartozik. A legszigorúbb szinten is boldogulnod kell vele — vagyis a legkevesebb segédeszközzel.",
       "multipleNoteGeneral": "Egy tanulási cél több szinthez is tartozhat. Ilyenkor a címkéje több színre oszlik, és a cél teljesítéséhez a legszigorúbb szinten is boldogulnod kell vele — vagyis a legkevesebb segédeszközzel."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Kipipálható karikák",
       "legend": "Jelmagyarázat",
-      "download": "PDF letöltése",
-      "caption": "{paper}, {orientation}"
+      "download": "PDF letöltése"
     },
     "restoreView": "Vissza az előző nézethez"
   },

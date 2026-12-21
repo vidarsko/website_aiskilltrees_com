@@ -28,7 +28,6 @@
     "zoomOut": "Dézoomer",
     "fitToView": "Voir tout l'arbre",
     "fitToViewTitle": "Voir tout l'arbre (Ctrl + molette pour zoomer)",
-    "close": "✕ Fermer",
     "closeLower": "✕ Fermer",
     "copied": "Copié !",
     "copyFallback": "La copie automatique n'a pas fonctionné — copie à la main le texte ci-dessous :",
@@ -57,11 +56,6 @@
       "skill": "compétence",
       "concept": "notion",
       "fact": "faits"
-    },
-    "badges": {
-      "del1": "Partie 1",
-      "del2": "Partie 2",
-      "begge": "Partie 1+2"
     },
     "status": {
       "mastered": "Acquis",
@@ -229,7 +223,7 @@
       "title": "Copier une instruction pour l'IA : une conversation sur les raisons d'apprendre cette matière",
       "heading": "Motivation",
       "desc": "Une courte conversation avec une IA sur les raisons d'apprendre cette matière. L'IA pose des questions et écoute, et tu trouves la réponse avec elle.",
-      "help": "Appuie sur « Copier l'instruction » et colle-la dans un chat avec une IA. La conversation part de là où tu en es, et l'IA pose une question à la fois. Rien de ce que tu écris n'est enregistré ici.",
+      "help": "Appuie sur {copyIcon} et colle-la dans un chat avec une IA. La conversation part de là où tu en es, et l'IA pose une question à la fois. Rien de ce que tu écris n'est enregistré ici.",
       "startLabel": "Qu'est-ce que tu ressens pour cette matière ?",
       "start": {
         "unknown": "Je ne sais pas",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Préparer un cours (enseignants)",
-      "title": "Copier une instruction pour l'IA : un cours complet sur les objectifs cochés",
       "typeLabel": "Type de séance",
       "typeAria": "Le type de séance",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Autre"
       },
       "minutesLabel": "Durée",
-      "minutesAria": "Durée de la séance en minutes",
       "includeAria": "Inclure « {name} » dans le plan de cours",
-      "selectedNone": "Aucun objectif choisi",
-      "selectedOne": "1 objectif choisi",
-      "selectedMany": "{n} objectifs choisis"
+      "selectedNone": "Aucun objectif choisi"
     },
     "make": {
       "button": "Créer une ressource →",
       "buttonTitle": "Choisir ce qu'il faut créer pour les objectifs cochés",
       "heading": "Que veux-tu créer ?",
       "back": "← Les objectifs",
-      "forOne": "Pour 1 objectif :",
-      "forMany": "Pour {n} objectifs :",
-      "copy": "Copier l'instruction",
       "htmlBadge": "Fichier HTML",
-      "htmlAfter": "Colle-la dans un chat avec une IA. La réponse est un fichier HTML que tu enregistres, ouvres dans un navigateur et peux partager avec tes élèves.",
       "lesson": {
         "title": "Plan de cours",
         "desc": "Un plan complet pour une séance, minuté, avec ce qui va au tableau et les réponses à tous les exercices.",
         "minutes": "min",
-        "shorter": "Plus court",
-        "longer": "Plus long",
-        "after": "Colle-la dans un chat avec une IA. La réponse est un plan que tu peux suivre pendant que tu fais cours.",
         "typeHints": {
           "intro": "Nouveaux objectifs : une activité de démarrage, des exemples résolus par étapes, une question diagnostique par objectif et un rappel de mémoire à la fin.",
           "practice": "Objectifs vus récemment : un court rappel, puis des séries d'exercices avec de petites variations et de moins en moins d'aide.",
@@ -314,7 +296,11 @@
         "tasks": "Exercices pour les élèves",
         "critique": "Critique du modèle",
         "export": "Export des données (CSV)",
-        "credit": "D'après le prompt de Henning Vinjusveen Myhrehagen sur skolesim.no."
+        "credit": "D'après le prompt de Henning Vinjusveen Myhrehagen sur skolesim.no.",
+        "workflowHints": {
+          "design": "L'IA définit avec toi le phénomène et le modèle avant de programmer.",
+          "build": "L'IA fait tout de suite un premier prototype et résume brièvement le modèle."
+        }
       },
       "diagnostic": {
         "title": "Questions diagnostiques",
@@ -329,25 +315,27 @@
         "workflowLabel": "Façon de travailler",
         "build": "Écrire tout de suite",
         "ask": "Me poser des questions d'abord",
-        "credit": "D'après Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "D'après Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Au début du cours : vérifie les prérequis sur lesquels reposent les objectifs.",
+          "hinge": "Au milieu du cours, quand tu décides si la classe peut avancer.",
+          "exit": "À la fin du cours, pour voir par quoi commencer la prochaine fois."
+        },
+        "workflowHints": {
+          "build": "L'IA écrit les questions tout de suite, à partir des conceptions erronées courantes à ce niveau.",
+          "ask": "L'IA te demande d'abord quelles erreurs tu vois chez tes élèves et ce que la classe a travaillé."
+        }
       },
       "less": "Moins",
       "more": "Plus",
-      "help": "Chaque ressource est une instruction pour l'IA. Choisis ce que tu veux, appuie sur « Copier l'instruction » et colle-la dans un chat avec une IA comme ChatGPT ou Claude. Le plan de cours devient un plan que tu peux suivre pendant que tu fais cours. Le mini-arbre et la simulation deviennent un fichier HTML que tu enregistres, ouvres dans un navigateur et peux partager avec tes élèves. Les choix ne sont pas enregistrés.",
-      "forLabel": "Pour :"
+      "help": "Chaque ressource est une instruction pour l'IA. Choisis ce que tu veux, appuie sur {copyIcon} et colle-la dans un chat avec une IA comme ChatGPT ou Claude. Le plan de cours devient un plan que tu peux suivre pendant que tu fais cours. Le mini-arbre et la simulation deviennent un fichier HTML que tu enregistres, ouvres dans un navigateur et peux partager avec tes élèves. Les choix ne sont pas enregistrés."
     },
     "exam": {
       "button": "Contrôle",
       "title": "Créer une instruction pour l'IA : un contrôle sur ce que tu as marqué comme acquis",
-      "none": "Aucun objectif acquis pour l'instant",
       "countLabel": "Nombre d'exercices",
-      "countAria": "Nombre d'exercices dans le contrôle",
       "heading": "Contrôle",
-      "desc": "Un contrôle écrit sur ce que tu as marqué comme acquis, avec les corrigés quand tu les demandes.",
-      "help": "Le contrôle porte sur les objectifs que tu as marqués comme acquis dans l'arbre. Choisis la difficulté, le nombre d'exercices et leur forme, appuie sur « Copier l'instruction » et colle-la dans un chat avec une IA. L'IA ne montre d'abord que les exercices, et donne le corrigé et une évaluation quand tu les demandes.",
-      "covers": "Le contrôle porte sur {n} objectifs acquis :",
-      "coversOne": "Le contrôle porte sur 1 objectif acquis :",
-      "noneHint": "Tu n'as encore marqué aucun objectif comme acquis. Coche dans l'arbre ce que tu sais faire, et tu pourras ensuite créer un contrôle.",
+      "help": "Le contrôle porte sur les objectifs que tu as marqués comme acquis dans l'arbre. Choisis la difficulté, le nombre d'exercices et leur forme, appuie sur {copyIcon} et colle-la dans un chat avec une IA. L'IA ne montre d'abord que les exercices, et donne le corrigé et une évaluation quand tu les demandes.",
       "showAll": "Afficher tous les objectifs",
       "showSelected": "Afficher seulement les objectifs choisis",
       "difficultyLabel": "Difficulté",
@@ -371,8 +359,7 @@
         "closed": "QCM ou réponses courtes qu'on peut vérifier avec un corrigé.",
         "open": "Tu montres ta démarche ou tu expliques avec tes propres mots.",
         "mixed": "À peu près moitié-moitié."
-      },
-      "coversLabel": "Le contrôle porte sur :"
+      }
     },
     "node": {
       "markMastered": "Marquer comme acquis"
@@ -387,8 +374,6 @@
       "copy": "Copier l'instruction",
       "prereqs": "Prérequis",
       "resources": "Ressources",
-      "mastered": "✓ Acquis",
-      "available": "Accessible — les prérequis sont acquis",
       "locked": "Verrouillé — il manque des prérequis",
       "empty": "Clique sur un nœud de la carte pour voir les détails."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Outils autorisés",
       "tagTitle": "Voir ce que tu as le droit d'utiliser à ce niveau",
-      "multipleNote": "Cet objectif appartient à plusieurs niveaux. Tu dois pouvoir le réussir au niveau le plus strict d'entre eux — c'est-à-dire avec le moins d'outils.",
       "multipleNoteGeneral": "Un objectif peut appartenir à plusieurs niveaux. Son étiquette est alors partagée en plusieurs couleurs, et tu dois pouvoir réussir l'objectif au niveau le plus strict — c'est-à-dire avec le moins d'outils."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Ronds à cocher",
       "legend": "Légende",
-      "download": "Télécharger le PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Télécharger le PDF"
     },
     "restoreView": "Revenir à la vue précédente"
   },

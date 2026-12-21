@@ -28,7 +28,6 @@
     "zoomOut": "Oddialiť",
     "fitToView": "Zobraziť celý strom",
     "fitToViewTitle": "Zobraziť celý strom (Ctrl + koliesko myši približuje)",
-    "close": "✕ Zavrieť",
     "closeLower": "✕ Zavrieť",
     "copied": "Skopírované!",
     "copyFallback": "Automaticky skopírovať sa nepodarilo — skopíruj text nižšie ručne:",
@@ -57,11 +56,6 @@
       "skill": "zručnosť",
       "concept": "pojem",
       "fact": "fakty"
-    },
-    "badges": {
-      "del1": "Časť 1",
-      "del2": "Časť 2",
-      "begge": "Časť 1+2"
     },
     "status": {
       "mastered": "Zvládnuté",
@@ -229,7 +223,7 @@
       "title": "Skopírovať inštrukciu pre AI na rozhovor o tom, prečo sa oplatí učiť sa predmet",
       "heading": "Motivácia",
       "desc": "Krátky rozhovor s AI o tom, prečo sa oplatí učiť sa tento predmet. AI sa pýta a počúva a odpoveď hľadáte spolu.",
-      "help": "Ťukni na „Skopírovať inštrukciu“ a vlož ju do chatu s AI. Rozhovor začne tam, kde podľa seba si, a AI kladie vždy len jednu otázku. Nič z toho, čo napíšeš, sa tu neukladá.",
+      "help": "Ťukni na {copyIcon} a vlož ju do chatu s AI. Rozhovor začne tam, kde podľa seba si, a AI kladie vždy len jednu otázku. Nič z toho, čo napíšeš, sa tu neukladá.",
       "startLabel": "Ako to máš s týmto predmetom?",
       "start": {
         "unknown": "Neviem",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Vytvoriť prípravu na hodinu (pre učiteľov)",
-      "title": "Skopírovať inštrukciu pre AI na celú vyučovaciu hodinu o zaškrtnutých cieľoch",
       "typeLabel": "Typ hodiny",
       "typeAria": "Aký typ hodiny to je",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Iné"
       },
       "minutesLabel": "Dĺžka",
-      "minutesAria": "Dĺžka hodiny v minútach",
       "includeAria": "Zahrnúť „{name}“ do prípravy na hodinu",
-      "selectedNone": "Nie je vybraný žiadny cieľ",
-      "selectedOne": "1 vybraný vzdelávací cieľ",
-      "selectedMany": "Vybrané ciele: {n}"
+      "selectedNone": "Nie je vybraný žiadny cieľ"
     },
     "make": {
       "button": "Vytvoriť materiál →",
       "buttonTitle": "Vyber, čo vytvoriť k zaškrtnutým vzdelávacím cieľom",
       "heading": "Čo chceš vytvoriť?",
       "back": "← Vzdelávacie ciele",
-      "forOne": "Pre 1 vzdelávací cieľ:",
-      "forMany": "Pre vybrané ciele ({n}):",
-      "copy": "Skopírovať inštrukciu",
       "htmlBadge": "Súbor HTML",
-      "htmlAfter": "Vlož ju do chatu s AI. Odpoveďou bude súbor HTML, ktorý si uložíš, otvoríš v prehliadači a môžeš ho zdieľať so žiakmi.",
       "lesson": {
         "title": "Príprava na hodinu",
         "desc": "Hotový plán jednej hodiny s rozpisom po minútach, tým, čo bude na tabuli, a riešeniami všetkých úloh.",
         "minutes": "min",
-        "shorter": "Kratšia",
-        "longer": "Dlhšia",
-        "after": "Vlož ju do chatu s AI. Odpoveďou bude plán, podľa ktorého môžeš učiť.",
         "typeHints": {
           "intro": "Nové ciele: úvodná úloha, riešené príklady v kolách, diagnostická otázka ku každému cieľu a vybavovanie si z pamäti na konci.",
           "practice": "Ciele, ktoré žiaci nedávno prebrali: krátke pripomenutie, potom sady úloh s malými obmenami a čoraz menšou podporou.",
@@ -314,7 +296,11 @@
         "tasks": "Úlohy pre žiakov",
         "critique": "Kritika modelu",
         "export": "Export dát (CSV)",
-        "credit": "Podľa promptu Henninga Vinjusveena Myhrehagena zo skolesim.no."
+        "credit": "Podľa promptu Henninga Vinjusveena Myhrehagena zo skolesim.no.",
+        "workflowHints": {
+          "design": "AI si s tebou najprv ujasní jav a model, až potom začne programovať.",
+          "build": "AI hneď vytvorí prvý prototyp a stručne zhrnie model."
+        }
       },
       "diagnostic": {
         "title": "Diagnostické otázky",
@@ -329,25 +315,27 @@
         "workflowLabel": "Spôsob práce",
         "build": "Napíš hneď",
         "ask": "Najprv sa ma opýtaj",
-        "credit": "Podľa Craiga Bartona, How I Wish I'd Taught Maths (2018)."
+        "credit": "Podľa Craiga Bartona, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Na začiatku hodiny: overí predchádzajúce vedomosti, na ktorých ciele stavajú.",
+          "hinge": "Uprostred hodiny, keď rozhoduješ, či trieda môže pokračovať.",
+          "exit": "Na konci hodiny, aby bolo vidieť, čím začať nabudúce."
+        },
+        "workflowHints": {
+          "build": "AI napíše otázky hneď, podľa bežných miskoncepcií na tejto úrovni.",
+          "ask": "AI sa ťa najprv opýta, aké chyby u žiakov vídaš a na čom trieda pracovala."
+        }
       },
       "less": "Menej",
       "more": "Viac",
-      "help": "Každý materiál je inštrukcia pre AI. Vyber, čo chceš, ťukni na „Skopírovať inštrukciu“ a vlož ju do chatu s AI, napríklad ChatGPT alebo Claude. Z prípravy na hodinu bude plán, podľa ktorého môžeš učiť. Z ministromu a simulácie bude súbor HTML, ktorý si uložíš, otvoríš v prehliadači a môžeš ho zdieľať so žiakmi. Voľby sa neukladajú.",
-      "forLabel": "Pre:"
+      "help": "Každý materiál je inštrukcia pre AI. Vyber, čo chceš, ťukni na {copyIcon} a vlož ju do chatu s AI, napríklad ChatGPT alebo Claude. Z prípravy na hodinu bude plán, podľa ktorého môžeš učiť. Z ministromu a simulácie bude súbor HTML, ktorý si uložíš, otvoríš v prehliadači a môžeš ho zdieľať so žiakmi. Voľby sa neukladajú."
     },
     "exam": {
       "button": "Test",
       "title": "Vytvoriť inštrukciu pre AI na test z toho, čo máš označené ako zvládnuté",
-      "none": "Zatiaľ žiadne zvládnuté ciele",
       "countLabel": "Počet úloh",
-      "countAria": "Počet úloh v teste",
       "heading": "Test",
-      "desc": "Písomný test z toho, čo máš označené ako zvládnuté, s riešeniami, keď si o ne povieš.",
-      "help": "Test vychádza zo vzdelávacích cieľov, ktoré máš v strome označené ako zvládnuté. Vyber náročnosť, počet úloh a ich typ, ťukni na „Skopírovať inštrukciu“ a vlož ju do chatu s AI. AI najprv ukáže len úlohy a riešenia s hodnotením pridá, až keď si o ne povieš.",
-      "covers": "Zvládnuté ciele v teste ({n}):",
-      "coversOne": "Test pokrýva 1 zvládnutý cieľ:",
-      "noneHint": "Zatiaľ nemáš žiadny cieľ označený ako zvládnutý. V strome označ, čo vieš, a potom môžeš vytvoriť test.",
+      "help": "Test vychádza zo vzdelávacích cieľov, ktoré máš v strome označené ako zvládnuté. Vyber náročnosť, počet úloh a ich typ, ťukni na {copyIcon} a vlož ju do chatu s AI. AI najprv ukáže len úlohy a riešenia s hodnotením pridá, až keď si o ne povieš.",
       "showAll": "Zobraziť všetky ciele",
       "showSelected": "Zobraziť len vybrané ciele",
       "difficultyLabel": "Náročnosť",
@@ -371,8 +359,7 @@
         "closed": "Výber z možností alebo krátke odpovede, ktoré sa dajú skontrolovať podľa kľúča.",
         "open": "Ukazuješ postup alebo vysvetľuješ vlastnými slovami.",
         "mixed": "Zhruba pol na pol."
-      },
-      "coversLabel": "Test pokrýva:"
+      }
     },
     "node": {
       "markMastered": "Označiť ako zvládnuté"
@@ -387,8 +374,6 @@
       "copy": "Skopírovať inštrukciu",
       "prereqs": "Predpoklady",
       "resources": "Zdroje",
-      "mastered": "✓ Zvládnuté",
-      "available": "Dostupné — predpoklady sú splnené",
       "locked": "Zamknuté — chýbajú predpoklady",
       "empty": "Klikni na uzol v mape a uvidíš podrobnosti."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Povolené pomôcky",
       "tagTitle": "Pozri sa, čo smieš na tejto úrovni používať",
-      "multipleNote": "Tento cieľ patrí do viacerých úrovní. Treba ho zvládnuť na tej najprísnejšej z nich — teda s najmenším počtom pomôcok.",
       "multipleNoteGeneral": "Vzdelávací cieľ môže patriť do viacerých úrovní. Jeho štítok je potom rozdelený do viacerých farieb a cieľ treba zvládnuť na tej najprísnejšej z týchto úrovní — teda s najmenším počtom pomôcok."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Krúžky na odfajknutie",
       "legend": "Legenda",
-      "download": "Stiahnuť PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Stiahnuť PDF"
     },
     "restoreView": "Späť na predchádzajúce zobrazenie"
   },

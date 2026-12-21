@@ -1733,8 +1733,6 @@ function renderPrintBody(body) {
   const preview = makeEl('div', 'print-preview');
   const canvasHolder = makeEl('div', 'print-sheet');
   preview.appendChild(canvasHolder);
-  const caption = makeEl('p', 'print-caption');
-  preview.appendChild(caption);
 
   /* Forhåndsvisningen tegnes med samme kode som PDF-en, bare med færre
      piksler, så den viser nøyaktig det som lastes ned. */
@@ -1746,10 +1744,6 @@ function renderPrintBody(body) {
     canvas.className = 'print-canvas' + (o.color === 'gray' ? ' gray' : '');
     canvasHolder.innerHTML = '';
     canvasHolder.appendChild(canvas);
-    caption.textContent = t('print.caption', {
-      paper: o.paper,
-      orientation: t(layout.landscape ? 'print.orientation.landscape' : 'print.orientation.portrait').toLowerCase(),
-    });
   };
 
   fields.appendChild(resourceField(t('print.paperLabel'), segmented(t('print.paperLabel'),
@@ -1764,9 +1758,12 @@ function renderPrintBody(body) {
   toggles.appendChild(switchToggle(t('print.legend'), o.legend, v => { o.legend = v; redraw(); }));
   fields.appendChild(toggles);
 
-  const download = makeEl('button', 'resource-copy print-download');
-  download.type = 'button';
-  const setLabel = swapLabel(download, [t('print.download'), t('print.working'), t('print.failed')]);
+  /* Last ned er ikonet pil ned i et brett; mens PDF-en lages står en
+     klokke, og feiler den, en varseltrekant. Teksten er tooltip. */
+  const dl = iconButton('primary print-download', [t('print.download'), t('print.working'), t('print.failed')],
+    [ICON_DOWNLOAD, ICON_WAIT, ICON_FAIL]);
+  const download = dl.el;
+  const setLabel = dl.set;
   download.addEventListener('click', async () => {
     if (download.disabled) return;
     download.disabled = true;
@@ -2328,10 +2325,7 @@ function ensureCourseInfoModal() {
   const h2 = document.createElement('h2');
   h2.textContent = t('courseInfo.heading');
   header.appendChild(h2);
-  const closeBtn = document.createElement('button');
-  closeBtn.className = 'nav-btn';
-  closeBtn.textContent = t('close');
-  closeBtn.addEventListener('click', closeCourseInfoModal);
+  const closeBtn = closeButton(closeCourseInfoModal);
   header.appendChild(closeBtn);
   modal.appendChild(header);
 
@@ -2595,10 +2589,7 @@ function ensureTextModal(prefix, heading, render) {
   h2.textContent = heading;
   header.appendChild(h2);
 
-  const closeBtn = document.createElement('button');
-  closeBtn.className = 'nav-btn';
-  closeBtn.textContent = t('close');
-  closeBtn.addEventListener('click', close);
+  const closeBtn = closeButton(close);
   header.appendChild(closeBtn);
 
   modal.appendChild(header);
@@ -2846,26 +2837,24 @@ function ensureGoalIndexModal() {
 
   /* Sekundær: vinduets hovedhandling er å krysse av (og «Lag ressurs»
      nederst i undervisningsopplegg). Én fremhevet knapp per vindu. */
-  const copyBtn = document.createElement('button');
-  copyBtn.className = 'btn secondary';
+  /* Kopier-ikonet, som overalt ellers, men sekundært og i headerens
+     størrelse. */
+  const copyAll = iconButton('secondary small', [t('goalIndex.copyAll'), t('copied')], [ICON_COPY, ICON_DONE]);
+  const copyBtn = copyAll.el;
   copyBtn.id = 'goal-index-copy';
-  const showCopy = swapLabel(copyBtn, [t('goalIndex.copyAll'), t('copied')]);
   copyBtn.addEventListener('click', () => {
     const text = composeGoalIndexText();
     trackCopy('goal_index');
     navigator.clipboard.writeText(text).then(() => {
-      showCopy(1);
-      setTimeout(() => showCopy(0), 1500);
+      copyAll.set(1);
+      setTimeout(() => copyAll.set(0), 1500);
     }).catch(() => {
       window.prompt(t('copyFallback'), text);
     });
   });
   actions.appendChild(copyBtn);
 
-  const closeBtn = document.createElement('button');
-  closeBtn.className = 'nav-btn';
-  closeBtn.textContent = t('close');
-  closeBtn.addEventListener('click', closeGoalIndexModal);
+  const closeBtn = closeButton(closeGoalIndexModal);
   actions.appendChild(closeBtn);
 
   header.appendChild(actions);
@@ -3126,9 +3115,11 @@ function renderGoalIndexBody(body) {
          I undervisningsopplegg viser full farge at målet er valgt
          (Vidar, 2026-11-11: haken der «gir ingen mening»). */
       if (!lessonMode) {
-        const check = makeEl('span', 'mastery-check');
+        /* Samme tre tilstander som på kortet: hengelås når noe mangler
+           først, grå hake når målet er klart, grønn når det er mestret. */
+        const check = makeEl('span', 'mastery-check' + (status.kind === 'blocked' ? ' locked' : ''));
         check.setAttribute('aria-hidden', 'true');
-        check.innerHTML = CHECK_SVG;
+        check.innerHTML = CHECK_SVG + (status.kind === 'blocked' ? LOCK_SVG : '');
         box.appendChild(check);
       }
 
@@ -3176,7 +3167,9 @@ function openGoalIndexModal(mode) {
   document.getElementById('lesson-plan-bar').hidden = !lessonMode;
   document.getElementById('resource-picker').hidden = true;
   document.getElementById('goal-index-body').hidden = false;
-  document.getElementById('goal-index-copy').hidden = false;
+  /* «Kopier alle» kopierer lista over læringsmål. Den hører til
+     Læringsmål, ikke til Undervisningsopplegg (Vidar, 2026-12-21). */
+  document.getElementById('goal-index-copy').hidden = lessonMode;
   setGoalIndexHelp(lessonMode ? 'lessonPlanner.intro' : 'goalIndex.intro');
   renderGoalIndexBody(document.getElementById('goal-index-body'));
   updateLessonPlanBar();
@@ -3386,10 +3379,7 @@ function ensureSearchModal() {
   help.hidden = true;
   const headActions = makeEl('div', 'aist-modal-actions');
   headActions.appendChild(helpToggle(help));
-  const closeBtn = document.createElement('button');
-  closeBtn.className = 'nav-btn';
-  closeBtn.textContent = t('close');
-  closeBtn.addEventListener('click', closeSearchModal);
+  const closeBtn = closeButton(closeSearchModal);
   headActions.appendChild(closeBtn);
   header.appendChild(headActions);
 
@@ -3486,10 +3476,15 @@ function renderSearchBody() {
     topic.className = 'search-item-topic';
     renderHighlighted(topic, row.label, terms);
     meta.appendChild(topic);
-    const badge = document.createElement('span');
-    badge.className = 'search-item-status';
-    badge.textContent = status.symbol + ' ' + status.text;
-    if (status.title) badge.title = status.title;
+    /* Statusen er det samme ikonet som på kortet, ikke en setning: hake
+       (mestret), grå hake (klar) eller hengelås (mangler noe først).
+       Setningen er tooltip og skjermlesertekst. */
+    const badge = makeEl('span', 'mastery-check search-item-status' +
+      (status.kind === 'mastered' ? ' is-on' : '') + (status.kind === 'blocked' ? ' locked' : ''));
+    badge.innerHTML = CHECK_SVG + (status.kind === 'blocked' ? LOCK_SVG : '');
+    badge.setAttribute('role', 'img');
+    badge.setAttribute('aria-label', status.text);
+    badge.title = status.title ? status.text + '\n' + status.title : status.text;
     meta.appendChild(badge);
     li.appendChild(meta);
 
@@ -3593,10 +3588,7 @@ function ensureResourcesModal() {
   help.hidden = true;
   const headActions = makeEl('div', 'aist-modal-actions');
   headActions.appendChild(helpToggle(help));
-  const closeBtn = document.createElement('button');
-  closeBtn.className = 'nav-btn';
-  closeBtn.textContent = t('close');
-  closeBtn.addEventListener('click', closeResourcesModal);
+  const closeBtn = closeButton(closeResourcesModal);
   headActions.appendChild(closeBtn);
   header.appendChild(headActions);
   modal.appendChild(header);
@@ -3764,12 +3756,13 @@ function setupExamButton() {
 const MOTIVATION_OPTIONS = { start: 'unknown', length: 'normal' };
 
 function openMotivationModal() {
-  const overlay = ensureSimpleModal('motivation', t('motivation.heading'), t('motivation.help'));
+  /* Beskrivelsen står i «?» sammen med hjelpen, ikke på kortet. */
+  const overlay = ensureSimpleModal('motivation', t('motivation.heading'),
+    t('motivation.desc') + ' ' + t('motivation.help'));
   const body = overlay.querySelector('.aist-modal-body');
   body.innerHTML = '';
   const o = MOTIVATION_OPTIONS;
   body.appendChild(resourceCard('motivation', {
-    desc: t('motivation.desc'),
     fields: [
       resourceField(t('motivation.startLabel'), segmented(t('motivation.startLabel'),
         ['unknown', 'hard', 'bored', 'use'].map(v => ({ value: v, label: t('motivation.start.' + v) })),
@@ -3778,7 +3771,7 @@ function openMotivationModal() {
         ['short', 'normal', 'long'].map(v => ({ value: v, label: t('motivation.length.' + v) })),
         o.length, v => { o.length = v; })),
     ],
-    copy: copyButton(t('make.copy'),
+    actions: instructionActions(
       () => composePrompt('motivation', { motivation: o }),
       () => trackCopy('motivation')),
   }));
@@ -3826,7 +3819,6 @@ function renderExamBody(body) {
      farger, ett emne per rad. De mestrede er valgt fra start; trykk for å
      velge bort. Ikonet foran viser alle målene, så man kan legge til. */
   const cover = makeEl('div', 'resource-summary exam-cover');
-  cover.appendChild(makeEl('span', 'goal-tags-label', t('exam.coversLabel')));
   const rows = makeEl('div', 'goal-tag-rows');
   const empty = makeEl('span', 'goal-tags-empty', t('lesson.selectedNone'));
   const setAll = (nodes, on) => {
@@ -3876,33 +3868,35 @@ function renderExamBody(body) {
   cover.appendChild(empty);
   body.appendChild(cover);
 
-  const diffHint = swapHint(['easy', 'medium', 'hard'].map(v => 'exam.difficultyHints.' + v), 'exam.difficultyHints.' + o.difficulty);
-  const formatHint = swapHint(['closed', 'open', 'mixed'].map(v => 'exam.formatHints.' + v), 'exam.formatHints.' + o.format);
-  const copy = copyButton(t('make.copy'),
+  const actions = instructionActions(
     () => composeExamInstruction(selected(), o.count, o),
     () => trackCopy('exam', { node_count: examSelection.size, task_count: o.count }));
   function sync() {
-    copy.disabled = examSelection.size === 0;
+    actions.setDisabled(examSelection.size === 0);
+    actions.refresh();
     // Synlighet, ikke display: linja holder plassen, så ingenting hopper.
     empty.style.visibility = examSelection.size === 0 ? '' : 'hidden';
   }
   sync();
 
   body.appendChild(resourceCard('exam', {
-    desc: t('exam.desc'),
     fields: [
       resourceField(t('exam.difficultyLabel'), segmented(t('exam.difficultyLabel'),
-        ['easy', 'medium', 'hard'].map(v => ({ value: v, label: t('exam.difficulty.' + v), glyph: 'level-' + v })),
-        o.difficulty, v => { o.difficulty = v; diffHint.set('exam.difficultyHints.' + v); }),
-        diffHint.el),
+        ['easy', 'medium', 'hard'].map(v => ({ value: v, label: t('exam.difficulty.' + v), glyph: 'level-' + v,
+          hint: t('exam.difficultyHints.' + v), iconOnly: true })),
+        o.difficulty, v => { o.difficulty = v; }), null,
+        choiceHelp(['easy', 'medium', 'hard'].map(v =>
+          ({ label: t('exam.difficulty.' + v), hint: t('exam.difficultyHints.' + v) })))),
       resourceField(t('exam.countLabel'), chipStepper(t('exam.countLabel'), EXAM_COUNT_CHOICES, o.count, 1, 1, 50,
         v => String(v), v => { o.count = v; })),
       resourceField(t('exam.formatLabel'), segmented(t('exam.formatLabel'),
-        ['closed', 'open', 'mixed'].map(v => ({ value: v, label: t('exam.format.' + v), glyph: 'format-' + v })),
-        o.format, v => { o.format = v; formatHint.set('exam.formatHints.' + v); }),
-        formatHint.el),
+        ['closed', 'open', 'mixed'].map(v => ({ value: v, label: t('exam.format.' + v), glyph: 'format-' + v,
+          hint: t('exam.formatHints.' + v) })),
+        o.format, v => { o.format = v; }), null,
+        choiceHelp(['closed', 'open', 'mixed'].map(v =>
+          ({ label: t('exam.format.' + v), hint: t('exam.formatHints.' + v) })))),
     ],
-    copy: copy,
+    actions: actions,
   }));
 }
 
@@ -4160,7 +4154,6 @@ function closeResourcePicker() {
   document.getElementById('resource-picker').hidden = true;
   document.getElementById('goal-index-body').hidden = false;
   document.getElementById('lesson-plan-bar').hidden = false;
-  document.getElementById('goal-index-copy').hidden = false;
   setGoalIndexHelp('lessonPlanner.intro');
   document.getElementById('goal-index-heading').textContent = t('lessonPlanner.heading');
 }
@@ -4169,7 +4162,7 @@ function setGoalIndexHelp(key) {
   const help = document.getElementById('goal-index-help');
   const btn = document.getElementById('goal-index-help-btn');
   if (!help) return;
-  help.textContent = t(key);
+  fillHelpText(help, t(key));
   help.hidden = true;
   if (btn) btn.setAttribute('aria-expanded', 'false');
 }
@@ -4184,9 +4177,31 @@ function makeEl(tag, className, text) {
 }
 
 /* Et felt med etikett over. */
-function resourceField(label, control, hint) {
+/* Innholdet bak en «?» ved et felt: hvert valg med navnet i halvfeit og
+   hva det betyr etter. Brukes der valgene ikke sier seg selv (prinsipp G). */
+function choiceHelp(items) {
+  const panel = makeEl('div', 'aist-help type-help');
+  items.forEach(({ label, hint }) => {
+    const line = makeEl('p');
+    line.appendChild(makeEl('strong', null, label + ': '));
+    line.appendChild(document.createTextNode(hint));
+    panel.appendChild(line);
+  });
+  return panel;
+}
+
+function resourceField(label, control, hint, help) {
   const field = makeEl('div', 'resource-field');
-  field.appendChild(makeEl('span', 'resource-field-label', label));
+  if (help) {
+    const head = makeEl('span', 'resource-field-head');
+    head.appendChild(makeEl('span', 'resource-field-label', label));
+    help.hidden = true;
+    head.appendChild(helpToggle(help));
+    field.appendChild(head);
+    field.appendChild(help);
+  } else {
+    field.appendChild(makeEl('span', 'resource-field-label', label));
+  }
   field.appendChild(control);
   if (hint) field.appendChild(hint);
   return field;
@@ -4203,7 +4218,17 @@ function segmented(label, options, current, onChange) {
     b.type = 'button';
     b.setAttribute('role', 'radio');
     if (opt.glyph) b.appendChild(segGlyph(opt.glyph));
-    b.appendChild(makeEl('span', null, opt.label));
+    /* Et valg som et vanlig symbol sier alt om (stolpene for
+       vanskelighetsgrad, skjermtypene), står uten ord; ordet er tooltip og
+       aria-label. Forklaringen av et valg er tooltip, ikke en linje under
+       (prinsipp 1, 2026-12-21). */
+    if (opt.iconOnly && opt.glyph) {
+      b.classList.add('icon-only');
+      b.setAttribute('aria-label', opt.label);
+    } else {
+      b.appendChild(makeEl('span', null, opt.label));
+    }
+    if (opt.hint || opt.iconOnly) b.title = opt.hint ? opt.label + ': ' + opt.hint : opt.label;
     b.addEventListener('click', () => {
       buttons.forEach(x => x.setAttribute('aria-checked', String(x === b)));
       onChange(opt.value);
@@ -4308,7 +4333,9 @@ function helpToggle(panel) {
     const vw = document.documentElement.clientWidth;
     const pw = panel.offsetWidth;
     let panelRight = Math.min(br.right, hr.right - 8, vw - 8);
-    panelRight = Math.max(panelRight, Math.min(pw + 8, vw - 8));
+    /* Heller ikke utenfor vinduet til venstre: en «?» langt til venstre,
+       som ved tittelen på et kort, flytter boblen mot høyre (2026-12-21). */
+    panelRight = Math.max(panelRight, Math.min(Math.max(hr.left, 0) + pw + 8, vw - 8));
     panel.style.right = (hr.right - panelRight) + 'px';
     panel.style.setProperty('--arrow-right', (panelRight - (br.left + br.width / 2) - 7) + 'px');
   });
@@ -4326,35 +4353,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && openHelpPopover) { closeHelpPopover(); e.stopImmediatePropagation(); }
 }, true);
 
-/* Knapper som bytter tekst («Kopier» → «Kopiert!», «Vis» → «Skjul») skal
-   ikke endre bredde, ellers flytter naboene seg (fra 2026-11-11). Alle
-   variantene ligger oppå hverandre i samme rutenettcelle, og bare én er
-   synlig, så knappen er alltid så bred som den lengste. */
-function swapLabel(btn, labels) {
-  btn.classList.add('swap-label');
-  btn.textContent = '';
-  const spans = labels.map(l => { const sp = makeEl('span', null, l); btn.appendChild(sp); return sp; });
-  const set = i => spans.forEach((sp, j) => {
-    sp.style.visibility = j === i ? '' : 'hidden';
-    if (j === i) sp.removeAttribute('aria-hidden'); else sp.setAttribute('aria-hidden', 'true');
-  });
-  set(0);
-  return set;
-}
 
-/* Det samme for forklaringen under et valg: alle variantene ligger i samme
-   celle, så linja er alltid like høy som den lengste, og feltene under
-   flytter seg ikke når et annet valg trykkes. */
-function swapHint(keys, current) {
-  const el = makeEl('p', 'resource-hint swap-hint');
-  const spans = new Map(keys.map(k => { const sp = makeEl('span', null, t(k)); el.appendChild(sp); return [k, sp]; }));
-  const set = key => spans.forEach((sp, k) => {
-    sp.style.visibility = k === key ? '' : 'hidden';
-    if (k === key) sp.removeAttribute('aria-hidden'); else sp.setAttribute('aria-hidden', 'true');
-  });
-  set(current);
-  return { el, set };
-}
 
 /* Et enkelt vindu med overskrift, «?» og lukkeknapp, og en kropp som
    den som åpner det fyller. Bygges lat, én gang per id. */
@@ -4377,14 +4376,11 @@ function ensureSimpleModal(id, heading, helpText) {
   modal.setAttribute('aria-label', heading);
   const header = makeEl('div', 'aist-modal-header');
   header.appendChild(makeEl('h2', null, heading));
-  const help = makeEl('p', 'aist-help', helpText);
+  const help = fillHelpText(makeEl('p', 'aist-help'), helpText);
   help.hidden = true;
   const actions = makeEl('div', 'aist-modal-actions');
   actions.appendChild(helpToggle(help));
-  const closeBtn = makeEl('button', 'nav-btn', t('close'));
-  closeBtn.type = 'button';
-  closeBtn.addEventListener('click', close);
-  actions.appendChild(closeBtn);
+  actions.appendChild(closeButton(close));
   header.appendChild(actions);
   modal.appendChild(header);
   modal.appendChild(help);
@@ -4394,25 +4390,112 @@ function ensureSimpleModal(id, heading, helpText) {
   return overlay;
 }
 
-/* Kopier-knappen nederst på hvert kort. */
-function copyButton(label, compose, track) {
-  const b = makeEl('button', 'resource-copy');
+/* ---- Ikonknappene ---------------------------------------------------
+   Kontroller er symboler, innhold er tekst (designprinsipp 2, Vidar
+   2026-12-21). Ett sett ikoner for hele treet, så samme handling ser lik ut
+   overalt: ring med kryss lukker, to ark kopierer, øyet viser instruksen,
+   pil ned i et brett laster ned. Ordet står i title og aria-label. */
+const ICON_COPY = '<rect x="8.5" y="8.5" width="11" height="12" rx="2"/><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"/>';
+const ICON_DONE = '<path d="M5 12.5l4.5 4.5L19 7.5"/>';
+const ICON_EYE = '<path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>';
+const ICON_EYE_OFF = ICON_EYE + '<path d="M4 20L20 4"/>';
+const ICON_DOWNLOAD = '<path d="M12 3.5v11M7.5 10l4.5 4.5 4.5-4.5"/><path d="M4 15.5v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>';
+const ICON_WAIT = '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>';
+const ICON_FAIL = '<path d="M12 3.5l9 16H3z"/><path d="M12 10v4M12 17h.01"/>';
+const ICON_CLOSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 6.5l7 7M13.5 6.5l-7 7"/></svg>';
+
+/* En rund ikonknapp med en eller flere tilstander. Alle ikonene ligger i
+   knappen hele tiden, så den ikke endrer størrelse (prinsipp 12). */
+function iconButton(className, labels, svgs) {
+  const b = makeEl('button', 'icon-action ' + className);
   b.type = 'button';
-  const show = swapLabel(b, [label, t('copied')]);
-  b.addEventListener('click', () => {
-    const text = compose();
-    track();
-    navigator.clipboard.writeText(text).then(() => {
-      show(1);
-      b.classList.add('done');
-      setTimeout(() => { show(0); b.classList.remove('done'); }, 1600);
-    }).catch(() => {
-      window.prompt(t('copyFallback'), text);
-    });
-  });
+  b.innerHTML = svgs.map((g, i) => `<svg viewBox="0 0 24 24" aria-hidden="true" class="ib-${i}">${g}</svg>`).join('');
+  const set = i => {
+    b.dataset.state = String(i);
+    b.title = labels[i];
+    b.setAttribute('aria-label', labels[i]);
+  };
+  set(0);
+  return { el: b, set };
+}
+
+/* Lukk: en ring med et kryss, likt i alle vinduer og i detaljpanelet. */
+function closeButton(onClick) {
+  const b = makeEl('button', 'icon-ring-btn close-btn');
+  b.type = 'button';
+  const label = t('closeLower').replace(/^✕\s*/, '');
+  b.title = label;
+  b.setAttribute('aria-label', label);
+  b.innerHTML = ICON_CLOSE;
+  b.addEventListener('click', onClick);
   return b;
 }
 
+/* Overalt der en instruks kopieres, står de samme to knappene: kopier
+   (fylt, hovedhandlingen) og vis (øyet). Vis legger instruksen i et felt
+   under, og feltet følger med når valgene endres. Virker ikke
+   utklippstavla, vises feltet med teksten merket. */
+function instructionActions(compose, track, textareaId) {
+  const row = makeEl('div', 'instruction-actions');
+  const copy = iconButton('primary', [t('detail.copy'), t('copied')], [ICON_COPY, ICON_DONE]);
+  const show = iconButton('secondary', [t('detail.show'), t('detail.hide')], [ICON_EYE, ICON_EYE_OFF]);
+  row.appendChild(copy.el);
+  row.appendChild(show.el);
+  const text = document.createElement('textarea');
+  text.className = 'instruction-text';
+  if (textareaId) text.id = textareaId;
+  text.readOnly = true;
+  const setVisible = on => {
+    text.classList.toggle('visible', on);
+    if (on) text.value = compose();
+    show.set(on ? 1 : 0);
+  };
+  show.el.addEventListener('click', () => setVisible(!text.classList.contains('visible')));
+  copy.el.addEventListener('click', () => {
+    const value = compose();
+    track();
+    navigator.clipboard.writeText(value).then(() => {
+      copy.set(1);
+      setTimeout(() => copy.set(0), 1500);
+    }).catch(() => {
+      setVisible(true);
+      text.value = value;
+      text.select();
+    });
+  });
+  return {
+    row,
+    text,
+    refresh: () => { if (text.classList.contains('visible')) text.value = compose(); },
+    setDisabled: off => {
+      copy.el.disabled = off;
+      show.el.disabled = off;
+      if (off) setVisible(false);
+    },
+  };
+}
+
+/* Hjelpetekst der {copyIcon} står for kopier-ikonet: knappen har ikke
+   lenger et navn å vise til, så teksten viser symbolet i stedet. */
+function fillHelpText(el, text) {
+  el.textContent = '';
+  String(text).split('{copyIcon}').forEach((part, i) => {
+    if (i) {
+      const icon = makeEl('span', 'inline-icon');
+      icon.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON_COPY}</svg>`;
+      icon.setAttribute('role', 'img');
+      icon.setAttribute('aria-label', t('detail.copy'));
+      el.appendChild(icon);
+    }
+    el.appendChild(document.createTextNode(part));
+  });
+  return el;
+}
+
+/* Et kort i «Lag ressurs», Prøve og Motivasjon. Beskrivelsen ligger bak en
+   «?» ved tittelen (prinsipp A): tittelen og illustrasjonen bærer kortet.
+   Kort uten egen tittel (prøven, motivasjonen) har forklaringen i
+   vinduets «?». */
 function resourceCard(kind, opts) {
   const card = makeEl('section', 'resource-card resource-' + kind);
   const art = makeEl('div', 'resource-art');
@@ -4420,23 +4503,33 @@ function resourceCard(kind, opts) {
   card.appendChild(art);
 
   const main = makeEl('div', 'resource-main');
-  /* Uten tittel når vinduet selv har den (prøven), så den ikke står to ganger. */
   if (opts.title) {
     const h3 = makeEl('h3', 'resource-title', opts.title);
     if (opts.badge) h3.appendChild(makeEl('span', 'resource-badge', opts.badge));
-    main.appendChild(h3);
+    if (opts.desc) {
+      const help = makeEl('p', 'aist-help', opts.desc);
+      help.hidden = true;
+      h3.appendChild(helpToggle(help));
+      main.appendChild(h3);
+      main.appendChild(help);
+    } else {
+      main.appendChild(h3);
+    }
   }
-  main.appendChild(makeEl('p', 'resource-desc', opts.desc));
   const fields = makeEl('div', 'resource-options');
   opts.fields.forEach(f => fields.appendChild(f));
   main.appendChild(fields);
 
   const foot = makeEl('div', 'resource-foot');
-  foot.appendChild(opts.copy);
-  if (opts.after) foot.appendChild(makeEl('span', 'resource-after', opts.after));
+  foot.appendChild(opts.actions.row);
   main.appendChild(foot);
+  main.appendChild(opts.actions.text);
   if (opts.credit) main.appendChild(makeEl('p', 'resource-credit', opts.credit));
   card.appendChild(main);
+  /* Instruksen som vises, følger valgene. Et valg endres i et klikk på en
+     knapp eller i en bryter (change), og begge bobler opp hit. */
+  card.addEventListener('click', opts.actions.refresh);
+  card.addEventListener('change', opts.actions.refresh);
   return card;
 }
 
@@ -4445,32 +4538,38 @@ function renderResourcePicker(picker, nodes) {
   const o = RESOURCE_OPTIONS;
 
   const top = makeEl('div', 'resource-top');
-  const back = makeEl('button', 'back-btn', t('make.back'));
+  /* Tilbake er den samme runde pila som øverst på sida (prinsipp 3). */
+  const back = makeEl('button');
   back.type = 'button';
+  circleButton(back, 'back', '--primary', t('make.back').replace(/^←\s*/, ''));
   back.addEventListener('click', closeResourcePicker);
   top.appendChild(back);
   const summary = makeEl('div', 'resource-summary');
-  summary.appendChild(goalTagList(nodes, t('make.forLabel')));
+  summary.appendChild(goalTagList(nodes));
   top.appendChild(summary);
   picker.appendChild(top);
 
   const list = makeEl('div', 'resource-list');
 
   /* 1. Undervisningsopplegg: planleggeren som før, med valgene synlige. */
-  const typeHint = swapHint(LESSON_TYPES.map(v => 'make.lesson.typeHints.' + v), 'make.lesson.typeHints.' + o.lessonType);
+  /* Hva de fire typene betyr, står bak en «?» ved «Type time» (Vidar,
+     2026-12-21), ikke som en linje under valget. */
+  const typeHelp = choiceHelp(LESSON_TYPES.map(type =>
+    ({ label: t('lesson.types.' + type), hint: t('make.lesson.typeHints.' + type) })));
+  const lessonActions = instructionActions(
+    () => composeLessonPlanInstruction(getLessonSelectionNodes(), o.minutes, o.lessonType),
+    () => trackCopy('lesson_plan', { node_count: nodes.length, lesson_minutes: o.minutes }));
   list.appendChild(resourceCard('lesson', {
     title: t('make.lesson.title'),
     desc: t('make.lesson.desc'),
     fields: [
       resourceField(t('lesson.typeLabel'), segmented(t('lesson.typeAria'),
-        LESSON_TYPES.map(type => ({ value: type, label: t('lesson.types.' + type), glyph: type })),
-        o.lessonType, v => { o.lessonType = v; typeHint.set('make.lesson.typeHints.' + v); }),
-        typeHint.el),
+        LESSON_TYPES.map(type => ({ value: type, label: t('lesson.types.' + type), glyph: type,
+          hint: t('make.lesson.typeHints.' + type) })),
+        o.lessonType, v => { o.lessonType = v; }), null, typeHelp),
       resourceField(t('lesson.minutesLabel'), minutesControl(o.minutes, v => { o.minutes = v; })),
     ],
-    copy: copyButton(t('make.copy'),
-      () => composeLessonPlanInstruction(getLessonSelectionNodes(), o.minutes, o.lessonType),
-      () => trackCopy('lesson_plan', { node_count: nodes.length, lesson_minutes: o.minutes })),
+    actions: lessonActions,
   }));
 
   /* 2. Minitre: en HTML-fil der elevene øver selv, etter Ninas prinsipper. */
@@ -4496,7 +4595,7 @@ function renderResourcePicker(picker, nodes) {
           return box;
         })()),
       ],
-      copy: copyButton(t('make.copy'),
+      actions: instructionActions(
         () => composeMiniTreeInstruction(getLessonSelectionNodes(), m),
         () => trackCopy('mini_tree', { node_count: nodes.length })),
       credit: t('make.miniTree.credit'),
@@ -4512,13 +4611,15 @@ function renderResourcePicker(picker, nodes) {
       desc: t('make.simulation.desc'),
       fields: [
         resourceField(t('make.simulation.workflowLabel'), segmented(t('make.simulation.workflowLabel'), [
-          { value: 'design', label: t('make.simulation.design') },
-          { value: 'build', label: t('make.simulation.build') },
-        ], s.workflow, v => { s.workflow = v; })),
+          { value: 'design', label: t('make.simulation.design'), hint: t('make.simulation.workflowHints.design') },
+          { value: 'build', label: t('make.simulation.build'), hint: t('make.simulation.workflowHints.build') },
+        ], s.workflow, v => { s.workflow = v; }), null,
+        choiceHelp(['design', 'build'].map(v =>
+          ({ label: t('make.simulation.' + v), hint: t('make.simulation.workflowHints.' + v) })))),
         resourceField(t('make.simulation.screenLabel'), segmented(t('make.simulation.screenLabel'), [
-          { value: 'laptop', label: t('make.simulation.laptop'), glyph: 'laptop' },
-          { value: 'tablet', label: t('make.simulation.tablet'), glyph: 'tablet' },
-          { value: 'projector', label: t('make.simulation.projector'), glyph: 'projector' },
+          { value: 'laptop', label: t('make.simulation.laptop'), glyph: 'laptop', iconOnly: true },
+          { value: 'tablet', label: t('make.simulation.tablet'), glyph: 'tablet', iconOnly: true },
+          { value: 'projector', label: t('make.simulation.projector'), glyph: 'projector', iconOnly: true },
         ], s.screen, v => { s.screen = v; })),
         resourceField(t('make.simulation.extrasLabel'), (() => {
           const box = makeEl('div', 'switches');
@@ -4528,7 +4629,7 @@ function renderResourcePicker(picker, nodes) {
           return box;
         })()),
       ],
-      copy: copyButton(t('make.copy'),
+      actions: instructionActions(
         () => composeSimulationInstruction(getLessonSelectionNodes(), s),
         () => trackCopy('simulation', { node_count: nodes.length })),
       credit: t('make.simulation.credit'),
@@ -4544,10 +4645,12 @@ function renderResourcePicker(picker, nodes) {
       desc: t('make.diagnostic.desc'),
       fields: [
         resourceField(t('make.diagnostic.purposeLabel'), segmented(t('make.diagnostic.purposeLabel'), [
-          { value: 'prior', label: t('make.diagnostic.prior') },
-          { value: 'hinge', label: t('make.diagnostic.hinge') },
-          { value: 'exit', label: t('make.diagnostic.exit') },
-        ], d.purpose, v => { d.purpose = v; })),
+          { value: 'prior', label: t('make.diagnostic.prior'), hint: t('make.diagnostic.purposeHints.prior') },
+          { value: 'hinge', label: t('make.diagnostic.hinge'), hint: t('make.diagnostic.purposeHints.hinge') },
+          { value: 'exit', label: t('make.diagnostic.exit'), hint: t('make.diagnostic.purposeHints.exit') },
+        ], d.purpose, v => { d.purpose = v; }), null,
+        choiceHelp(['prior', 'hinge', 'exit'].map(v =>
+          ({ label: t('make.diagnostic.' + v), hint: t('make.diagnostic.purposeHints.' + v) })))),
         resourceField(t('make.diagnostic.countLabel'), chipStepper(t('make.diagnostic.countLabel'),
           [1, 3, 5, 10], d.count, 1, 1, 20, v => String(v), v => { d.count = v; })),
         resourceField(t('make.diagnostic.formatLabel'), segmented(t('make.diagnostic.formatLabel'), [
@@ -4555,11 +4658,13 @@ function renderResourcePicker(picker, nodes) {
           { value: 'html', label: t('make.htmlBadge') },
         ], d.format, v => { d.format = v; })),
         resourceField(t('make.diagnostic.workflowLabel'), segmented(t('make.diagnostic.workflowLabel'), [
-          { value: 'build', label: t('make.diagnostic.build') },
-          { value: 'ask', label: t('make.diagnostic.ask') },
-        ], d.workflow, v => { d.workflow = v; })),
+          { value: 'build', label: t('make.diagnostic.build'), hint: t('make.diagnostic.workflowHints.build') },
+          { value: 'ask', label: t('make.diagnostic.ask'), hint: t('make.diagnostic.workflowHints.ask') },
+        ], d.workflow, v => { d.workflow = v; }), null,
+        choiceHelp(['build', 'ask'].map(v =>
+          ({ label: t('make.diagnostic.' + v), hint: t('make.diagnostic.workflowHints.' + v) })))),
       ],
-      copy: copyButton(t('make.copy'),
+      actions: instructionActions(
         () => composeDiagnosticInstruction(getLessonSelectionNodes(), d),
         () => trackCopy('diagnostic', { node_count: nodes.length, question_count: d.count })),
       credit: t('make.diagnostic.credit'),
@@ -6296,15 +6401,8 @@ function renderDetail(node) {
   inner.innerHTML = '';
 
   /* Lukk er en ring med et kryss (Vidar, 2026-12-20), uten tekst. */
-  const closeBtn = document.createElement('button');
+  const closeBtn = closeButton(closeDetail);
   closeBtn.id = 'detail-close';
-  closeBtn.type = 'button';
-  closeBtn.className = 'icon-ring-btn';
-  const closeLabel = t('closeLower').replace(/^✕\s*/, '');
-  closeBtn.title = closeLabel;
-  closeBtn.setAttribute('aria-label', closeLabel);
-  closeBtn.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 6.5l7 7M13.5 6.5l-7 7"/></svg>';
-  closeBtn.addEventListener('click', closeDetail);
 
   const head = makeEl('div', 'detail-head');
   const h2 = document.createElement('h2');
@@ -6370,65 +6468,14 @@ function renderDetail(node) {
      dette repoet nettopp har ryddet vekk. Merkelappen i meta-raden over
      er klikkbar og åpner vinduet på riktig avsnitt. */
 
-  const actions = document.createElement('div');
-  actions.className = 'instruction-actions';
-
-  /* Ikoner i stedet for tekst (Vidar, 2026-12-20): et øye for å vise
-     instruksen (strek over når den vises) og to ark for å kopiere den
-     (en hake når den er kopiert). Teksten står i title og aria-label.
-     Begge ikonene ligger i knappen hele tiden, så den ikke endrer
-     størrelse (prinsipp 12). */
-  const iconSwap = (btn, labels, svgs) => {
-    btn.innerHTML = svgs.map((g, i) => `<svg viewBox="0 0 24 24" aria-hidden="true" class="ib-${i}">${g}</svg>`).join('');
-    const set = i => {
-      btn.dataset.state = String(i);
-      btn.title = labels[i];
-      btn.setAttribute('aria-label', labels[i]);
-    };
-    set(0);
-    return set;
-  };
-  const EYE = '<path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>';
-  const EYE_OFF = EYE + '<path d="M4 20L20 4"/>';
-  const COPY = '<rect x="8.5" y="8.5" width="11" height="12" rx="2"/><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"/>';
-  const DONE = '<path d="M5 12.5l4.5 4.5L19 7.5"/>';
-
-  const showBtn = document.createElement('button');
-  showBtn.type = 'button';
-  showBtn.className = 'icon-action secondary';
-  const showLabel = iconSwap(showBtn, [t('detail.show'), t('detail.hide')], [EYE, EYE_OFF]);
-
-  const copyBtn = document.createElement('button');
-  copyBtn.type = 'button';
-  copyBtn.className = 'icon-action primary';
-  const copyLabel = iconSwap(copyBtn, [t('detail.copy'), t('copied')], [COPY, DONE]);
-  actions.appendChild(copyBtn);
-  actions.appendChild(showBtn);
-
-  inner.appendChild(actions);
-
-  const textarea = document.createElement('textarea');
-  textarea.id = 'instruction-text';
-  textarea.readOnly = true;
+  /* Kopier og vis: de samme to ikonknappene som overalt der en instruks
+     kopieres (instructionActions). */
   const instructionText = composeInstruction(node);
-  textarea.value = instructionText;
-  inner.appendChild(textarea);
-
-  showBtn.addEventListener('click', () => {
-    const visible = textarea.classList.toggle('visible');
-    showLabel(visible ? 1 : 0);
-  });
-
-  copyBtn.addEventListener('click', () => {
-    trackCopy('node', { node_id: node.id, node_title: node.name || null, node_topic: node.topic || null });
-    navigator.clipboard.writeText(instructionText).then(() => {
-      copyLabel(1);
-      setTimeout(() => copyLabel(0), 1500);
-    }).catch(() => {
-      textarea.classList.add('visible');
-      textarea.select();
-    });
-  });
+  const actions = instructionActions(() => instructionText,
+    () => trackCopy('node', { node_id: node.id, node_title: node.name || null, node_topic: node.topic || null }),
+    'instruction-text');
+  inner.appendChild(actions.row);
+  inner.appendChild(actions.text);
 
   /* Forutsetningene står UNDER instruksjonsknappene (fra 0.45.1), etter
      Vidars beskjed: i trær med mange forutsetninger måtte man ellers rulle

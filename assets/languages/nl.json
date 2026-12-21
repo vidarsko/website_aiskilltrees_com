@@ -28,7 +28,6 @@
     "zoomOut": "Uitzoomen",
     "fitToView": "Hele boom tonen",
     "fitToViewTitle": "Hele boom tonen (Ctrl+scrollen om te zoomen)",
-    "close": "✕ Sluiten",
     "closeLower": "✕ Sluiten",
     "copied": "Gekopieerd!",
     "copyFallback": "Automatisch kopiëren lukte niet — kopieer de tekst hieronder zelf:",
@@ -57,11 +56,6 @@
       "skill": "vaardigheid",
       "concept": "begrip",
       "fact": "feiten"
-    },
-    "badges": {
-      "del1": "Deel 1",
-      "del2": "Deel 2",
-      "begge": "Deel 1+2"
     },
     "status": {
       "mastered": "Beheerst",
@@ -229,7 +223,7 @@
       "title": "Kopieer een AI-instructie voor een gesprek over waarom het vak de moeite waard is",
       "heading": "Motivatie",
       "desc": "Een kort gesprek met een AI over waarom het vak de moeite waard is om te leren. De AI vraagt en luistert, en samen komen jullie tot een antwoord.",
-      "help": "Druk op “Kopieer de instructie” en plak die in een AI-chat. Het gesprek begint bij wat je kiest, en de AI stelt één vraag tegelijk. Niets wat je schrijft, wordt hier bewaard.",
+      "help": "Druk op {copyIcon} en plak die in een AI-chat. Het gesprek begint bij wat je kiest, en de AI stelt één vraag tegelijk. Niets wat je schrijft, wordt hier bewaard.",
       "startLabel": "Hoe sta je tegenover het vak?",
       "start": {
         "unknown": "Weet ik niet",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Maak een lesplan (voor docenten)",
-      "title": "Kopieer een AI-instructie voor een complete les over de doelen die je hebt aangevinkt",
       "typeLabel": "Soort les",
       "typeAria": "Wat voor les dit is",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Anders"
       },
       "minutesLabel": "Lengte",
-      "minutesAria": "Lengte van de les in minuten",
       "includeAria": "“{name}” opnemen in het lesplan",
-      "selectedNone": "Geen leerdoelen gekozen",
-      "selectedOne": "1 leerdoel gekozen",
-      "selectedMany": "{n} leerdoelen gekozen"
+      "selectedNone": "Geen leerdoelen gekozen"
     },
     "make": {
       "button": "Maak materiaal →",
       "buttonTitle": "Kies wat je wilt maken voor de leerdoelen die je hebt aangevinkt",
       "heading": "Wat wil je maken?",
       "back": "← De leerdoelen",
-      "forOne": "Voor 1 leerdoel:",
-      "forMany": "Voor {n} leerdoelen:",
-      "copy": "Kopieer de instructie",
       "htmlBadge": "HTML-bestand",
-      "htmlAfter": "Plak die in een AI-chat. Het antwoord is een HTML-bestand dat je opslaat, in een browser opent en met je leerlingen kunt delen.",
       "lesson": {
         "title": "Lesplan",
         "desc": "Een compleet plan voor één les, met tijden per onderdeel, wat er op het bord komt en antwoorden op alle opgaven.",
         "minutes": "min",
-        "shorter": "Korter",
-        "longer": "Langer",
-        "after": "Plak die in een AI-chat. Het antwoord is een plan dat je tijdens de les naast je kunt houden.",
         "typeHints": {
           "intro": "Nieuwe leerdoelen: een startopdracht, uitgewerkte voorbeelden in rondes, een diagnostische vraag per doel en ophalen uit het geheugen aan het eind.",
           "practice": "Doelen die de leerlingen kort geleden hebben geleerd: een korte opfrisser, daarna opgavenreeksen met kleine variaties en steeds minder steun.",
@@ -314,7 +296,11 @@
         "tasks": "Opdrachten voor leerlingen",
         "critique": "Kritiek op het model",
         "export": "Data-export (CSV)",
-        "credit": "Naar de prompt van Henning Vinjusveen Myhrehagen op skolesim.no."
+        "credit": "Naar de prompt van Henning Vinjusveen Myhrehagen op skolesim.no.",
+        "workflowHints": {
+          "design": "De AI stemt fenomeen en model met je af voordat hij gaat programmeren.",
+          "build": "De AI maakt meteen een eerste prototype en vat het model kort samen."
+        }
       },
       "diagnostic": {
         "title": "Diagnostische vragen",
@@ -329,25 +315,27 @@
         "workflowLabel": "Werkwijze",
         "build": "Meteen schrijven",
         "ask": "Vraag het mij eerst",
-        "credit": "Naar Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "Naar Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Aan het begin van de les: checkt de voorkennis waarop de doelen voortbouwen.",
+          "hinge": "Midden in de les, waar je beslist of de klas verder kan.",
+          "exit": "Aan het eind van de les, zodat je ziet waarmee je de volgende keer begint."
+        },
+        "workflowHints": {
+          "build": "De AI schrijft de vragen meteen, op basis van veelvoorkomende misvattingen op dit niveau.",
+          "ask": "De AI vraagt je eerst welke fouten je bij je leerlingen ziet en waar de klas aan heeft gewerkt."
+        }
       },
       "less": "Minder",
       "more": "Meer",
-      "help": "Elk materiaal is een AI-instructie. Kies wat je wilt, druk op “Kopieer de instructie” en plak die in een AI-chat zoals ChatGPT of Claude. Het lesplan wordt een plan dat je tijdens de les naast je kunt houden. De miniboom en de simulatie worden een HTML-bestand dat je opslaat, in een browser opent en met je leerlingen kunt delen. De keuzes worden niet bewaard.",
-      "forLabel": "Voor:"
+      "help": "Elk materiaal is een AI-instructie. Kies wat je wilt, druk op {copyIcon} en plak die in een AI-chat zoals ChatGPT of Claude. Het lesplan wordt een plan dat je tijdens de les naast je kunt houden. De miniboom en de simulatie worden een HTML-bestand dat je opslaat, in een browser opent en met je leerlingen kunt delen. De keuzes worden niet bewaard."
     },
     "exam": {
       "button": "Toets",
       "title": "Maak een AI-instructie voor een toets over wat je als beheerst hebt gemarkeerd",
-      "none": "Nog geen beheerste leerdoelen",
       "countLabel": "Aantal opgaven",
-      "countAria": "Aantal opgaven in de toets",
       "heading": "Toets",
-      "desc": "Een schriftelijke toets over wat je als beheerst hebt gemarkeerd, met antwoorden als je erom vraagt.",
-      "help": "De toets gaat over de leerdoelen die je in de boom als beheerst hebt gemarkeerd. Kies de moeilijkheid, het aantal opgaven en het soort opgaven, druk op “Kopieer de instructie” en plak die in een AI-chat. De AI laat eerst alleen de opgaven zien, en geeft de antwoorden en een beoordeling als je erom vraagt.",
-      "covers": "De toets gaat over {n} beheerste leerdoelen:",
-      "coversOne": "De toets gaat over 1 beheerst leerdoel:",
-      "noneHint": "Je hebt nog geen leerdoelen als beheerst gemarkeerd. Vink in de boom aan wat je kunt, dan kun je een toets maken.",
+      "help": "De toets gaat over de leerdoelen die je in de boom als beheerst hebt gemarkeerd. Kies de moeilijkheid, het aantal opgaven en het soort opgaven, druk op {copyIcon} en plak die in een AI-chat. De AI laat eerst alleen de opgaven zien, en geeft de antwoorden en een beoordeling als je erom vraagt.",
       "showAll": "Alle leerdoelen tonen",
       "showSelected": "Alleen de gekozen leerdoelen tonen",
       "difficultyLabel": "Moeilijkheid",
@@ -371,8 +359,7 @@
         "closed": "Meerkeuze of korte antwoorden die je met een antwoordmodel kunt nakijken.",
         "open": "Je laat je berekening zien of legt uit in je eigen woorden.",
         "mixed": "Ongeveer half om half."
-      },
-      "coversLabel": "De toets gaat over:"
+      }
     },
     "node": {
       "markMastered": "Markeren als beheerst"
@@ -387,8 +374,6 @@
       "copy": "Kopieer de instructie",
       "prereqs": "Voorkennis",
       "resources": "Bronnen",
-      "mastered": "✓ Beheerst",
-      "available": "Beschikbaar — de voorkennis is er",
       "locked": "Op slot — er ontbreekt voorkennis",
       "empty": "Klik op een knoop op de kaart om details te zien."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Hulpmiddelen",
       "tagTitle": "Bekijk wat je op dit niveau mag gebruiken",
-      "multipleNote": "Dit leerdoel hoort bij meerdere niveaus. Je moet het kunnen onder het strengste daarvan — dus met de minste hulpmiddelen.",
       "multipleNoteGeneral": "Een leerdoel kan bij meerdere niveaus horen. Het label heeft dan meerdere kleuren, en je moet het leerdoel kunnen onder het strengste van die niveaus — dus met de minste hulpmiddelen."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Rondjes om af te vinken",
       "legend": "Legenda",
-      "download": "Pdf downloaden",
-      "caption": "{paper}, {orientation}"
+      "download": "Pdf downloaden"
     },
     "restoreView": "Terug naar je vorige weergave"
   },

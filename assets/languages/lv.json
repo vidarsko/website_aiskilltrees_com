@@ -28,7 +28,6 @@
     "zoomOut": "Attālināt",
     "fitToView": "Rādīt visu koku",
     "fitToViewTitle": "Rādīt visu koku (Ctrl + ritināšana, lai tālummainītu)",
-    "close": "✕ Aizvērt",
     "closeLower": "✕ Aizvērt",
     "copied": "Nokopēts!",
     "copyFallback": "Automātiski nokopēt neizdevās — nokopē zemāk esošo tekstu manuāli:",
@@ -57,11 +56,6 @@
       "skill": "prasme",
       "concept": "jēdziens",
       "fact": "fakti"
-    },
-    "badges": {
-      "del1": "1. daļa",
-      "del2": "2. daļa",
-      "begge": "1.+2. daļa"
     },
     "status": {
       "mastered": "Apgūts",
@@ -229,7 +223,7 @@
       "title": "Nokopēt MI instrukciju sarunai par to, kāpēc priekšmetu ir vērts mācīties",
       "heading": "Motivācija",
       "desc": "Īsa saruna ar MI par to, kāpēc šo priekšmetu ir vērts mācīties. MI jautā un klausās, un jūs kopā atrodat atbildi.",
-      "help": "Nospied „Kopēt instrukciju” un ielīmē to MI tērzēšanā. Saruna sākas tur, kur tu saki, ka esi, un MI uzdod vienu jautājumu vienlaikus. Nekas, ko raksti, šeit nesaglabājas.",
+      "help": "Nospied {copyIcon} un ielīmē to MI tērzēšanā. Saruna sākas tur, kur tu saki, ka esi, un MI uzdod vienu jautājumu vienlaikus. Nekas, ko raksti, šeit nesaglabājas.",
       "startLabel": "Kā tu jūties par šo priekšmetu?",
       "start": {
         "unknown": "Nezinu",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Veidot stundas plānu (skolotājiem)",
-      "title": "Nokopēt MI instrukciju pilnai stundai par atzīmētajiem mācību mērķiem",
       "typeLabel": "Stundas veids",
       "typeAria": "Kāda veida stunda tā ir",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Cits"
       },
       "minutesLabel": "Garums",
-      "minutesAria": "Stundas garums minūtēs",
       "includeAria": "Iekļaut „{name}” stundas plānā",
-      "selectedNone": "Nav izvēlētu mācību mērķu",
-      "selectedOne": "Izvēlēts 1 mācību mērķis",
-      "selectedMany": "Izvēlēti mācību mērķi: {n}"
+      "selectedNone": "Nav izvēlētu mācību mērķu"
     },
     "make": {
       "button": "Izveidot materiālu →",
       "buttonTitle": "Izvēlies, ko izveidot atzīmētajiem mācību mērķiem",
       "heading": "Ko tu gribi izveidot?",
       "back": "← Mācību mērķi",
-      "forOne": "1 mācību mērķim:",
-      "forMany": "Mācību mērķiem ({n}):",
-      "copy": "Kopēt instrukciju",
       "htmlBadge": "HTML fails",
-      "htmlAfter": "Ielīmē to MI tērzēšanā. Atbilde būs HTML fails, ko saglabā, atver pārlūkā un vari kopīgot ar skolēniem.",
       "lesson": {
         "title": "Stundas plāns",
         "desc": "Pilns vienas stundas plāns ar laiku minūtēs, to, kas jāraksta uz tāfeles, un atbildēm uz visiem uzdevumiem.",
         "minutes": "min",
-        "shorter": "Īsāk",
-        "longer": "Garāk",
-        "after": "Ielīmē to MI tērzēšanā. Atbilde būs plāns, pēc kura vari vadīt stundu.",
         "typeHints": {
           "intro": "Jauni mācību mērķi: ievaduzdevums, atrisināti piemēri vairākās kārtās, diagnostisks jautājums katram mērķim un atcerēšanās beigās.",
           "practice": "Nesen apgūti mērķi: īss atgādinājums, tad uzdevumu sērijas ar nelielām izmaiņām un arvien mazāku atbalstu.",
@@ -314,7 +296,11 @@
         "tasks": "Uzdevumi skolēniem",
         "critique": "Modeļa kritika",
         "export": "Datu eksports (CSV)",
-        "credit": "Pēc Henning Vinjusveen Myhrehagen uzvednes vietnē skolesim.no."
+        "credit": "Pēc Henning Vinjusveen Myhrehagen uzvednes vietnē skolesim.no.",
+        "workflowHints": {
+          "design": "MI vienojas ar tevi par parādību un modeli, pirms sāk programmēt.",
+          "build": "MI uzreiz izveido pirmo prototipu un īsi apkopo modeli."
+        }
       },
       "diagnostic": {
         "title": "Diagnostiskie jautājumi",
@@ -329,25 +315,27 @@
         "workflowLabel": "Darba gaita",
         "build": "Raksti uzreiz",
         "ask": "Vispirms pajautā man",
-        "credit": "Pēc Kreiga Bārtona, How I Wish I'd Taught Maths (2018)."
+        "credit": "Pēc Kreiga Bārtona, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Stundas sākumā: pārbauda priekšzināšanas, uz kurām balstās mērķi.",
+          "hinge": "Stundas vidū, kad izlem, vai klase var iet tālāk.",
+          "exit": "Stundas beigās, lai redzētu, ar ko sākt nākamreiz."
+        },
+        "workflowHints": {
+          "build": "MI uzreiz uzraksta jautājumus, balstoties uz šim līmenim raksturīgiem maldīgiem priekšstatiem.",
+          "ask": "MI vispirms pajautā tev, kādas kļūdas redzi skolēniem un ar ko klase ir strādājusi."
+        }
       },
       "less": "Mazāk",
       "more": "Vairāk",
-      "help": "Katrs materiāls ir MI instrukcija. Izvēlies, ko gribi, nospied „Kopēt instrukciju” un ielīmē to MI tērzēšanā, piemēram, ChatGPT vai Claude. No stundas plāna sanāk plāns, pēc kura vari vadīt stundu. No mini koka un simulācijas sanāk HTML fails, ko saglabā, atver pārlūkā un vari kopīgot ar skolēniem. Izvēles nesaglabājas.",
-      "forLabel": "Mērķi:"
+      "help": "Katrs materiāls ir MI instrukcija. Izvēlies, ko gribi, nospied {copyIcon} un ielīmē to MI tērzēšanā, piemēram, ChatGPT vai Claude. No stundas plāna sanāk plāns, pēc kura vari vadīt stundu. No mini koka un simulācijas sanāk HTML fails, ko saglabā, atver pārlūkā un vari kopīgot ar skolēniem. Izvēles nesaglabājas."
     },
     "exam": {
       "button": "Tests",
       "title": "Izveidot MI instrukciju testam par apgūtajiem mācību mērķiem",
-      "none": "Vēl nav apgūtu mācību mērķu",
       "countLabel": "Uzdevumu skaits",
-      "countAria": "Uzdevumu skaits testā",
       "heading": "Tests",
-      "desc": "Rakstisks tests par to, ko atzīmēji kā apgūtu, ar atbildēm, kad tās palūgsi.",
-      "help": "Tests veidojas no mācību mērķiem, ko kokā atzīmēji kā apgūtus. Izvēlies grūtību, uzdevumu skaitu un veidu, nospied „Kopēt instrukciju” un ielīmē to MI tērzēšanā. MI sākumā rāda tikai uzdevumus un dod atbildes un vērtējumu, kad tos palūgsi.",
-      "covers": "Tests aptver apgūtos mācību mērķus ({n}):",
-      "coversOne": "Tests aptver 1 apgūtu mācību mērķi:",
-      "noneHint": "Kokā vēl nav neviena apgūta mācību mērķa. Atzīmē kokā, ko proti, un tad varēsi izveidot testu.",
+      "help": "Tests veidojas no mācību mērķiem, ko kokā atzīmēji kā apgūtus. Izvēlies grūtību, uzdevumu skaitu un veidu, nospied {copyIcon} un ielīmē to MI tērzēšanā. MI sākumā rāda tikai uzdevumus un dod atbildes un vērtējumu, kad tos palūgsi.",
       "showAll": "Rādīt visus mācību mērķus",
       "showSelected": "Rādīt tikai izvēlētos mācību mērķus",
       "difficultyLabel": "Grūtība",
@@ -371,8 +359,7 @@
         "closed": "Atbilžu varianti vai īsas atbildes, ko var pārbaudīt pēc atslēgas.",
         "open": "Tu parādi risinājuma gaitu vai paskaidro savos vārdos.",
         "mixed": "Aptuveni puse no katra."
-      },
-      "coversLabel": "Tests aptver:"
+      }
     },
     "node": {
       "markMastered": "Atzīmēt kā apgūtu"
@@ -387,8 +374,6 @@
       "copy": "Kopēt instrukciju",
       "prereqs": "Priekšnosacījumi",
       "resources": "Materiāli",
-      "mastered": "✓ Apgūts",
-      "available": "Pieejams — priekšnosacījumi izpildīti",
       "locked": "Slēgts — trūkst priekšnosacījumu",
       "empty": "Noklikšķini uz mezgla kartē, lai redzētu sīkāk."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Palīglīdzekļi",
       "tagTitle": "Skaties, ko šajā līmenī drīkst izmantot",
-      "multipleNote": "Šis mācību mērķis pieder vairākiem līmeņiem. Tev ar to jātiek galā stingrākajā no tiem — tas ir, ar vismazāk palīglīdzekļiem.",
       "multipleNoteGeneral": "Mācību mērķis var piederēt vairākiem līmeņiem. Tad tā birka ir sadalīta vairākās krāsās, un tev ar mērķi jātiek galā stingrākajā no šiem līmeņiem — tas ir, ar vismazāk palīglīdzekļiem."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Apļi atzīmēšanai",
       "legend": "Leģenda",
-      "download": "Lejupielādēt PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Lejupielādēt PDF"
     },
     "restoreView": "Atpakaļ uz iepriekšējo skatu"
   },

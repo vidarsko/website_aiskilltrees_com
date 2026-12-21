@@ -28,7 +28,6 @@
     "zoomOut": "Umanji",
     "fitToView": "Prikaži čitavo stablo",
     "fitToViewTitle": "Prikaži čitavo stablo (Ctrl + točkić miša za zumiranje)",
-    "close": "✕ Zatvori",
     "closeLower": "✕ Zatvori",
     "copied": "Kopirano!",
     "copyFallback": "Automatsko kopiranje nije uspjelo — kopiraj ručno tekst ispod:",
@@ -57,11 +56,6 @@
       "skill": "vještina",
       "concept": "pojam",
       "fact": "činjenice"
-    },
-    "badges": {
-      "del1": "1. dio",
-      "del2": "2. dio",
-      "begge": "1. i 2. dio"
     },
     "status": {
       "mastered": "Savladano",
@@ -229,7 +223,7 @@
       "title": "Kopiraj uputstvo za AI za razgovor o tome zašto vrijedi učiti predmet",
       "heading": "Motivacija",
       "desc": "Kratak razgovor s AI-jem o tome zašto vrijedi učiti taj predmet. AI pita i sluša, a odgovor nalazite zajedno.",
-      "help": "Pritisni „Kopiraj uputstvo“ i zalijepi ga u AI čet. Razgovor kreće od onoga što kažeš o sebi, a AI postavlja jedno po jedno pitanje. Ništa što napišeš ne čuva se ovdje.",
+      "help": "Pritisni {copyIcon} i zalijepi ga u AI čet. Razgovor kreće od onoga što kažeš o sebi, a AI postavlja jedno po jedno pitanje. Ništa što napišeš ne čuva se ovdje.",
       "startLabel": "Kakav ti je odnos prema predmetu?",
       "start": {
         "unknown": "Ne znam",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Napravi pripremu za čas (za nastavnike)",
-      "title": "Kopiraj uputstvo za AI za čitav čas s označenim ishodima učenja",
       "typeLabel": "Tip časa",
       "typeAria": "Kakav je ovo čas",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Drugo"
       },
       "minutesLabel": "Trajanje",
-      "minutesAria": "Trajanje časa u minutima",
       "includeAria": "Uključi „{name}“ u pripremu za čas",
-      "selectedNone": "Nije izabran nijedan ishod učenja",
-      "selectedOne": "Izabran je 1 ishod učenja",
-      "selectedMany": "Izabrano ishoda učenja: {n}"
+      "selectedNone": "Nije izabran nijedan ishod učenja"
     },
     "make": {
       "button": "Napravi materijal →",
       "buttonTitle": "Izaberi šta ćeš da napraviš za označene ishode učenja",
       "heading": "Šta želiš da napraviš?",
       "back": "← Ishodi učenja",
-      "forOne": "Za 1 ishod učenja:",
-      "forMany": "Za ishode učenja ({n}):",
-      "copy": "Kopiraj uputstvo",
       "htmlBadge": "HTML fajl",
-      "htmlAfter": "Zalijepi ga u AI čet. Odgovor je HTML fajl koji sačuvaš i otvoriš u pretraživaču, a možeš i da ga podijeliš s učenicima.",
       "lesson": {
         "title": "Priprema za čas",
         "desc": "Kompletna priprema za jedan čas, s rasporedom po minutima, onim što ide na tablu i rješenjima svih zadataka.",
         "minutes": "min",
-        "shorter": "Kraće",
-        "longer": "Duže",
-        "after": "Zalijepi ga u AI čet. Odgovor je priprema iz koje možeš da čitaš dok predaješ.",
         "typeHints": {
           "intro": "Novi ishodi učenja: uvodni zadatak, urađeni primjeri u krugovima, dijagnostičko pitanje za svaki ishod i prisjećanje na kraju.",
           "practice": "Ishodi koje su učenici skoro učili: kratak podsjetnik, pa nizovi zadataka s malim varijacijama i sve manje pomoći.",
@@ -314,7 +296,11 @@
         "tasks": "Zadaci za učenike",
         "critique": "Kritika modela",
         "export": "Izvoz podataka (CSV)",
-        "credit": "Prema promptu koji je Henning Vinjusveen Myhrehagen objavio na skolesim.no."
+        "credit": "Prema promptu koji je Henning Vinjusveen Myhrehagen objavio na skolesim.no.",
+        "workflowHints": {
+          "design": "AI s tobom dogovori pojavu i model prije nego što počne programirati.",
+          "build": "AI odmah napravi prvi prototip i ukratko sažme model."
+        }
       },
       "diagnostic": {
         "title": "Dijagnostička pitanja",
@@ -329,25 +315,27 @@
         "workflowLabel": "Način rada",
         "build": "Napiši odmah",
         "ask": "Prvo me pitaj",
-        "credit": "Prema Craigu Bartonu, How I Wish I'd Taught Maths (2018)."
+        "credit": "Prema Craigu Bartonu, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Na početku časa: provjerava predznanje na kojem se ciljevi zasnivaju.",
+          "hinge": "Usred časa, kad odlučuješ može li razred dalje.",
+          "exit": "Na kraju časa, da se vidi čime početi sljedeći put."
+        },
+        "workflowHints": {
+          "build": "AI odmah piše pitanja, na osnovu čestih pogrešnih predstava na ovom nivou.",
+          "ask": "AI te prvo pita koje greške primjećuješ kod učenika i na čemu je razred radio."
+        }
       },
       "less": "Manje",
       "more": "Više",
-      "help": "Svaki materijal je uputstvo za AI. Izaberi šta želiš, pritisni „Kopiraj uputstvo“ i zalijepi ga u AI čet, npr. ChatGPT ili Claude. Priprema za čas postaje plan iz kojeg možeš da čitaš dok predaješ. Mini stablo i simulacija postaju HTML fajl koji sačuvaš, otvoriš u pretraživaču i možeš da podijeliš s učenicima. Izbori se ne čuvaju.",
-      "forLabel": "Za:"
+      "help": "Svaki materijal je uputstvo za AI. Izaberi šta želiš, pritisni {copyIcon} i zalijepi ga u AI čet, npr. ChatGPT ili Claude. Priprema za čas postaje plan iz kojeg možeš da čitaš dok predaješ. Mini stablo i simulacija postaju HTML fajl koji sačuvaš, otvoriš u pretraživaču i možeš da podijeliš s učenicima. Izbori se ne čuvaju."
     },
     "exam": {
       "button": "Test",
       "title": "Napravi uputstvo za AI za test iz ishoda označenih kao savladani",
-      "none": "Još nema savladanih ishoda učenja",
       "countLabel": "Broj zadataka",
-      "countAria": "Broj zadataka u testu",
       "heading": "Test",
-      "desc": "Pismeni test iz onoga što je označeno kao savladano, s rješenjima kad ih zatražiš.",
-      "help": "Test obuhvata ishode učenja koji su u stablu označeni kao savladani. Izaberi težinu, broj zadataka i tip zadataka, pritisni „Kopiraj uputstvo“ i zalijepi ga u AI čet. AI prvo prikazuje samo zadatke, a rješenja i ocjenu daje kad ih zatražiš.",
-      "covers": "Test obuhvata savladane ishode učenja ({n}):",
-      "coversOne": "Test obuhvata 1 savladan ishod učenja:",
-      "noneHint": "Još nijedan ishod učenja nije označen kao savladan. Štikliraj u stablu ono što znaš, pa onda možeš da napraviš test.",
+      "help": "Test obuhvata ishode učenja koji su u stablu označeni kao savladani. Izaberi težinu, broj zadataka i tip zadataka, pritisni {copyIcon} i zalijepi ga u AI čet. AI prvo prikazuje samo zadatke, a rješenja i ocjenu daje kad ih zatražiš.",
       "showAll": "Prikaži sve ishode učenja",
       "showSelected": "Prikaži samo izabrane ishode učenja",
       "difficultyLabel": "Težina",
@@ -371,8 +359,7 @@
         "closed": "Višestruki izbor ili kratki odgovori koji mogu da se provjere prema ključu.",
         "open": "Pokazuješ postupak ili objašnjavaš svojim riječima.",
         "mixed": "Otprilike pola-pola."
-      },
-      "coversLabel": "Test obuhvata:"
+      }
     },
     "node": {
       "markMastered": "Označi kao savladano"
@@ -387,8 +374,6 @@
       "copy": "Kopiraj uputstvo",
       "prereqs": "Preduslovi",
       "resources": "Materijali",
-      "mastered": "✓ Savladano",
-      "available": "Dostupno — preduslovi su ispunjeni",
       "locked": "Zaključano — nedostaju preduslovi",
       "empty": "Klikni na čvor na mapi da vidiš detalje."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Dozvoljena sredstva",
       "tagTitle": "Pogledaj šta smiješ da koristiš na ovom nivou",
-      "multipleNote": "Ovaj ishod učenja nalazi se na više nivoa. Treba da ga znaš i na najstrožem od njih — to jest s najmanje pomoćnih sredstava.",
       "multipleNoteGeneral": "Ishod učenja može da se nalazi na više nivoa. Njegova oznaka je tada podijeljena na više boja, a ishod treba da znaš i na najstrožem od tih nivoa — to jest s najmanje pomoćnih sredstava."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Kružići za štikliranje",
       "legend": "Legenda",
-      "download": "Preuzmi PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Preuzmi PDF"
     },
     "restoreView": "Nazad na prethodni prikaz"
   },

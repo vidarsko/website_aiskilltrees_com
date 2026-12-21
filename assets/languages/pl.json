@@ -28,7 +28,6 @@
     "zoomOut": "Pomniejsz",
     "fitToView": "Pokaż całe drzewo",
     "fitToViewTitle": "Pokaż całe drzewo (Ctrl + kółko myszy powiększa)",
-    "close": "✕ Zamknij",
     "closeLower": "✕ Zamknij",
     "copied": "Skopiowano!",
     "copyFallback": "Nie udało się skopiować automatycznie — skopiuj poniższy tekst ręcznie:",
@@ -57,11 +56,6 @@
       "skill": "umiejętność",
       "concept": "pojęcie",
       "fact": "fakty"
-    },
-    "badges": {
-      "del1": "Część 1",
-      "del2": "Część 2",
-      "begge": "Część 1+2"
     },
     "status": {
       "mastered": "Opanowane",
@@ -229,7 +223,7 @@
       "title": "Skopiuj instrukcję dla AI do rozmowy o tym, dlaczego warto uczyć się tego przedmiotu",
       "heading": "Motywacja",
       "desc": "Krótka rozmowa z AI o tym, dlaczego warto uczyć się tego przedmiotu. AI pyta i słucha, a odpowiedź wypracowujecie razem.",
-      "help": "Naciśnij „Kopiuj instrukcję” i wklej ją do czatu z AI. Rozmowa zaczyna się od tego, co wybierzesz, a AI zadaje jedno pytanie naraz. Nic, co piszesz, nie zapisuje się tutaj.",
+      "help": "Naciśnij {copyIcon} i wklej ją do czatu z AI. Rozmowa zaczyna się od tego, co wybierzesz, a AI zadaje jedno pytanie naraz. Nic, co piszesz, nie zapisuje się tutaj.",
       "startLabel": "Co myślisz o tym przedmiocie?",
       "start": {
         "unknown": "Nie wiem",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Zrób plan lekcji (dla nauczycieli)",
-      "title": "Skopiuj instrukcję dla AI do pełnej lekcji obejmującej zaznaczone cele",
       "typeLabel": "Typ lekcji",
       "typeAria": "Jaki to rodzaj lekcji",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Inna"
       },
       "minutesLabel": "Długość",
-      "minutesAria": "Długość lekcji w minutach",
       "includeAria": "Uwzględnij „{name}” w planie lekcji",
-      "selectedNone": "Nie zaznaczono żadnego celu",
-      "selectedOne": "Zaznaczono 1 cel",
-      "selectedMany": "Zaznaczone cele: {n}"
+      "selectedNone": "Nie zaznaczono żadnego celu"
     },
     "make": {
       "button": "Utwórz materiał →",
       "buttonTitle": "Wybierz, co przygotować dla zaznaczonych celów",
       "heading": "Co chcesz zrobić?",
       "back": "← Cele nauki",
-      "forOne": "Dla 1 celu:",
-      "forMany": "Dla {n} celów:",
-      "copy": "Kopiuj instrukcję",
       "htmlBadge": "Plik HTML",
-      "htmlAfter": "Wklej ją do czatu z AI. Odpowiedzią będzie plik HTML, który zapisujesz, otwierasz w przeglądarce i możesz udostępnić uczniom.",
       "lesson": {
         "title": "Plan lekcji",
         "desc": "Pełny plan jednej lekcji, z podziałem na minuty, tym, co trafia na tablicę, i odpowiedziami do wszystkich zadań.",
         "minutes": "min",
-        "shorter": "Krócej",
-        "longer": "Dłużej",
-        "after": "Wklej ją do czatu z AI. Odpowiedzią będzie plan, z którego możesz korzystać w trakcie lekcji.",
         "typeHints": {
           "intro": "Nowe cele: zadanie na start, przykłady rozwiązane krok po kroku w rundach, pytanie diagnostyczne do każdego celu i przypominanie z pamięci na koniec.",
           "practice": "Cele, które uczniowie poznali niedawno: krótkie przypomnienie, potem serie zadań z małymi zmianami i coraz mniejszym wsparciem.",
@@ -314,7 +296,11 @@
         "tasks": "Zadania dla uczniów",
         "critique": "Krytyka modelu",
         "export": "Eksport danych (CSV)",
-        "credit": "Na podstawie promptu Henninga Vinjusveena Myhrehagena ze skolesim.no."
+        "credit": "Na podstawie promptu Henninga Vinjusveena Myhrehagena ze skolesim.no.",
+        "workflowHints": {
+          "design": "AI ustala z tobą zjawisko i model, zanim zacznie programować.",
+          "build": "AI od razu robi pierwszy prototyp i krótko streszcza model."
+        }
       },
       "diagnostic": {
         "title": "Pytania diagnostyczne",
@@ -329,25 +315,27 @@
         "workflowLabel": "Sposób pracy",
         "build": "Pisz od razu",
         "ask": "Najpierw mnie zapytaj",
-        "credit": "Według Craiga Bartona, How I Wish I'd Taught Maths (2018)."
+        "credit": "Według Craiga Bartona, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Na początku lekcji: sprawdza wiedzę wstępną, na której opierają się cele.",
+          "hinge": "W połowie lekcji, gdy decydujesz, czy klasa może iść dalej.",
+          "exit": "Na końcu lekcji, aby było widać, od czego zacząć następnym razem."
+        },
+        "workflowHints": {
+          "build": "AI od razu pisze pytania na podstawie typowych błędnych przekonań na tym poziomie.",
+          "ask": "AI najpierw pyta cię o błędy, które zauważasz u uczniów, i o to, nad czym pracowała klasa."
+        }
       },
       "less": "Mniej",
       "more": "Więcej",
-      "help": "Każdy materiał to instrukcja dla AI. Wybierz, czego chcesz, naciśnij „Kopiuj instrukcję” i wklej ją do czatu z AI, np. ChatGPT albo Claude. Z planu lekcji powstaje plan, z którego korzystasz w trakcie lekcji. Z mini drzewa i symulacji powstaje plik HTML, który zapisujesz, otwierasz w przeglądarce i możesz udostępnić uczniom. Wybory nie zapisują się.",
-      "forLabel": "Dla:"
+      "help": "Każdy materiał to instrukcja dla AI. Wybierz, czego chcesz, naciśnij {copyIcon} i wklej ją do czatu z AI, np. ChatGPT albo Claude. Z planu lekcji powstaje plan, z którego korzystasz w trakcie lekcji. Z mini drzewa i symulacji powstaje plik HTML, który zapisujesz, otwierasz w przeglądarce i możesz udostępnić uczniom. Wybory nie zapisują się."
     },
     "exam": {
       "button": "Test",
       "title": "Utwórz instrukcję dla AI do testu z celów oznaczonych jako opanowane",
-      "none": "Brak opanowanych celów",
       "countLabel": "Liczba zadań",
-      "countAria": "Liczba zadań w teście",
       "heading": "Test",
-      "desc": "Pisemny test z celów oznaczonych jako opanowane, z odpowiedziami, gdy o nie poprosisz.",
-      "help": "Test powstaje z celów, które w drzewie są oznaczone jako opanowane. Wybierz poziom trudności, liczbę zadań i ich rodzaj, naciśnij „Kopiuj instrukcję” i wklej ją do czatu z AI. AI najpierw pokazuje tylko zadania, a odpowiedzi i ocenę daje wtedy, gdy o nie poprosisz.",
-      "covers": "Opanowane cele w teście ({n}):",
-      "coversOne": "Test obejmuje 1 opanowany cel:",
-      "noneHint": "Nie ma jeszcze żadnego celu oznaczonego jako opanowany. Zaznacz w drzewie to, co umiesz, a wtedy możesz utworzyć test.",
+      "help": "Test powstaje z celów, które w drzewie są oznaczone jako opanowane. Wybierz poziom trudności, liczbę zadań i ich rodzaj, naciśnij {copyIcon} i wklej ją do czatu z AI. AI najpierw pokazuje tylko zadania, a odpowiedzi i ocenę daje wtedy, gdy o nie poprosisz.",
       "showAll": "Pokaż wszystkie cele",
       "showSelected": "Pokaż tylko wybrane cele",
       "difficultyLabel": "Poziom trudności",
@@ -371,8 +359,7 @@
         "closed": "Zadania wyboru albo krótkie odpowiedzi, które można sprawdzić z kluczem.",
         "open": "Pokazujesz rozwiązanie albo wyjaśniasz własnymi słowami.",
         "mixed": "Mniej więcej po połowie."
-      },
-      "coversLabel": "Test obejmuje:"
+      }
     },
     "node": {
       "markMastered": "Oznacz jako opanowane"
@@ -387,8 +374,6 @@
       "copy": "Kopiuj instrukcję",
       "prereqs": "Wymagania wstępne",
       "resources": "Zasoby",
-      "mastered": "✓ Opanowane",
-      "available": "Dostępne — wymagania wstępne spełnione",
       "locked": "Zablokowane — brakuje wymagań wstępnych",
       "empty": "Kliknij węzeł na mapie, żeby zobaczyć szczegóły."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Dozwolone pomoce",
       "tagTitle": "Zobacz, z czego możesz korzystać na tym poziomie",
-      "multipleNote": "Ten cel należy do kilku poziomów. Trzeba go opanować na najbardziej restrykcyjnym z nich — czyli z najmniejszą liczbą pomocy.",
       "multipleNoteGeneral": "Cel może należeć do kilku poziomów. Jego etykieta ma wtedy kilka kolorów, a cel trzeba opanować na najbardziej restrykcyjnym z tych poziomów — czyli z najmniejszą liczbą pomocy."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Kółka do zaznaczania",
       "legend": "Legenda",
-      "download": "Pobierz PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Pobierz PDF"
     },
     "restoreView": "Wróć do poprzedniego widoku"
   },

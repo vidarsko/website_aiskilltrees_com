@@ -28,7 +28,6 @@
     "zoomOut": "Verkleinern",
     "fitToView": "Ganzen Baum zeigen",
     "fitToViewTitle": "Ganzen Baum zeigen (Strg + Mausrad zum Zoomen)",
-    "close": "✕ Schließen",
     "closeLower": "✕ Schließen",
     "copied": "Kopiert!",
     "copyFallback": "Automatisches Kopieren hat nicht geklappt — kopier den Text unten von Hand:",
@@ -57,11 +56,6 @@
       "skill": "Fertigkeit",
       "concept": "Begriff",
       "fact": "Fakten"
-    },
-    "badges": {
-      "del1": "Teil 1",
-      "del2": "Teil 2",
-      "begge": "Teil 1+2"
     },
     "status": {
       "mastered": "Kann ich",
@@ -229,7 +223,7 @@
       "title": "Eine KI-Anweisung für ein Gespräch darüber kopieren, warum es sich lohnt, das Fach zu lernen",
       "heading": "Motivation",
       "desc": "Ein kurzes Gespräch mit einer KI darüber, warum es sich lohnt, das Fach zu lernen. Die KI fragt und hört zu, und ihr findet die Antwort gemeinsam.",
-      "help": "Tipp auf „Anweisung kopieren“ und füg sie in einen KI-Chat ein. Das Gespräch beginnt da, wo du gerade stehst, und die KI stellt eine Frage nach der anderen. Nichts, was du schreibst, wird hier gespeichert.",
+      "help": "Tipp auf {copyIcon} und füg sie in einen KI-Chat ein. Das Gespräch beginnt da, wo du gerade stehst, und die KI stellt eine Frage nach der anderen. Nichts, was du schreibst, wird hier gespeichert.",
       "startLabel": "Wie geht es dir mit dem Fach?",
       "start": {
         "unknown": "Weiß nicht",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Stunde planen (für Lehrkräfte)",
-      "title": "Eine KI-Anweisung für eine vollständige Stunde zu den angehakten Zielen kopieren",
       "typeLabel": "Art der Stunde",
       "typeAria": "Welche Art von Stunde das ist",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Andere"
       },
       "minutesLabel": "Dauer",
-      "minutesAria": "Dauer der Stunde in Minuten",
       "includeAria": "„{name}“ in die Stundenplanung aufnehmen",
-      "selectedNone": "Keine Lernziele ausgewählt",
-      "selectedOne": "1 Lernziel ausgewählt",
-      "selectedMany": "{n} Lernziele ausgewählt"
+      "selectedNone": "Keine Lernziele ausgewählt"
     },
     "make": {
       "button": "Material erstellen →",
       "buttonTitle": "Auswählen, was du für die angehakten Lernziele erstellen willst",
       "heading": "Was möchtest du erstellen?",
       "back": "← Die Lernziele",
-      "forOne": "Für 1 Lernziel:",
-      "forMany": "Für {n} Lernziele:",
-      "copy": "Anweisung kopieren",
       "htmlBadge": "HTML-Datei",
-      "htmlAfter": "Füg sie in einen KI-Chat ein. Die Antwort ist eine HTML-Datei, die du speicherst, im Browser öffnest und mit deiner Klasse teilen kannst.",
       "lesson": {
         "title": "Stundenplanung",
         "desc": "Ein vollständiger Plan für eine Stunde, mit Zeitangaben in Minuten, dem Tafelbild und Lösungen zu allen Aufgaben.",
         "minutes": "Min.",
-        "shorter": "Kürzer",
-        "longer": "Länger",
-        "after": "Füg sie in einen KI-Chat ein. Die Antwort ist ein Plan, an dem du dich beim Unterrichten entlanghangeln kannst.",
         "typeHints": {
           "intro": "Neue Lernziele: ein Einstieg, Musterbeispiele in Runden, eine diagnostische Frage pro Ziel und Abrufen aus dem Gedächtnis am Ende.",
           "practice": "Ziele, die die Klasse vor Kurzem gelernt hat: eine kurze Erinnerung, dann Aufgabenserien mit kleinen Abwandlungen und immer weniger Hilfe.",
@@ -314,7 +296,11 @@
         "tasks": "Aufgaben für die Klasse",
         "critique": "Modellkritik",
         "export": "Datenexport (CSV)",
-        "credit": "Nach dem Prompt von Henning Vinjusveen Myhrehagen auf skolesim.no."
+        "credit": "Nach dem Prompt von Henning Vinjusveen Myhrehagen auf skolesim.no.",
+        "workflowHints": {
+          "design": "Die KI klärt Phänomen und Modell mit dir, bevor sie zu programmieren beginnt.",
+          "build": "Die KI baut sofort einen ersten Prototyp und fasst das Modell kurz zusammen."
+        }
       },
       "diagnostic": {
         "title": "Diagnostische Fragen",
@@ -329,25 +315,27 @@
         "workflowLabel": "Arbeitsweise",
         "build": "Sofort schreiben",
         "ask": "Erst mich fragen",
-        "credit": "Nach Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "Nach Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Zu Beginn der Stunde: prüft das Vorwissen, auf dem die Ziele aufbauen.",
+          "hinge": "Mitten in der Stunde, wenn du entscheidest, ob die Klasse weitermachen kann.",
+          "exit": "Am Ende der Stunde, damit du siehst, womit du nächstes Mal beginnst."
+        },
+        "workflowHints": {
+          "build": "Die KI schreibt die Fragen sofort, ausgehend von typischen Fehlvorstellungen auf dieser Stufe.",
+          "ask": "Die KI fragt dich zuerst, welche Fehler du bei deinen Schülerinnen und Schülern siehst und woran die Klasse gearbeitet hat."
+        }
       },
       "less": "Weniger",
       "more": "Mehr",
-      "help": "Jedes Material ist eine KI-Anweisung. Wähl aus, was du willst, tipp auf „Anweisung kopieren“ und füg sie in einen KI-Chat wie ChatGPT oder Claude ein. Die Stundenplanung wird ein Plan, an dem du dich beim Unterrichten entlanghangeln kannst. Der Mini-Baum und die Simulation werden eine HTML-Datei, die du speicherst, im Browser öffnest und mit deiner Klasse teilen kannst. Die Auswahl wird nicht gespeichert.",
-      "forLabel": "Für:"
+      "help": "Jedes Material ist eine KI-Anweisung. Wähl aus, was du willst, tipp auf {copyIcon} und füg sie in einen KI-Chat wie ChatGPT oder Claude ein. Die Stundenplanung wird ein Plan, an dem du dich beim Unterrichten entlanghangeln kannst. Der Mini-Baum und die Simulation werden eine HTML-Datei, die du speicherst, im Browser öffnest und mit deiner Klasse teilen kannst. Die Auswahl wird nicht gespeichert."
     },
     "exam": {
       "button": "Test",
       "title": "Eine KI-Anweisung für einen Test zu dem erstellen, was du als gekonnt markiert hast",
-      "none": "Noch keine Lernziele als gekonnt markiert",
       "countLabel": "Anzahl der Aufgaben",
-      "countAria": "Anzahl der Aufgaben im Test",
       "heading": "Test",
-      "desc": "Ein schriftlicher Test zu dem, was du als gekonnt markiert hast, mit Lösungen, wenn du danach fragst.",
-      "help": "Der Test entsteht aus den Lernzielen, die du im Baum als gekonnt markiert hast. Wähl den Schwierigkeitsgrad, die Anzahl der Aufgaben und ihre Form, tipp auf „Anweisung kopieren“ und füg sie in einen KI-Chat ein. Die KI zeigt zuerst nur die Aufgaben und gibt Lösungen und eine Bewertung, wenn du danach fragst.",
-      "covers": "Der Test umfasst {n} gekonnte Lernziele:",
-      "coversOne": "Der Test umfasst 1 gekonntes Lernziel:",
-      "noneHint": "Du hast noch keine Lernziele als gekonnt markiert. Hak im Baum ab, was du kannst, dann kannst du einen Test erstellen.",
+      "help": "Der Test entsteht aus den Lernzielen, die du im Baum als gekonnt markiert hast. Wähl den Schwierigkeitsgrad, die Anzahl der Aufgaben und ihre Form, tipp auf {copyIcon} und füg sie in einen KI-Chat ein. Die KI zeigt zuerst nur die Aufgaben und gibt Lösungen und eine Bewertung, wenn du danach fragst.",
       "showAll": "Alle Lernziele zeigen",
       "showSelected": "Nur die ausgewählten Lernziele zeigen",
       "difficultyLabel": "Schwierigkeit",
@@ -371,8 +359,7 @@
         "closed": "Multiple Choice oder kurze Antworten, die sich mit einem Lösungsschlüssel prüfen lassen.",
         "open": "Du zeigst deinen Rechenweg oder erklärst mit eigenen Worten.",
         "mixed": "Ungefähr halb und halb."
-      },
-      "coversLabel": "Der Test umfasst:"
+      }
     },
     "node": {
       "markMastered": "Als gekonnt markieren"
@@ -387,8 +374,6 @@
       "copy": "Anweisung kopieren",
       "prereqs": "Voraussetzungen",
       "resources": "Ressourcen",
-      "mastered": "✓ Kann ich",
-      "available": "Verfügbar — Voraussetzungen erfüllt",
       "locked": "Gesperrt — Voraussetzungen fehlen",
       "empty": "Klick auf einen Knoten in der Karte, um Details zu sehen."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Hilfsmittel",
       "tagTitle": "Sehen, was du auf dieser Stufe benutzen darfst",
-      "multipleNote": "Dieses Lernziel gehört zu mehreren Stufen. Du solltest es auf der strengsten davon schaffen — also mit den wenigsten Hilfsmitteln.",
       "multipleNoteGeneral": "Ein Lernziel kann zu mehreren Stufen gehören. Sein Etikett ist dann in mehrere Farben geteilt, und du solltest das Lernziel auf der strengsten dieser Stufen schaffen — also mit den wenigsten Hilfsmitteln."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Kreise zum Abhaken",
       "legend": "Legende",
-      "download": "PDF herunterladen",
-      "caption": "{paper}, {orientation}"
+      "download": "PDF herunterladen"
     },
     "restoreView": "Zurück zur vorigen Ansicht"
   },

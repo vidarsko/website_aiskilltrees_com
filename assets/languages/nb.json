@@ -28,7 +28,6 @@
     "zoomOut": "Zoom ut",
     "fitToView": "Vis hele treet",
     "fitToViewTitle": "Vis hele treet (Ctrl+scroll for å zoome)",
-    "close": "✕ Lukk",
     "closeLower": "✕ Lukk",
     "copied": "Kopiert!",
     "copyFallback": "Kunne ikke kopiere automatisk - kopier teksten under manuelt:",
@@ -57,11 +56,6 @@
       "skill": "ferdighet",
       "concept": "begrep",
       "fact": "fakta"
-    },
-    "badges": {
-      "del1": "Del 1",
-      "del2": "Del 2",
-      "begge": "Del 1+2"
     },
     "status": {
       "mastered": "Mestret",
@@ -229,7 +223,7 @@
       "title": "Kopier en KI-instruks for en samtale om hvorfor det er verdt å lære faget",
       "heading": "Motivasjon",
       "desc": "En kort samtale med KI om hvorfor faget er verdt å lære. KI-en spør og lytter, og dere kommer fram til svaret sammen.",
-      "help": "Trykk «Kopier instruksen» og lim den inn i en KI-chat. Samtalen starter der du sier at du er, og KI-en stiller ett spørsmål om gangen. Ingenting av det du skriver lagres her.",
+      "help": "Trykk {copyIcon} og lim den inn i en KI-chat. Samtalen starter der du sier at du er, og KI-en stiller ett spørsmål om gangen. Ingenting av det du skriver lagres her.",
       "startLabel": "Hvordan har du det med faget?",
       "start": {
         "unknown": "Vet ikke",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Lag undervisningsopplegg (for lærere)",
-      "title": "Kopier en KI-instruks for en ferdig undervisningsøkt om de læringsmålene du har huket av",
       "typeLabel": "Type time",
       "typeAria": "Hva slags time dette er",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Annet"
       },
       "minutesLabel": "Lengde",
-      "minutesAria": "Lengde på økta i minutter",
       "includeAria": "Ta med «{name}» i undervisningsopplegget",
-      "selectedNone": "Ingen læringsmål valgt",
-      "selectedOne": "1 læringsmål valgt",
-      "selectedMany": "{n} læringsmål valgt"
+      "selectedNone": "Ingen læringsmål valgt"
     },
     "make": {
       "button": "Lag ressurs →",
       "buttonTitle": "Velg hva du vil lage til læringsmålene du har huket av",
       "heading": "Hva vil du lage?",
       "back": "← Læringsmålene",
-      "forOne": "Til 1 læringsmål:",
-      "forMany": "Til {n} læringsmål:",
-      "copy": "Kopier instruksen",
       "htmlBadge": "HTML-fil",
-      "htmlAfter": "Lim inn i en KI-chat. Svaret er en HTML-fil du lagrer og åpner i nettleseren, og som kan deles med elevene.",
       "lesson": {
         "title": "Undervisningsopplegg",
         "desc": "En ferdig plan for én time, med minuttmarkering, det som skal stå på tavla og fasit til alle oppgaver.",
         "minutes": "min",
-        "shorter": "Kortere",
-        "longer": "Lengre",
-        "after": "Lim inn i en KI-chat. Svaret er et opplegg du kan lese fra mens du underviser.",
         "typeHints": {
           "intro": "Nye læringsmål: oppstartsoppgave, gjennomgåtte eksempler i runder, et diagnostisk spørsmål per mål og gjenhenting til slutt.",
           "practice": "Læringsmål elevene nylig har lært: kort påminnelse, så oppgavesett med små variasjoner og mindre og mindre støtte.",
@@ -314,7 +296,11 @@
         "tasks": "Elevoppgaver",
         "critique": "Modellkritikk",
         "export": "Dataeksport (CSV)",
-        "credit": "Etter ledeteksten til Henning Vinjusveen Myhrehagen på skolesim.no."
+        "credit": "Etter ledeteksten til Henning Vinjusveen Myhrehagen på skolesim.no.",
+        "workflowHints": {
+          "design": "KI-en avklarer fenomen og modell med deg før den begynner å programmere.",
+          "build": "KI-en lager en første prototype med en gang og oppsummerer modellen kort."
+        }
       },
       "diagnostic": {
         "title": "Diagnostiske spørsmål",
@@ -329,25 +315,27 @@
         "workflowLabel": "Arbeidsform",
         "build": "Lag med en gang",
         "ask": "Spør meg først",
-        "credit": "Etter Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "Etter Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "I starten av timen: sjekker forkunnskapene målene bygger på.",
+          "hinge": "Midt i timen, der du avgjør om klassen kan gå videre.",
+          "exit": "På slutten av timen, så du ser hva du skal begynne med neste gang."
+        },
+        "workflowHints": {
+          "build": "KI-en skriver spørsmålene med en gang, ut fra vanlige misoppfatninger på dette nivået.",
+          "ask": "KI-en spør deg først hvilke feil du ser hos elevene, og hva klassen har jobbet med."
+        }
       },
       "less": "Mindre",
       "more": "Mer",
-      "help": "Hver ressurs er en KI-instruks. Velg det du vil ha, trykk «Kopier instruksen» og lim den inn i en KI-chat, for eksempel ChatGPT eller Claude. Undervisningsopplegget blir en plan du kan lese fra mens du underviser. Minitreet og simuleringen blir en HTML-fil du lagrer, åpner i nettleseren og kan dele med elevene. Valgene lagres ikke.",
-      "forLabel": "Til:"
+      "help": "Hver ressurs er en KI-instruks. Velg det du vil ha, trykk {copyIcon} og lim den inn i en KI-chat, for eksempel ChatGPT eller Claude. Undervisningsopplegget blir en plan du kan lese fra mens du underviser. Minitreet og simuleringen blir en HTML-fil du lagrer, åpner i nettleseren og kan dele med elevene. Valgene lagres ikke."
     },
     "exam": {
       "button": "Prøve",
       "title": "Lag en KI-instruks for en prøve på det du har krysset av som mestret",
-      "none": "Ingen mestrede læringsmål ennå",
       "countLabel": "Antall oppgaver",
-      "countAria": "Antall oppgaver i prøven",
       "heading": "Prøve",
-      "desc": "En skriftlig prøve på det du har krysset av som mestret, med fasit når du ber om den.",
-      "help": "Prøven bygger på læringsmålene du har krysset av som mestret i treet. Velg vanskelighetsgrad, antall oppgaver og oppgaveform, trykk «Kopier instruksen» og lim den inn i en KI-chat. KI-en viser bare oppgavene først, og gir fasit og vurdering når du ber om det.",
-      "covers": "Prøven dekker {n} mestrede læringsmål:",
-      "coversOne": "Prøven dekker 1 mestret læringsmål:",
-      "noneHint": "Du har ikke krysset av noen læringsmål som mestret ennå. Kryss av det du kan i treet, så kan du lage en prøve.",
+      "help": "Prøven bygger på læringsmålene du har krysset av som mestret i treet. Velg vanskelighetsgrad, antall oppgaver og oppgaveform, trykk {copyIcon} og lim den inn i en KI-chat. KI-en viser bare oppgavene først, og gir fasit og vurdering når du ber om det.",
       "showAll": "Vis alle læringsmålene",
       "showSelected": "Vis bare de valgte læringsmålene",
       "difficultyLabel": "Vanskelighetsgrad",
@@ -371,8 +359,7 @@
         "closed": "Flervalg eller korte svar som kan sjekkes mot fasit.",
         "open": "Du viser utregningen eller forklarer med egne ord.",
         "mixed": "Omtrent halvparten av hver."
-      },
-      "coversLabel": "Prøven dekker:"
+      }
     },
     "node": {
       "markMastered": "Marker som mestret"
@@ -387,8 +374,6 @@
       "copy": "Kopier instruksen",
       "prereqs": "Forutsetninger",
       "resources": "Ressurser",
-      "mastered": "✓ Mestret",
-      "available": "Tilgjengelig — forutsetninger er oppfylt",
       "locked": "Låst — mangler forutsetninger",
       "empty": "Klikk på en node i kartet for å se detaljer."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Hjelpemidler",
       "tagTitle": "Se hva du får bruke på dette nivået",
-      "multipleNote": "Dette læringsmålet hører til flere nivåer. Du bør klare den under det strengeste av dem — altså med færrest hjelpemidler.",
       "multipleNoteGeneral": "Et læringsmål kan høre til flere nivåer. Merkelappen er da delt i flere farger, og du bør klare læringsmålet under det strengeste av nivåene — altså med færrest hjelpemidler."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Ringer å krysse av i",
       "legend": "Tegnforklaring",
-      "download": "Last ned PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Last ned PDF"
     },
     "restoreView": "Tilbake til visningen du hadde"
   },

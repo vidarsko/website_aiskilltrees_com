@@ -28,7 +28,6 @@
     "zoomOut": "Zoom ud",
     "fitToView": "Vis hele træet",
     "fitToViewTitle": "Vis hele træet (Ctrl+scroll for at zoome)",
-    "close": "✕ Luk",
     "closeLower": "✕ Luk",
     "copied": "Kopieret!",
     "copyFallback": "Kunne ikke kopiere automatisk — kopiér teksten nedenfor manuelt:",
@@ -57,11 +56,6 @@
       "skill": "færdighed",
       "concept": "begreb",
       "fact": "fakta"
-    },
-    "badges": {
-      "del1": "Del 1",
-      "del2": "Del 2",
-      "begge": "Del 1+2"
     },
     "status": {
       "mastered": "Mestret",
@@ -229,7 +223,7 @@
       "title": "Kopiér en AI-instruks til en samtale om, hvorfor faget er værd at lære",
       "heading": "Motivation",
       "desc": "En kort samtale med en AI om, hvorfor faget er værd at lære. AI'en spørger og lytter, og I finder frem til svaret sammen.",
-      "help": "Tryk på »Kopiér instruksen«, og sæt den ind i en AI-chat. Samtalen starter dér, hvor du siger, du er, og AI'en stiller ét spørgsmål ad gangen. Intet af det, du skriver, gemmes her.",
+      "help": "Tryk på {copyIcon}, og sæt den ind i en AI-chat. Samtalen starter dér, hvor du siger, du er, og AI'en stiller ét spørgsmål ad gangen. Intet af det, du skriver, gemmes her.",
       "startLabel": "Hvordan har du det med faget?",
       "start": {
         "unknown": "Ved ikke",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Lav en lektionsplan (for lærere)",
-      "title": "Kopiér en AI-instruks til en færdig lektion om de læringsmål, du har markeret",
       "typeLabel": "Lektionstype",
       "typeAria": "Hvilken slags lektion det er",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Andet"
       },
       "minutesLabel": "Længde",
-      "minutesAria": "Lektionens længde i minutter",
       "includeAria": "Tag »{name}« med i lektionsplanen",
-      "selectedNone": "Ingen læringsmål valgt",
-      "selectedOne": "1 læringsmål valgt",
-      "selectedMany": "{n} læringsmål valgt"
+      "selectedNone": "Ingen læringsmål valgt"
     },
     "make": {
       "button": "Lav en ressource →",
       "buttonTitle": "Vælg, hvad du vil lave til de læringsmål, du har markeret",
       "heading": "Hvad vil du lave?",
       "back": "← Læringsmålene",
-      "forOne": "Til 1 læringsmål:",
-      "forMany": "Til {n} læringsmål:",
-      "copy": "Kopiér instruksen",
       "htmlBadge": "HTML-fil",
-      "htmlAfter": "Sæt den ind i en AI-chat. Svaret er en HTML-fil, som du gemmer og åbner i en browser og kan dele med dine elever.",
       "lesson": {
         "title": "Lektionsplan",
         "desc": "En færdig plan for én lektion med minuttider, hvad der skal stå på tavlen, og facit til alle opgaver.",
         "minutes": "min.",
-        "shorter": "Kortere",
-        "longer": "Længere",
-        "after": "Sæt den ind i en AI-chat. Svaret er en plan, du kan følge, mens du underviser.",
         "typeHints": {
           "intro": "Nye læringsmål: en startopgave, gennemregnede eksempler i runder, et diagnostisk spørgsmål pr. mål og genkaldelse til sidst.",
           "practice": "Mål, eleverne lige har lært: en kort genopfriskning og derefter opgavesæt med små variationer og mindre og mindre støtte.",
@@ -314,7 +296,11 @@
         "tasks": "Elevopgaver",
         "critique": "Modelkritik",
         "export": "Dataeksport (CSV)",
-        "credit": "Efter instruksen af Henning Vinjusveen Myhrehagen på skolesim.no."
+        "credit": "Efter instruksen af Henning Vinjusveen Myhrehagen på skolesim.no.",
+        "workflowHints": {
+          "design": "AI'en afklarer fænomen og model med dig, før den begynder at programmere.",
+          "build": "AI'en laver en første prototype med det samme og opsummerer modellen kort."
+        }
       },
       "diagnostic": {
         "title": "Diagnostiske spørgsmål",
@@ -329,25 +315,27 @@
         "workflowLabel": "Arbejdsform",
         "build": "Skriv med det samme",
         "ask": "Spørg mig først",
-        "credit": "Efter Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "Efter Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "I starten af timen: tjekker de forudsætninger, målene bygger på.",
+          "hinge": "Midt i timen, hvor du afgør, om klassen kan gå videre.",
+          "exit": "Sidst i timen, så du ser, hvad du skal starte med næste gang."
+        },
+        "workflowHints": {
+          "build": "AI'en skriver spørgsmålene med det samme ud fra almindelige misforståelser på dette niveau.",
+          "ask": "AI'en spørger dig først, hvilke fejl du ser hos eleverne, og hvad klassen har arbejdet med."
+        }
       },
       "less": "Mindre",
       "more": "Mere",
-      "help": "Hver ressource er en AI-instruks. Vælg, hvad du vil have, tryk på »Kopiér instruksen«, og sæt den ind i en AI-chat som ChatGPT eller Claude. Lektionsplanen bliver en plan, du kan følge, mens du underviser. Minitræet og simuleringen bliver en HTML-fil, som du gemmer, åbner i en browser og kan dele med dine elever. Valgene gemmes ikke.",
-      "forLabel": "Til:"
+      "help": "Hver ressource er en AI-instruks. Vælg, hvad du vil have, tryk på {copyIcon}, og sæt den ind i en AI-chat som ChatGPT eller Claude. Lektionsplanen bliver en plan, du kan følge, mens du underviser. Minitræet og simuleringen bliver en HTML-fil, som du gemmer, åbner i en browser og kan dele med dine elever. Valgene gemmes ikke."
     },
     "exam": {
       "button": "Prøve",
       "title": "Lav en AI-instruks til en prøve i det, du har markeret som mestret",
-      "none": "Ingen mestrede læringsmål endnu",
       "countLabel": "Antal opgaver",
-      "countAria": "Antal opgaver i prøven",
       "heading": "Prøve",
-      "desc": "En skriftlig prøve i det, du har markeret som mestret, med facit, når du beder om det.",
-      "help": "Prøven bygger på de læringsmål, du har markeret som mestret i træet. Vælg sværhedsgrad, antal opgaver og opgavetype, tryk på »Kopiér instruksen«, og sæt den ind i en AI-chat. AI'en viser først kun opgaverne og giver facit og en vurdering, når du beder om det.",
-      "covers": "Prøven dækker {n} mestrede læringsmål:",
-      "coversOne": "Prøven dækker 1 mestret læringsmål:",
-      "noneHint": "Du har ikke markeret nogen læringsmål som mestret endnu. Sæt flueben ved det, du kan, i træet, så kan du lave en prøve.",
+      "help": "Prøven bygger på de læringsmål, du har markeret som mestret i træet. Vælg sværhedsgrad, antal opgaver og opgavetype, tryk på {copyIcon}, og sæt den ind i en AI-chat. AI'en viser først kun opgaverne og giver facit og en vurdering, når du beder om det.",
       "showAll": "Vis alle læringsmål",
       "showSelected": "Vis kun de valgte læringsmål",
       "difficultyLabel": "Sværhedsgrad",
@@ -371,8 +359,7 @@
         "closed": "Multiple choice eller korte svar, der kan tjekkes mod et facit.",
         "open": "Du viser dine mellemregninger eller forklarer med dine egne ord.",
         "mixed": "Cirka halvdelen af hver."
-      },
-      "coversLabel": "Prøven dækker:"
+      }
     },
     "node": {
       "markMastered": "Markér som mestret"
@@ -387,8 +374,6 @@
       "copy": "Kopiér instruksen",
       "prereqs": "Forudsætninger",
       "resources": "Ressourcer",
-      "mastered": "✓ Mestret",
-      "available": "Tilgængelig — forudsætningerne er opfyldt",
       "locked": "Låst — forudsætninger mangler",
       "empty": "Klik på en knude på kortet for at se detaljer."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Hjælpemidler",
       "tagTitle": "Se, hvad du må bruge på dette niveau",
-      "multipleNote": "Dette læringsmål hører til flere niveauer. Du bør kunne klare det under det strengeste af dem — altså med færrest hjælpemidler.",
       "multipleNoteGeneral": "Et læringsmål kan høre til flere niveauer. Mærket er så delt i flere farver, og du bør kunne klare læringsmålet under det strengeste af niveauerne — altså med færrest hjælpemidler."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Ringe til afkrydsning",
       "legend": "Signaturforklaring",
-      "download": "Download PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Download PDF"
     },
     "restoreView": "Tilbage til den visning, du havde"
   },

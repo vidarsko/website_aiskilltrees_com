@@ -28,7 +28,6 @@
     "zoomOut": "Kichraytirish",
     "fitToView": "Butun daraxtni koʻrsatish",
     "fitToViewTitle": "Butun daraxtni koʻrsatish (masshtab uchun Ctrl+gʻildirak)",
-    "close": "✕ Yopish",
     "closeLower": "✕ Yopish",
     "copied": "Nusxa olindi!",
     "copyFallback": "Avtomatik nusxa olib boʻlmadi — quyidagi matndan qoʻlda nusxa ol:",
@@ -57,11 +56,6 @@
       "skill": "koʻnikma",
       "concept": "tushuncha",
       "fact": "faktlar"
-    },
-    "badges": {
-      "del1": "1-qism",
-      "del2": "2-qism",
-      "begge": "1+2-qism"
     },
     "status": {
       "mastered": "Oʻzlashtirildi",
@@ -229,7 +223,7 @@
       "title": "Fan nima uchun oʻrganishga arziydi — shu haqidagi suhbat uchun SI koʻrsatmasidan nusxa olish",
       "heading": "Motivatsiya",
       "desc": "Fan nima uchun oʻrganishga arziydi — shu haqida SI bilan qisqa suhbat. SI savol beradi va tinglaydi, javobni esa birgalikda topasan.",
-      "help": "«Koʻrsatmadan nusxa olish» tugmasini bos va uni SI chatiga joyla. Suhbat sen tanlagan javobdan boshlanadi, SI esa har safar bittadan savol beradi. Bu yerda yozganlaring saqlanmaydi.",
+      "help": "{copyIcon} tugmasini bos va uni SI chatiga joyla. Suhbat sen tanlagan javobdan boshlanadi, SI esa har safar bittadan savol beradi. Bu yerda yozganlaring saqlanmaydi.",
       "startLabel": "Fanga munosabating qanday?",
       "start": {
         "unknown": "Bilmayman",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Dars rejasini tuzish (oʻqituvchilar uchun)",
-      "title": "Belgilagan maqsadlaringni qamrab oluvchi toʻliq dars uchun SI koʻrsatmasidan nusxa olish",
       "typeLabel": "Dars turi",
       "typeAria": "Bu qanday dars",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Boshqa"
       },
       "minutesLabel": "Davomiyligi",
-      "minutesAria": "Darsning davomiyligi daqiqalarda",
       "includeAria": "«{name}» maqsadini dars rejasiga qoʻshish",
-      "selectedNone": "Oʻquv maqsadi tanlanmagan",
-      "selectedOne": "1 ta oʻquv maqsadi tanlandi",
-      "selectedMany": "{n} ta oʻquv maqsadi tanlandi"
+      "selectedNone": "Oʻquv maqsadi tanlanmagan"
     },
     "make": {
       "button": "Resurs yaratish →",
       "buttonTitle": "Belgilagan oʻquv maqsadlaring uchun nima yaratishni tanla",
       "heading": "Nima yaratmoqchisan?",
       "back": "← Oʻquv maqsadlari",
-      "forOne": "1 ta oʻquv maqsadi uchun:",
-      "forMany": "{n} ta oʻquv maqsadi uchun:",
-      "copy": "Koʻrsatmadan nusxa olish",
       "htmlBadge": "HTML fayl",
-      "htmlAfter": "Uni SI chatiga joyla. Javob HTML fayl boʻladi: uni saqlaysan, brauzerda ochasan va oʻquvchilaringga ulashishing mumkin.",
       "lesson": {
         "title": "Dars rejasi",
         "desc": "Bitta dars uchun toʻliq reja: daqiqalar boʻyicha taqsimot, doskaga nima yozish kerakligi va har bir masalaning javobi.",
         "minutes": "daq.",
-        "shorter": "Qisqaroq",
-        "longer": "Uzunroq",
-        "after": "Uni SI chatiga joyla. Javob — dars paytida qarab turishing mumkin boʻlgan reja.",
         "typeHints": {
           "intro": "Yangi oʻquv maqsadlari: boshlangʻich topshiriq, bosqichma-bosqich yechilgan misollar, har bir maqsad uchun diagnostik savol va oxirida yodga olish.",
           "practice": "Oʻquvchilar yaqinda oʻrgangan maqsadlar: qisqa eslatma, soʻng kichik oʻzgarishlari bor va yordam tobora kamayib boradigan masalalar toʻplamlari.",
@@ -314,7 +296,11 @@
         "tasks": "Oʻquvchilar uchun topshiriqlar",
         "critique": "Modelni tanqidiy baholash",
         "export": "Maʼlumotlarni eksport qilish (CSV)",
-        "credit": "Henning Vinjusveen Myhrehagenning skolesim.no saytidagi koʻrsatmasi asosida."
+        "credit": "Henning Vinjusveen Myhrehagenning skolesim.no saytidagi koʻrsatmasi asosida.",
+        "workflowHints": {
+          "design": "SI dasturlashni boshlashdan oldin hodisa va modelni sen bilan kelishib oladi.",
+          "build": "SI darhol birinchi prototipni yasaydi va modelni qisqacha umumlashtiradi."
+        }
       },
       "diagnostic": {
         "title": "Diagnostik savollar",
@@ -329,25 +315,27 @@
         "workflowLabel": "Ish usuli",
         "build": "Darhol yoz",
         "ask": "Avval mendan so‘ra",
-        "credit": "Kreyg Barton bo‘yicha, How I Wish I'd Taught Maths (2018)."
+        "credit": "Kreyg Barton bo‘yicha, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Dars boshida: maqsadlar tayanadigan dastlabki bilimlarni tekshiradi.",
+          "hinge": "Dars oʻrtasida, sinf davom eta oladimi-yoʻqmi, hal qilayotganingda.",
+          "exit": "Dars oxirida, keyingi safar nimadan boshlashni koʻrish uchun."
+        },
+        "workflowHints": {
+          "build": "SI savollarni darhol, shu darajada keng tarqalgan notoʻgʻri tasavvurlarga tayanib yozadi.",
+          "ask": "SI avval oʻquvchilarda qanday xatolarni koʻrayotganingni va sinf nima ustida ishlaganini soʻraydi."
+        }
       },
       "less": "Kamroq",
       "more": "Koʻproq",
-      "help": "Har bir resurs — bu SI koʻrsatmasi. Keraklisini tanla, «Koʻrsatmadan nusxa olish» tugmasini bos va uni ChatGPT yoki Claude kabi SI chatiga joyla. Dars rejasi dars paytida qarab turadigan rejaga aylanadi. Mini daraxt va simulyatsiya HTML faylga aylanadi: uni saqlaysan, brauzerda ochasan va oʻquvchilaringga ulashishing mumkin. Tanlovlar saqlanmaydi.",
-      "forLabel": "Maqsadlar:"
+      "help": "Har bir resurs — bu SI koʻrsatmasi. Keraklisini tanla, {copyIcon} tugmasini bos va uni ChatGPT yoki Claude kabi SI chatiga joyla. Dars rejasi dars paytida qarab turadigan rejaga aylanadi. Mini daraxt va simulyatsiya HTML faylga aylanadi: uni saqlaysan, brauzerda ochasan va oʻquvchilaringga ulashishing mumkin. Tanlovlar saqlanmaydi."
     },
     "exam": {
       "button": "Test",
       "title": "Oʻzlashtirilgan deb belgilaganlaring boʻyicha test uchun SI koʻrsatmasini tuzish",
-      "none": "Hali oʻzlashtirilgan oʻquv maqsadlari yoʻq",
       "countLabel": "Topshiriqlar soni",
-      "countAria": "Testdagi topshiriqlar soni",
       "heading": "Test",
-      "desc": "Oʻzlashtirilgan deb belgilaganlaring boʻyicha yozma test; javoblari soʻraganingda beriladi.",
-      "help": "Test daraxtda oʻzlashtirilgan deb belgilagan oʻquv maqsadlaringdan tuziladi. Qiyinlik darajasini, topshiriqlar soni va shaklini tanla, «Koʻrsatmadan nusxa olish» tugmasini bos va uni SI chatiga joyla. SI avval faqat topshiriqlarni koʻrsatadi, javoblar va baholashni esa sen soʻraganingda beradi.",
-      "covers": "Test oʻzlashtirilgan {n} ta oʻquv maqsadini qamrab oladi:",
-      "coversOne": "Test oʻzlashtirilgan 1 ta oʻquv maqsadini qamrab oladi:",
-      "noneHint": "Sen hali birorta oʻquv maqsadini oʻzlashtirilgan deb belgilamagansan. Daraxtda qila oladiganlaringni belgila, shundan keyin test tuzishing mumkin.",
+      "help": "Test daraxtda oʻzlashtirilgan deb belgilagan oʻquv maqsadlaringdan tuziladi. Qiyinlik darajasini, topshiriqlar soni va shaklini tanla, {copyIcon} tugmasini bos va uni SI chatiga joyla. SI avval faqat topshiriqlarni koʻrsatadi, javoblar va baholashni esa sen soʻraganingda beradi.",
       "showAll": "Barcha oʻquv maqsadlarini koʻrsatish",
       "showSelected": "Faqat tanlangan oʻquv maqsadlarini koʻrsatish",
       "difficultyLabel": "Qiyinlik darajasi",
@@ -371,8 +359,7 @@
         "closed": "Javob variantlari berilgan savollar yoki kalit bilan tekshirsa boʻladigan qisqa javoblar.",
         "open": "Yechimingni koʻrsatasan yoki oʻz soʻzlaring bilan tushuntirasan.",
         "mixed": "Har biridan taxminan yarmi."
-      },
-      "coversLabel": "Test qamrab oladi:"
+      }
     },
     "node": {
       "markMastered": "Oʻzlashtirildi deb belgilash"
@@ -387,8 +374,6 @@
       "copy": "Koʻrsatmadan nusxa olish",
       "prereqs": "Dastlabki shartlar",
       "resources": "Resurslar",
-      "mastered": "✓ Oʻzlashtirildi",
-      "available": "Ochiq — dastlabki shartlar bajarilgan",
       "locked": "Yopiq — dastlabki shartlar yetishmaydi",
       "empty": "Tafsilotlarni koʻrish uchun xaritadagi tugunni bos."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Yordamchi vositalar",
       "tagTitle": "Bu darajada nimadan foydalanish mumkinligini koʻr",
-      "multipleNote": "Bu oʻquv maqsadi bir nechta darajaga tegishli. Sen uni ularning eng qatʼiysida — yaʼni eng kam yordamchi vositalar bilan — uddalay olishing kerak.",
       "multipleNoteGeneral": "Oʻquv maqsadi bir nechta darajaga tegishli boʻlishi mumkin. Unda uning belgisi bir nechta rangga boʻlinadi, sen esa bu oʻquv maqsadini oʻsha darajalarning eng qatʼiysida — yaʼni eng kam yordamchi vositalar bilan — uddalay olishing kerak."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Belgilash halqalari",
       "legend": "Shartli belgilar",
-      "download": "PDF yuklab olish",
-      "caption": "{paper}, {orientation}"
+      "download": "PDF yuklab olish"
     },
     "restoreView": "Oldingi koʻrinishga qaytish"
   },

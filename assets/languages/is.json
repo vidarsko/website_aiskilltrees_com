@@ -28,7 +28,6 @@
     "zoomOut": "Þysja út",
     "fitToView": "Sýna allt tréð",
     "fitToViewTitle": "Sýna allt tréð (Ctrl+skrun til að þysja)",
-    "close": "✕ Loka",
     "closeLower": "✕ Loka",
     "copied": "Afritað!",
     "copyFallback": "Ekki tókst að afrita sjálfkrafa — afritaðu textann hér fyrir neðan handvirkt:",
@@ -57,11 +56,6 @@
       "skill": "færni",
       "concept": "hugtak",
       "fact": "staðreyndir"
-    },
-    "badges": {
-      "del1": "Hluti 1",
-      "del2": "Hluti 2",
-      "begge": "Hluti 1+2"
     },
     "status": {
       "mastered": "Lokið",
@@ -229,7 +223,7 @@
       "title": "Afrita fyrirmæli fyrir samtal um hvers vegna námsgreinin er þess virði að læra hana",
       "heading": "Hvatning",
       "desc": "Stutt samtal við gervigreind um hvers vegna námsgreinin er þess virði að læra hana. Gervigreindin spyr og hlustar, og þið finnið svarið saman.",
-      "help": "Ýttu á „Afrita fyrirmælin“ og límdu þau inn í spjallmenni. Samtalið byrjar þar sem þú segist vera, og gervigreindin spyr einnar spurningar í einu. Ekkert sem þú skrifar er vistað hér.",
+      "help": "Ýttu á {copyIcon} og límdu þau inn í spjallmenni. Samtalið byrjar þar sem þú segist vera, og gervigreindin spyr einnar spurningar í einu. Ekkert sem þú skrifar er vistað hér.",
       "startLabel": "Hvernig líður þér með námsgreinina?",
       "start": {
         "unknown": "Veit ekki",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Gera kennsluáætlun (fyrir kennara)",
-      "title": "Afrita fyrirmæli fyrir heila kennslustund um hæfniviðmiðin sem þú hefur hakað við",
       "typeLabel": "Gerð kennslustundar",
       "typeAria": "Hvers konar kennslustund þetta er",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Annað"
       },
       "minutesLabel": "Lengd",
-      "minutesAria": "Lengd kennslustundarinnar í mínútum",
       "includeAria": "Taka hæfniviðmiðið „{name}“ með í kennsluáætlunina",
-      "selectedNone": "Engin hæfniviðmið valin",
-      "selectedOne": "1 hæfniviðmið valið",
-      "selectedMany": "Valin hæfniviðmið: {n}"
+      "selectedNone": "Engin hæfniviðmið valin"
     },
     "make": {
       "button": "Búa til efni →",
       "buttonTitle": "Veldu hvað þú vilt búa til fyrir hæfniviðmiðin sem þú hefur hakað við",
       "heading": "Hvað viltu búa til?",
       "back": "← Hæfniviðmiðin",
-      "forOne": "Fyrir 1 hæfniviðmið:",
-      "forMany": "Fyrir {n} hæfniviðmið:",
-      "copy": "Afrita fyrirmælin",
       "htmlBadge": "HTML-skrá",
-      "htmlAfter": "Límdu þau inn í spjallmenni. Svarið er HTML-skrá sem þú vistar og opnar í vafra, og getur deilt með nemendum þínum.",
       "lesson": {
         "title": "Kennsluáætlun",
         "desc": "Heildstæð áætlun fyrir eina kennslustund, með tímasetningum í mínútum, því sem á að fara á töfluna og svörum við öllum verkefnum.",
         "minutes": "mín.",
-        "shorter": "Styttri",
-        "longer": "Lengri",
-        "after": "Límdu þau inn í spjallmenni. Svarið er áætlun sem þú getur fylgt á meðan þú kennir.",
         "typeHints": {
           "intro": "Ný hæfniviðmið: upphafsverkefni, sýnidæmi í lotum, ein greiningarspurning fyrir hvert viðmið og upprifjun úr minni í lokin.",
           "practice": "Viðmið sem nemendur lærðu nýlega: stutt áminning, síðan verkefnaraðir með litlum breytingum og sífellt minni stuðningi.",
@@ -314,7 +296,11 @@
         "tasks": "Nemendaverkefni",
         "critique": "Gagnrýni á líkanið",
         "export": "Gagnaútflutningur (CSV)",
-        "credit": "Eftir fyrirmælum Hennings Vinjusveen Myhrehagen á skolesim.no."
+        "credit": "Eftir fyrirmælum Hennings Vinjusveen Myhrehagen á skolesim.no.",
+        "workflowHints": {
+          "design": "Gervigreindin ákveður fyrirbæri og líkan með þér áður en hún byrjar að forrita.",
+          "build": "Gervigreindin gerir strax fyrstu frumgerð og tekur líkanið stuttlega saman."
+        }
       },
       "diagnostic": {
         "title": "Greiningarspurningar",
@@ -329,25 +315,27 @@
         "workflowLabel": "Vinnulag",
         "build": "Skrifaðu strax",
         "ask": "Spurðu mig fyrst",
-        "credit": "Eftir Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "Eftir Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Í upphafi kennslustundar: kannar forkunnáttuna sem markmiðin byggja á.",
+          "hinge": "Í miðri kennslustund, þegar þú ákveður hvort bekkurinn geti haldið áfram.",
+          "exit": "Í lok kennslustundar, svo þú sjáir á hverju þú átt að byrja næst."
+        },
+        "workflowHints": {
+          "build": "Gervigreindin skrifar spurningarnar strax, út frá algengum ranghugmyndum á þessu stigi.",
+          "ask": "Gervigreindin spyr þig fyrst hvaða villur þú sérð hjá nemendum og hvað bekkurinn hefur unnið með."
+        }
       },
       "less": "Minna",
       "more": "Meira",
-      "help": "Hvert efni eru fyrirmæli fyrir gervigreind. Veldu það sem þú vilt, ýttu á „Afrita fyrirmælin“ og límdu þau inn í spjallmenni eins og ChatGPT eða Claude. Kennsluáætlunin verður áætlun sem þú getur fylgt á meðan þú kennir. Smátréð og hermunin verða HTML-skrá sem þú vistar, opnar í vafra og getur deilt með nemendum þínum. Valið er ekki vistað.",
-      "forLabel": "Fyrir:"
+      "help": "Hvert efni eru fyrirmæli fyrir gervigreind. Veldu það sem þú vilt, ýttu á {copyIcon} og límdu þau inn í spjallmenni eins og ChatGPT eða Claude. Kennsluáætlunin verður áætlun sem þú getur fylgt á meðan þú kennir. Smátréð og hermunin verða HTML-skrá sem þú vistar, opnar í vafra og getur deilt með nemendum þínum. Valið er ekki vistað."
     },
     "exam": {
       "button": "Próf",
       "title": "Búa til fyrirmæli fyrir próf úr því sem þú hefur merkt sem lokið",
-      "none": "Engum hæfniviðmiðum lokið enn",
       "countLabel": "Fjöldi verkefna",
-      "countAria": "Fjöldi verkefna í prófinu",
       "heading": "Próf",
-      "desc": "Skriflegt próf úr því sem þú hefur merkt sem lokið, með svörum þegar þú biður um þau.",
-      "help": "Prófið byggir á hæfniviðmiðunum sem þú hefur merkt sem lokið í trénu. Veldu erfiðleikastig, fjölda verkefna og gerð þeirra, ýttu á „Afrita fyrirmælin“ og límdu þau inn í spjallmenni. Gervigreindin sýnir fyrst aðeins verkefnin, og gefur svör og mat þegar þú biður um það.",
-      "covers": "Prófið nær yfir {n} hæfniviðmið sem er lokið:",
-      "coversOne": "Prófið nær yfir 1 hæfniviðmið sem er lokið:",
-      "noneHint": "Þú hefur ekki enn merkt nein hæfniviðmið sem lokið. Hakaðu við það sem þú kannt í trénu, og þá geturðu búið til próf.",
+      "help": "Prófið byggir á hæfniviðmiðunum sem þú hefur merkt sem lokið í trénu. Veldu erfiðleikastig, fjölda verkefna og gerð þeirra, ýttu á {copyIcon} og límdu þau inn í spjallmenni. Gervigreindin sýnir fyrst aðeins verkefnin, og gefur svör og mat þegar þú biður um það.",
       "showAll": "Sýna öll hæfniviðmið",
       "showSelected": "Sýna aðeins valin hæfniviðmið",
       "difficultyLabel": "Erfiðleikastig",
@@ -371,8 +359,7 @@
         "closed": "Krossaspurningar eða stutt svör sem má bera saman við lausnir.",
         "open": "Þú sýnir útreikninga eða útskýrir með eigin orðum.",
         "mixed": "Um það bil helmingur af hvoru."
-      },
-      "coversLabel": "Prófið nær yfir:"
+      }
     },
     "node": {
       "markMastered": "Merkja sem lokið"
@@ -387,8 +374,6 @@
       "copy": "Afrita fyrirmælin",
       "prereqs": "Forkröfur",
       "resources": "Ítarefni",
-      "mastered": "✓ Lokið",
-      "available": "Opið — forkröfur uppfylltar",
       "locked": "Læst — forkröfur vantar",
       "empty": "Smelltu á hnút á kortinu til að sjá nánar."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Hjálpargögn",
       "tagTitle": "Sjáðu hvað þú mátt nota á þessu stigi",
-      "multipleNote": "Þetta hæfniviðmið tilheyrir fleiri en einu stigi. Þú ættir að ráða við það á því strangasta þeirra — það er, með fæstum hjálpargögnum.",
       "multipleNoteGeneral": "Hæfniviðmið getur tilheyrt fleiri en einu stigi. Merkið þess skiptist þá í fleiri liti, og þú ættir að ráða við viðmiðið á því strangasta af stigunum — það er, með fæstum hjálpargögnum."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Hringir til að haka við",
       "legend": "Skýringar",
-      "download": "Sækja PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Sækja PDF"
     },
     "restoreView": "Aftur í fyrra sjónarhorn"
   },

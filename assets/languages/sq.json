@@ -28,7 +28,6 @@
     "zoomOut": "Zvogëlo",
     "fitToView": "Gjithë pema",
     "fitToViewTitle": "Shfaq gjithë pemën (Ctrl + rrota e mausit për zmadhim)",
-    "close": "✕ Mbyll",
     "closeLower": "✕ Mbyll",
     "copied": "U kopjua!",
     "copyFallback": "Kopjimi automatik nuk funksionoi — kopjoje vetë tekstin më poshtë:",
@@ -57,11 +56,6 @@
       "skill": "aftësi",
       "concept": "koncept",
       "fact": "fakte"
-    },
-    "badges": {
-      "del1": "Pjesa 1",
-      "del2": "Pjesa 2",
-      "begge": "Pjesa 1+2"
     },
     "status": {
       "mastered": "I zotëruar",
@@ -229,7 +223,7 @@
       "title": "Kopjo një udhëzim për IA për një bisedë se pse ia vlen ta mësosh lëndën",
       "heading": "Motivimi",
       "desc": "Një bisedë e shkurtër me IA-në se pse ia vlen ta mësosh lëndën. IA pyet dhe dëgjon, dhe përgjigjen e gjeni bashkë.",
-      "help": "Shtyp „Kopjo udhëzimin“ dhe ngjite në një chat me IA. Biseda nis aty ku thua se je, dhe IA bën një pyetje në një kohë. Asgjë nga ç'shkruan nuk ruhet këtu.",
+      "help": "Shtyp {copyIcon} dhe ngjite në një chat me IA. Biseda nis aty ku thua se je, dhe IA bën një pyetje në një kohë. Asgjë nga ç'shkruan nuk ruhet këtu.",
       "startLabel": "Si ndihesh për lëndën?",
       "start": {
         "unknown": "Nuk e di",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Bëj një plan mësimi (për mësuesit)",
-      "title": "Kopjo një udhëzim për IA për një orë të plotë mësimi mbi objektivat e shënuara",
       "typeLabel": "Lloji i orës",
       "typeAria": "Çfarë lloj ore mësimi është",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Tjetër"
       },
       "minutesLabel": "Gjatësia",
-      "minutesAria": "Gjatësia e orës në minuta",
       "includeAria": "Përfshi „{name}“ në planin e mësimit",
-      "selectedNone": "Asnjë objektiv mësimor i zgjedhur",
-      "selectedOne": "1 objektiv mësimor i zgjedhur",
-      "selectedMany": "Objektiva të zgjedhura: {n}"
+      "selectedNone": "Asnjë objektiv mësimor i zgjedhur"
     },
     "make": {
       "button": "Krijo një material →",
       "buttonTitle": "Zgjidh çfarë do të bësh për objektivat mësimore të shënuara",
       "heading": "Çfarë do të bësh?",
       "back": "← Objektivat mësimore",
-      "forOne": "Për 1 objektiv mësimor:",
-      "forMany": "Për {n} objektiva mësimore:",
-      "copy": "Kopjo udhëzimin",
       "htmlBadge": "Skedar HTML",
-      "htmlAfter": "Ngjite në një chat me IA. Përgjigjja është një skedar HTML që e ruan, e hap në shfletues dhe mund ta ndash me nxënësit.",
       "lesson": {
         "title": "Plan mësimi",
         "desc": "Një plan i plotë për një orë mësimi, me ndarje në minuta, çfarë shkruhet në tabelë dhe përgjigje për çdo ushtrim.",
         "minutes": "min",
-        "shorter": "Më e shkurtër",
-        "longer": "Më e gjatë",
-        "after": "Ngjite në një chat me IA. Përgjigjja është një plan nga i cili mund të lexosh ndërsa jep mësim.",
         "typeHints": {
           "intro": "Objektiva të reja: një detyrë hyrëse, shembuj të zgjidhur në raunde, një pyetje diagnostikuese për çdo objektiv dhe rikujtim në fund.",
           "practice": "Objektiva të mësuara së fundi: një kujtesë e shkurtër, pastaj grupe ushtrimesh me ndryshime të vogla dhe gjithnjë e më pak ndihmë.",
@@ -314,7 +296,11 @@
         "tasks": "Detyra për nxënësit",
         "critique": "Kritika e modelit",
         "export": "Eksport i të dhënave (CSV)",
-        "credit": "Sipas promptit të Henning Vinjusveen Myhrehagen në skolesim.no."
+        "credit": "Sipas promptit të Henning Vinjusveen Myhrehagen në skolesim.no.",
+        "workflowHints": {
+          "design": "IA bie dakord me ty për dukurinë dhe modelin para se të fillojë të programojë.",
+          "build": "IA bën menjëherë një prototip të parë dhe e përmbledh shkurt modelin."
+        }
       },
       "diagnostic": {
         "title": "Pyetje diagnostikuese",
@@ -329,25 +315,27 @@
         "workflowLabel": "Mënyra e punës",
         "build": "Shkruaj menjëherë",
         "ask": "Më pyet mua fillimisht",
-        "credit": "Sipas Craig Barton, How I Wish I'd Taught Maths (2018)."
+        "credit": "Sipas Craig Barton, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Në fillim të orës: kontrollon njohuritë paraprake mbi të cilat mbështeten objektivat.",
+          "hinge": "Në mes të orës, kur vendos nëse klasa mund të vazhdojë.",
+          "exit": "Në fund të orës, që të shohësh nga të fillosh herën tjetër."
+        },
+        "workflowHints": {
+          "build": "IA i shkruan pyetjet menjëherë, duke u nisur nga keqkuptimet e zakonshme në këtë nivel.",
+          "ask": "IA të pyet fillimisht cilat gabime vëren te nxënësit dhe me çfarë ka punuar klasa."
+        }
       },
       "less": "Më pak",
       "more": "Më shumë",
-      "help": "Çdo material është një udhëzim për IA. Zgjidh çfarë do, shtyp „Kopjo udhëzimin“ dhe ngjite në një chat me IA si ChatGPT ose Claude. Plani i mësimit bëhet një plan nga i cili mund të lexosh ndërsa jep mësim. Mini-pema dhe simulimi bëhen një skedar HTML që e ruan, e hap në shfletues dhe mund ta ndash me nxënësit. Zgjedhjet nuk ruhen.",
-      "forLabel": "Për:"
+      "help": "Çdo material është një udhëzim për IA. Zgjidh çfarë do, shtyp {copyIcon} dhe ngjite në një chat me IA si ChatGPT ose Claude. Plani i mësimit bëhet një plan nga i cili mund të lexosh ndërsa jep mësim. Mini-pema dhe simulimi bëhen një skedar HTML që e ruan, e hap në shfletues dhe mund ta ndash me nxënësit. Zgjedhjet nuk ruhen."
     },
     "exam": {
       "button": "Test",
       "title": "Bëj një udhëzim për IA për një test mbi atë që ke shënuar si të zotëruar",
-      "none": "Ende asnjë objektiv i zotëruar",
       "countLabel": "Numri i ushtrimeve",
-      "countAria": "Numri i ushtrimeve në test",
       "heading": "Test",
-      "desc": "Një test me shkrim mbi atë që ke shënuar si të zotëruar, me përgjigje kur i kërkon.",
-      "help": "Testi ndërtohet nga objektivat mësimore që ke shënuar si të zotëruara në pemë. Zgjidh vështirësinë, numrin e ushtrimeve dhe formën e tyre, shtyp „Kopjo udhëzimin“ dhe ngjite në një chat me IA. IA tregon fillimisht vetëm ushtrimet, dhe jep përgjigjet dhe një vlerësim kur i kërkon.",
-      "covers": "Testi mbulon {n} objektiva mësimore të zotëruara:",
-      "coversOne": "Testi mbulon 1 objektiv mësimor të zotëruar:",
-      "noneHint": "Ende nuk ke shënuar asnjë objektiv mësimor si të zotëruar. Shëno në pemë atë që di të bësh, dhe pastaj mund të bësh një test.",
+      "help": "Testi ndërtohet nga objektivat mësimore që ke shënuar si të zotëruara në pemë. Zgjidh vështirësinë, numrin e ushtrimeve dhe formën e tyre, shtyp {copyIcon} dhe ngjite në një chat me IA. IA tregon fillimisht vetëm ushtrimet, dhe jep përgjigjet dhe një vlerësim kur i kërkon.",
       "showAll": "Shfaq të gjitha objektivat mësimore",
       "showSelected": "Shfaq vetëm objektivat e zgjedhura",
       "difficultyLabel": "Vështirësia",
@@ -371,8 +359,7 @@
         "closed": "Me zgjedhje të shumëfishtë ose përgjigje të shkurtra që kontrollohen me çelës.",
         "open": "Tregon zgjidhjen hap pas hapi ose shpjegon me fjalët e tua.",
         "mixed": "Afërsisht gjysma nga secila."
-      },
-      "coversLabel": "Testi mbulon:"
+      }
     },
     "node": {
       "markMastered": "Shëno si të zotëruar"
@@ -387,8 +374,6 @@
       "copy": "Kopjo udhëzimin",
       "prereqs": "Parakushtet",
       "resources": "Burimet",
-      "mastered": "✓ I zotëruar",
-      "available": "I arritshëm — parakushtet janë plotësuar",
       "locked": "I kyçur — mungojnë parakushte",
       "empty": "Kliko një nyje në hartë për të parë hollësitë."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Mjetet e lejuara",
       "tagTitle": "Shiko çfarë mund të përdorësh në këtë nivel",
-      "multipleNote": "Ky objektiv mësimor bën pjesë në disa nivele. Duhet ta përballosh në nivelin më të rreptë prej tyre — pra me sa më pak mjete.",
       "multipleNoteGeneral": "Një objektiv mësimor mund të bëjë pjesë në disa nivele. Atëherë etiketa e tij ndahet në disa ngjyra, dhe duhet ta përballosh në nivelin më të rreptë prej tyre — pra me sa më pak mjete."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "Rrathë për t'u shënuar",
       "legend": "Legjenda",
-      "download": "Shkarko PDF",
-      "caption": "{paper}, {orientation}"
+      "download": "Shkarko PDF"
     },
     "restoreView": "Kthehu te pamja e mëparshme"
   },

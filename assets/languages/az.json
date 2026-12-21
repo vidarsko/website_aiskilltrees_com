@@ -28,7 +28,6 @@
     "zoomOut": "Uzaqlaşdır",
     "fitToView": "Bütün ağacı göstər",
     "fitToViewTitle": "Bütün ağacı göstər (miqyası dəyişmək üçün Ctrl+təkər)",
-    "close": "✕ Bağla",
     "closeLower": "✕ Bağla",
     "copied": "Kopyalandı!",
     "copyFallback": "Avtomatik kopyalamaq alınmadı — aşağıdakı mətni əllə kopyala:",
@@ -57,11 +56,6 @@
       "skill": "bacarıq",
       "concept": "anlayış",
       "fact": "faktlar"
-    },
-    "badges": {
-      "del1": "Hissə 1",
-      "del2": "Hissə 2",
-      "begge": "Hissə 1+2"
     },
     "status": {
       "mastered": "Mənimsənilib",
@@ -229,7 +223,7 @@
       "title": "Fənnin nə üçün öyrənməyə dəyər olduğu barədə söhbət üçün Sİ təlimatını kopyala",
       "heading": "Motivasiya",
       "desc": "Fənnin nə üçün öyrənməyə dəyər olduğu barədə Sİ ilə qısa söhbət. Sİ soruşur və dinləyir, cavabı isə onunla birlikdə tapırsan.",
-      "help": "«Təlimatı kopyala» düyməsini bas və Sİ çatına yapışdır. Söhbət sənin özün haqqında dediyin yerdən başlayır və Sİ hər dəfə bir sual verir. Yazdığın heç nə burada saxlanılmır.",
+      "help": "{copyIcon} düyməsini bas və Sİ çatına yapışdır. Söhbət sənin özün haqqında dediyin yerdən başlayır və Sİ hər dəfə bir sual verir. Yazdığın heç nə burada saxlanılmır.",
       "startLabel": "Fənn barədə nə düşünürsən?",
       "start": {
         "unknown": "Bilmirəm",
@@ -245,8 +239,6 @@
       }
     },
     "lesson": {
-      "button": "Dərs planı qur (müəllimlər üçün)",
-      "title": "Qeyd etdiyin məqsədləri əhatə edən tam dərs üçün Sİ təlimatını kopyala",
       "typeLabel": "Dərsin növü",
       "typeAria": "Bu dərsin növü",
       "types": {
@@ -256,29 +248,19 @@
         "other": "Digər"
       },
       "minutesLabel": "Müddət",
-      "minutesAria": "Dərsin dəqiqə ilə müddəti",
       "includeAria": "«{name}» məqsədini dərs planına daxil et",
-      "selectedNone": "Təlim məqsədi seçilməyib",
-      "selectedOne": "1 təlim məqsədi seçilib",
-      "selectedMany": "{n} təlim məqsədi seçilib"
+      "selectedNone": "Təlim məqsədi seçilməyib"
     },
     "make": {
       "button": "Resurs yarat →",
       "buttonTitle": "Qeyd etdiyin təlim məqsədləri üçün nə hazırlayacağını seç",
       "heading": "Nə hazırlamaq istəyirsən?",
       "back": "← Təlim məqsədləri",
-      "forOne": "1 təlim məqsədi üçün:",
-      "forMany": "{n} təlim məqsədi üçün:",
-      "copy": "Təlimatı kopyala",
       "htmlBadge": "HTML faylı",
-      "htmlAfter": "Onu Sİ çatına yapışdır. Cavab yadda saxlayıb brauzerdə açacağın və şagirdlərinlə paylaşa biləcəyin HTML faylı olacaq.",
       "lesson": {
         "title": "Dərs planı",
         "desc": "Bir dərs üçün tam plan: dəqiqələrlə bölgü, lövhəyə yazılacaqlar və bütün tapşırıqların cavabları.",
         "minutes": "dəq",
-        "shorter": "Daha qısa",
-        "longer": "Daha uzun",
-        "after": "Onu Sİ çatına yapışdır. Cavab dərs keçərkən baxa biləcəyin plan olacaq.",
         "typeHints": {
           "intro": "Yeni təlim məqsədləri: başlanğıc tapşırığı, mərhələlərlə həll edilmiş nümunələr, hər məqsəd üçün diaqnostik sual və sonda yada salma.",
           "practice": "Şagirdlərin bu yaxınlarda öyrəndiyi məqsədlər: qısa xatırlatma, sonra kiçik dəyişikliklərlə və getdikcə daha az dəstəklə tapşırıq seriyaları.",
@@ -314,7 +296,11 @@
         "tasks": "Şagird tapşırıqları",
         "critique": "Modelin tənqidi",
         "export": "Məlumat ixracı (CSV)",
-        "credit": "Henning Vinjusveen Myhrehagenin skolesim.no saytındakı promptu əsasında."
+        "credit": "Henning Vinjusveen Myhrehagenin skolesim.no saytındakı promptu əsasında.",
+        "workflowHints": {
+          "design": "Sİ proqramlaşdırmağa başlamazdan əvvəl hadisəni və modeli səninlə razılaşdırır.",
+          "build": "Sİ dərhal ilk prototipi hazırlayır və modeli qısaca ümumiləşdirir."
+        }
       },
       "diagnostic": {
         "title": "Diaqnostik suallar",
@@ -329,25 +315,27 @@
         "workflowLabel": "İş üsulu",
         "build": "Dərhal yaz",
         "ask": "Əvvəlcə məndən soruş",
-        "credit": "Craig Bartona görə, How I Wish I'd Taught Maths (2018)."
+        "credit": "Craig Bartona görə, How I Wish I'd Taught Maths (2018).",
+        "purposeHints": {
+          "prior": "Dərsin əvvəlində: məqsədlərin əsaslandığı ilkin bilikləri yoxlayır.",
+          "hinge": "Dərsin ortasında, sinfin davam edə biləcəyinə qərar verdiyin anda.",
+          "exit": "Dərsin sonunda, növbəti dəfə nədən başlayacağını görmək üçün."
+        },
+        "workflowHints": {
+          "build": "Sİ sualları dərhal, bu səviyyədə geniş yayılmış yanlış təsəvvürlər əsasında yazır.",
+          "ask": "Sİ əvvəlcə şagirdlərdə hansı səhvləri gördüyünü və sinfin nə üzərində işlədiyini soruşur."
+        }
       },
       "less": "Az",
       "more": "Çox",
-      "help": "Hər resurs bir Sİ təlimatıdır. İstədiyini seç, «Təlimatı kopyala» düyməsini bas və ChatGPT və ya Claude kimi Sİ çatına yapışdır. Dərs planı dərs keçərkən baxa biləcəyin plana çevrilir. Mini ağac və simulyasiya isə yadda saxlayıb brauzerdə açacağın və şagirdlərinlə paylaşa biləcəyin HTML faylına çevrilir. Seçimlər yadda saxlanılmır.",
-      "forLabel": "Məqsədlər:"
+      "help": "Hər resurs bir Sİ təlimatıdır. İstədiyini seç, {copyIcon} düyməsini bas və ChatGPT və ya Claude kimi Sİ çatına yapışdır. Dərs planı dərs keçərkən baxa biləcəyin plana çevrilir. Mini ağac və simulyasiya isə yadda saxlayıb brauzerdə açacağın və şagirdlərinlə paylaşa biləcəyin HTML faylına çevrilir. Seçimlər yadda saxlanılmır."
     },
     "exam": {
       "button": "Test",
       "title": "Mənimsənilmiş kimi işarələdiklərin üzrə test üçün Sİ təlimatı hazırla",
-      "none": "Hələ mənimsənilmiş təlim məqsədi yoxdur",
       "countLabel": "Tapşırıqların sayı",
-      "countAria": "Testdəki tapşırıqların sayı",
       "heading": "Test",
-      "desc": "Mənimsənilmiş kimi işarələdiklərin üzrə yazılı test; cavabları istədikdə alırsan.",
-      "help": "Test ağacda mənimsənilmiş kimi işarələdiyin təlim məqsədlərindən qurulur. Çətinliyi, tapşırıqların sayını və formasını seç, «Təlimatı kopyala» düyməsini bas və Sİ çatına yapışdır. Sİ əvvəlcə yalnız tapşırıqları göstərir, cavabları və qiymətləndirməni isə sən istədikdə verir.",
-      "covers": "Test {n} mənimsənilmiş təlim məqsədini əhatə edir:",
-      "coversOne": "Test 1 mənimsənilmiş təlim məqsədini əhatə edir:",
-      "noneHint": "Hələ heç bir təlim məqsədini mənimsənilmiş kimi işarələməmisən. Ağacda bacardıqlarını qeyd et, sonra test hazırlaya bilərsən.",
+      "help": "Test ağacda mənimsənilmiş kimi işarələdiyin təlim məqsədlərindən qurulur. Çətinliyi, tapşırıqların sayını və formasını seç, {copyIcon} düyməsini bas və Sİ çatına yapışdır. Sİ əvvəlcə yalnız tapşırıqları göstərir, cavabları və qiymətləndirməni isə sən istədikdə verir.",
       "showAll": "Bütün təlim məqsədlərini göstər",
       "showSelected": "Yalnız seçilmiş təlim məqsədlərini göstər",
       "difficultyLabel": "Çətinlik",
@@ -371,8 +359,7 @@
         "closed": "Cavab açarı ilə yoxlanıla bilən çoxseçimli və ya qısa cavablı tapşırıqlar.",
         "open": "Həll yolunu göstərirsən və ya öz sözlərinlə izah edirsən.",
         "mixed": "Təxminən yarı-yarıya."
-      },
-      "coversLabel": "Testin əhatə etdiyi:"
+      }
     },
     "node": {
       "markMastered": "Mənimsənilmiş kimi işarələ"
@@ -387,8 +374,6 @@
       "copy": "Təlimatı kopyala",
       "prereqs": "İlkin şərtlər",
       "resources": "Resurslar",
-      "mastered": "✓ Mənimsənilib",
-      "available": "Açıqdır — ilkin şərtlər ödənilib",
       "locked": "Bağlıdır — ilkin şərtlər çatışmır",
       "empty": "Təfərrüatları görmək üçün xəritədə bir düyünə klik et."
     },
@@ -397,7 +382,6 @@
     "aids": {
       "heading": "Vəsaitlər",
       "tagTitle": "Bu səviyyədə nədən istifadə edə biləcəyinə bax",
-      "multipleNote": "Bu təlim məqsədi bir neçə səviyyəyə aiddir. Onun öhdəsindən bu səviyyələrin ən sərtində, yəni ən az vəsaitlə gələ bilməlisən.",
       "multipleNoteGeneral": "Təlim məqsədi bir neçə səviyyəyə aid ola bilər. O zaman onun nişanı bir neçə rəngə bölünür və sən onun öhdəsindən bu səviyyələrin ən sərtində, yəni ən az vəsaitlə gələ bilməlisən."
     },
     "menu": {
@@ -458,8 +442,7 @@
       },
       "rings": "İşarələmə halqaları",
       "legend": "Şərti işarələr",
-      "download": "PDF yüklə",
-      "caption": "{paper}, {orientation}"
+      "download": "PDF yüklə"
     },
     "restoreView": "Əvvəlki görünüşə qayıt"
   },
