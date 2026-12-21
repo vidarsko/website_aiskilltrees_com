@@ -2385,6 +2385,12 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
    linje med siste tekstlinje (se createNodeElement). */
 .node-name { display: flex; align-items: center; gap: 0.45rem; }
 .node-text { flex: 1 1 auto; min-width: 0; }
+/* Et ord bredere enn tekstkolonnen deles med bindestrek etter språket
+   (<html lang>). Settes av fitLongWords i engine.js bare på kort som
+   trenger det, så andre kort beholder hele ord. overflow-wrap er siste
+   utvei, så et ord aldri stikker ut av kortet. */
+.node-box.long-word .node-text { hyphens: auto; -webkit-hyphens: auto; }
+.node-box.words-fitted .node-text { overflow-wrap: break-word; }
 .node-name .mastery-check {
   position: static;
   flex-shrink: 0;

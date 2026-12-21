@@ -1859,18 +1859,27 @@ function captureTreeScene() {
         for (let i = 0; i < tn.length; i++) {
           range.setStart(tn, i);
           range.setEnd(tn, i + 1);
-          const rect = [...range.getClientRects()].find(r => r.width > 0);
+          /* Det siste rektangelet: når et ord er delt, regner Chrome den tegnede
+             bindestreken med til tegnet etter bruddet, og da er det første
+             rektangelet bindestreken på linja over. */
+          const rect = [...range.getClientRects()].filter(r => r.width > 0).pop();
           const ch = tn.data[i];
           if (!rect) { if (seg) seg.text += ch; continue; }
           const lr = local(rect);
           if (!seg || Math.abs(lr.y - seg.y) > 2) {
+            /* Et langt ord delt over to linjer (fitLongWords) får bindestreken
+               nettleseren tegnet; den finnes ikke i teksten. */
+            if (seg && el.classList.contains('long-word') && /\S/.test(ch)) {
+              const prev = seg.text.replace(/\u00AD+$/, '');
+              if (/\S$/.test(prev)) seg.text = /-$/.test(prev) ? prev : prev + '-';
+            }
             seg = { text: '', x: lr.x, y: lr.y, h: lr.h, font, color: pcs.color };
             node.lines.push(seg);
           }
           seg.text += ch;
         }
       }
-      node.lines.forEach(l => { l.text = l.text.replace(/\s+$/, ''); });
+      node.lines.forEach(l => { l.text = l.text.replace(/\u00AD/g, '').replace(/\s+$/, ''); });
     }
     const check = el.querySelector('.mastery-check');
     if (check) node.check = local(check.getBoundingClientRect());
@@ -5635,10 +5644,19 @@ function layoutAndRender() {
 /* Et kort som bryter teksten over flere linjer, blir ellers like bredt som
    største bredde (LAYOUT.nodeWidth) selv om ingen linje fyller det, og får
    et tomt felt til høyre (Vidar, 2026-11-11). Den lengste linja måles, og
-   teksten får akkurat den bredden. */
+   teksten får akkurat den bredden.
+
+   Et ord som er bredere enn tekstkolonnen («Gjennomsnittsakselerasjon»),
+   hadde ikke noe sted å brytes og stakk ut av kolonnen. Målingen under tok
+   med det som stakk ut og låste teksten til den bredden, så haken ble
+   skjøvet ut av kortet (C4 i Fysikk 1, 2026-12-21). Slike ord deles nå
+   først (fitLongWords), og et kort med et delt ord krympes ikke: ordet
+   fyller uansett nesten hele bredden, og bindestreken nettleseren tegner
+   er ikke med i målingen, så en krympet tekst kunne brutt annerledes. */
 function shrinkWrapNode(el) {
   const text = el.querySelector('.node-text');
   if (!text || !text.offsetWidth) return;
+  if (fitLongWords(el, text)) return;
   const range = document.createRange();
   range.selectNodeContents(text);
   const rects = [...range.getClientRects()].filter(r => r.width > 0);
@@ -5648,8 +5666,73 @@ function shrinkWrapNode(el) {
   const scale = (text.getBoundingClientRect().width / text.offsetWidth) || 1;
   const left = Math.min(...rects.map(r => r.left));
   const right = Math.max(...rects.map(r => r.right));
+  /* Krympingen skal aldri gjøre teksten bredere enn plassen den har. */
+  const width = Math.min(Math.ceil((right - left) / scale + 1), text.clientWidth);
   text.style.flex = '0 0 auto';
-  text.style.width = Math.ceil((right - left) / scale + 1) + 'px';
+  text.style.width = width + 'px';
+}
+
+/* Deler ord som er bredere enn tekstkolonnen, og sier om det trengtes.
+   Først nettleserens egen orddeling for språket i <html lang> (.long-word i
+   tree.css). Har nettleseren ingen ordbok for språket (Chrome laster dem
+   ned etter hvert, og ikke alle nettlesere har alle språk), settes myke
+   bindestreker inn i de ordene som fortsatt er for brede, med minst tre
+   bokstaver på hver side, så ordet deles med bindestrek og ingen bokstav
+   blir stående alene. Bare kort som trenger det berøres; de andre beholder
+   hele ord. */
+const SOFT_HYPHEN = '\u00AD';
+
+/* Grov stavelsesdeling for reserveløsningen: foran en konsonant som står
+   foran en vokal (be-ve-ge), og mellom to konsonanter (gel-ses, lik-nin),
+   med minst tre tegn på hver side. Gir «be-ve-gel-ses-lik-nin-ge-ne» heller
+   enn et brudd der det tilfeldigvis var plass. Finner regelen ingen steder
+   (et ord uten kjente vokaler), kan ordet deles hvor som helst. */
+const VOWEL = /[aeiouyæøåäöüõœéèêëáàâãíìîïóòôúùûаеёиоуыэюяіїєүұәө]/i;
+function syllableBreaks(chars) {
+  const isLetter = c => /\p{L}/u.test(c);
+  const isVowel = c => VOWEL.test(c);
+  const at = new Set();
+  const all = new Set();
+  for (let j = 3; j <= chars.length - 3; j++) {
+    all.add(j);
+    const [a, b, c] = [chars[j - 1], chars[j], chars[j + 1]];
+    if (!isLetter(a) || !isLetter(b)) continue;
+    if (isVowel(a) && !isVowel(b) && isVowel(c)) at.add(j);
+    else if (!isVowel(a) && !isVowel(b)) at.add(j);
+  }
+  return at.size ? at : all;
+}
+function fitLongWords(el, text) {
+  const overflows = () => text.scrollWidth > text.clientWidth + 0.5;
+  if (!overflows()) return false;
+  el.classList.add('long-word');
+  if (!overflows()) return finish();
+  const scale = (text.getBoundingClientRect().width / text.offsetWidth) || 1;
+  const room = text.clientWidth * scale;
+  const range = document.createRange();
+  const walker = document.createTreeWalker(text, NodeFilter.SHOW_TEXT);
+  const textNodes = [];
+  for (let tn; (tn = walker.nextNode());) textNodes.push(tn);
+  textNodes.forEach(tn => {
+    const tooWide = [];
+    for (const m of tn.data.matchAll(/\S{7,}/g)) {
+      range.setStart(tn, m.index);
+      range.setEnd(tn, m.index + m[0].length);
+      if (range.getBoundingClientRect().width > room) tooWide.push(m);
+    }
+    for (let i = tooWide.length - 1; i >= 0; i--) {
+      const { index, 0: word } = tooWide[i];
+      const chars = [...word];
+      const breaks = syllableBreaks(chars);
+      const split = chars.map((c, j) => (breaks.has(j) ? SOFT_HYPHEN : '') + c).join('');
+      tn.data = tn.data.slice(0, index) + split + tn.data.slice(index + word.length);
+    }
+  });
+  return finish();
+  /* Til slutt: et ord som likevel ikke får plass, brytes heller enn å
+     stikke ut. Settes ikke før ordene er målt, for et brutt ord kan ikke
+     måles. */
+  function finish() { el.classList.add('words-fitted'); return true; }
 }
 
 /* Kompakt layout (forsøk fra 2026-11-11). Før sto kortene i faste rader
