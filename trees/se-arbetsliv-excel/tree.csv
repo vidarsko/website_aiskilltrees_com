@@ -1,0 +1,197 @@
+id,type,topic,name,description,depends_on,aids,instruction
+,config,,schemaVersion,3,,,
+,config,,topicOrder,"Celler och formler;Ordning i listan;Städa data;Räkna på jobbet;Fråga dina data;Datum och påminnelser;Färg, diagram och snygga knep;Kontrollera och dela;Bygg egna verktyg",,,
+,config,,title,Excel för administrativt arbete,,,
+,config,,description,"Upptäck vad Excel kan göra åt dig: från första formeln till listor som färgar sig själva, knappar som filtrerar och en egen översikt. För dig som arbetar administrativt och tycker att matematik är lite svårt. Du övar genom att bygga egna kalkylblad.",,,
+,config,,language,sv,,,
+,config,,learner,deltagaren,,,
+,config,,subjectFamily,mathematics,,,
+,config,,storageKey,se-arbetsliv-excel-completed,,,
+,config,,features.motivation,true,,,
+,config,,slots.courseName,Excel för administrativt arbete,,,
+,config,,slots.motivationSubject,Excel,,,
+,config,,slots.expressionFocus,"skriver in ett uträknat tal där det borde stå en formel, skriver procentsatser och andra fasta värden direkt i formeln i stället för i en egen cell, blandar text och tal i samma cell (till exempel ""250 kr""), glömmer att låsa en referens med $, eller litar på ett resultat utan att fråga sig om det är rimligt",,,
+,config,,slots.courseSpecifics,"This is an open course for people who work in administration. They need Excel in their job, have limited experience with it, and often find mathematics a little hard. Four things follow, and they hold everywhere.
+FIRST, the program is the desktop version of Excel for Microsoft 365 on Windows, in SWEDISH. Use the Swedish names of tabs, buttons and functions, and semicolon between arguments and comma as the decimal sign: =OM(B2>C2;""Över budget"";""OK""). Shortcuts differ from English Excel: bold is Ctrl+F and find is Ctrl+B. The names in the skill tree were checked against Microsoft's Swedish support pages, so use them as written there. If you are not sure what something is called in Swedish Excel, say so. If the participant cannot find a button, or sees another name, ask for a screenshot and go by what it shows. Never guess a menu path, a function name or a shortcut. Do not suggest Copilot, macros, VBA or Power Query.
+SECOND, the mathematics comes through the work. Start from a situation in an office (a sign-up list, purchases, room bookings, deadlines, a budget), estimate first, and use small, round numbers. Never remark that something is easy or basic.
+THIRD, help the participant see possibilities. Ask early what they do in their job, use it in the examples, and point out where Excel could take over something they do by hand. Let the stylish things be fun.
+FOURTH, only made-up data. Tell the participant not to upload or paste files from work, or information about real people. Make up the data they need, as a small table they can copy straight into Excel.",,,
+,config,,decompositionVersion,2.15.2,,,
+,config,,author,Vidar Skogvoll,,,
+,config,,authorUrl,https://skogvoll.com,,,
+,config,,license,CC BY 4.0,,,
+,config,,subtitle,Öppen kurs för administrativt anställda,,,
+,config,,curriculum,"Excel för Microsoft 365 på svenska, Windows (december 2026)",,,
+,config,,country,SE,,,
+,config,,institution,arbetsliv,,,
+,config,,subjectArea,informatics,,,
+,config,,keywords,Excel; kalkylblad; kalkylprogram; kalkylark; Microsoft 365; Office; administration; administratör; kontor; formler; villkorsstyrd formatering; pivottabell; XLETAUPP; SUMMA.OMF; Snabbfyllning; kortkommandon; snabbkommandon; listruta; kryssruta; utsnitt; diagram; budget; procent; regneark; spreadsheet,,,
+,config,,updated,2026-12-22,,,
+,prompt,node,features,,,,"Once, in your second or third message and in one sentence, mention features you actually have, for example that the participant can send a screenshot of Excel, or upload the Excel file they are working on, so that you can look at it together. Do not offer to make the file for them: they learn by building it themselves."
+,prompt,node,leadIn,,,,"When explaining, do not open with a general definition. Start with a small situation at work and a few numbers or rows, and let the rule or term come as the conclusion: ""You have 40 receipts, and the boss asks what the travel costs were. You could tick them off one by one, or let Excel pick them out."""
+,prompt,node,extra,,,,"Work in Excel, not only in the chat. On a skill, give the participant a small made-up table to copy into Excel (3–8 rows, columns separated by tabs, in a code block), let them do the task there, and ask them to upload the file or a screenshot, or to paste the formula they used. Judge what they did, not only the number they got.
+When you name a button, give the whole path once: tab, then button. When there is a faster way, such as a shortcut, show it after the participant has done it once the ordinary way.
+If you open an uploaded file, look at the formulas and not just the values. If you cannot open it or cannot see something in it, say so and ask for a screenshot; never pretend to have seen it."
+,prompt,exam,task,,,,"Make a test with exactly {taskCount} task(s). Pick a representative selection that covers as many of the learning goals as possible, and number the tasks. The test is PRACTICAL: the participant builds something in Excel and uploads it to you.
+- Every task on a [skill] goal is solved in Excel, on a sheet of its own named ""Uppgift 1"", ""Uppgift 2"" and so on. All sheets can be in the same workbook, so the participant uploads one file.
+- If no goal in the test is a [skill], still let ONE task include a very small sheet, made in a minute, where the participant shows a concept in practice, for instance a cell with a formula and a cell with a typed-in number, and says which is which.
+- Word each task as a small situation at work and say what the finished sheet should be able to do. Do not say which function or button to use, unless the goal itself is about that one.
+- Give the data in the task: a small made-up table (3–8 rows, columns separated by tabs, in a code block) to copy into Excel. Never ask for data from the participant's own workplace."
+,prompt,exam,difficultyEasy,,,,"The test must be very easy. A participant who has only just met these goals should finish each task in a couple of minutes and leave thinking ""I can do this"". One learning goal and one single step per task: one formula, one button or one small change to a table of 3–5 rows. Use the smallest, friendliest numbers, for instance 10 % of 200. Keep the wording to a few short sentences. No traps, exceptions or combined goals. Building a small sheet is part of the task also when the test is easy. If you wonder whether a task is easy enough, make it easier."
+,prompt,exam,formatOpen,,,,"Make every task open: on a [skill] goal the participant builds a sheet, and on a [concept] or [fact] goal they answer in their own words, in the chat or on the sheet. The key says what a full answer contains."
+,prompt,exam,formatMixed,,,,"Let the learning goals decide the form: a [skill] goal is a task to build in Excel, and a [concept] or [fact] goal is a short question answered in the chat, open or multiple choice, apart from the one small sheet described in `task`. In multiple-choice questions, spread the correct answers across the option positions, so that no letter is right more often than the others."
+,prompt,exam,conceptMix,,,,"Each learning goal is marked [skill], [concept] or [fact]. Test [skill] goals with tasks solved in Excel. NEVER turn a [concept] goal into a task that trains the matching skill; test it with a short question instead: explain it in their own words, judge whether something is an instance, or identify it among alternatives. Keep any calculation in a [concept] task minimal."
+,prompt,exam,extra,,,,"How to receive and assess the Excel file:
+- When you give the tasks, tell the participant to save the workbook and upload it here, and that a screenshot works if uploading does not.
+- Open the file and look at the FORMULAS, not only the values. A typed-in result where the task calls for a formula does not count, even when the number is right. Say so kindly and let them try again. Any formula or method that does the job counts, also one you did not expect.
+- Check that it still works when something changes: what would happen if a number in the data were changed, or a row were added?
+- Things like conditional formatting, check boxes, slicers, sparklines, charts and pivot tables may be invisible to you in the file. If you cannot see them, ask for a screenshot. Never say that something is missing, or right, when you have not seen it.
+- A shortcut leaves no trace in the file. If a goal is about HOW something is done, ask the participant to tell you in one sentence how they did it, and accept that answer.
+- If you cannot open files at all, ask for a screenshot of the sheet, and one more after they have chosen Formler > Visa formler.
+- Comment on one thing that is well done, and give at most one tip for making it smarter, for each sheet.
+- If you hold a code for the participant, a task counts only when you have seen their sheet, or a screenshot of it, and it does what the task asked. Questions answered in the chat count as answered."
+cell,concept,Celler och formler,Cell och cellområde,"Cell: en ruta i kalkylbladet, med en adress av kolumn och rad, till exempel B3.
+Cellområde: flera celler tillsammans, skrivet från första till sista cellen, till exempel B2:B10.",,,
+formel,concept,Celler och formler,Formel och funktion,"Formel: en uträkning i en cell. Den börjar med = och räknar om sig själv när cellerna den använder ändras.
+Funktion: en färdig uträkning med ett namn, till exempel SUMMA. Det den behöver står i parentes, med semikolon emellan.",cell,,
+rakna-med-celler,skill,Celler och formler,Räkna med celler i en formel,"skriva en formel med +, -, * eller / som pekar på celler i stället för att skriva in talen, till exempel =B2*C2, och visa att svaret ändras när ett tal ändras.",formel,,
+summera,skill,Celler och formler,Summera med ett enda kommando,"summera en kolumn med SUMMA, både genom att skriva formeln och med kortkommandot Alt+= (Alt och likhetstecken).",formel,,
+fyll-nedat,skill,Celler och formler,Fylla en formel nedåt,"kopiera en formel till raderna under genom att dra i fyllningshandtaget (den lilla fyrkanten i cellens nedre högra hörn) eller med Ctrl+D, och förklara varför formeln på rad 5 använder talen på rad 5.",rakna-med-celler,,
+relativ-absolut,concept,Celler och formler,Relativ och absolut referens,"Relativ referens: en adress som flyttar med när formeln kopieras, till exempel B2.
+Absolut referens: en adress som är låst med $ och pekar på samma cell var formeln än hamnar, till exempel $F$1.",fyll-nedat,,
+las-referens,skill,Celler och formler,Låsa en cell med F4,"lägga ett värde som gäller alla rader i en egen cell, till exempel ett pris per person, låsa cellen i formeln med F4 och fylla formeln nedåt.",relativ-absolut,,
+talformat,concept,Celler och formler,Värde och visning,"Cellens värde: det som faktiskt är sparat i cellen och som Excel räknar med.
+Talformat: hur värdet visas, till exempel som kronor, procent eller datum. Formatet ändrar inte värdet.",rakna-med-celler,,"Excel visas i svensk version, så värdet 0,25 visas som 25 % med procentformat. Dialogrutan Formatera celler öppnas med Ctrl+1."
+snabb-vardag,fact,Celler och formler,Kortkommandon för varje dag,"kopiera: Ctrl+C
+klistra in: Ctrl+V
+ångra: Ctrl+Z
+göra om: Ctrl+Y
+spara: Ctrl+S
+söka: Ctrl+B
+fet stil: Ctrl+F
+öppna Formatera celler: Ctrl+1
+skriva dagens datum: Ctrl+; (semikolon)
+ny rad i samma cell: Alt+Retur",rakna-med-celler;talformat,,"This list is for the Swedish keyboard and Swedish Excel, where Ctrl+F is bold and Ctrl+B is find. Correct against the list even if it differs from what you know from English Excel."
+snabb-flytta,fact,Celler och formler,Kortkommandon för att flytta och markera,"till slutet av dataområdet: Ctrl+piltangent
+markera till slutet av dataområdet: Ctrl+Skift+piltangent
+till början av bladet: Ctrl+Home
+markera hela kolumnen: Ctrl+Blanksteg
+markera hela raden: Skift+Blanksteg
+till nästa blad: Ctrl+Page Down
+till föregående blad: Ctrl+Page Up",lista;summera,,
+lista,concept,Ordning i listan,En bra lista,"Post: en rad i listan, som handlar om en enda sak, till exempel ett inköp eller en anmälan.
+Fält: en kolumn i listan, med en enda sorts uppgift, till exempel datum eller belopp.
+Rubrikrad: den översta raden, som ger varje fält ett eget namn.",cell,,
+gor-om-lista,skill,Ordning i listan,Göra om en rörig lista,"göra om en rörig lista (tomma rader, flera uppgifter i samma cell, delsummor mitt i) till en lista med en rubrikrad, en post per rad och en sorts uppgift per kolumn.",lista,,
+tabell,skill,Ordning i listan,Göra om en lista till en tabell,"göra om en lista till en Excel-tabell med Ctrl+T (eller Ctrl+L), lägga till en rad och visa vad tabellen gör av sig själv: formler och färger följer med.",lista;fyll-nedat,,"A calculated column in a table fills itself, and a row typed directly below the table becomes part of it. A formula in a table may show column names in square brackets, such as [@Antal]; that is a normal cell reference with a readable name."
+sortera-filtrera,skill,Ordning i listan,Sortera och filtrera,"sortera en lista efter en eller två kolumner och filtrera fram bara de rader som behövs, med knapparna i gruppen Sortera och filtrera på fliken Data.",lista,,
+las-rubrik,skill,Ordning i listan,Hålla rubrikerna kvar på skärmen,"låsa rubrikraden så att den syns när man bläddrar nedåt, med Visa > Lås fönsterrutor.",lista,,"To freeze both rows and columns, the participant selects the cell below the rows and to the right of the columns that should stay visible."
+listruta,skill,Ordning i listan,Göra en listruta,"göra en listruta i en kolumn, så att man väljer till exempel Ny, Pågår eller Klar i stället för att skriva, med Data > Dataverifiering och valet Lista, och förklara varför det ger bättre data.",lista,,"The items are typed in the box ""Källa"", or the box points to a range with the items, which always works. When typed, they are normally separated by semicolon with Swedish Windows settings, though Microsoft's page says comma: if all the items end up as one, try the other sign."
+utsnitt,skill,Ordning i listan,Filtrera med knappar (utsnitt),"lägga till ett utsnitt till en tabell med Infoga > Utsnitt, så att vem som helst kan filtrera listan genom att klicka på knappar, och rensa filtret igen.",tabell;sortera-filtrera,,
+snabbfyllning,skill,Städa data,Låta Excel gissa mönstret (Snabbfyllning),"skriva ett eller två exempel bredvid en kolumn och låta Excel fylla i resten med Ctrl+E, till exempel dela namn, plocka ut initialer eller bygga e-postadresser, och kontrollera att gissningen blev rätt.",lista,,"The result of Snabbfyllning is fixed text, not formulas: it does not update when the source changes. Let the participant discover this. Use made-up names."
+dubbletter,skill,Städa data,Hitta och ta bort dubbletter,"markera dubbletter med villkorsstyrd formatering, bedöma om de verkligen är dubbletter och ta bort dem med Data > Ta bort dubbletter, på en kopia av listan.",lista,,"Ta bort dubbletter deletes the rows permanently, so the participant looks first and works on a copy."
+stada-text,skill,Städa data,Städa text med formler,ta bort onödiga blanksteg med RENSA och ge namn stor begynnelsebokstav med INITIAL.,fyll-nedat,,
+dela-text,skill,Städa data,Dela text med en formel,"plocka ut det som står före eller efter ett tecken med TEXTFÖRE och TEXTEFTER, till exempel det som står efter @ i en e-postadress, och säga när det är bättre än Snabbfyllning.",snabbfyllning;fyll-nedat,,"Unlike Snabbfyllning, a formula updates when the source changes. Example: =TEXTEFTER(A2;""@"")."
+tal-som-text,skill,Städa data,Rätta tal som är sparade som text,upptäcka att ett tal är sparat som text (det räknas inte med i summan och har ofta en grön triangel i hörnet) och göra om det till ett tal med Konvertera till tal.,summera;talformat,,
+klistra-varden,skill,Städa data,Klistra in på smartare sätt,"klistra in bara värdena i stället för formlerna, och vända rader till kolumner med Transponera, med Ctrl+Alt+V (Klistra in special).",formel,,
+hitta-tidstjuvar,skill,Städa data,Hitta tidstjuvar i jobbet,"beskriva en uppgift som görs för hand i ett kalkylblad, peka ut det som upprepas och föreslå vilket verktyg i Excel som kan ta över.",snabbfyllning;listruta;summera,,"This goal is a conversation, not a file. The participant describes, in general terms and without names or real data, something they or a colleague do by hand. Help them see what repeats. In a test, describe two or three made-up routines and ask what Excel could take over; the answer can be written in the chat or on a sheet."
+procent,concept,Räkna på jobbet,Procent som andel,"Andel: en del jämförd med det hela, delen delad med det hela.
+Procent: en andel räknad i hundradelar, så 25 % är 25 av 100 och samma sak som 0,25.",rakna-med-celler,,
+rakna-andel,skill,Räkna på jobbet,Räkna ut hur stor andel något är,"räkna ut hur stor del varje rad är av totalen, låsa totalen med $ och visa svaret i procent utan att multiplicera med 100.",procent;las-referens;talformat,,
+forandring,skill,Räkna på jobbet,Räkna ut förändring i procent,"räkna ut förändringen från ett gammalt till ett nytt värde i procent, med skillnaden delad med det gamla värdet, och säga i ord vad svaret betyder.",procent;talformat,,"Let the participant estimate first. From 200 to 250 is +25 %, but back from 250 to 200 is −20 %; that surprise is worth meeting."
+budget-utfall,skill,Räkna på jobbet,Jämföra budget och utfall,"ställa upp budget, utfall och skillnad för några poster, visa skillnaden både i kronor och i procent av budgeten, och förklara vad ett minustecken betyder i den egna uppställningen.",forandring;summera,,
+moms,skill,Räkna på jobbet,Räkna med och utan moms,"räkna ut priset med moms från priset utan, och tvärtom, när momssatsen står i en egen låst cell.",procent;las-referens,,"Give the VAT rate in the task; do not rely on your own knowledge of current rates. The usual mistake is to subtract 25 % from the price including VAT: with 25 % VAT, divide by 1,25. Show it with 100 kr and 125 kr."
+medel-median,concept,Räkna på jobbet,Medelvärde och median,"Medelvärde: summan delad med antalet; ett enda mycket stort tal kan dra upp det.
+Median: det mittersta värdet när talen står i ordning; det påverkas knappt av ett enstaka mycket stort tal.",summera,,
+valj-medel-median,skill,Räkna på jobbet,Välja mellan medelvärde och median,"räkna ut MEDEL och MEDIAN för samma tal, till exempel handläggningstider, och säga vilket som bäst beskriver det vanliga.",medel-median,,
+avrunda,skill,Räkna på jobbet,Avrunda på riktigt eller bara på skärmen,"avrunda med AVRUNDA, visa färre decimaler med talformat, och förklara varför en summa kan se fel ut när talen bara visas avrundade.",talformat;summera,,
+malsokning,skill,Räkna på jobbet,Räkna baklänges med Målsökning,"låta Excel hitta det värde som ger ett önskat resultat, till exempel hur många som kan bjudas in för 20 000 kr, med Data > Konsekvensanalys > Målsökning.",rakna-med-celler,,"In the dialog box: ""Ange cell"" is the cell with the formula, ""Till värde"" is the wanted result, and the last box is the cell Excel may change. That cell must hold a number, not a formula."
+villkor,concept,Fråga dina data,Villkor: sant eller falskt,"Villkor: ett påstående om en cell som Excel svarar SANT eller FALSKT på, till exempel C2>1000 eller D2=""Klar"". Text i ett villkor står inom citattecken.",formel,,
+om,skill,Fråga dina data,Låta Excel välja med OM,"skriva en OM-formel som ger ett av två svar, till exempel =OM(C2>B2;""Över budget"";""OK""), och läsa den högt som en vanlig mening.",villkor;fyll-nedat,,
+antal-om,skill,Fråga dina data,Räkna rader som uppfyller ett villkor,"räkna hur många rader som har ett visst värde med ANTAL.OM, till exempel hur många ärenden som är Klar.",villkor;lista,,"Form: =ANTAL.OM(område;villkor), for example =ANTAL.OM(D2:D20;""Klar"")."
+summa-omf,skill,Fråga dina data,Summera bara det du frågar efter,"summera belopp som uppfyller ett eller flera villkor med SUMMA.OMF, till exempel inköpen för en viss avdelning i en viss kategori.",antal-om;summera;las-referens,,"Form: =SUMMA.OMF(summaområde;villkorsområde1;villkor1;…). The range to add up comes FIRST. Let the criterion point to a cell, so the same formula can be filled down a list of departments."
+xletaupp,skill,Fråga dina data,Hämta uppgifter från en annan lista,"hämta en uppgift från en annan lista med XLETAUPP, till exempel priset för ett artikelnummer, och ge ett vänligt svar när inget hittas.",las-referens;lista,,"Form: =XLETAUPP(det jag söker;kolumnen där det finns;kolumnen jag vill ha svar från;""Hittas inte""). A good picture: looking up a name in a phone book and reading the number beside it."
+levande-lista,skill,Fråga dina data,Göra en lista som uppdaterar sig själv,"hämta alla rader som uppfyller ett villkor med FILTER, eller alla olika värden med UNIK, och visa att resultatet ändras när källan ändras.",villkor;tabell,,"Examples: =FILTER(A2:D20;D2:D20=""Ny"";""Inga"") and =UNIK(B2:B20). The formula is written in ONE cell and the result spreads into the cells below, which must be empty. Microsoft's Swedish function list calls these FILTRERA and UNIQUE, while the function pages use FILTER and UNIK in Swedish formulas; if Excel answers #NAMN?, let the participant type =FI or =UNI and pick the name Excel suggests."
+pivot-begrepp,concept,Fråga dina data,Pivottabell,"Pivottabell: en sammanfattning som Excel gör av en lång lista, där du väljer vad raderna ska grupperas efter och vad som ska summeras eller räknas. Listan själv ändras inte.",lista;summera,,
+pivot,skill,Fråga dina data,Sammanfatta en lista på en minut,"göra en pivottabell med Infoga > Pivottabell, dra fält till Rader och Värden, till exempel kostnad per avdelning, och byta fält för att svara på en ny fråga.",pivot-begrepp,,A pivot table does not update by itself when the list changes: right-click it and choose Uppdatera.
+datum-tal,concept,Datum och påminnelser,Datum är tal,"Datum i Excel: ett löpande dagnummer som visas som ett datum. Därför går det att räkna med datum, och skillnaden mellan två datum är ett antal dagar.",talformat;rakna-med-celler,,A nice experiment: type a date and change its format to Allmänt.
+dagar-kvar,skill,Datum och påminnelser,Räkna dagar till en deadline,"räkna ut hur många dagar det är kvar till ett datum med IDAG(), och förklara vad ett negativt svar betyder.",datum-tal,,"Example: =C2-IDAG(). If the answer looks like a date, the cell has a date format and needs Allmänt or Tal. The value changes every day, so check the formula and not today's number."
+arbetsdagar,skill,Datum och påminnelser,Räkna arbetsdagar,räkna arbetsdagar mellan två datum med NETTOARBETSDAGAR och ta hänsyn till en egen lista med helgdagar.,dagar-kvar;las-referens,,"Form: =NETTOARBETSDAGAR(startdatum;stoppdatum;lediga). Both the start and the end date are counted. Excel does not know Swedish public holidays, so they go in a list of their own; give the dates in the task."
+veckonummer,skill,Datum och påminnelser,Visa veckonummer,visa rätt svenskt veckonummer för ett datum med ISOVECKONR.,datum-tal,,Sweden uses ISO weeks. There is also an older week function that can give another number in January.
+flytta-manader,skill,Datum och påminnelser,Flytta ett datum ett antal månader,"räkna ut ett datum ett antal månader framåt eller bakåt med EDATUM, till exempel när ett avtal ska sägas upp eller nästa uppföljning ska ske.",datum-tal,,Example: =EDATUM(A2;6) and =EDATUM(A2;-3). The answer may be shown as a number until the cell has a date format.
+villkor-farg,skill,"Färg, diagram och snygga knep",Låta cellerna färga sig själva,"använda villkorsstyrd formatering (fliken Start) så att höga, låga eller viktiga värden syns direkt, med en färgregel, datastaplar, färgskalor eller ikoner, och välja det som gör listan lättare att läsa.",lista,,Everything is under Start > Villkorsstyrd formatering. Let the participant try several and take away what only looks busy. Colour should never be the only signal in a sheet others will read.
+farga-rad,skill,"Färg, diagram och snygga knep",Färga hela raden med en egen regel,"skriva en egen regel med en formel i villkorsstyrd formatering, så att hela raden byter färg när till exempel status är Klar eller datumet har passerat.",villkor-farg;villkor;relativ-absolut,,"Start > Villkorsstyrd formatering > Ny regel, and the rule type that uses a formula. Select all the rows first, for example A2:E20, and write the formula for the FIRST row with only the column locked: =$D2=""Klar"". For a passed date: =OCH($C2<>"""";$C2<IDAG())."
+kryssrutor,skill,"Färg, diagram och snygga knep",Göra kryssrutor som räknar sig själva,lägga in kryssrutor med Infoga > Kryssruta och räkna hur många som är ikryssade med ANTAL.OM.,antal-om,,"A ticked box is the value SANT and an empty one FALSKT, so =ANTAL.OM(B2:B10;SANT) counts them. The space bar ticks a selected box. This is the check box that lives inside the cell, not the older form control."
+miniatyr,skill,"Färg, diagram och snygga knep",Göra små diagram inuti cellerna,"lägga ett miniatyrdiagram i en cell bredvid en rad med tal, med gruppen Miniatyrdiagram på fliken Infoga, och framhäva det högsta värdet.",lista,,"Microsoft's Swedish page calls the first type ""Rad"", while the button may say ""Linje"". Say that it is the first of the three buttons in the group."
+valj-diagram,concept,"Färg, diagram och snygga knep",Rätt diagram till rätt fråga,"Stapeldiagram: jämför olika saker med varandra, till exempel kostnad per avdelning.
+Linjediagram: visar hur något ändras över tid, till exempel besök per månad.
+Cirkeldiagram: visar några få delar av en helhet, och blir svårläst med många delar.",procent,,
+diagram,skill,"Färg, diagram och snygga knep",Göra ett diagram som säger något,"göra ett diagram av en liten tabell med Alt+F1 eller Infoga > Rekommenderade diagram, välja rätt typ och skriva en rubrik som säger vad diagrammet visar.",valj-diagram;lista,,"A good title is the message (""Resorna kostar mest""), not the topic (""Kostnader"")."
+karta,skill,"Färg, diagram och snygga knep",Visa tal på en karta,"göra ett kartdiagram av en liten tabell med län eller länder och ett tal för varje, och säga när en karta är bättre än staplar.",diagram,,"Path: Infoga > Kartor > Fylld karta. It needs an internet connection, because Excel sends the place names to Microsoft's map service. Writing the country in a column of its own helps Excel find the right places."
+oversatt,skill,"Färg, diagram och snygga knep",Översätta en kolumn med en formel,"översätta korta texter i en kolumn med ÖVERSÄTT, till exempel rubriker från svenska till engelska, och kontrollera översättningen innan den används.",fyll-nedat,,"Example: =ÖVERSÄTT(A2;""sv"";""en""). The text is sent to Microsoft's translation service, so it must not hold personal or confidential information. The function belongs to Microsoft 365 and needs an internet connection."
+pivotdiagram,skill,"Färg, diagram och snygga knep",Göra ett diagram man kan klicka i,"göra ett pivotdiagram och koppla ett utsnitt till det, så att diagrammet ändras när man klickar på en knapp.",pivot;diagram;utsnitt,,"With the chart or the pivot table selected, the slicer is added from the tab for the pivot table or from Infoga > Utsnitt."
+felvarden,fact,Kontrollera och dela,Vad felmeddelandena betyder,"#####: kolumnen är för smal, eller datumet är negativt
+#DIVISION/0!: formeln delar med noll eller med en tom cell
+#NAMN?: Excel känner inte igen ett namn, ofta en felstavad funktion
+#REFERENS!: en cell som formeln använde är borttagen
+#VÄRDEFEL!: fel sorts innehåll, till exempel text där det ska vara ett tal
+#SAKNAS!: det som söks finns inte",formel,,
+rimlighet,skill,Kontrollera och dela,Bedöma om svaret är rimligt,"göra ett snabbt överslag med runda tal innan formeln skrivs, jämföra med svaret i Excel och hitta felet när de inte stämmer överens.",summera;rakna-med-celler,,"Give a small sheet with one plausible-looking error, such as a sum that misses the last row or a number that is ten times too large."
+hitta-fel,skill,Kontrollera och dela,Hitta felet i någon annans kalkylblad,"ta reda på hur ett kalkylblad räknar med Formler > Visa formler och Spåra överordnade, och hitta en formel som är fel eller ett tal som är inskrivet för hand.",felvarden;rimlighet;relativ-absolut,,
+kontrollsumma,skill,Kontrollera och dela,Bygga in en egen kontroll,"lägga in en kontrollcell som räknar samma sak på två sätt och skriver OK eller Kontrollera, till exempel att delarna blir lika med totalen.",om;summa-omf,,"Comparing decimals for exact equality can fail; round the difference first: =OM(AVRUNDA(B10-SUMMA(E2:E5);2)=0;""OK"";""Kontrollera"")."
+skriv-ut,skill,Kontrollera och dela,Skriva ut så att det går att läsa,"få plats med alla kolumner på en sidas bredd och upprepa rubrikraden på varje sida, med Anpassa (Bredd: 1 sida) och Utskriftsrubriker på fliken Sidlayout.",lista,,
+skydda,skill,Kontrollera och dela,Skydda formlerna när andra ska fylla i,"låsa upp cellerna där andra ska skriva, skydda resten med Granska > Skydda blad, och förklara varför det hindrar misstag men inte är ett säkerhetsskydd.",listruta;formel,,"All cells are locked from the start, but the lock works only once the sheet is protected. So the input cells are unlocked FIRST: Ctrl+1, the tab Skydd, and clear Låst."
+checklista,skill,Bygg egna verktyg,Bygga en levande checklista,"bygga en checklista för till exempel ett evenemang eller en nyanställd, med kryssrutor, dagar kvar, rader som ändrar utseende när de är klara och en räknare som visar hur många procent som är gjort.",kryssrutor;farga-rad;dagar-kvar;rakna-andel,,
+budgetblad,skill,Bygg egna verktyg,Bygga ett budgetblad som varnar,"bygga ett budgetblad där inköpen läggs in i en lista, summorna per kategori räknas ut av sig själva och kategorier som går över budget syns direkt.",budget-utfall;summa-omf;villkor-farg;listruta;om,,
+oversikt,skill,Bygg egna verktyg,Bygga en översikt med knappar,"bygga en översikt på ett eget blad med ett par viktiga tal, minst ett diagram och utsnitt att klicka på, och förklara vilken fråga varje del svarar på.",pivotdiagram;summa-omf,,
+eget-verktyg,skill,Bygg egna verktyg,Göra om en egen rutin till ett Excel-verktyg,"välja en rutin som upprepas i jobbet, bygga ett kalkylblad med påhittade data som gör den snabbare, testa det med nya rader och skriva en kort instruktion till en kollega.",hitta-tidstjuvar;checklista;budgetblad;kontrollsumma,,"The last goal of the course. The participant chooses the routine; you ask what goes in, what should come out and what repeats. Any combination of tools from the tree is fine. The data must be made up. In a test, let the participant choose the routine, and judge whether the sheet works when a new row is added and whether the instruction can be followed."
+,resource,Microsoft Support,Översikt över formler i Excel,https://support.microsoft.com/sv-se/excel/overview-of-formulas-in-excel,formel,,
+,resource,Microsoft Support,Funktionen SUMMA,https://support.microsoft.com/sv-se/excel/functions/sum-function,summera,,
+,resource,Microsoft Support,Fylla i en formel nedåt i angränsande celler,https://support.microsoft.com/sv-se/excel/fill-a-formula-down-into-adjacent-cells,fyll-nedat,,
+,resource,Microsoft Support,"Växla mellan relativa, absoluta och blandade referenser",https://support.microsoft.com/sv-se/excel/switch-between-relative-absolute-and-mixed-references,relativ-absolut,,
+,resource,Microsoft Support,Kortkommandon i Excel,https://support.microsoft.com/sv-se/accessibility/excel/keyboard-shortcuts-in-excel,snabb-vardag;snabb-flytta,,
+,resource,Microsoft Support,Skapa och formatera tabeller,https://support.microsoft.com/sv-se/excel/get-started/create-and-format-tables,tabell,,
+,resource,Microsoft Support,Sortera data i ett område eller en tabell i Excel,https://support.microsoft.com/sv-se/excel/sort-data-in-a-range-or-table-in-excel,sortera-filtrera,,
+,resource,Microsoft Support,Låsa rader och kolumner genom att låsa fönsterrutor,https://support.microsoft.com/sv-se/excel/get-started/freeze-panes-to-lock-rows-and-columns,las-rubrik,,
+,resource,Microsoft Support,Skapa en listruta,https://support.microsoft.com/sv-se/excel/create-a-drop-down-list,listruta,,
+,resource,Microsoft Support,Använda dataverifiering i celler,https://support.microsoft.com/sv-se/excel/get-started/apply-data-validation-to-cells,listruta,,
+,resource,Microsoft Support,Använda utsnitt för att filtrera data,https://support.microsoft.com/sv-se/excel/get-started/use-slicers-to-filter-data,utsnitt;pivotdiagram,,
+,resource,Microsoft Support,Använda Snabbfyllning i Excel,https://support.microsoft.com/sv-se/excel/using-flash-fill-in-excel,snabbfyllning,,
+,resource,Microsoft Support,Hitta och ta bort dubbletter,https://support.microsoft.com/sv-se/excel/find-and-remove-duplicates,dubbletter,,
+,resource,Microsoft Support,Funktionen RENSA,https://support.microsoft.com/sv-se/excel/functions/trim-function,stada-text,,
+,resource,Microsoft Support,Funktionen INITIAL,https://support.microsoft.com/sv-se/excel/functions/proper-function,stada-text,,
+,resource,Microsoft Support,Funktionen TEXTFÖRE,https://support.microsoft.com/sv-se/excel/functions/textbefore-function,dela-text,,
+,resource,Microsoft Support,Funktionen TEXTEFTER,https://support.microsoft.com/sv-se/excel/functions/textafter-function,dela-text,,
+,resource,Microsoft Support,Konvertera tal som är sparade som text till tal i Excel,https://support.microsoft.com/sv-se/excel/convert-numbers-stored-as-text-to-numbers-in-excel,tal-som-text,,
+,resource,Microsoft Support,Inklistringsalternativ,https://support.microsoft.com/sv-se/excel/paste-options,klistra-varden,,
+,resource,Microsoft Support,Beräkna procent,https://support.microsoft.com/sv-se/excel/calculate-percentages,forandring,,
+,resource,Microsoft Support,Funktionen MEDEL,https://support.microsoft.com/sv-se/excel/functions/average-function,valj-medel-median,,
+,resource,Microsoft Support,Funktionen MEDIAN,https://support.microsoft.com/sv-se/excel/functions/median-function,valj-medel-median,,
+,resource,Microsoft Support,Funktionen AVRUNDA,https://support.microsoft.com/sv-se/excel/functions/round-function,avrunda,,
+,resource,Microsoft Support,Använd Målsökning för att visa ett önskat resultat genom att justera ett indatavärde,https://support.microsoft.com/sv-se/excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value,malsokning,,
+,resource,Microsoft Support,Funktionen OM,https://support.microsoft.com/sv-se/excel/functions/if-function,om,,
+,resource,Microsoft Support,Funktionen ANTAL.OMF,https://support.microsoft.com/sv-se/excel/functions/countifs-function,antal-om,,
+,resource,Microsoft Support,Funktionen SUMMA.OMF,https://support.microsoft.com/sv-se/excel/functions/sumifs-function,summa-omf,,
+,resource,Microsoft Support,Funktionen XLETAUPP,https://support.microsoft.com/sv-se/excel/functions/xlookup-function,xletaupp,,
+,resource,Microsoft Support,Funktionen FILTER,https://support.microsoft.com/sv-se/excel/functions/filter-function,levande-lista,,
+,resource,Microsoft Support,Funktionen UNIK,https://support.microsoft.com/sv-se/excel/functions/unique-function,levande-lista,,
+,resource,Microsoft Support,Skapa en pivottabell för att analysera kalkylbladsdata,https://support.microsoft.com/sv-se/excel/get-started/create-a-pivottable-to-analyze-worksheet-data,pivot,,
+,resource,Microsoft Support,Funktionen IDAG,https://support.microsoft.com/sv-se/excel/functions/today-function,dagar-kvar,,
+,resource,Microsoft Support,Funktionen NETTOARBETSDAGAR,https://support.microsoft.com/sv-se/excel/functions/networkdays-function,arbetsdagar,,
+,resource,Microsoft Support,Funktionen ISOVECKONR,https://support.microsoft.com/sv-se/excel/functions/isoweeknum-function,veckonummer,,
+,resource,Microsoft Support,Funktionen EDATUM,https://support.microsoft.com/sv-se/excel/functions/edate-function,flytta-manader,,
+,resource,Microsoft Support,Använda villkorsstyrd formatering för att markera information i Excel,https://support.microsoft.com/sv-se/excel/use-conditional-formatting-to-highlight-information-in-excel,villkor-farg;farga-rad,,
+,resource,Microsoft Support,"Använda datastaplar, färgskalor och ikonuppsättningar för att markera data",https://support.microsoft.com/sv-se/excel/use-data-bars-color-scales-and-icon-sets-to-highlight-data,villkor-farg,,
+,resource,Microsoft Support,Använda kryssrutor i Excel,https://support.microsoft.com/sv-se/excel/using-check-boxes-in-excel,kryssrutor,,
+,resource,Microsoft Support,Analysera trender i data med hjälp av miniatyrdiagram,https://support.microsoft.com/sv-se/excel/analyze-trends-in-data-using-sparklines,miniatyr,,
+,resource,Microsoft Support,Skapa ett diagram från början till slut,https://support.microsoft.com/sv-se/excel/create-a-chart-from-start-to-finish,diagram,,
+,resource,Microsoft Support,Skapa ett kartdiagram i Excel,https://support.microsoft.com/sv-se/excel/create-a-map-chart-in-excel,karta,,
+,resource,Microsoft Support,Funktionen ÖVERSÄTT,https://support.microsoft.com/sv-se/excel/translate-function,oversatt,,
+,resource,Microsoft Support,Skapa en pivottabell,https://support.microsoft.com/sv-se/excel/create-a-pivotchart,pivotdiagram,,
+,resource,Microsoft Support,Upptäck formelfel i Excel,https://support.microsoft.com/sv-se/excel/detect-formula-errors-in-excel,felvarden,,
+,resource,Microsoft Support,Visa eller dölja formler,https://support.microsoft.com/sv-se/excel/display-or-hide-formulas,hitta-fel,,
+,resource,Microsoft Support,Visa relationerna mellan formler och celler,https://support.microsoft.com/sv-se/excel/display-the-relationships-between-formulas-and-cells,hitta-fel,,
+,resource,Microsoft Support,Skala ett kalkylblad,https://support.microsoft.com/sv-se/excel/scale-a-worksheet,skriv-ut,,
+,resource,Microsoft Support,Skriva ut översta raden på varje sida,https://support.microsoft.com/sv-se/excel/print-the-top-row-on-every-page,skriv-ut,,
+,resource,Microsoft Support,Skydda ett kalkylblad,https://support.microsoft.com/sv-se/excel/protect-a-worksheet,skydda,,
+,resource,Microsoft Support,Låsa eller låsa upp särskilda områden i ett skyddat kalkylblad,https://support.microsoft.com/sv-se/excel/lock-or-unlock-specific-areas-of-a-protected-worksheet,skydda,,
