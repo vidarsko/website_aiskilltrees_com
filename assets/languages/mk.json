@@ -345,7 +345,7 @@
         "hard": "Тешко"
       },
       "difficultyHints": {
-        "easy": "Една цел на учење по задача, најчестите случаи и без стапици.",
+        "easy": "Еден чекор по задача, едноставни броеви и без стапици.",
         "medium": "Како обичен тест: некои едноставни задачи, некои што комбинираат повеќе цели.",
         "hard": "Повеќето задачи комбинираат цели, користат нов контекст или бараат да објасниш или да најдеш грешка."
       },
@@ -444,7 +444,45 @@
       "legend": "Легенда",
       "download": "Преземи PDF"
     },
-    "restoreView": "Назад кон претходниот приказ"
+    "restoreView": "Назад кон претходниот приказ",
+    "path": {
+      "button": "Режим за учење",
+      "toTree": "Целото дрво",
+      "mastered": "Ова го знам",
+      "resume": "Продолжи",
+      "shortTest": "Краток тест",
+      "longTest": "Подолг тест",
+      "testDesc": "ВИ ти дава код кога ќе покажеш дека го знаеш ова.",
+      "testHelp": "Притисни {copyIcon} и залепи го упатството во разговор со ВИ. Таму го правиш тестот. Ако згрешиш нешто, добиваш помош и нова задача. По секоја трета цел следува краток тест од последните цели, а по секоја деветта подолг тест од сѐ што е означено како совладано.",
+      "code": "Код",
+      "wrongCode": "Кодот не е точен. Провери го во разговорот.",
+      "skip": "Прескокни го тестот",
+      "skipHeading": "Да се прескокне тестот?",
+      "skipText": "Ти одлучуваш. Но присетувањето на наученото е едно од нештата што најмногу ти помагаат да го запомниш.",
+      "skipHelp": "Кога се обидуваш да се сетиш на нешто без да гледаш, подоцна полесно се сеќаваш. Во познат експеримент (Редигер и Карпик, 2006) студентите што самите се тестирале по една недела паметеле повеќе од оние што повторно го прочитале текстот. Сликата е скица, а не измерени податоци.",
+      "takeTest": "Направи го тестот",
+      "skipAnyway": "Сепак прескокни",
+      "figureWith": "Со тестови",
+      "figureWithout": "Без тестови",
+      "figureTime": "Време",
+      "figureMemory": "Помнење",
+      "figureAlt": "Скица: без тестови она што го паметиш брзо опаѓа. Секој тест повторно го крева, а потоа опаѓа побавно.",
+      "doneHeading": "Целото дрво е зад тебе",
+      "doneText": "Повремено направи тест од сѐ за да не заборавиш.",
+      "cheer1": "Браво!",
+      "cheer2": "Точно во целта!",
+      "cheer3": "Ова го знаеш!",
+      "cheerText": "Тестот е положен. Ова веќе го знаеш:",
+      "cheerLong": "Навистина браво!",
+      "cheerLongText": "Подолгиот тест е положен, од сѐ што е научено досега:",
+      "guideGoal": "Работиш на едно нешто одеднаш. Стои тука.",
+      "guideCopy": "Тука копирај го упатството и залепи го во разговор со ВИ. ВИ ти помага токму со ова.",
+      "guideTick": "Притисни тука кога ќе го знаеш. Потоа доаѓа следната цел.",
+      "guideTests": "По секоја трета цел доаѓа краток тест. Големиот квадрат е подолг тест.",
+      "guideTree": "Тука преминуваш на целото дрво и назад. Секогаш продолжуваш каде што застана.",
+      "guideNext": "Следно",
+      "guideStart": "Започни"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Macedonian, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO MACEDONIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is «македонски», the form that follows «на» («на македонски»); it also reads acceptably inside the English core («Comment the code in македонски»). The sentence on standard Macedonian is there because models drift into Serbian or Bulgarian words and forms when writing Macedonian. The gender note is the Macedonian counterpart of the Swedish \"hen\": the l-participle and adjectives addressed to the user are gendered. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

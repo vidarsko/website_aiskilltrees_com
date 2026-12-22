@@ -345,7 +345,7 @@
         "hard": "Vanskelig"
       },
       "difficultyHints": {
-        "easy": "Ett læringsmål per oppgave, de vanligste tilfellene og ingen feller.",
+        "easy": "Ett steg per oppgave, enkle tall og ingen feller.",
         "medium": "Som en vanlig prøve: noen oppgaver rett fram, noen som kombinerer flere mål.",
         "hard": "De fleste oppgavene kombinerer mål, bruker nye sammenhenger eller ber deg forklare eller finne feil."
       },
@@ -444,7 +444,45 @@
       "legend": "Tegnforklaring",
       "download": "Last ned PDF"
     },
-    "restoreView": "Tilbake til visningen du hadde"
+    "restoreView": "Tilbake til visningen du hadde",
+    "path": {
+      "button": "Læringsmodus",
+      "toTree": "Hele treet",
+      "mastered": "Jeg kan dette",
+      "resume": "Fortsett",
+      "shortTest": "Kort prøve",
+      "longTest": "Lengre prøve",
+      "testDesc": "KI-en gir deg en kode når du har vist at du kan dette.",
+      "testHelp": "Trykk {copyIcon} og lim instruksen inn i en KI-chat. Der tar du prøven. Bommer du på noe, får du hjelp og en ny oppgave. Etter hvert tredje læringsmål kommer en kort prøve i de siste målene, og etter hvert niende en lengre prøve i alt du har krysset av.",
+      "code": "Kode",
+      "wrongCode": "Koden stemmer ikke. Sjekk den i chatten.",
+      "skip": "Hopp over prøven",
+      "skipHeading": "Hopp over prøven?",
+      "skipText": "Du bestemmer. Men å hente fram det du har lært, er noe av det som hjelper deg mest å huske det.",
+      "skipHelp": "Når du prøver å huske noe uten å se på det, blir det lettere å huske senere. I et kjent forsøk (Roediger og Karpicke, 2006) husket studentene som testet seg selv, mer etter en uke enn de som leste teksten om igjen. Figuren er en skisse, ikke målte tall.",
+      "takeTest": "Ta prøven",
+      "skipAnyway": "Hopp over likevel",
+      "figureWith": "Med prøver",
+      "figureWithout": "Uten prøver",
+      "figureTime": "Tid",
+      "figureMemory": "Husker",
+      "figureAlt": "Skisse: uten prøver synker det du husker raskt. Hver prøve løfter det igjen, og etterpå synker det saktere.",
+      "doneHeading": "Du har vært gjennom hele treet",
+      "doneText": "Ta en prøve i alt av og til, så sitter det.",
+      "cheer1": "Bra jobba!",
+      "cheer2": "Der satt den!",
+      "cheer3": "Dette kan du!",
+      "cheerText": "Du har klart prøven og vist at du kan dette:",
+      "cheerLong": "Skikkelig bra jobba!",
+      "cheerLongText": "Du har klart den lange prøven, i alt du har lært så langt:",
+      "guideGoal": "Du jobber med én ting om gangen. Den står her.",
+      "guideCopy": "Kopier instruksen her, og lim den inn i en KI-chat. KI-en hjelper deg med akkurat dette.",
+      "guideTick": "Trykk her når du kan det. Da kommer neste læringsmål.",
+      "guideTests": "Etter hvert tredje mål kommer en kort prøve. Den store ruten er en lengre prøve.",
+      "guideTree": "Her bytter du til hele treet og tilbake. Du fortsetter alltid der du slapp.",
+      "guideNext": "Neste",
+      "guideStart": "Sett i gang"
+    }
   },
   "prompt": {
     "_comment": "Språklaget i KI-instruksene. Fyller de to hullene prompts/ lar stå åpne. prompts/<instruks>.json sier HVA modellen skal gjøre; dette sier hvilket språk den skal gjøre det på, og gir norske eksempler på de generelle skriverådene i prompts/shared.json → writingStyleGeneral. Bare det som er SÆREGENT FOR NORSK hører hjemme her: selve prinsippene (aktiv form, unngå bokaktige ord) er språkuavhengige og bor i shared.json. Teksten her er på norsk, etter Vidars beslutning 2026-09-20 — et råd om hvordan man skriver god norsk gir lite mening formulert på engelsk. MERK: `outputLanguage` sier hvilket språk samtalen STARTER på — den skal ikke nekte eleven å be om et annet. At eleven kan be om et annet språk, og hva som da skjer, er språkuavhengig og bor i prompts/shared.json → languageSwitch. Ikke skriv et absolutt forbud her: de to ville motsagt hverandre, og modellen følger forbudet.",

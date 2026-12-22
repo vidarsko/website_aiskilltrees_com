@@ -345,7 +345,7 @@
         "hard": "Teško"
       },
       "difficultyHints": {
-        "easy": "Jedan ishod učenja po zadatku, najčešći slučajevi i bez zamki.",
+        "easy": "Jedan korak po zadatku, jednostavni brojevi i bez zamki.",
         "medium": "Kao običan test: neki jednostavni zadaci, neki koji povezuju više ishoda.",
         "hard": "Većina zadataka povezuje ishode, koristi nove kontekste ili traži da objasniš ili pronađeš grešku."
       },
@@ -444,7 +444,45 @@
       "legend": "Legenda",
       "download": "Preuzmi PDF"
     },
-    "restoreView": "Nazad na prethodni prikaz"
+    "restoreView": "Nazad na prethodni prikaz",
+    "path": {
+      "button": "Način učenja",
+      "toTree": "Cijelo stablo",
+      "mastered": "Ovo znam",
+      "resume": "Nastavi",
+      "shortTest": "Kratki test",
+      "longTest": "Duži test",
+      "testDesc": "AI ti daje kod kad pokažeš da ovo znaš.",
+      "testHelp": "Pritisni {copyIcon} i zalijepi uputu u AI chat. Tamo radiš test. Ako nešto pogriješiš, dobit ćeš pomoć i novi zadatak. Nakon svakog trećeg ishoda slijedi kratki test iz zadnjih ishoda, a nakon svakog devetog duži test iz svega što je označeno kao savladano.",
+      "code": "Kod",
+      "wrongCode": "Kod nije tačan. Provjeri ga u chatu.",
+      "skip": "Preskoči test",
+      "skipHeading": "Preskočiti test?",
+      "skipText": "Ti odlučuješ. Ali prisjećanje naučenog je jedna od stvari koje ti najviše pomažu da to zapamtiš.",
+      "skipHelp": "Kad se pokušavaš nečega sjetiti bez gledanja, kasnije se toga lakše sjetiš. U poznatom eksperimentu (Roediger i Karpicke, 2006) studenti koji su sami sebe testirali nakon sedmice dana pamtili su više od onih koji su tekst ponovo pročitali. Slika je skica, a ne izmjereni podaci.",
+      "takeTest": "Uradi test",
+      "skipAnyway": "Ipak preskoči",
+      "figureWith": "S testovima",
+      "figureWithout": "Bez testova",
+      "figureTime": "Vrijeme",
+      "figureMemory": "Pamćenje",
+      "figureAlt": "Skica: bez testova ono što pamtiš brzo opada. Svaki test ga opet podigne, a zatim opada sporije.",
+      "doneHeading": "Cijelo stablo je iza tebe",
+      "doneText": "Povremeno uradi test iz svega da ne zaboraviš.",
+      "cheer1": "Bravo!",
+      "cheer2": "Pun pogodak!",
+      "cheer3": "Ovo znaš!",
+      "cheerText": "Test je položen. Ovo već znaš:",
+      "cheerLong": "Svaka čast!",
+      "cheerLongText": "Položen je duži test iz svega dosad naučenog:",
+      "guideGoal": "Radiš na jednoj stvari odjednom. Piše ovdje.",
+      "guideCopy": "Ovdje kopiraj uputu i zalijepi je u AI chat. AI ti pomaže upravo s ovim.",
+      "guideTick": "Pritisni ovdje kad to znaš. Tada dolazi sljedeći ishod učenja.",
+      "guideTests": "Nakon svakog trećeg ishoda dolazi kratki test. Veliki kvadrat je duži test.",
+      "guideTree": "Ovdje prelaziš na cijelo stablo i nazad. Uvijek nastavljaš gdje je stalo.",
+      "guideNext": "Dalje",
+      "guideStart": "Kreni"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Bosnian (Latin, ijekavian), same role as languages/nb.json -> prompt. Only what is SPECIFIC TO BOSNIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is in the nominative (\"bosanski\") because the sentence in `outputLanguage` puts it in the nominative (\"Jezik cijelog ovog razgovora je …\"), so a tree's own `languageName` row also reads grammatically there. Bosnian is close to Croatian, Serbian and Montenegrin, and models drift between them, so the text names a few Bosnian-standard forms (historija, hiljada, sedmica, tačno, ko, šta) and asks for Latin script. AI is \"AI\", as it is usually written in Bosnia and Herzegovina; teachers are \"nastavnici\". The gender note is the Bosnian counterpart of the Swedish \"hen\": past tense and adjectives are gendered. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

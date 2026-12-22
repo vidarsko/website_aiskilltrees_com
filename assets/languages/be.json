@@ -345,7 +345,7 @@
         "hard": "Складаны"
       },
       "difficultyHints": {
-        "easy": "Адна навучальная мэта на заданне, самыя тыповыя выпадкі і без пастак.",
+        "easy": "Адзін крок на заданне, простыя лікі і без пастак.",
         "medium": "Як звычайная кантрольная: некалькі простых заданняў і некалькі такіх, што спалучаюць некалькі мэт.",
         "hard": "Большасць заданняў спалучае мэты, выкарыстоўвае новыя кантэксты або просіць растлумачыць ці знайсці памылку."
       },
@@ -444,7 +444,45 @@
       "legend": "Легенда",
       "download": "Спампаваць PDF"
     },
-    "restoreView": "Вярнуцца да папярэдняга выгляду"
+    "restoreView": "Вярнуцца да папярэдняга выгляду",
+    "path": {
+      "button": "Рэжым навучання",
+      "toTree": "Усё дрэва",
+      "mastered": "Я гэта ўмею",
+      "resume": "Працягнуць",
+      "shortTest": "Кароткі тэст",
+      "longTest": "Даўжэйшы тэст",
+      "testDesc": "ШІ дасць табе код, калі ты пакажаш, што ўмееш гэта.",
+      "testHelp": "Націсні {copyIcon} і ўстаў інструкцыю ў ШІ-чат. Тэст праходзіць там. Калі нешта не атрымаецца, ты атрымаеш дапамогу і новае заданне. Пасля кожнай трэцяй навучальнай мэты ідзе кароткі тэст па апошніх мэтах, а пасля кожнай дзявятай — даўжэйшы тэст па ўсім, што пазначана як засвоенае.",
+      "code": "Код",
+      "wrongCode": "Код не падыходзіць. Правер яго ў чаце.",
+      "skip": "Прапусціць тэст",
+      "skipHeading": "Прапусціць тэст?",
+      "skipText": "Вырашаць табе. Але ўспамінаць вывучанае — адзін з найлепшых спосабаў яго запомніць.",
+      "skipHelp": "Калі спрабуеш успомніць нешта не падглядаючы, потым гэта лягчэй успомніць зноў. У вядомым эксперыменце (Рэдзігер і Карпік, 2006) студэнты, якія правяралі сябе, праз тыдзень памяталі больш, чым тыя, хто перачытаў тэкст. Малюнак — гэта накід, а не вымераныя даныя.",
+      "takeTest": "Прайсці тэст",
+      "skipAnyway": "Усё роўна прапусціць",
+      "figureWith": "З тэстамі",
+      "figureWithout": "Без тэстаў",
+      "figureTime": "Час",
+      "figureMemory": "Памяць",
+      "figureAlt": "Накід: без тэстаў тое, што ты памятаеш, хутка змяншаецца. Кожны тэст зноў гэта падымае, а потым яно змяншаецца павольней.",
+      "doneHeading": "Усё дрэва пройдзена",
+      "doneText": "Час ад часу праходзь тэст па ўсім, каб не забыць.",
+      "cheer1": "Выдатная праца!",
+      "cheer2": "Дакладна ў цэль!",
+      "cheer3": "Гэта ты ўмееш!",
+      "cheerText": "Тэст пройдзены. Ты ўмееш гэта:",
+      "cheerLong": "Сапраўды выдатная праца!",
+      "cheerLongText": "Даўжэйшы тэст пройдзены — па ўсім, што вывучана дагэтуль:",
+      "guideGoal": "Ты працуеш над чымсьці адным. Гэта напісана тут.",
+      "guideCopy": "Скапіруй інструкцыю тут і ўстаў яе ў ШІ-чат. ШІ дапаможа менавіта з гэтым.",
+      "guideTick": "Націсні тут, калі навучышся. Тады з'явіцца наступная навучальная мэта.",
+      "guideTests": "Пасля кожнай трэцяй мэты ідзе кароткі тэст. Вялікі квадрат — гэта даўжэйшы тэст.",
+      "guideTree": "Тут можна перайсці да ўсяго дрэва і назад. Ты заўсёды працягваеш з таго самага месца.",
+      "guideNext": "Далей",
+      "guideStart": "Пачаць"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Belarusian (official orthography), same role as languages/nb.json -> prompt. Only what is SPECIFIC TO BELARUSIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is in the nominative (\"беларуская\") because the sentence in `outputLanguage` puts it in the nominative (\"Мова ўсёй гэтай размовы — …\"), so a tree's own `languageName` row also reads grammatically there. The gender note is the Belarusian counterpart of the Swedish \"hen\": second-person past tense is gendered (зрабіў/зрабіла). The orthography line is there because models writing Belarusian drift into Russian words and forms, or mix in the classical orthography (taraškievica). NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

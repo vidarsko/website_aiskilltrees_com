@@ -345,7 +345,7 @@
         "hard": "Teško"
       },
       "difficultyHints": {
-        "easy": "Jedan ishod učenja po zadatku, najčešći slučajevi i bez zamki.",
+        "easy": "Jedan korak po zadatku, jednostavni brojevi i bez zamki.",
         "medium": "Kao obična provjera: neki jednostavni zadaci, neki koji povezuju više ishoda.",
         "hard": "Većina zadataka povezuje ishode, koristi nove kontekste ili traži da objasniš ili pronađeš pogrešku."
       },
@@ -444,7 +444,45 @@
       "legend": "Legenda",
       "download": "Preuzmi PDF"
     },
-    "restoreView": "Natrag na prethodni prikaz"
+    "restoreView": "Natrag na prethodni prikaz",
+    "path": {
+      "button": "Način učenja",
+      "toTree": "Cijelo stablo",
+      "mastered": "Ovo znam",
+      "resume": "Nastavi",
+      "shortTest": "Kratka provjera",
+      "longTest": "Duža provjera",
+      "testDesc": "UI ti daje kod kad pokažeš da ovo znaš.",
+      "testHelp": "Pritisni {copyIcon} i zalijepi uputu u chat s UI-jem. Ondje rješavaš provjeru. Ako nešto pogriješiš, dobit ćeš pomoć i novi zadatak. Nakon svakog trećeg ishoda slijedi kratka provjera zadnjih ishoda, a nakon svakog devetog duža provjera svega što je označeno kao svladano.",
+      "code": "Kod",
+      "wrongCode": "Kod nije točan. Provjeri ga u chatu.",
+      "skip": "Preskoči provjeru",
+      "skipHeading": "Preskočiti provjeru?",
+      "skipText": "Ti odlučuješ. No prisjećanje naučenog jedna je od stvari koje ti najviše pomažu da to zapamtiš.",
+      "skipHelp": "Kad se pokušavaš nečega sjetiti bez gledanja, kasnije se toga lakše sjetiš. U poznatom pokusu (Roediger i Karpicke, 2006) studenti koji su sami sebe provjeravali nakon tjedan su dana pamtili više od onih koji su tekst ponovno pročitali. Slika je skica, a ne izmjereni podaci.",
+      "takeTest": "Riješi provjeru",
+      "skipAnyway": "Ipak preskoči",
+      "figureWith": "S provjerama",
+      "figureWithout": "Bez provjera",
+      "figureTime": "Vrijeme",
+      "figureMemory": "Pamćenje",
+      "figureAlt": "Skica: bez provjera ono što pamtiš brzo opada. Svaka ga provjera opet podigne, a zatim opada sporije.",
+      "doneHeading": "Cijelo je stablo iza tebe",
+      "doneText": "Povremeno riješi provjeru iz svega da ne zaboraviš.",
+      "cheer1": "Bravo!",
+      "cheer2": "Pun pogodak!",
+      "cheer3": "Ovo znaš!",
+      "cheerText": "Provjera je položena. Ovo već znaš:",
+      "cheerLong": "Svaka čast!",
+      "cheerLongText": "Položena je duža provjera iz svega dosad naučenog:",
+      "guideGoal": "Radiš na jednoj stvari odjednom. Piše ovdje.",
+      "guideCopy": "Ovdje kopiraj uputu i zalijepi je u chat s UI-jem. UI ti pomaže upravo s ovim.",
+      "guideTick": "Pritisni ovdje kad to znaš. Tada dolazi sljedeći ishod učenja.",
+      "guideTests": "Nakon svakog trećeg ishoda dolazi kratka provjera. Veliki kvadrat je duža provjera.",
+      "guideTree": "Ovdje prelaziš na cijelo stablo i natrag. Uvijek nastavljaš gdje je stalo.",
+      "guideNext": "Dalje",
+      "guideStart": "Kreni"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Croatian, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO CROATIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is in the nominative (\"hrvatski\") because the sentence in `outputLanguage` puts it in the nominative (\"Jezik cijelog ovog razgovora je …\"), so a tree's own `languageName` row also reads grammatically there. Croatian is close to Bosnian, Serbian and Montenegrin, and models drift between them, so the text names a few Croatian-standard forms (tko, tjedan, točno, tisuća, računalo, infinitive rather than \"da\" + present) to hold it there. Abbreviation for AI in the UI is \"UI\" (umjetna inteligencija); teachers are \"učitelji\", the Croatian term for primary/lower-secondary teachers. The gender note is the Croatian counterpart of the Swedish \"hen\": past tense and adjectives are gendered. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

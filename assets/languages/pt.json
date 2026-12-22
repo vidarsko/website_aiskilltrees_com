@@ -345,7 +345,7 @@
         "hard": "Difícil"
       },
       "difficultyHints": {
-        "easy": "Um objetivo por questão, os casos mais comuns e sem rasteiras.",
+        "easy": "Um passo por questão, números simples e sem rasteiras.",
         "medium": "Como um teste normal: algumas questões diretas, outras que juntam vários objetivos.",
         "hard": "A maioria das questões junta objetivos, usa contextos novos ou pede-te que expliques ou encontres um erro."
       },
@@ -444,7 +444,45 @@
       "legend": "Legenda",
       "download": "Descarregar PDF"
     },
-    "restoreView": "Voltar à vista que tinhas"
+    "restoreView": "Voltar à vista que tinhas",
+    "path": {
+      "button": "Modo de aprendizagem",
+      "toTree": "A árvore toda",
+      "mastered": "Já sei isto",
+      "resume": "Continuar",
+      "shortTest": "Teste curto",
+      "longTest": "Teste mais longo",
+      "testDesc": "A IA dá-te um código quando mostrares que sabes isto.",
+      "testHelp": "Carrega em {copyIcon} e cola a instrução num chat de IA. É lá que fazes o teste. Se falhares alguma coisa, recebes ajuda e uma questão nova. De três em três objetivos há um teste curto sobre os últimos, e de nove em nove um teste mais longo sobre tudo o que marcaste como dominado.",
+      "code": "Código",
+      "wrongCode": "O código não está certo. Confirma-o no chat.",
+      "skip": "Saltar o teste",
+      "skipHeading": "Saltar o teste?",
+      "skipText": "Tu decides. Mas ir buscar à memória o que aprendeste é uma das coisas que mais ajudam a não esquecer.",
+      "skipHelp": "Tentar lembrar algo sem olhar torna mais fácil lembrá-lo mais tarde. Numa experiência conhecida (Roediger e Karpicke, 2006), os estudantes que se testaram a si próprios lembravam-se de mais ao fim de uma semana do que os que releram o texto. A figura é um esboço, não dados medidos.",
+      "takeTest": "Fazer o teste",
+      "skipAnyway": "Saltar mesmo assim",
+      "figureWith": "Com testes",
+      "figureWithout": "Sem testes",
+      "figureTime": "Tempo",
+      "figureMemory": "Lembrado",
+      "figureAlt": "Esboço: sem testes, aquilo de que te lembras desce depressa. Cada teste volta a subi-lo, e depois desce mais devagar.",
+      "doneHeading": "Percorreste a árvore toda",
+      "doneText": "Faz de vez em quando um teste sobre tudo, para não esqueceres.",
+      "cheer1": "Bom trabalho!",
+      "cheer2": "Em cheio!",
+      "cheer3": "Isto já sabes!",
+      "cheerText": "Passaste no teste e mostraste que sabes isto:",
+      "cheerLong": "Excelente trabalho!",
+      "cheerLongText": "Passaste no teste mais longo, sobre tudo o que aprendeste até agora:",
+      "guideGoal": "Trabalhas numa coisa de cada vez. Está aqui.",
+      "guideCopy": "Copia aqui a instrução e cola-a num chat de IA. A IA ajuda-te exatamente com isto.",
+      "guideTick": "Carrega aqui quando já souberes. Depois vem o objetivo seguinte.",
+      "guideTests": "De três em três objetivos há um teste curto. O quadrado grande é um teste mais longo.",
+      "guideTree": "Aqui mudas para a árvore toda e voltas. Continuas sempre onde ficaste.",
+      "guideNext": "Seguinte",
+      "guideStart": "Começar"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, for European Portuguese. Same role as languages/nb.json → prompt. Only what is SPECIFIC TO PORTUGUESE belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json → writingStyleGeneral. The text is in Portuguese, as in nb.json and sv.json: advice on writing good Portuguese makes little sense phrased in English. It also names a few Portugal-specific words, because models drift into Brazilian Portuguese. NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the student from asking for another. The right to ask for another language is language-independent and lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

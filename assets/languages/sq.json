@@ -345,7 +345,7 @@
         "hard": "E vështirë"
       },
       "difficultyHints": {
-        "easy": "Një objektiv për ushtrim, rastet më të zakonshme dhe pa kurthe.",
+        "easy": "Një hap për ushtrim, numra të thjeshtë dhe pa kurthe.",
         "medium": "Si një test i zakonshëm: disa ushtrime të drejtpërdrejta, disa që bashkojnë disa objektiva.",
         "hard": "Shumica e ushtrimeve bashkojnë objektiva, përdorin kontekste të reja ose të kërkojnë të shpjegosh apo të gjesh një gabim."
       },
@@ -444,7 +444,45 @@
       "legend": "Legjenda",
       "download": "Shkarko PDF"
     },
-    "restoreView": "Kthehu te pamja e mëparshme"
+    "restoreView": "Kthehu te pamja e mëparshme",
+    "path": {
+      "button": "Mënyra e të nxënit",
+      "toTree": "Gjithë pema",
+      "mastered": "Këtë e di",
+      "resume": "Vazhdo",
+      "shortTest": "Test i shkurtër",
+      "longTest": "Test më i gjatë",
+      "testDesc": "IA të jep një kod kur të kesh treguar që e di këtë.",
+      "testHelp": "Shtyp {copyIcon} dhe ngjite udhëzimin në një chat me IA. Aty e bën testin. Nëse gabon diçka, merr ndihmë dhe një ushtrim të ri. Pas çdo tre objektivash vjen një test i shkurtër për objektivat e fundit, dhe pas çdo nëntë objektivash një test më i gjatë për gjithçka që ke shënuar si të zotëruar.",
+      "code": "Kodi",
+      "wrongCode": "Kodi nuk është i saktë. Kontrolloje në chat.",
+      "skip": "Kapërce testin",
+      "skipHeading": "Ta kapërcejmë testin?",
+      "skipText": "Vendos ti. Por të kujtosh vetë atë që ke mësuar është një nga gjërat që të ndihmojnë më shumë të mos e harrosh.",
+      "skipHelp": "Kur përpiqesh të kujtosh diçka pa e parë, më vonë e kujton më lehtë. Në një eksperiment të njohur (Roediger dhe Karpicke, 2006), studentët që testuan veten mbanin mend më shumë pas një jave sesa ata që e rilexuan tekstin. Figura është skicë, jo të dhëna të matura.",
+      "takeTest": "Bëj testin",
+      "skipAnyway": "Kapërceje gjithsesi",
+      "figureWith": "Me teste",
+      "figureWithout": "Pa teste",
+      "figureTime": "Koha",
+      "figureMemory": "Kujtesa",
+      "figureAlt": "Skicë: pa teste, ajo që mban mend bie shpejt. Çdo test e ngre sërish, dhe pastaj bie më ngadalë.",
+      "doneHeading": "E përshkove gjithë pemën",
+      "doneText": "Bëj herë pas here një test për të gjitha, që të mos i harrosh.",
+      "cheer1": "Punë e mirë!",
+      "cheer2": "E qëllove!",
+      "cheer3": "Këtë e di!",
+      "cheerText": "E kalove testin dhe tregove që e di këtë:",
+      "cheerLong": "Punë vërtet e mirë!",
+      "cheerLongText": "E kalove testin më të gjatë, për gjithçka që ke mësuar deri tani:",
+      "guideGoal": "Punon me një gjë në një kohë. Ajo shfaqet këtu.",
+      "guideCopy": "Kopjo udhëzimin këtu dhe ngjite në një chat me IA. IA të ndihmon pikërisht me këtë.",
+      "guideTick": "Shtyp këtu kur ta dish. Pastaj vjen objektivi tjetër.",
+      "guideTests": "Pas çdo tre objektivash vjen një test i shkurtër. Katrori i madh është një test më i gjatë.",
+      "guideTree": "Këtu kalon te gjithë pema dhe kthehesh. Vazhdon gjithmonë aty ku e le.",
+      "guideNext": "Tjetra",
+      "guideStart": "Fillo"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Albanian, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO ALBANIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is \"shqip\", the adverbial form that follows \"në\" (\"në shqip\") and also reads acceptably in the English core (\"Comment the code in shqip\"); the rest of `outputLanguage` refers back to it as \"këtë gjuhë\" rather than inflecting it. Standard Albanian, for Albania and Kosovo alike. Address is informal (\"ti\"), as teachers address pupils. The gender note is the Albanian counterpart of the Swedish \"hen\": adjectives and participles are gendered (i sigurt / e sigurt). NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

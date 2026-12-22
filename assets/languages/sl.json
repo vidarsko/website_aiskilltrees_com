@@ -345,7 +345,7 @@
         "hard": "Težek"
       },
       "difficultyHints": {
-        "easy": "En cilj na nalogo, najpogostejši primeri in brez pasti.",
+        "easy": "En korak na nalogo, preprosta števila in brez pasti.",
         "medium": "Kot običajen preizkus: nekaj preprostih nalog in nekaj takih, ki povezujejo več ciljev.",
         "hard": "Večina nalog povezuje cilje, jih postavi v nove okoliščine ali od tebe zahteva razlago ali iskanje napake."
       },
@@ -444,7 +444,45 @@
       "legend": "Legenda",
       "download": "Prenesi PDF"
     },
-    "restoreView": "Nazaj na prejšnji pogled"
+    "restoreView": "Nazaj na prejšnji pogled",
+    "path": {
+      "button": "Učni način",
+      "toTree": "Celo drevo",
+      "mastered": "To znam",
+      "resume": "Nadaljuj",
+      "shortTest": "Kratek preizkus",
+      "longTest": "Daljši preizkus",
+      "testDesc": "UI ti da kodo, ko pokažeš, da to znaš.",
+      "testHelp": "Pritisni {copyIcon} in navodilo prilepi v klepet z UI. Tam opraviš preizkus. Če se kaj zalomi, dobiš pomoč in novo nalogo. Po vsakem tretjem cilju pride kratek preizkus iz zadnjih ciljev, po vsakem devetem pa daljši preizkus iz vsega, kar imaš označeno kot obvladano.",
+      "code": "Koda",
+      "wrongCode": "Koda ni prava. Preveri jo v klepetu.",
+      "skip": "Preskoči preizkus",
+      "skipHeading": "Preskočiti preizkus?",
+      "skipText": "Odločitev je tvoja. A priklic naučenega je ena od stvari, ki ti najbolj pomagajo, da si to zapomniš.",
+      "skipHelp": "Ko se poskušaš nečesa spomniti, brez gledanja, se tega pozneje lažje spomniš. V znanem poskusu (Roediger in Karpicke, 2006) so si študenti, ki so se sami preizkusili, po enem tednu zapomnili več kot tisti, ki so besedilo prebrali še enkrat. Slika je skica, ne izmerjeni podatki.",
+      "takeTest": "Opravi preizkus",
+      "skipAnyway": "Vseeno preskoči",
+      "figureWith": "S preizkusi",
+      "figureWithout": "Brez preizkusov",
+      "figureTime": "Čas",
+      "figureMemory": "Spomin",
+      "figureAlt": "Skica: brez preizkusov hitro upada to, kar si zapomniš. Vsak preizkus to spet dvigne, potem pa upada počasneje.",
+      "doneHeading": "Celo drevo je za tabo",
+      "doneText": "Občasno opravi preizkus iz vsega, da ti ostane v spominu.",
+      "cheer1": "Odlično!",
+      "cheer2": "Zadetek v polno!",
+      "cheer3": "To znaš!",
+      "cheerText": "Preizkus je opravljen. To že znaš:",
+      "cheerLong": "Res odlično!",
+      "cheerLongText": "Daljši preizkus iz vsega dosedanjega je opravljen:",
+      "guideGoal": "Delaš eno stvar naenkrat. Napisana je tukaj.",
+      "guideCopy": "Tukaj kopiraj navodilo in ga prilepi v klepet z UI. UI ti pomaga prav pri tem.",
+      "guideTick": "Pritisni tukaj, ko to znaš. Potem pride naslednji cilj.",
+      "guideTests": "Po vsakem tretjem cilju pride kratek preizkus. Veliki kvadrat je daljši preizkus.",
+      "guideTree": "Tukaj preklopiš na celo drevo in nazaj. Vedno nadaljuješ tam, kjer je ostalo.",
+      "guideNext": "Naprej",
+      "guideStart": "Začni"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Slovenian, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO SLOVENIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is the nominative \"slovenščina\", because `outputLanguage` puts it in the nominative (\"Jezik celotnega tega pogovora je …\") and refers back to it as \"v tem jeziku\" rather than inflecting it, so a tree's own `languageName` row also reads grammatically there. The gender note is the Slovenian counterpart of the Swedish \"hen\": second-person past tense and adjectives are gendered. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

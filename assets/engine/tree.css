@@ -2773,3 +2773,172 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
 .resource-field-head { display: inline-flex; align-items: center; gap: 0.45rem; }
 .aist-help.type-help p { margin: 0 0 0.45rem; }
 .aist-help.type-help p:last-child { margin-bottom: 0; }
+
+/* ---- 2026-12-22: læringsmodus ----------------------------------------- */
+
+#path-btn {
+  width: 2.6rem;
+  height: 2.6rem;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--accent);
+  background: var(--surface);
+  color: var(--accent);
+  cursor: pointer;
+  box-shadow: var(--shadow-float);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+#path-btn:hover { background: var(--primary-tint); transform: translateY(-1px); }
+#path-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#zoom-controls button:disabled { opacity: 0.4; cursor: default; transform: none; }
+
+main { position: relative; }
+#path-view {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  overflow-y: auto;
+  background: var(--bg);
+}
+#path-view[hidden] { display: none; }
+.path-inner {
+  box-sizing: border-box;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2.4rem 1.4rem 7rem;
+}
+
+.path-top { margin-bottom: 1.4rem; }
+.path-progress { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.5rem; }
+.path-strip { display: flex; align-items: center; gap: 0.45rem; min-width: 0; }
+.path-dot, .path-test { box-sizing: border-box; flex: 0 0 auto; padding: 0; border: 2px solid var(--border-strong); background: var(--surface); }
+.path-dot { width: 1.05rem; height: 1.05rem; border-radius: 50%; }
+.path-test { width: 0.95rem; height: 0.95rem; margin: 0 0.35rem; transform: rotate(45deg); }
+.path-test.long { width: 1.3rem; height: 1.3rem; }
+.path-dot.done, .path-test.done { background: var(--success); border-color: var(--success); }
+.path-dot.done { cursor: pointer; }
+.path-test.skipped { border-style: dashed; }
+.path-dot.here, .path-test.here { outline: 2px solid var(--text); outline-offset: 2px; }
+
+.path-card {
+  --card-hue: var(--accent);
+  --card-tint: var(--primary-tint);
+  --g-border: var(--begrep-border);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 6px solid var(--g-border);
+  position: relative;
+  padding: 1.8rem 2rem 2rem;
+}
+.path-card.type-skill { --g-border: var(--ferdighet-border); }
+.path-card.type-fact { --g-border: var(--fakta-border); }
+.path-card-test { --g-border: var(--accent); }
+.path-card h2 { margin: 0 0 1rem; font-size: 1.8rem; line-height: 1.25; }
+.path-card h2:focus { outline: none; }
+.path-meta { display: flex; align-items: center; gap: 0.55rem; min-height: 2.2rem; margin-bottom: 0.8rem; }
+.path-forward { margin-left: auto; }
+.path-lead { margin: 0 0 0.3rem; font-weight: 600; color: var(--accent); }
+.path-desc { margin: 0 0 1.6rem; font-size: 1.05rem; line-height: 1.7; color: var(--text-muted); }
+.path-desc > p { margin: 0; }
+.path-desc strong { color: var(--text); }
+.path-card .definition-list { margin: 0; padding-left: 1.15rem; }
+.path-card .instruction-actions { display: flex; flex-wrap: wrap; margin-bottom: 0; }
+.path-card .instruction-text { margin: 1rem 0 0; min-height: 220px; }
+.path-card .mastered-toggle { margin: 0 0 0 auto; }
+.path-card .mastery-check.inline { width: 2.2rem; height: 2.2rem; opacity: 0.6; }
+.path-card .mastery-check.inline[aria-pressed="true"] { opacity: 1; }
+.path-card .goal-tags { margin-bottom: 1.2rem; }
+
+.path-difficulty { margin-bottom: 1.4rem; }
+.path-test-head { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1rem; position: relative; }
+.path-test-head h2 { margin: 0; }
+.path-code { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem; margin-top: 1.8rem; padding-top: 1.4rem; border-top: 1px solid var(--border); }
+.path-code label { font-weight: 600; }
+.path-code input {
+  width: 7rem;
+  padding: 0.5rem 0.7rem;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font: 600 1.15rem var(--font-mono);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.path-code input[aria-invalid="true"] { border-color: var(--danger-soft); }
+.path-code-wrong { flex: 1 1 100%; min-height: 1.4em; color: var(--danger-soft); font-size: 0.92rem; }
+.path-skip { padding: 0.5rem 0; border: none; background: none; color: var(--text-muted); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.path-skip:hover { color: var(--text); }
+.path-main-btn { padding: 0.7rem 1.5rem; border: none; border-radius: var(--radius-pill); background: var(--accent-grad); color: var(--ink-inverse); font: inherit; font-weight: 600; cursor: pointer; }
+.path-main-btn:hover { opacity: 0.92; }
+
+#path-skip-overlay .aist-modal { max-width: 34rem; }
+.path-figure { margin: 0 0 1rem; }
+.path-figure svg { display: block; width: 100%; height: auto; }
+.path-figure path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.pf-axis { stroke: var(--border-strong); stroke-width: 1.5; }
+.path-figure .pf-with { stroke: var(--accent); stroke-width: 3.5; }
+.path-figure .pf-without { stroke: var(--text-muted); stroke-width: 2.5; stroke-dasharray: 6 6; }
+.path-figure .pf-test { fill: var(--accent); }
+.path-figure text { font-family: var(--font-sans); font-size: 14px; fill: var(--text-muted); }
+.path-figure .pf-label { font-weight: 600; }
+.path-figure .pf-l-with { fill: var(--accent); }
+.path-skip-text { margin: 0 0 1.4rem; font-size: 1.1rem; line-height: 1.6; }
+.path-skip-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.4rem; }
+
+@media (max-width: 720px) {
+  .path-inner { padding: 1.2rem 0.9rem 6rem; }
+  .path-card { padding: 1.3rem 1.1rem 1.5rem; }
+  .path-card h2 { font-size: 1.45rem; }
+  .path-strip { gap: 0.28rem; }
+  .path-dot { width: 0.85rem; height: 0.85rem; }
+  .path-test { width: 0.75rem; height: 0.75rem; margin: 0 0.2rem; }
+  .path-test.long { width: 1rem; height: 1rem; }
+  #zoom-controls { gap: 0.35rem; }
+}
+
+/* Rekka og «?» for veilederen. */
+.path-line { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
+.path-dot.pop { animation: path-pop 0.5s ease-out; }
+@keyframes path-pop { 0% { transform: scale(0.4); } 55% { transform: scale(1.6); } 100% { transform: scale(1); } }
+
+/* Etter en prøve eleven har klart. */
+.path-cheer { position: relative; text-align: center; }
+.path-cheer .goal-tags { justify-content: center; }
+.path-cheer .path-desc { margin-bottom: 1rem; }
+.path-cheer-badge { width: 5.5rem; margin: 0 auto 1rem; animation: path-badge 0.55s cubic-bezier(0.2, 1.5, 0.4, 1) both; }
+.path-cheer.long .path-cheer-badge { width: 7.5rem; }
+.path-cheer-badge svg { display: block; width: 100%; }
+.cb-shape { fill: var(--success); }
+.cb-tick { fill: none; stroke: var(--surface); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; animation: path-draw 0.35s 0.35s ease-out both; }
+@keyframes path-badge { from { transform: scale(0) rotate(-90deg); } to { transform: none; } }
+@keyframes path-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.path-confetti { position: absolute; left: 50%; top: 4.5rem; width: 0; height: 0; pointer-events: none; }
+.path-confetti i { position: absolute; width: 0.7rem; height: 0.7rem; opacity: 0; animation: path-burst 1.5s ease-out both; }
+.path-confetti .skill { background: var(--ferdighet-border); border-radius: 50%; }
+.path-confetti .concept { background: var(--primary); border-radius: 3px; }
+.path-confetti .fact { background: var(--fakta-border); }
+@keyframes path-burst {
+  0% { opacity: 1; transform: translate(0, 0) scale(0.4); }
+  60% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--dx), calc(var(--dy) + 120px)) rotate(var(--turn)); }
+}
+
+/* Veilederen: skyggen rundt hullet mørklegger resten av skjermen. */
+.path-guide { position: fixed; inset: 0; z-index: 60; overflow: hidden; }
+.path-guide-hole { position: absolute; border-radius: 10px; box-shadow: 0 0 0 200vmax var(--scrim); outline: 3px solid var(--surface); transition: all 0.25s ease; }
+.path-guide-box { position: absolute; box-sizing: border-box; width: min(22rem, calc(100vw - 16px)); padding: 1.1rem 1.2rem; background: var(--surface); box-shadow: var(--shadow-modal); }
+.path-guide-box .close-btn { float: right; margin: -0.2rem -0.2rem 0.4rem 0.8rem; }
+.path-guide-box p { margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.55; min-height: 4.65em; }
+.path-guide-foot { display: flex; align-items: center; justify-content: space-between; clear: both; }
+.path-guide-dots { display: flex; gap: 0.4rem; }
+.path-guide-dots i { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--border-strong); }
+.path-guide-dots i.on { background: var(--accent); }
+
+@media (prefers-reduced-motion: reduce) {
+  .path-dot.pop, .path-cheer-badge, .cb-tick { animation: none; }
+  .path-confetti { display: none; }
+  .path-guide-hole { transition: none; }
+}

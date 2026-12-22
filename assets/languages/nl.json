@@ -345,7 +345,7 @@
         "hard": "Moeilijk"
       },
       "difficultyHints": {
-        "easy": "Eén leerdoel per opgave, de meest voorkomende gevallen en geen valkuilen.",
+        "easy": "Eén stap per opgave, eenvoudige getallen en geen valkuilen.",
         "medium": "Zoals een gewone toets: een paar rechttoe-rechtaan opgaven, en een paar die meerdere doelen combineren.",
         "hard": "De meeste opgaven combineren doelen, gebruiken nieuwe situaties of vragen je iets uit te leggen of een fout te vinden."
       },
@@ -444,7 +444,45 @@
       "legend": "Legenda",
       "download": "Pdf downloaden"
     },
-    "restoreView": "Terug naar je vorige weergave"
+    "restoreView": "Terug naar je vorige weergave",
+    "path": {
+      "button": "Leermodus",
+      "toTree": "De hele boom",
+      "mastered": "Dit kan ik",
+      "resume": "Verder",
+      "shortTest": "Korte toets",
+      "longTest": "Langere toets",
+      "testDesc": "De AI geeft je een code als je hebt laten zien dat je dit kunt.",
+      "testHelp": "Druk op {copyIcon} en plak de instructie in een AI-chat. Daar maak je de toets. Gaat er iets mis, dan krijg je hulp en een nieuwe opgave. Na elk derde leerdoel komt een korte toets over de laatste doelen, en na elk negende een langere toets over alles wat je als beheerst hebt gemarkeerd.",
+      "code": "Code",
+      "wrongCode": "De code klopt niet. Kijk hem na in de chat.",
+      "skip": "Toets overslaan",
+      "skipHeading": "Toets overslaan?",
+      "skipText": "Jij beslist. Maar ophalen wat je hebt geleerd, is een van de dingen die je het meest helpen om het te onthouden.",
+      "skipHelp": "Als je iets probeert te herinneren zonder ernaar te kijken, onthoud je het later makkelijker. In een bekend experiment (Roediger en Karpicke, 2006) wisten studenten die zichzelf toetsten na een week meer dan studenten die de tekst nog eens lazen. De figuur is een schets, geen gemeten data.",
+      "takeTest": "Toets maken",
+      "skipAnyway": "Toch overslaan",
+      "figureWith": "Met toetsen",
+      "figureWithout": "Zonder toetsen",
+      "figureTime": "Tijd",
+      "figureMemory": "Onthouden",
+      "figureAlt": "Schets: zonder toetsen daalt snel wat je onthoudt. Elke toets tilt het weer op, en daarna daalt het langzamer.",
+      "doneHeading": "Je bent door de hele boom gegaan",
+      "doneText": "Maak af en toe een toets over alles, dan blijft het hangen.",
+      "cheer1": "Goed gedaan!",
+      "cheer2": "Die zit!",
+      "cheer3": "Dit kun jij!",
+      "cheerText": "Je hebt de toets gehaald en laten zien dat je dit kunt:",
+      "cheerLong": "Echt heel goed gedaan!",
+      "cheerLongText": "Je hebt de langere toets gehaald, over alles wat je tot nu toe hebt geleerd:",
+      "guideGoal": "Je werkt aan één ding tegelijk. Dat staat hier.",
+      "guideCopy": "Kopieer hier de instructie en plak die in een AI-chat. De AI helpt je precies hiermee.",
+      "guideTick": "Druk hier als je het kunt. Dan komt het volgende leerdoel.",
+      "guideTests": "Na elk derde doel komt een korte toets. Het grote vierkant is een langere toets.",
+      "guideTree": "Hier wissel je naar de hele boom en terug. Je gaat altijd verder waar je was gebleven.",
+      "guideNext": "Volgende",
+      "guideStart": "Aan de slag"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Dutch, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO DUTCH belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is \"Nederlands\", read inside the sentence as \"in het Nederlands\". The line about \"je\" and not \"u\" is the Dutch counterpart of the Swedish \"du\": a model left to itself often slips into the polite \"u\". NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

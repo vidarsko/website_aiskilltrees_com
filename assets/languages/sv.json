@@ -345,7 +345,7 @@
         "hard": "Svår"
       },
       "difficultyHints": {
-        "easy": "Ett lärandemål per uppgift, de vanligaste fallen och inga fällor.",
+        "easy": "Ett steg per uppgift, enkla tal och inga fällor.",
         "medium": "Som ett vanligt prov: några uppgifter rakt på, några som kombinerar flera mål.",
         "hard": "De flesta uppgifterna kombinerar mål, använder nya sammanhang eller ber dig förklara eller hitta fel."
       },
@@ -444,7 +444,45 @@
       "legend": "Teckenförklaring",
       "download": "Ladda ner PDF"
     },
-    "restoreView": "Tillbaka till vyn du hade"
+    "restoreView": "Tillbaka till vyn du hade",
+    "path": {
+      "button": "Lärläge",
+      "toTree": "Hela trädet",
+      "mastered": "Jag kan det här",
+      "resume": "Fortsätt",
+      "shortTest": "Kort prov",
+      "longTest": "Längre prov",
+      "testDesc": "AI:n ger dig en kod när du har visat att du kan det här.",
+      "testHelp": "Tryck på {copyIcon} och klistra in instruktionen i en AI-chatt. Där gör du provet. Missar du något får du hjälp och en ny uppgift. Efter vart tredje lärandemål kommer ett kort prov på de senaste målen, och efter vart nionde ett längre prov på allt du har markerat som avklarat.",
+      "code": "Kod",
+      "wrongCode": "Koden stämmer inte. Kontrollera den i chatten.",
+      "skip": "Hoppa över provet",
+      "skipHeading": "Hoppa över provet?",
+      "skipText": "Du bestämmer. Men att plocka fram det du har lärt dig är något av det som hjälper dig mest att minnas det.",
+      "skipHelp": "När du försöker minnas något utan att titta på det blir det lättare att minnas senare. I ett känt experiment (Roediger och Karpicke, 2006) mindes studenter som testade sig själva mer efter en vecka än de som läste texten en gång till. Figuren är en skiss, inte uppmätta data.",
+      "takeTest": "Gör provet",
+      "skipAnyway": "Hoppa över ändå",
+      "figureWith": "Med prov",
+      "figureWithout": "Utan prov",
+      "figureTime": "Tid",
+      "figureMemory": "Minns",
+      "figureAlt": "Skiss: utan prov sjunker det du minns snabbt. Varje prov lyfter det igen, och efteråt sjunker det långsammare.",
+      "doneHeading": "Du har gått igenom hela trädet",
+      "doneText": "Gör ett prov på allt då och då, så sitter det.",
+      "cheer1": "Bra jobbat!",
+      "cheer2": "Där satt den!",
+      "cheer3": "Det här kan du!",
+      "cheerText": "Du har klarat provet och visat att du kan det här:",
+      "cheerLong": "Riktigt bra jobbat!",
+      "cheerLongText": "Du har klarat det långa provet, på allt du har lärt dig hittills:",
+      "guideGoal": "Du arbetar med en sak i taget. Den står här.",
+      "guideCopy": "Kopiera instruktionen här och klistra in den i en AI-chatt. AI:n hjälper dig med just det här.",
+      "guideTick": "Tryck här när du kan det. Då kommer nästa lärandemål.",
+      "guideTests": "Efter vart tredje mål kommer ett kort prov. Den stora rutan är ett längre prov.",
+      "guideTree": "Här byter du till hela trädet och tillbaka. Du fortsätter alltid där du slutade.",
+      "guideNext": "Nästa",
+      "guideStart": "Sätt i gång"
+    }
   },
   "prompt": {
     "_comment": "Språklagret i AI-instruktionerna. Samma roll som languages/nb.json → prompt. Endast det som är SÄRSKILT FÖR SVENSKA hör hemma här: själva principerna (aktiv form, undvik skriftspråkliga ord) är språkoberoende och bor i prompts/shared.json → writingStyleGeneral. Formuleringarna är hämtade från den svenska systermotorn på skogvoll.com, inte nyöversatta. OBS: `outputLanguage` säger vilket språk samtalet BÖRJAR på — den ska inte förbjuda eleven att be om ett annat. Att eleven kan be om ett annat språk, och vad som då händer, är språkoberoende och bor i prompts/shared.json → languageSwitch. Skriv inget absolut förbud här: de två skulle motsäga varandra, och modellen följer förbudet.",

@@ -345,7 +345,7 @@
         "hard": "Difícil"
       },
       "difficultyHints": {
-        "easy": "Un objetivo por pregunta, los casos más habituales y sin trampas.",
+        "easy": "Un paso por pregunta, números sencillos y sin trampas.",
         "medium": "Como un examen normal: algunas preguntas directas y otras que combinan varios objetivos.",
         "hard": "Casi todas las preguntas combinan objetivos, usan contextos nuevos o te piden explicar algo o encontrar un error."
       },
@@ -444,7 +444,45 @@
       "legend": "Leyenda",
       "download": "Descargar PDF"
     },
-    "restoreView": "Volver a la vista que tenías"
+    "restoreView": "Volver a la vista que tenías",
+    "path": {
+      "button": "Modo de aprendizaje",
+      "toTree": "El árbol entero",
+      "mastered": "Esto ya lo sé",
+      "resume": "Continuar",
+      "shortTest": "Examen corto",
+      "longTest": "Examen más largo",
+      "testDesc": "La IA te da un código cuando has demostrado que sabes esto.",
+      "testHelp": "Pulsa {copyIcon} y pega la instrucción en un chat de IA. Allí haces el examen. Si fallas algo, recibes ayuda y una pregunta nueva. Cada tres objetivos hay un examen corto sobre los últimos, y cada nueve, uno más largo sobre todo lo que has marcado como dominado.",
+      "code": "Código",
+      "wrongCode": "El código no es correcto. Compruébalo en el chat.",
+      "skip": "Saltar el examen",
+      "skipHeading": "¿Saltar el examen?",
+      "skipText": "Tú decides. Pero recordar sin ayuda lo que has aprendido es una de las cosas que más ayudan a no olvidarlo.",
+      "skipHelp": "Intentar recordar algo sin mirarlo hace que luego sea más fácil recordarlo. En un experimento conocido (Roediger y Karpicke, 2006), los estudiantes que se pusieron a prueba recordaban más al cabo de una semana que los que volvieron a leer el texto. La figura es un esquema, no datos medidos.",
+      "takeTest": "Hacer el examen",
+      "skipAnyway": "Saltar de todos modos",
+      "figureWith": "Con exámenes",
+      "figureWithout": "Sin exámenes",
+      "figureTime": "Tiempo",
+      "figureMemory": "Recuerdo",
+      "figureAlt": "Esquema: sin exámenes, lo que recuerdas baja deprisa. Cada examen lo vuelve a subir, y después baja más despacio.",
+      "doneHeading": "Has recorrido todo el árbol",
+      "doneText": "Haz de vez en cuando un examen de todo para no olvidarlo.",
+      "cheer1": "¡Buen trabajo!",
+      "cheer2": "¡Lo has clavado!",
+      "cheer3": "¡Esto ya lo sabes!",
+      "cheerText": "Has superado el examen y has demostrado que sabes esto:",
+      "cheerLong": "¡Un trabajo buenísimo!",
+      "cheerLongText": "Has superado el examen más largo, sobre todo lo que has aprendido hasta ahora:",
+      "guideGoal": "Trabajas en una sola cosa a la vez. Aparece aquí.",
+      "guideCopy": "Copia aquí la instrucción y pégala en un chat de IA. La IA te ayuda justo con esto.",
+      "guideTick": "Pulsa aquí cuando ya lo sepas. Entonces llega el siguiente objetivo.",
+      "guideTests": "Cada tres objetivos hay un examen corto. El cuadrado grande es un examen más largo.",
+      "guideTree": "Aquí cambias al árbol entero y vuelves. Siempre sigues donde lo dejaste.",
+      "guideNext": "Siguiente",
+      "guideStart": "Empezar"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, for Spanish as used in Spain. Same role as languages/nb.json → prompt. Only what is SPECIFIC TO SPANISH belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json → writingStyleGeneral. The text is in Spanish, as in nb.json and sv.json: advice on writing good Spanish makes little sense phrased in English. It also names a few Spain-specific words, because models drift into Latin American Spanish. NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the student from asking for another. The right to ask for another language is language-independent and lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

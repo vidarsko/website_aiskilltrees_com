@@ -345,7 +345,7 @@
         "hard": "Difficile"
       },
       "difficultyHints": {
-        "easy": "Un obiettivo per esercizio, i casi più comuni e nessun tranello.",
+        "easy": "Un passaggio per esercizio, numeri semplici e nessun tranello.",
         "medium": "Come una verifica normale: alcuni esercizi diretti, altri che mettono insieme più obiettivi.",
         "hard": "Quasi tutti gli esercizi mettono insieme più obiettivi, usano contesti nuovi o ti chiedono di spiegare o di trovare un errore."
       },
@@ -444,7 +444,45 @@
       "legend": "Legenda",
       "download": "Scarica PDF"
     },
-    "restoreView": "Torna alla vista di prima"
+    "restoreView": "Torna alla vista di prima",
+    "path": {
+      "button": "Modalità apprendimento",
+      "toTree": "Tutto l'albero",
+      "mastered": "Questo lo so fare",
+      "resume": "Continua",
+      "shortTest": "Verifica breve",
+      "longTest": "Verifica più lunga",
+      "testDesc": "L'IA ti dà un codice quando hai dimostrato di saperlo fare.",
+      "testHelp": "Premi {copyIcon} e incolla l'istruzione in una chat con l'IA. La verifica la fai lì. Se sbagli qualcosa, ricevi aiuto e un nuovo esercizio. Ogni tre obiettivi c'è una verifica breve sugli ultimi, e ogni nove una più lunga su tutto quello che hai segnato come acquisito.",
+      "code": "Codice",
+      "wrongCode": "Il codice non è giusto. Controllalo nella chat.",
+      "skip": "Salta la verifica",
+      "skipHeading": "Saltare la verifica?",
+      "skipText": "Decidi tu. Ma richiamare alla memoria quello che hai imparato è una delle cose che aiutano di più a ricordarlo.",
+      "skipHelp": "Provare a ricordare qualcosa senza guardarla la rende più facile da ricordare in seguito. In un esperimento noto (Roediger e Karpicke, 2006), gli studenti che si erano messi alla prova ricordavano di più dopo una settimana rispetto a chi aveva riletto il testo. La figura è uno schizzo, non dati misurati.",
+      "takeTest": "Fai la verifica",
+      "skipAnyway": "Salta comunque",
+      "figureWith": "Con verifiche",
+      "figureWithout": "Senza verifiche",
+      "figureTime": "Tempo",
+      "figureMemory": "Ricordo",
+      "figureAlt": "Schizzo: senza verifiche, quello che ricordi cala in fretta. Ogni verifica lo fa risalire, e poi cala più lentamente.",
+      "doneHeading": "Hai percorso tutto l'albero",
+      "doneText": "Fai ogni tanto una verifica su tutto, così non lo dimentichi.",
+      "cheer1": "Ottimo lavoro!",
+      "cheer2": "Centrato!",
+      "cheer3": "Questo lo sai fare!",
+      "cheerText": "Hai superato la verifica e dimostrato di saper fare questo:",
+      "cheerLong": "Davvero un ottimo lavoro!",
+      "cheerLongText": "Hai superato la verifica più lunga, su tutto quello che hai imparato finora:",
+      "guideGoal": "Lavori su una cosa alla volta. La trovi qui.",
+      "guideCopy": "Copia qui l'istruzione e incollala in una chat con l'IA. L'IA ti aiuta proprio su questo.",
+      "guideTick": "Premi qui quando lo sai fare. Poi arriva l'obiettivo successivo.",
+      "guideTests": "Ogni tre obiettivi c'è una verifica breve. Il quadrato grande è una verifica più lunga.",
+      "guideTree": "Qui passi a tutto l'albero e torni indietro. Riprendi sempre da dove eri.",
+      "guideNext": "Avanti",
+      "guideStart": "Inizia"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, for Italian. Same role as languages/nb.json → prompt. Only what is SPECIFIC TO ITALIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json → writingStyleGeneral. The text is in Italian, as in nb.json and sv.json: advice on writing good Italian makes little sense phrased in English. NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the student from asking for another. The right to ask for another language is language-independent and lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

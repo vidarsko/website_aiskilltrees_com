@@ -345,7 +345,7 @@
         "hard": "Schwer"
       },
       "difficultyHints": {
-        "easy": "Ein Lernziel pro Aufgabe, die häufigsten Fälle und keine Fallen.",
+        "easy": "Ein Schritt pro Aufgabe, einfache Zahlen und keine Fallen.",
         "medium": "Wie ein normaler Test: einige direkte Aufgaben, einige, die mehrere Ziele verbinden.",
         "hard": "Die meisten Aufgaben verbinden Ziele, nutzen neue Zusammenhänge oder verlangen, dass du etwas erklärst oder einen Fehler findest."
       },
@@ -444,7 +444,45 @@
       "legend": "Legende",
       "download": "PDF herunterladen"
     },
-    "restoreView": "Zurück zur vorigen Ansicht"
+    "restoreView": "Zurück zur vorigen Ansicht",
+    "path": {
+      "button": "Lernmodus",
+      "toTree": "Der ganze Baum",
+      "mastered": "Das kann ich",
+      "resume": "Weiter",
+      "shortTest": "Kurzer Test",
+      "longTest": "Längerer Test",
+      "testDesc": "Die KI gibt dir einen Code, wenn du gezeigt hast, dass du das kannst.",
+      "testHelp": "Tipp auf {copyIcon} und füg die Anweisung in einen KI-Chat ein. Dort machst du den Test. Wenn etwas nicht klappt, bekommst du Hilfe und eine neue Aufgabe. Nach jedem dritten Lernziel kommt ein kurzer Test zu den letzten Zielen, nach jedem neunten ein längerer Test zu allem, was du als gekonnt markiert hast.",
+      "code": "Code",
+      "wrongCode": "Der Code stimmt nicht. Sieh im Chat nach.",
+      "skip": "Test überspringen",
+      "skipHeading": "Test überspringen?",
+      "skipText": "Du entscheidest. Aber Gelerntes aus dem Gedächtnis abzurufen gehört zu dem, was dir am meisten hilft, es zu behalten.",
+      "skipHelp": "Wenn du versuchst, dich an etwas zu erinnern, ohne nachzusehen, erinnerst du dich später leichter daran. In einem bekannten Experiment (Roediger und Karpicke, 2006) wussten Studierende, die sich selbst getestet hatten, nach einer Woche mehr als die, die den Text noch einmal gelesen hatten. Die Abbildung ist eine Skizze, keine gemessenen Daten.",
+      "takeTest": "Test machen",
+      "skipAnyway": "Trotzdem überspringen",
+      "figureWith": "Mit Tests",
+      "figureWithout": "Ohne Tests",
+      "figureTime": "Zeit",
+      "figureMemory": "Behalten",
+      "figureAlt": "Skizze: Ohne Tests sinkt schnell, was du behältst. Jeder Test hebt es wieder an, und danach sinkt es langsamer.",
+      "doneHeading": "Du bist durch den ganzen Baum gegangen",
+      "doneText": "Mach ab und zu einen Test über alles, dann bleibt es sitzen.",
+      "cheer1": "Gut gemacht!",
+      "cheer2": "Das sitzt!",
+      "cheer3": "Das kannst du!",
+      "cheerText": "Du hast den Test geschafft und gezeigt, dass du das kannst:",
+      "cheerLong": "Richtig gut gemacht!",
+      "cheerLongText": "Du hast den längeren Test geschafft, über alles, was du bisher gelernt hast:",
+      "guideGoal": "Du arbeitest immer an einer Sache. Sie steht hier.",
+      "guideCopy": "Kopier hier die Anweisung und füg sie in einen KI-Chat ein. Die KI hilft dir genau dabei.",
+      "guideTick": "Tipp hier, wenn du es kannst. Dann kommt das nächste Lernziel.",
+      "guideTests": "Nach jedem dritten Ziel kommt ein kurzer Test. Das große Quadrat ist ein längerer Test.",
+      "guideTree": "Hier wechselst du zum ganzen Baum und zurück. Du machst immer dort weiter, wo du aufgehört hast.",
+      "guideNext": "Weiter",
+      "guideStart": "Los geht's"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, for German. Same role as languages/nb.json → prompt. Only what is SPECIFIC TO GERMAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json → writingStyleGeneral. The text is in German, as in nb.json and sv.json: advice on writing good German makes little sense phrased in English. `conversationLanguage` is «Deutsch», which reads right inside «auf Deutsch» and also inside the English prompts («Comment the code in Deutsch»). Nothing here is Germany-only, so Austrian and Swiss trees can add their own usage (Swiss «ss» for «ß», Austrian school words) in slots.courseSpecifics. The gender note is the German counterpart of the Swedish «hen»: German second person is not gendered, but nouns and praise about the person often are («ein guter Schüler»). NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the student from asking for another. The right to ask for another language is language-independent and lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

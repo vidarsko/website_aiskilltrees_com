@@ -3,7 +3,7 @@
   "id": "node",
   "title": "Practice tutor",
   "contribution": 2,
-  "version": "2.2.0",
+  "version": "2.3.0",
   "schemaVersion": 3,
   "sourceLanguage": "en",
   "groups": [
@@ -57,6 +57,8 @@
       "sections": [
         "prerequisites",
         "prerequisitesNone",
+        "pathPosition",
+        "pathCovered",
         "aids",
         "aidsMultiple",
         "courseSpecifics",
@@ -83,6 +85,8 @@
     "nodeInstruction": "nodeInstruction",
     "prerequisites": "hasPrerequisites",
     "prerequisitesNone": "noPrerequisites",
+    "pathPosition": "onPath",
+    "pathCovered": "onPathCovered",
     "aids": "aids",
     "aidsMultiple": "severalAids",
     "courseSpecifics": "courseSpecifics"
@@ -114,6 +118,8 @@
     "mastery": "Explain what mastering this means, and say clearly when the student masters it well and consistently, so they know they can move on in the skill tree. At that point, mention once that the skill tree's \"{examButtonLabel}\" button, in the menu at the bottom left of the page, makes an instruction for a test across everything they have ticked off: testing yourself regularly as you go, not just before the exam, is one of the most effective ways to learn. The tree may be incomplete, or weighted differently from what the teacher expects; if in doubt, the student should check with their teacher.",
     "prerequisites": "The student should already have mastered the following prerequisites:\n{prerequisiteList}",
     "prerequisitesNone": "No prerequisites are recorded for this node: assume the student is new to it.",
+    "pathPosition": "The student is following a learning path that takes them through the skill tree one learning goal at a time. They have ticked off {pathDone} of {pathTotal} goals before this one. The path brings a test after every few goals, so do not suggest the \"{examButtonLabel}\" button. When the student masters this goal, tell them to tick it off and go on to the next.",
+    "pathCovered": "Besides any prerequisites above, the student has ticked off these goals so far:\n{coveredList}\nUse the list to connect the new goal to something they have met, where it fits. Do not go through it. Each tick, on the prerequisites too, is the student's own judgement and not proof: if an answer shows that something earlier is missing, go back to it briefly before you go on.",
     "aids": "The following applies to the aids the student may use:\n{aidsText}",
     "extra": null
   }

@@ -345,7 +345,7 @@
         "hard": "Vaikea"
       },
       "difficultyHints": {
-        "easy": "Yksi oppimistavoite tehtävää kohden, tavallisimmat tapaukset eikä ansoja.",
+        "easy": "Yksi vaihe tehtävää kohden, helpot luvut eikä ansoja.",
         "medium": "Kuin tavallinen koe: osa tehtävistä suoraviivaisia, osa yhdistää useita tavoitteita.",
         "hard": "Useimmat tehtävät yhdistävät tavoitteita, käyttävät uusia tilanteita tai pyytävät sinua selittämään tai etsimään virheen."
       },
@@ -444,7 +444,45 @@
       "legend": "Selite",
       "download": "Lataa PDF"
     },
-    "restoreView": "Takaisin aiempaan näkymään"
+    "restoreView": "Takaisin aiempaan näkymään",
+    "path": {
+      "button": "Oppimistila",
+      "toTree": "Koko puu",
+      "mastered": "Osaan tämän",
+      "resume": "Jatka",
+      "shortTest": "Lyhyt koe",
+      "longTest": "Pidempi koe",
+      "testDesc": "Tekoäly antaa sinulle koodin, kun olet näyttänyt osaavasi tämän.",
+      "testHelp": "Paina {copyIcon} ja liitä ohje tekoälychattiin. Teet kokeen siellä. Jos jokin menee pieleen, saat apua ja uuden tehtävän. Joka kolmannen oppimistavoitteen jälkeen tulee lyhyt koe viimeisimmistä tavoitteista ja joka yhdeksännen jälkeen pidempi koe kaikesta, minkä olet merkinnyt osatuksi.",
+      "code": "Koodi",
+      "wrongCode": "Koodi ei täsmää. Tarkista se chatista.",
+      "skip": "Ohita koe",
+      "skipHeading": "Ohitetaanko koe?",
+      "skipText": "Sinä päätät. Oppimansa palauttaminen mieleen on kuitenkin yksi parhaista keinoista muistaa se.",
+      "skipHelp": "Kun yrität muistaa jotain katsomatta sitä, muistat sen helpommin myöhemmin. Tunnetussa kokeessa (Roediger ja Karpicke, 2006) itseään testanneet opiskelijat muistivat viikon kuluttua enemmän kuin ne, jotka lukivat tekstin uudelleen. Kuva on luonnos, ei mitattua tietoa.",
+      "takeTest": "Tee koe",
+      "skipAnyway": "Ohita silti",
+      "figureWith": "Kokeiden kanssa",
+      "figureWithout": "Ilman kokeita",
+      "figureTime": "Aika",
+      "figureMemory": "Muistaa",
+      "figureAlt": "Luonnos: ilman kokeita muistettu vähenee nopeasti. Jokainen koe nostaa sen taas, ja sen jälkeen se vähenee hitaammin.",
+      "doneHeading": "Olet käynyt läpi koko puun",
+      "doneText": "Tee silloin tällöin koe kaikesta, niin se pysyy mielessä.",
+      "cheer1": "Hyvin tehty!",
+      "cheer2": "Nappiin meni!",
+      "cheer3": "Tämän sinä osaat!",
+      "cheerText": "Läpäisit kokeen ja näytit osaavasi tämän:",
+      "cheerLong": "Todella hyvin tehty!",
+      "cheerLongText": "Läpäisit pidemmän kokeen kaikesta, mitä olet tähän mennessä oppinut:",
+      "guideGoal": "Teet yhtä asiaa kerrallaan. Se näkyy tässä.",
+      "guideCopy": "Kopioi ohje tästä ja liitä se tekoälychattiin. Tekoäly auttaa sinua juuri tässä.",
+      "guideTick": "Paina tästä, kun osaat. Sitten tulee seuraava oppimistavoite.",
+      "guideTests": "Joka kolmannen tavoitteen jälkeen tulee lyhyt koe. Suuri neliö on pidempi koe.",
+      "guideTree": "Tästä vaihdat koko puuhun ja takaisin. Jatkat aina siitä, mihin jäit.",
+      "guideNext": "Seuraava",
+      "guideStart": "Aloita"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, same role as languages/nb.json → prompt. Only what is PARTICULAR TO FINNISH belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json → writingStyleGeneral. `conversationLanguage` is the nominative ”suomi”, because Finnish would otherwise need a different case in every sentence (suomeksi, suomen kielellä) and the English prompts insert the same value too (»Comment the code in suomi«); `outputLanguage` is therefore written around a copula (”Tämän keskustelun kieli on suomi”), so that a config row `languageName` also slots in. NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the student from asking for another one. That the student may ask for another language, and what then happens, is language-independent and lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

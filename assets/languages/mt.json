@@ -345,7 +345,7 @@
         "hard": "Diffiċli"
       },
       "difficultyHints": {
-        "easy": "Għan wieħed f'kull mistoqsija, l-aktar każijiet komuni u l-ebda nassa.",
+        "easy": "Pass wieħed f'kull mistoqsija, numri sempliċi u l-ebda nassa.",
         "medium": "Bħal test normali: xi mistoqsijiet sempliċi, u xi wħud li jgħaqqdu diversi għanijiet.",
         "hard": "Il-biċċa l-kbira tal-mistoqsijiet jgħaqqdu l-għanijiet, jużaw kuntesti ġodda jew jitolbuk tispjega jew issib żball."
       },
@@ -444,7 +444,45 @@
       "legend": "Leġġenda",
       "download": "Niżżel il-PDF"
     },
-    "restoreView": "Lura għall-veduta li kellek"
+    "restoreView": "Lura għall-veduta li kellek",
+    "path": {
+      "button": "Modalità tat-tagħlim",
+      "toTree": "Is-siġra kollha",
+      "mastered": "Din nafha",
+      "resume": "Kompli",
+      "shortTest": "Test qasir",
+      "longTest": "Test itwal",
+      "testDesc": "L-IA tagħtik kodiċi meta turi li taf dan.",
+      "testHelp": "Agħfas {copyIcon} u waħħal l-istruzzjoni f'chat tal-IA. Hemmhekk tagħmel it-test. Jekk tiżbalja, tingħata għajnuna u mistoqsija ġdida. Wara kull tliet għanijiet ikun hemm test qasir fuq l-aħħar għanijiet, u wara kull disgħa test itwal fuq dak kollu li mmarkajt li taf.",
+      "code": "Kodiċi",
+      "wrongCode": "Il-kodiċi mhux tajjeb. Iċċekkjah fiċ-chat.",
+      "skip": "Aqbeż it-test",
+      "skipHeading": "Taqbeż it-test?",
+      "skipText": "Tiddeċiedi int. Imma li tiftakar waħdek dak li tgħallimt hija waħda mill-affarijiet li l-aktar jgħinuk ma tinsiehx.",
+      "skipHelp": "Meta tipprova tiftakar xi ħaġa mingħajr ma tħares lejha, tkun aktar faċli tiftakarha aktar tard. F'esperiment magħruf (Roediger u Karpicke, 2006), l-istudenti li ttestjaw lilhom infushom ftakru aktar wara ġimgħa minn dawk li reġgħu qraw it-test miktub. Il-figura hija skizz, mhux dejta mkejla.",
+      "takeTest": "Agħmel it-test",
+      "skipAnyway": "Aqbeż xorta waħda",
+      "figureWith": "B'testijiet",
+      "figureWithout": "Mingħajr testijiet",
+      "figureTime": "Ħin",
+      "figureMemory": "Tiftakar",
+      "figureAlt": "Skizz: mingħajr testijiet, dak li tiftakar jonqos malajr. Kull test jerġa' jtellgħu, u wara jonqos aktar bil-mod.",
+      "doneHeading": "Għaddejt mis-siġra kollha",
+      "doneText": "Agħmel test fuq kollox kultant, biex ma tinsiehx.",
+      "cheer1": "Prosit!",
+      "cheer2": "Ġibtha eżatt!",
+      "cheer3": "Din tafha!",
+      "cheerText": "Għaddejt mit-test u wrejt li taf dan:",
+      "cheerLong": "Prosit tassew!",
+      "cheerLongText": "Għaddejt mit-test itwal, fuq dak kollu li tgħallimt s'issa:",
+      "guideGoal": "Taħdem fuq ħaġa waħda kull darba. Tidher hawn.",
+      "guideCopy": "Ikkopja l-istruzzjoni hawn u waħħalha f'chat tal-IA. L-IA tgħinek eżatt b'dan.",
+      "guideTick": "Agħfas hawn meta tkun taf. Imbagħad jiġi l-għan li jmiss.",
+      "guideTests": "Wara kull tliet għanijiet ikun hemm test qasir. Il-kwadru l-kbir huwa test itwal.",
+      "guideTree": "Minn hawn taqleb għas-siġra kollha u lura. Dejjem tkompli minn fejn ħallejt.",
+      "guideNext": "Li jmiss",
+      "guideStart": "Ibda"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Maltese, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO MALTESE belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is the bare \"Malti\", without the article (il-Malti, bil-Malti), so it reads as a name in the English prompts (\"Comment the code in Malti\") and a config row `languageName` slots in too; `outputLanguage` therefore names it after a colon (\"Il-lingwa ta' din il-konversazzjoni: …\") and refers back to it as \"din il-lingwa\". The gender note is the Maltese counterpart of the Swedish \"hen\": adjectives and participles are gendered, second-person verbs are not. Maltese teachers address a pupil as \"int\". NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another (many Maltese learners will want English for maths terms). That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

@@ -345,7 +345,7 @@
         "hard": "Душвор"
       },
       "difficultyHints": {
-        "easy": "Дар ҳар супориш як ҳадафи таълимӣ, ҳолатҳои маъмултарин ва бе дом.",
+        "easy": "Дар ҳар супориш як қадам, ададҳои содда ва бе дом.",
         "medium": "Мисли кори санҷишии муқаррарӣ: баъзе супоришҳо содда, баъзеашон якчанд ҳадафро якҷоя мекунанд.",
         "hard": "Аксари супоришҳо ҳадафҳоро якҷоя мекунанд, вазъиятҳои навро истифода мебаранд ё аз ту мехоҳанд, ки шарҳ диҳӣ ё хаторо ёбӣ."
       },
@@ -444,7 +444,45 @@
       "legend": "Шарҳи аломатҳо",
       "download": "Боргирии PDF"
     },
-    "restoreView": "Бозгашт ба намуди қаблӣ"
+    "restoreView": "Бозгашт ба намуди қаблӣ",
+    "path": {
+      "button": "Реҷаи омӯзиш",
+      "toTree": "Тамоми дарахт",
+      "mastered": "Ман инро метавонам",
+      "resume": "Давом додан",
+      "shortTest": "Тести кӯтоҳ",
+      "longTest": "Тести дарозтар",
+      "testDesc": "Вақте нишон диҳӣ, ки инро метавонӣ, ЗС ба ту рамз медиҳад.",
+      "testHelp": "{copyIcon}-ро пахш кун ва дастурро ба чати ЗС гузор. Тестро дар он ҷо месупорӣ. Агар дар чизе хато кунӣ, кӯмак ва супориши нав мегирӣ. Пас аз ҳар се ҳадафи таълимӣ тести кӯтоҳ аз рӯйи ҳадафҳои охирин ва пас аз ҳар нӯҳ ҳадаф тести дарозтар аз рӯйи ҳамаи он чи ҳамчун азхудшуда қайд кардаӣ, меояд.",
+      "code": "Рамз",
+      "wrongCode": "Рамз дуруст нест. Онро дар чат санҷ.",
+      "skip": "Насупоридани тест",
+      "skipHeading": "Тест насупорида монад?",
+      "skipText": "Худат қарор медиҳӣ. Аммо ба ёд овардани омӯхтаҳо яке аз чизҳоест, ки барои дар хотир доштан бештар кӯмак мекунад.",
+      "skipHelp": "Вақте кӯшиш мекунӣ, ки чизеро бе нигоҳ кардан ба ёд орӣ, баъдтар ба ёд овардани он осонтар мешавад. Дар як таҷрибаи машҳур (Рёдигер ва Карпик, 2006) донишҷӯёне, ки худро санҷиданд, пас аз як ҳафта бештар аз онҳое дар хотир доштанд, ки матнро аз нав хонданд. Расм нақшаи тахминист, на маълумоти ченшуда.",
+      "takeTest": "Супоридани тест",
+      "skipAnyway": "Ба ҳар ҳол насупоридан",
+      "figureWith": "Бо тестҳо",
+      "figureWithout": "Бе тестҳо",
+      "figureTime": "Вақт",
+      "figureMemory": "Хотира",
+      "figureAlt": "Нақша: бе тестҳо он чи дар хотир дорӣ, зуд кам мешавад. Ҳар тест онро боз баланд мекунад ва баъд сусттар кам мешавад.",
+      "doneHeading": "Ту тамоми дарахтро гузаштӣ",
+      "doneText": "Гоҳ-гоҳ аз рӯйи ҳама чиз тест супор, то фаромӯш накунӣ.",
+      "cheer1": "Офарин!",
+      "cheer2": "Айнан ба ҳадаф!",
+      "cheer3": "Инро метавонӣ!",
+      "cheerText": "Аз тест гузаштӣ ва нишон додӣ, ки инро метавонӣ:",
+      "cheerLong": "Воқеан офарин!",
+      "cheerLongText": "Аз тести дарозтар аз рӯйи ҳамаи он чи то ҳол омӯхтаӣ, гузаштӣ:",
+      "guideGoal": "Ту дар як вақт бо як чиз кор мекунӣ. Он дар ин ҷо навишта шудааст.",
+      "guideCopy": "Дастурро аз ин ҷо нусха бардор ва ба чати ЗС гузор. ЗС маҳз дар ҳамин кӯмак мекунад.",
+      "guideTick": "Вақте тавонистӣ, ин ҷоро пахш кун. Он гоҳ ҳадафи навбатӣ меояд.",
+      "guideTests": "Пас аз ҳар се ҳадаф тести кӯтоҳ меояд. Мураббаи калон тести дарозтар аст.",
+      "guideTree": "Аз ин ҷо ба тамоми дарахт ва бозпас мегузарӣ. Ҳамеша аз ҷойи истодаат давом медиҳӣ.",
+      "guideNext": "Навбатӣ",
+      "guideStart": "Оғоз"
+    }
   },
   "prompt": {
     "_comment": "The fallback language layer. A tree whose language has no languages/<code>.json yet falls back to this file for the UI, but NOT for outputLanguage — the engine generates that from the tree's own `language` field, so a German tree converses in German on day one with no translation work. `writingStyle` holds one English example of the active-voice advice (Vidar, 2026-10-03: it should not be empty). Because this file also serves every language that has no file of its own, the example says to apply the same idea in the conversation language. The language-independent half of that advice is NOT missing — it lives in prompts/shared.json → writingStyleGeneral and applies to every tree regardless. NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the student from asking for another one. The student's right to ask for a different language, and what happens when they do, is language-independent and lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

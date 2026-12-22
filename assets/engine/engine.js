@@ -297,6 +297,9 @@ const CONDITIONS = {
   aids:             ctx => treeUsesAids() &&
                            (ctx.node ? (ctx.node.aids || []).length > 0 : !!ctx.aidsText),
   severalAids:      ctx => !!ctx.multipleAids,
+  /* Læringsmodus: instruksen er kopiert fra et steg i løpet (2026-12-22). */
+  onPath:           ctx => !!ctx.path,
+  onPathCovered:    ctx => !!ctx.path && !!ctx.path.covered,
   hasConcepts:      ctx => !!ctx.hasConcepts,
   allConcepts:      ctx => !!ctx.allConcepts,
   someConcepts:     ctx => !!ctx.hasConcepts && !ctx.allConcepts,
@@ -3239,6 +3242,7 @@ function setupShortcuts() {
     if (e.key === 'Escape' && activeNodeId) { closeDetail(); return; }
     const tag = (e.target && e.target.tagName) || '';
     if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (e.target && e.target.isContentEditable)) return;
+    if (pathOpen) return;
     if (e.key === '+' || e.key === '=') { zoomBy(1.25); e.preventDefault(); }
     else if (e.key === '-' || e.key === '−') { zoomBy(1 / 1.25); e.preventDefault(); }
     else if (e.key === '0') { toggleFitView(); e.preventDefault(); }
@@ -3819,6 +3823,17 @@ let examSelection = new Set();
 let examShowAll = false;
 let examShown = new Set();
 
+/* Vanskelighetsgraden, likt i prøvevinduet og på prøvene i læringsmodus. */
+function difficultyField(current, onChange) {
+  const levels = ['easy', 'medium', 'hard'];
+  return resourceField(t('exam.difficultyLabel'), segmented(t('exam.difficultyLabel'),
+    levels.map(v => ({ value: v, label: t('exam.difficulty.' + v), glyph: 'level-' + v,
+      hint: t('exam.difficultyHints.' + v), iconOnly: true })),
+    current, onChange), null,
+    choiceHelp(levels.map(v =>
+      ({ label: t('exam.difficulty.' + v), hint: t('exam.difficultyHints.' + v) }))));
+}
+
 function renderExamBody(body) {
   body.innerHTML = '';
   const o = EXAM_OPTIONS;
@@ -3890,12 +3905,7 @@ function renderExamBody(body) {
 
   body.appendChild(resourceCard('exam', {
     fields: [
-      resourceField(t('exam.difficultyLabel'), segmented(t('exam.difficultyLabel'),
-        ['easy', 'medium', 'hard'].map(v => ({ value: v, label: t('exam.difficulty.' + v), glyph: 'level-' + v,
-          hint: t('exam.difficultyHints.' + v), iconOnly: true })),
-        o.difficulty, v => { o.difficulty = v; }), null,
-        choiceHelp(['easy', 'medium', 'hard'].map(v =>
-          ({ label: t('exam.difficulty.' + v), hint: t('exam.difficultyHints.' + v) })))),
+      difficultyField(o.difficulty, v => { o.difficulty = v; }),
       resourceField(t('exam.countLabel'), chipStepper(t('exam.countLabel'), EXAM_COUNT_CHOICES, o.count, 1, 1, 50,
         v => String(v), v => { o.count = v; })),
       resourceField(t('exam.formatLabel'), segmented(t('exam.formatLabel'),
@@ -3915,7 +3925,7 @@ function renderExamBody(body) {
 // slik composeInstruction() gjør. Prøven trenger ikke dekke alle mestrede
 // noder; instruksen ber KI-en velge et representativt utvalg på `count`
 // oppgaver som til sammen dekker flest mulig av dem.
-function composeExamInstruction(nodes, count, opts) {
+function composeExamInstruction(nodes, count, opts, extra) {
   const list = nodes.map(n => {
     const tags = [promptTypeTag(n.type)];
     if (treeUsesAids() && n.aids.length) tags.push(aidsTagText(n.aids));
@@ -3924,6 +3934,7 @@ function composeExamInstruction(nodes, count, opts) {
 
   return composePrompt('exam', {
     exam: opts || null,
+    path: (extra && extra.path) || null,
     hasConcepts: nodes.some(n => n.type === 'concept'),
     allConcepts: nodes.length > 0 && nodes.every(n => n.type === 'concept'),
     hasFacts: nodes.some(n => n.type === 'fact'),
@@ -3934,6 +3945,7 @@ function composeExamInstruction(nodes, count, opts) {
       taskCount: count,
       nodeList: list,
       aidsText: aidsTextFor(nodes),
+      ...((extra && extra.vars) || {}),
     },
   });
 }
@@ -4984,6 +4996,7 @@ function setupPanning() {
 async function init() {
   setupPanning();
   setupZoom();
+  setupPathButton();
   setupHelpButton();
   setupCourseInfoButton();
   setupGoalIndexButton();
@@ -5012,6 +5025,8 @@ async function init() {
     publishEffectiveConfig();
     layoutAndRender();
     updateProgressUI();
+    /* Var eleven i læringsmodus sist, fortsetter hen der. */
+    if (getPathState().open) openPath();
     /* Kortene måles når de tegnes (se renderGraph). Kommer skrifta etter,
        blir målene feil, så da tegnes treet én gang til. */
     if (document.fonts && document.fonts.status !== 'loaded') {
@@ -6345,6 +6360,7 @@ function refreshAfterProgressChange() {
   layoutAndRender();
   updateProgressUI();
   if (activeNodeId) renderDetail(nodesById.get(activeNodeId));
+  renderPath(false);
 }
 
 function updateProgressUI() {
@@ -6416,11 +6432,12 @@ function getAllAncestors(node) {
 // hva "hjelpemidler" betyr og hvilke regler som gjelder varierer per fag.
 
 
-function composeInstruction(node) {
+function composeInstruction(node, extra) {
   const ancestors = getAllAncestors(node);
   return composePrompt('node', {
     node: node,
     ancestors: ancestors,
+    path: (extra && extra.path) || null,
     /* Alle nivåene sendes alltid, og når det er FLERE legges regelen ved:
        eleven skal klare ferdigheten under det strengeste av dem. Uten den
        leser modellen to hjelpemiddelavsnitt uten å vite hva den skal gjøre
@@ -6430,6 +6447,7 @@ function composeInstruction(node) {
       nodeName: node.name,
       nodeDescription: node.description,
       prerequisiteList: ancestors.map(a => '- ' + a.name).join('\n'),
+      ...((extra && extra.vars) || {}),
     },
     // Kjøretidsseksjoner: tekst motoren bygger av selve grafen, som
     // ingen av de tre filene kan kjenne på forhånd.
@@ -6438,6 +6456,626 @@ function composeInstruction(node) {
       aids: treeUsesAids() ? aidsTextFor([node]) : null,
     },
   });
+}
+
+/* ------------------------------------------------------------------ */
+/* Læringsmodus                                                         */
+/*                                                                      */
+/* Ett læringsmål om gangen i stedet for hele treet, med en prøve etter  */
+/* hvert tredje mål og en lengre etter hvert niende (Vidar, 2026-12-22). */
+/*                                                                      */
+/* VEIEN LAGRES IKKE. Neste mål regnes ut hver gang: det øverste i treet  */
+/* som ikke er mestret, og på samme nivå i kodens rekkefølge (A1, A2,    */
+/* B1 ...). Veien går altså på tvers av emnene, ett nivå om gangen, så    */
+/* det enkleste i hvert emne kommer først og emnene kommer tilbake med    */
+/* mellomrom. Det er et forsøk (Vidar, 2026-12-22); før gikk veien emne   */
+/* for emne. Rekkefølgen bor i comparePathOrder(). Hva som var krysset av fra før, eller blir    */
+/* krysset av i kartet underveis, spiller derfor ingen rolle.            */
+/*                                                                      */
+/* Det som lagres, ved siden av avhukingene i samme nettleser:           */
+/*   open    - om modusen var åpen, så eleven kommer rett tilbake hit    */
+/*   cycle   - målene i denne runden på ni, i rekkefølgen de ble tatt    */
+/*   tested  - hvor mange av dem en prøve har vært innom                 */
+/*   skipped - etter hvor mange mål en prøve ble hoppet over             */
+/*   difficulty - vanskelighetsgraden eleven valgte sist, eller tom         */
+/*   code    - koden til prøven som venter. Den må overleve at sida      */
+/*             lastes på nytt mens eleven tar prøven i chatten.          */
+/*                                                                      */
+/* Koden er en myk sperre, ikke en sikker en: den står i instruksen      */
+/* eleven selv limer inn, og prøven kan hoppes over.                     */
+/* ------------------------------------------------------------------ */
+
+const PATH_SHORT = 3;
+const PATH_LONG = 9;
+/* Den lange prøven har alltid fem oppgaver, laget ut fra ALLE målene som er
+   mestret så langt, ikke bare rundens ni (Vidar, 2026-12-22). */
+const PATH_LONG_TASKS = 5;
+/* Uten 0/O, 1/I/L, 2/Z, 5/S og 8/B, som er lette å lese feil. */
+const PATH_CODE_CHARS = 'ACDEFGHJKMNPQRTUVWXY34679';
+
+let pathOpen = false;
+/* Et ferdig mål eleven har gått tilbake til, eller null for neste steg. */
+let pathLookBack = null;
+/* Prøven eleven nettopp har klart, til hen går videre. Lagres ikke. */
+let pathCheer = null;
+/* Målet som nettopp ble krysset av, så prikken i rekka kan sprette. */
+let pathJustTicked = null;
+
+function pathKey() { return STORAGE_KEY + '-path'; }
+
+function getPathState() {
+  let s = {};
+  try { s = JSON.parse(localStorage.getItem(pathKey())) || {}; } catch (e) { /* tom tilstand */ }
+  const cycle = Array.isArray(s.cycle) ? s.cycle : [];
+  const progress = getProgress();
+  let tested = Math.min(Number(s.tested) || 0, cycle.length);
+  /* Et mål eleven har tatt bort haken fra, er ikke lenger noe å prøves i.
+     Er det alt prøvd, blir det stående, så runden ikke teller det to
+     ganger når det tas på nytt. */
+  const kept = cycle.filter((id, i) => {
+    const n = nodesById.get(id);
+    if (n && (i < tested || isNodeMastered(n, progress))) return true;
+    return false;
+  });
+  tested = cycle.slice(0, tested).filter(id => nodesById.has(id)).length;
+  return {
+    open: !!s.open,
+    cycle: kept,
+    tested: tested,
+    skipped: Array.isArray(s.skipped) ? s.skipped : [],
+    difficulty: ['easy', 'medium', 'hard'].indexOf(s.difficulty) !== -1 ? s.difficulty : '',
+    code: typeof s.code === 'string' ? s.code : '',
+  };
+}
+
+function setPathState(s) {
+  try { localStorage.setItem(pathKey(), JSON.stringify(s)); } catch (e) { /* full eller sperret lagring */ }
+}
+
+/* Nivået er antall ledd med forutsetninger under målet (computeLevels). */
+function comparePathOrder(a, b) {
+  return a.nivaa - b.nivaa || compareByGoalIndex(a, b);
+}
+
+function pathNextGoal(progress) {
+  const left = allNodes.filter(n => !isNodeMastered(n, progress)).sort(comparePathOrder);
+  return left.find(n => isAvailable(n, progress)) || left[0] || null;
+}
+
+/* Hva eleven skal gjøre nå: { kind: 'goal' | 'test' | 'done' }. */
+function pathStep(s) {
+  const progress = getProgress();
+  const pending = s.cycle.slice(s.tested).map(id => nodesById.get(id));
+  const next = pathNextGoal(progress);
+  if (pending.length >= PATH_SHORT || (!next && pending.length)) {
+    const long = s.cycle.length >= PATH_LONG || !next;
+    return {
+      kind: 'test',
+      long: long,
+      /* Den korte prøver bare målene siden sist, den lange alt bakover. */
+      nodes: long ? allNodes.filter(n => isNodeMastered(n, progress)).sort(compareByGoalIndex) : pending,
+    };
+  }
+  return next ? { kind: 'goal', node: next } : { kind: 'done' };
+}
+
+function pathNewCode() {
+  let out = '';
+  for (let i = 0; i < 4; i++) out += PATH_CODE_CHARS.charAt(Math.floor(Math.random() * PATH_CODE_CHARS.length));
+  return out;
+}
+
+const PATH_ICONS = {
+  path: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2"/><circle cx="19" cy="5" r="2.2"/><path d="M7.2 19H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7.8"/></svg>',
+  tree: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1.2"/><rect x="3" y="16" width="6" height="5" rx="1.2"/><rect x="15" y="16" width="6" height="5" rx="1.2"/><path d="M12 8v4M6 16v-4h12v4"/></svg>',
+};
+const ICON_NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 10h9M10.5 6l4 4-4 4"/></svg>';
+
+function setupPathButton() {
+  /* Språkfila må ha tekstene. Mangler de, finnes ikke modusen i treet. */
+  if (!(LANG && LANG.ui && LANG.ui.path)) return;
+  const btn = makeEl('button');
+  btn.id = 'path-btn';
+  btn.type = 'button';
+  btn.addEventListener('click', () => { 
+    if (pathOpen) { closePath(); return; }
+    openPath();
+    /* Er ingenting krysset av, er eleven trolig ny her. */
+    const progress = getProgress();
+    if (!allNodes.some(n => isNodeMastered(n, progress))) openPathGuide();
+  });
+  document.getElementById('zoom-controls').appendChild(btn);
+
+  const view = makeEl('section');
+  view.id = 'path-view';
+  view.hidden = true;
+  view.setAttribute('aria-label', t('path.button'));
+  document.querySelector('main').appendChild(view);
+  updatePathButton();
+}
+
+function updatePathButton() {
+  const btn = document.getElementById('path-btn');
+  if (!btn) return;
+  const label = t(pathOpen ? 'path.toTree' : 'path.button');
+  btn.innerHTML = pathOpen ? PATH_ICONS.tree : PATH_ICONS.path;
+  btn.title = label;
+  btn.setAttribute('aria-label', label);
+  /* Zoomknappene gjelder kartet. De blir stående, men er av. */
+  ['zoom-out-btn', 'zoom-in-btn', 'fit-view-btn'].forEach(id => {
+    const b = document.getElementById(id);
+    if (b) b.disabled = pathOpen;
+  });
+}
+
+function showPath(open) {
+  const view = document.getElementById('path-view');
+  if (!view) return;
+  closePathGuide();
+  pathOpen = open;
+  pathLookBack = null;
+  pathCheer = null;
+  view.hidden = !open;
+  document.getElementById('graph-scroll').inert = open;
+  const s = getPathState();
+  s.open = open;
+  setPathState(s);
+  updatePathButton();
+  if (open) renderPath(true);
+}
+function openPath() {
+  if (activeNodeId) closeDetail();
+  showPath(true);
+}
+function closePath() { showPath(false); }
+
+/* Haken i læringsmodus: målet blir med i runden, og neste steg kommer. */
+function pathTick(node, on) {
+  const s = getPathState();
+  if (on && s.cycle.indexOf(node.id) === -1) s.cycle.push(node.id);
+  pathLookBack = null;
+  /* Avhukingen først: getPathState() tar bort uprøvde mål uten hake. */
+  const progress = getProgress();
+  progress[node.id] = Object.assign({}, progress[node.id], { mastered: on });
+  setProgress(progress);
+  setPathState(s);
+  pathJustTicked = on ? node.id : null;
+  refreshAfterProgressChange();
+  pathJustTicked = null;
+  focusPath();
+}
+
+function pathFinishTest(skipped) {
+  const s = getPathState();
+  const step = pathStep(s);
+  const long = step.long;
+  if (!skipped) pathCheer = { long: long, nodes: step.nodes };
+  if (long) {
+    s.cycle = [];
+    s.tested = 0;
+    s.skipped = [];
+  } else {
+    s.tested = s.cycle.length;
+    if (skipped) s.skipped.push(s.tested);
+  }
+  s.code = '';
+  setPathState(s);
+  renderPath(true);
+}
+
+function focusPath() {
+  const h = document.querySelector('#path-view h2');
+  if (h) h.focus({ preventScroll: true });
+}
+
+/* Runden som en rekke: tre mål, prøve, tre mål, prøve, tre mål, lang
+   prøve. Et ferdig mål kan trykkes for å se på det igjen. */
+function pathStrip(s, step) {
+  const progress = getProgress();
+  const total = allNodes.length;
+  const done = allNodes.filter(n => isNodeMastered(n, progress)).length;
+  const left = allNodes.filter(n => !isNodeMastered(n, progress) && s.cycle.indexOf(n.id) === -1).length;
+  const slots = Math.min(PATH_LONG, s.cycle.length + left);
+
+  const row = makeEl('div', 'path-top');
+  const strip = makeEl('div', 'path-strip');
+  for (let i = 0; i < slots; i++) {
+    const id = s.cycle[i];
+    const node = id && nodesById.get(id);
+    if (node) {
+      const b = makeEl('button', 'path-dot done' + (pathLookBack === id ? ' here' : '') +
+        (pathJustTicked === id ? ' pop' : ''));
+      b.type = 'button';
+      b.title = node.goalIndex + ') ' + node.name;
+      b.setAttribute('aria-label', b.title);
+      b.addEventListener('click', () => { pathCheer = null; pathLookBack = id; renderPath(true); });
+      strip.appendChild(b);
+    } else {
+      const here = step.kind === 'goal' && !pathLookBack && !pathCheer && i === s.cycle.length;
+      strip.appendChild(makeEl('span', 'path-dot' + (here ? ' here' : '')));
+    }
+    const n = i + 1;
+    if (n % PATH_SHORT === 0 || n === slots) {
+      const long = n === slots;
+      const passed = n <= s.tested;
+      const here = step.kind === 'test' && !pathLookBack && n === s.cycle.length;
+      const mark = makeEl('span', 'path-test' + (long ? ' long' : '') + (here ? ' here' : '') +
+        (passed ? (s.skipped.indexOf(n) !== -1 ? ' skipped' : ' done') : ''));
+      mark.title = t(long ? 'path.longTest' : 'path.shortTest');
+      strip.appendChild(mark);
+    }
+  }
+  row.appendChild(pathProgress(done, total));
+  const guide = makeEl('button', 'help-toggle', '?');
+  guide.type = 'button';
+  guide.title = t('helpToggle');
+  guide.setAttribute('aria-label', guide.title);
+  guide.addEventListener('click', openPathGuide);
+  const line = makeEl('div', 'path-line');
+  line.appendChild(strip);
+  line.appendChild(guide);
+  row.appendChild(line);
+  return row;
+}
+
+/* Framdriften i hele kurset, over rekka som viser runden. Samme deler som
+   raden i menyen (buildProgressRow), men med eget klassenavn på raden:
+   menyens rad finnes med .progress-row, og denne ligger før den i sida. */
+function pathProgress(done, total) {
+  const row = makeEl('div', 'path-progress');
+  const full = t('progressLabel', { done: done, total: total });
+  row.setAttribute('role', 'img');
+  row.setAttribute('aria-label', full);
+  row.title = full;
+  const end = on => {
+    const s = makeEl('span', 'progress-end' + (on ? ' on' : ''));
+    s.innerHTML = bulkIcon(on, false);
+    return s;
+  };
+  const mid = makeEl('div', 'progress-mid');
+  mid.appendChild(makeEl('span', 'progress-label', done + '/' + total));
+  const bar = makeEl('div', 'progress-bar');
+  const fill = makeEl('div', 'progress-bar-fill');
+  fill.style.width = (total ? (done / total) * 100 : 0) + '%';
+  bar.appendChild(fill);
+  mid.appendChild(bar);
+  row.appendChild(end(false));
+  row.appendChild(mid);
+  row.appendChild(end(true));
+  return row;
+}
+
+function pathHeading(text) {
+  const h = makeEl('h2', null, text);
+  h.tabIndex = -1;
+  return h;
+}
+
+function renderPath(focus) {
+  const view = document.getElementById('path-view');
+  if (!pathOpen || !view) return;
+  const s = getPathState();
+  const step = pathStep(s);
+  if (step.kind === 'test' && !s.code) {
+    s.code = pathNewCode();
+    setPathState(s);
+  }
+  view.innerHTML = '';
+  const inner = makeEl('div', 'path-inner');
+  inner.appendChild(pathStrip(s, step));
+  const back = pathLookBack && nodesById.get(pathLookBack);
+  if (pathCheer) inner.appendChild(pathCheerCard(pathCheer));
+  else if (back) inner.appendChild(pathGoalCard(back, true));
+  else if (step.kind === 'goal') inner.appendChild(pathGoalCard(step.node, false));
+  else if (step.kind === 'test') inner.appendChild(pathTestCard(s, step));
+  else inner.appendChild(pathDoneCard());
+  view.appendChild(inner);
+  if (focus) { view.scrollTop = 0; focusPath(); }
+}
+
+function pathGoalCard(node, lookingBack) {
+  const card = makeEl('article', 'path-card type-' + node.type);
+  const meta = makeEl('div', 'path-meta');
+  meta.appendChild(makeEl('span', 'type-chip goal-tag type-' + node.type, typeLabelText(node.type)));
+  if (treeUsesAids()) { const tag = makeAidsTag(node); if (tag) meta.appendChild(tag); }
+  if (lookingBack) {
+    const on = makeEl('button', 'icon-ring-btn path-forward');
+    on.type = 'button';
+    on.title = t('path.resume');
+    on.setAttribute('aria-label', on.title);
+    on.innerHTML = ICON_NEXT;
+    on.addEventListener('click', () => { pathLookBack = null; renderPath(true); });
+    meta.appendChild(on);
+  }
+  card.appendChild(meta);
+  card.appendChild(pathHeading(node.goalIndex + ') ' + node.name));
+  if (descriptionLines(node.description).length) {
+    card.appendChild(makeEl('p', 'path-lead', learnerLeadIn(node.type)));
+  }
+  const desc = descriptionBlock(node);
+  desc.className = 'path-desc';
+  card.appendChild(desc);
+
+  const actions = instructionActions(() => composePathInstruction(node),
+    () => trackCopy('node', { node_id: node.id, node_title: node.name || null, node_topic: node.topic || null }));
+  actions.row.appendChild(createMasteryToggle(t('path.mastered'),
+    isNodeMastered(node, getProgress()), on => pathTick(node, on)));
+  card.appendChild(actions.row);
+  card.appendChild(actions.text);
+  appendResources(card, node);
+  return card;
+}
+
+function pathTestCard(s, step) {
+  const card = makeEl('article', 'path-card path-card-test');
+  const head = makeEl('div', 'path-test-head');
+  head.appendChild(pathHeading(t(step.long ? 'path.longTest' : 'path.shortTest')));
+  const help = fillHelpText(makeEl('p', 'aist-help'), t('path.testHelp'));
+  help.hidden = true;
+  head.appendChild(helpToggle(help));
+  card.appendChild(head);
+  card.appendChild(help);
+  card.appendChild(goalTagList(step.nodes));
+  card.appendChild(makeEl('p', 'path-desc', t('path.testDesc')));
+
+  let difficulty = pathDifficulty(s, step);
+  const actions = instructionActions(() => composePathTest(step, s.code, difficulty),
+    () => trackCopy('exam', { node_count: step.nodes.length, task_count: pathTaskCount(step) }));
+  /* Valget huskes til de neste prøvene. */
+  const level = difficultyField(difficulty, v => {
+    difficulty = v;
+    setPathState(Object.assign(getPathState(), { difficulty: v }));
+    actions.refresh();
+  });
+  level.classList.add('path-difficulty');
+  card.appendChild(level);
+  card.appendChild(actions.row);
+  card.appendChild(actions.text);
+
+  const form = makeEl('form', 'path-code');
+  const label = makeEl('label', null, t('path.code'));
+  const input = makeEl('input');
+  input.id = 'path-code-input';
+  label.htmlFor = input.id;
+  input.type = 'text';
+  input.autocomplete = 'off';
+  input.spellcheck = false;
+  input.maxLength = 12;
+  const go = makeEl('button', 'icon-ring-btn');
+  go.type = 'submit';
+  go.title = t('path.resume');
+  go.setAttribute('aria-label', go.title);
+  go.innerHTML = ICON_NEXT;
+  /* Plassen til feilmeldingen er der hele tiden (prinsipp 12). */
+  const wrong = makeEl('span', 'path-code-wrong');
+  wrong.setAttribute('role', 'status');
+  form.appendChild(label);
+  form.appendChild(input);
+  form.appendChild(go);
+  form.appendChild(wrong);
+  input.addEventListener('input', () => { wrong.textContent = ''; input.removeAttribute('aria-invalid'); });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (input.value.toUpperCase().replace(/[^A-Z0-9]/g, '') === s.code) { pathFinishTest(false); return; }
+    wrong.textContent = t('path.wrongCode');
+    input.setAttribute('aria-invalid', 'true');
+    input.select();
+  });
+  card.appendChild(form);
+
+  const skip = makeEl('button', 'path-skip', t('path.skip'));
+  skip.type = 'button';
+  skip.addEventListener('click', openSkipModal);
+  card.appendChild(skip);
+  return card;
+}
+
+/* Etter en prøve eleven har klart: ros som sier hva hen har vist, og
+   figurer i de tre formene læringsmålene har. Den som har bedt om mindre
+   bevegelse, får kortet uten animasjonen (se tree.css). */
+function pathCheerCard(cheer) {
+  const card = makeEl('article', 'path-card path-card-test path-cheer' + (cheer.long ? ' long' : ''));
+  card.appendChild(confetti(cheer.long ? 60 : 32));
+  const badge = makeEl('div', 'path-cheer-badge');
+  badge.innerHTML = '<svg viewBox="0 0 80 80" aria-hidden="true"><path class="cb-shape" d="M40 4l36 36-36 36L4 40z"/><path class="cb-tick" pathLength="1" d="M25 41l11 11 20-22"/></svg>';
+  card.appendChild(badge);
+  const pick = 1 + Math.floor(Math.random() * 3);
+  card.appendChild(pathHeading(t(cheer.long ? 'path.cheerLong' : 'path.cheer' + pick)));
+  card.appendChild(makeEl('p', 'path-desc', t(cheer.long ? 'path.cheerLongText' : 'path.cheerText')));
+  card.appendChild(goalTagList(cheer.nodes));
+  const on = makeEl('button', 'path-main-btn', t('path.resume'));
+  on.type = 'button';
+  on.addEventListener('click', () => { pathCheer = null; renderPath(true); });
+  card.appendChild(on);
+  return card;
+}
+
+function confetti(count) {
+  const wrap = makeEl('div', 'path-confetti');
+  wrap.setAttribute('aria-hidden', 'true');
+  for (let i = 0; i < count; i++) {
+    const c = makeEl('i', NODE_TYPES[i % NODE_TYPES.length]);
+    const angle = Math.random() * Math.PI * 2;
+    const far = 90 + Math.random() * 230;
+    c.style.setProperty('--dx', Math.round(Math.cos(angle) * far) + 'px');
+    c.style.setProperty('--dy', Math.round(Math.sin(angle) * far * 0.7 - 60) + 'px');
+    c.style.setProperty('--turn', Math.round(Math.random() * 720 - 360) + 'deg');
+    c.style.animationDelay = (Math.random() * 0.15).toFixed(2) + 's';
+    wrap.appendChild(c);
+  }
+  return wrap;
+}
+
+/* Veilederen: lyser opp én del av skjermen om gangen og sier hva den er
+   til. Kommer av seg selv når eleven åpner modusen uten å ha krysset av
+   noe, og ligger ellers bak «?» ved rekka. */
+const PATH_GUIDE = [
+  ['guideGoal', '#path-view h2'],
+  ['guideCopy', '#path-view .instruction-actions .primary'],
+  ['guideTick', '#path-view .mastered-toggle'],
+  ['guideTests', '#path-view .path-strip'],
+  ['guideTree', '#path-btn'],
+];
+let pathGuideClose = null;
+function closePathGuide() { if (pathGuideClose) pathGuideClose(); }
+
+function openPathGuide() {
+  closePathGuide();
+  /* Veilederen peker på delene av et målkort. Står eleven på en prøve,
+     hoppes stegene som ikke finnes der, over. */
+  const steps = PATH_GUIDE.filter(([, sel]) => document.querySelector(sel));
+  let at = 0;
+  const layer = makeEl('div', 'path-guide');
+  const hole = makeEl('div', 'path-guide-hole');
+  const box = makeEl('div', 'path-guide-box');
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.setAttribute('aria-label', t('path.button'));
+  const text = makeEl('p');
+  text.setAttribute('aria-live', 'polite');
+  const foot = makeEl('div', 'path-guide-foot');
+  const dots = makeEl('span', 'path-guide-dots');
+  steps.forEach(() => dots.appendChild(makeEl('i')));
+  const close = closeButton(() => closePathGuide());
+  const next = makeEl('button', 'path-main-btn', t('path.guideNext'));
+  next.type = 'button';
+  next.addEventListener('click', () => { if (at < steps.length - 1) { at++; place(true); } else closePathGuide(); });
+  foot.appendChild(dots);
+  foot.appendChild(next);
+  box.appendChild(close);
+  box.appendChild(text);
+  box.appendChild(foot);
+  layer.appendChild(hole);
+  layer.appendChild(box);
+  document.body.appendChild(layer);
+
+  function place(moved) {
+    const target = document.querySelector(steps[at][1]);
+    if (!target) { closePathGuide(); return; }
+    if (moved) {
+      target.scrollIntoView({ block: 'center' });
+      text.textContent = t('path.' + steps[at][0]);
+      Array.from(dots.children).forEach((d, i) => d.classList.toggle('on', i === at));
+      next.textContent = t(at === steps.length - 1 ? 'path.guideStart' : 'path.guideNext');
+    }
+    const r = target.getBoundingClientRect();
+    const pad = 8, gap = 14, vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    hole.style.left = (r.left - pad) + 'px';
+    hole.style.top = (r.top - pad) + 'px';
+    hole.style.width = (r.width + 2 * pad) + 'px';
+    hole.style.height = (r.height + 2 * pad) + 'px';
+    const below = r.bottom + pad + gap;
+    const top = below + box.offsetHeight < vh - 8 ? below : r.top - pad - gap - box.offsetHeight;
+    box.style.top = Math.max(8, top) + 'px';
+    box.style.left = Math.max(8, Math.min(r.left - pad, vw - box.offsetWidth - 8)) + 'px';
+  }
+  const onKey = e => {
+    if (e.key === 'Escape') { e.stopPropagation(); closePathGuide(); }
+    else if (e.key === 'Tab') {
+      e.preventDefault();
+      (document.activeElement === next ? close : next).focus();
+    }
+  };
+  const onResize = () => place(false);
+  document.addEventListener('keydown', onKey, true);
+  window.addEventListener('resize', onResize);
+  pathGuideClose = () => {
+    pathGuideClose = null;
+    document.removeEventListener('keydown', onKey, true);
+    window.removeEventListener('resize', onResize);
+    layer.remove();
+    focusPath();
+  };
+  place(true);
+  next.focus({ preventScroll: true });
+}
+
+function pathDoneCard() {
+  const card = makeEl('article', 'path-card');
+  card.appendChild(pathHeading(t('path.doneHeading')));
+  card.appendChild(makeEl('p', 'path-desc', t('path.doneText')));
+  const test = makeEl('button', 'path-main-btn', t('exam.button'));
+  test.type = 'button';
+  test.addEventListener('click', openExamModal);
+  card.appendChild(test);
+  return card;
+}
+
+/* Hvorfor prøver hjelper, som en skisse: hukommelsen synker, og hver
+   prøve løfter den og gjør kurven slakere. Ingen tall, for det er en
+   skisse og ikke målte data. */
+function skipFigure() {
+  const fig = makeEl('figure', 'path-figure');
+  fig.innerHTML = '<svg viewBox="0 0 420 200" role="img">' +
+    '<path class="pf-axis" d="M34 14V172H410"/>' +
+    '<path class="pf-without" d="M34 30C70 104 130 146 400 158"/>' +
+    '<path class="pf-with" d="M34 30C52 62 78 84 112 94V36C142 60 176 74 222 80V34C262 50 300 58 400 66"/>' +
+    '<path class="pf-test" d="M112 27l8 8-8 8-8-8zM222 25l8 8-8 8-8-8z"/>' +
+    '<text class="pf-label pf-l-with" x="404" y="52" text-anchor="end"></text>' +
+    '<text class="pf-label pf-l-without" x="404" y="146" text-anchor="end"></text>' +
+    '<text class="pf-ax" x="404" y="191" text-anchor="end"></text>' +
+    '<text class="pf-ax pf-y" transform="translate(22 172) rotate(-90)"></text></svg>';
+  const svg = fig.firstChild;
+  svg.setAttribute('aria-label', t('path.figureAlt'));
+  svg.querySelector('.pf-l-with').textContent = t('path.figureWith');
+  svg.querySelector('.pf-l-without').textContent = t('path.figureWithout');
+  const ax = svg.querySelectorAll('.pf-ax');
+  ax[0].textContent = t('path.figureTime');
+  ax[1].textContent = t('path.figureMemory');
+  return fig;
+}
+
+function openSkipModal() {
+  const overlay = ensureSimpleModal('path-skip', t('path.skipHeading'), t('path.skipHelp'));
+  const body = overlay.querySelector('.aist-modal-body');
+  const close = () => overlay.classList.remove('open');
+  body.innerHTML = '';
+  body.appendChild(skipFigure());
+  body.appendChild(makeEl('p', 'path-skip-text', t('path.skipText')));
+  const row = makeEl('div', 'path-skip-actions');
+  const take = makeEl('button', 'path-main-btn', t('path.takeTest'));
+  take.type = 'button';
+  take.addEventListener('click', close);
+  const skip = makeEl('button', 'path-skip', t('path.skipAnyway'));
+  skip.type = 'button';
+  skip.addEventListener('click', () => { close(); pathFinishTest(true); });
+  row.appendChild(take);
+  row.appendChild(skip);
+  body.appendChild(row);
+  overlay.classList.add('open');
+  take.focus();
+}
+
+/* Veilederinstruksen, med hvor eleven er i løpet. Forutsetningene står i
+   instruksen fra før og gjentas ikke i oversikten. */
+function composePathInstruction(node) {
+  const progress = getProgress();
+  const ancestors = new Set(getAllAncestors(node));
+  const done = allNodes.filter(n => n !== node && isNodeMastered(n, progress)).sort(compareByGoalIndex);
+  const others = done.filter(n => !ancestors.has(n));
+  return composeInstruction(node, {
+    path: { covered: others.length > 0 },
+    vars: {
+      pathDone: done.length,
+      pathTotal: allNodes.length,
+      coveredList: others.map(n => '- ' + n.name).join('\n'),
+    },
+  });
+}
+
+function pathTaskCount(step) {
+  return step.long ? PATH_LONG_TASKS : step.nodes.length;
+}
+
+/* Til eleven velger selv, er den korte prøven lett og den lange middels. */
+function pathDifficulty(s, step) {
+  return s.difficulty || (step.long ? 'medium' : 'easy');
+}
+
+function composePathTest(step, code, difficulty) {
+  return composeExamInstruction(step.nodes, pathTaskCount(step),
+    { difficulty: difficulty, format: 'mixed' },
+    { path: {}, vars: { pathCode: code } });
 }
 
 /* ------------------------------------------------------------------ */
@@ -6455,6 +7093,8 @@ function scrollNodeIntoView(nodeId) {
 }
 
 function openDetail(nodeId) {
+  /* Panelet hører til kartet: et mål åpnet fra søket går ut av læringsmodus. */
+  if (pathOpen) closePath();
   activeNodeId = nodeId;
   document.querySelectorAll('.node-box').forEach(el => {
     el.classList.toggle('active', el.dataset.nodeId === nodeId);
@@ -6471,6 +7111,71 @@ function closeDetail() {
   updateEdgeHighlight();
 }
 
+/* Beskrivelsen av et læringsmål, i detaljpanelet og i læringsmodus. */
+function descriptionBlock(node) {
+  const descLines = descriptionLines(node.description);
+  const desc = document.createElement('div');
+  /* Termen i halvfeit, definisjonen etter - likt enten noden definerer ett
+     begrep eller fire. Flere blir en punktliste, fordi de da er sidestilte;
+     én blir et avsnitt, fordi et kulepunkt alene bare er et kulepunkt
+     alene. Typografien er den samme i begge tilfeller. */
+  const list = descLines.length > 1 ? document.createElement('ul') : null;
+  if (list) list.className = 'definition-list';
+  descLines.forEach(line => {
+    const holder = document.createElement(list ? 'li' : 'p');
+    const parts = node.type === 'fact' ? factItem(line) : definitionTerm(line);
+    if (parts) {
+      const term = document.createElement('strong');
+      term.textContent = parts.term;
+      holder.appendChild(term);
+      holder.appendChild(document.createTextNode(': ' + parts.rest));
+    } else {
+      holder.textContent = line;
+    }
+    (list || desc).appendChild(holder);
+  });
+  if (list) desc.appendChild(list);
+  return desc;
+}
+
+function appendResources(inner, node) {
+  const resources = resourcesByNode.get(node.id) || [];
+  /* Én overskrift per gruppe, i den rekkefølgen gruppene først står i
+     fila. En rad uten gruppe havner under «Ressurser». */
+  const groups = new Map();
+  resources.forEach(res => {
+    const key = res.group || t('detail.resources');
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(res);
+  });
+  groups.forEach((items, heading) => {
+    items.sort(compareResources);
+    const h3 = document.createElement('div');
+    h3.className = 'badge-type';
+    h3.style.margin = '1.4rem 0 0.4rem';
+    h3.textContent = heading;
+    inner.appendChild(h3);
+
+    const ul = document.createElement('ul');
+    ul.className = 'resource-list';
+    items.forEach(res => {
+      const li = document.createElement('li');
+      if (res.url) {
+        const a = document.createElement('a');
+        a.href = res.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.textContent = res.label;
+        li.appendChild(a);
+      } else {
+        li.textContent = res.label;
+      }
+      ul.appendChild(li);
+    });
+    inner.appendChild(ul);
+  });
+}
+
 function renderDetail(node) {
   if (!node) return;
   const inner = document.getElementById('detail-panel-inner');
@@ -6479,7 +7184,6 @@ function renderDetail(node) {
   const mastered = isNodeMastered(node, progress);
   const available = isAvailable(node, progress);
   const ancestors = getAllAncestors(node);
-  const resources = resourcesByNode.get(node.id) || [];
 
   inner.innerHTML = '';
 
@@ -6521,28 +7225,8 @@ function renderDetail(node) {
     inner.appendChild(lead);
   }
 
-  const desc = document.createElement('div');
+  const desc = descriptionBlock(node);
   desc.id = 'detail-desc';
-  /* Termen i halvfeit, definisjonen etter - likt enten noden definerer ett
-     begrep eller fire. Flere blir en punktliste, fordi de da er sidestilte;
-     én blir et avsnitt, fordi et kulepunkt alene bare er et kulepunkt
-     alene. Typografien er den samme i begge tilfeller. */
-  const list = descLines.length > 1 ? document.createElement('ul') : null;
-  if (list) list.className = 'definition-list';
-  descLines.forEach(line => {
-    const holder = document.createElement(list ? 'li' : 'p');
-    const parts = node.type === 'fact' ? factItem(line) : definitionTerm(line);
-    if (parts) {
-      const term = document.createElement('strong');
-      term.textContent = parts.term;
-      holder.appendChild(term);
-      holder.appendChild(document.createTextNode(': ' + parts.rest));
-    } else {
-      holder.textContent = line;
-    }
-    (list || desc).appendChild(holder);
-  });
-  if (list) desc.appendChild(list);
   inner.appendChild(desc);
 
   /* Hjelpemiddelforklaringen ligger IKKE her, men i kursinfo-vinduet:
@@ -6594,39 +7278,6 @@ function renderDetail(node) {
     inner.appendChild(ul);
   }
 
-  /* Én overskrift per gruppe, i den rekkefølgen gruppene først står i
-     fila. En rad uten gruppe havner under «Ressurser». */
-  const groups = new Map();
-  resources.forEach(res => {
-    const key = res.group || t('detail.resources');
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(res);
-  });
-  groups.forEach((items, heading) => {
-    items.sort(compareResources);
-    const h3 = document.createElement('div');
-    h3.className = 'badge-type';
-    h3.style.margin = '1.4rem 0 0.4rem';
-    h3.textContent = heading;
-    inner.appendChild(h3);
-
-    const ul = document.createElement('ul');
-    ul.className = 'resource-list';
-    items.forEach(res => {
-      const li = document.createElement('li');
-      if (res.url) {
-        const a = document.createElement('a');
-        a.href = res.url;
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        a.textContent = res.label;
-        li.appendChild(a);
-      } else {
-        li.textContent = res.label;
-      }
-      ul.appendChild(li);
-    });
-    inner.appendChild(ul);
-  });
+  appendResources(inner, node);
 }
 

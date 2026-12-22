@@ -345,7 +345,7 @@
         "hard": "Сложный"
       },
       "difficultyHints": {
-        "easy": "Одна учебная цель в задании, самые обычные случаи и никаких ловушек.",
+        "easy": "Один шаг в задании, простые числа и никаких ловушек.",
         "medium": "Как обычная контрольная: часть заданий простые, часть объединяет несколько целей.",
         "hard": "Большинство заданий объединяют цели, используют новые ситуации или просят объяснить или найти ошибку."
       },
@@ -444,7 +444,45 @@
       "legend": "Условные обозначения",
       "download": "Скачать PDF"
     },
-    "restoreView": "Вернуться к прежнему виду"
+    "restoreView": "Вернуться к прежнему виду",
+    "path": {
+      "button": "Режим обучения",
+      "toTree": "Всё дерево",
+      "mastered": "Я это умею",
+      "resume": "Продолжить",
+      "shortTest": "Короткий тест",
+      "longTest": "Длинный тест",
+      "testDesc": "ИИ даст тебе код, когда ты покажешь, что умеешь это.",
+      "testHelp": "Нажми {copyIcon} и вставь инструкцию в чат с ИИ. Тест проходит там. Если что-то не получится, ты получишь помощь и новое задание. После каждой третьей учебной цели идёт короткий тест по последним целям, а после каждой девятой — длинный тест по всему, что отмечено как освоенное.",
+      "code": "Код",
+      "wrongCode": "Код не подходит. Проверь его в чате.",
+      "skip": "Пропустить тест",
+      "skipHeading": "Пропустить тест?",
+      "skipText": "Решать тебе. Но вспоминать изученное — один из лучших способов его запомнить.",
+      "skipHelp": "Когда пытаешься вспомнить что-то не подглядывая, потом это легче вспомнить снова. В известном эксперименте (Рёдигер и Карпик, 2006) студенты, которые проверяли себя, через неделю помнили больше, чем те, кто перечитал текст. Рисунок — это набросок, а не измеренные данные.",
+      "takeTest": "Пройти тест",
+      "skipAnyway": "Всё равно пропустить",
+      "figureWith": "С тестами",
+      "figureWithout": "Без тестов",
+      "figureTime": "Время",
+      "figureMemory": "Память",
+      "figureAlt": "Набросок: без тестов то, что ты помнишь, быстро убывает. Каждый тест снова его поднимает, а потом оно убывает медленнее.",
+      "doneHeading": "Всё дерево пройдено",
+      "doneText": "Время от времени проходи тест по всему, чтобы не забыть.",
+      "cheer1": "Отличная работа!",
+      "cheer2": "Точно в цель!",
+      "cheer3": "Это ты умеешь!",
+      "cheerText": "Тест пройден. Ты умеешь это:",
+      "cheerLong": "Просто отличная работа!",
+      "cheerLongText": "Длинный тест пройден — по всему, что изучено на данный момент:",
+      "guideGoal": "Ты занимаешься чем-то одним. Это написано здесь.",
+      "guideCopy": "Скопируй инструкцию здесь и вставь её в чат с ИИ. ИИ поможет именно с этим.",
+      "guideTick": "Нажми здесь, когда научишься. Тогда появится следующая учебная цель.",
+      "guideTests": "После каждой третьей цели идёт короткий тест. Большой квадрат — это длинный тест.",
+      "guideTree": "Здесь можно перейти ко всему дереву и обратно. Ты всегда продолжаешь с того же места.",
+      "guideNext": "Дальше",
+      "guideStart": "Начать"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Russian, same role as languages/nb.json → prompt. Only what is SPECIFIC TO RUSSIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json → writingStyleGeneral. `conversationLanguage` is in the nominative («русский») because the sentence in `outputLanguage` puts it in the nominative («Язык всего этого разговора — …»), so a tree's own `languageName` row also reads grammatically there; it also reads acceptably inside the English prompts. The gender note is the Russian counterpart of the Swedish «hen»: second-person past tense and short adjectives are gendered in Russian. NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the learner from asking for another. That right lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

@@ -345,7 +345,7 @@
         "hard": "Zor"
       },
       "difficultyHints": {
-        "easy": "Her soruda tek bir öğrenme hedefi, en yaygın durumlar, tuzak yok.",
+        "easy": "Her soruda tek adım, basit sayılar, tuzak yok.",
         "medium": "Normal bir sınav gibi: bazı sorular doğrudan, bazıları birkaç hedefi birleştiriyor.",
         "hard": "Soruların çoğu hedefleri birleştirir, yeni bağlamlar kullanır ya da açıklamanı veya bir hatayı bulmanı ister."
       },
@@ -444,7 +444,45 @@
       "legend": "Lejant",
       "download": "PDF indir"
     },
-    "restoreView": "Önceki görünüme dön"
+    "restoreView": "Önceki görünüme dön",
+    "path": {
+      "button": "Öğrenme modu",
+      "toTree": "Tüm ağaç",
+      "mastered": "Bunu yapabiliyorum",
+      "resume": "Devam et",
+      "shortTest": "Kısa sınav",
+      "longTest": "Daha uzun sınav",
+      "testDesc": "Bunu bildiğini gösterdiğinde yapay zekâ sana bir kod verir.",
+      "testHelp": "{copyIcon} düğmesine bas ve talimatı bir yapay zekâ sohbetine yapıştır. Sınava orada girersin. Bir şeyi yanlış yaparsan yardım ve yeni bir soru alırsın. Her üç hedeften sonra son hedeflerle ilgili kısa bir sınav, her dokuz hedeften sonra öğrenildi olarak işaretlediğin her şeyle ilgili daha uzun bir sınav gelir.",
+      "code": "Kod",
+      "wrongCode": "Kod doğru değil. Sohbetten kontrol et.",
+      "skip": "Sınavı atla",
+      "skipHeading": "Sınav atlansın mı?",
+      "skipText": "Karar senin. Ama öğrendiklerini hatırlamaya çalışmak, onları unutmamana en çok yardımcı olan şeylerden biri.",
+      "skipHelp": "Bir şeye bakmadan onu hatırlamaya çalışmak, sonradan hatırlamayı kolaylaştırır. Bilinen bir deneyde (Roediger ve Karpicke, 2006) kendini sınayan öğrenciler, bir hafta sonra metni yeniden okuyanlardan daha fazlasını hatırladı. Şekil bir çizimdir, ölçülmüş veri değildir.",
+      "takeTest": "Sınava gir",
+      "skipAnyway": "Yine de atla",
+      "figureWith": "Sınavlarla",
+      "figureWithout": "Sınavsız",
+      "figureTime": "Zaman",
+      "figureMemory": "Hatırlanan",
+      "figureAlt": "Çizim: sınavlar olmadan hatırladıkların hızla azalır. Her sınav onu yeniden yükseltir, sonra daha yavaş azalır.",
+      "doneHeading": "Tüm ağacı tamamladın",
+      "doneText": "Unutmamak için ara sıra her şeyi kapsayan bir sınava gir.",
+      "cheer1": "Aferin!",
+      "cheer2": "Tam isabet!",
+      "cheer3": "Bunu biliyorsun!",
+      "cheerText": "Sınavı geçtin ve bunları bildiğini gösterdin:",
+      "cheerLong": "Gerçekten harika iş!",
+      "cheerLongText": "Şimdiye kadar öğrendiğin her şeyi kapsayan uzun sınavı geçtin:",
+      "guideGoal": "Her seferinde tek bir şey üzerinde çalışırsın. Burada yazar.",
+      "guideCopy": "Talimatı buradan kopyala ve bir yapay zekâ sohbetine yapıştır. Yapay zekâ sana tam bu konuda yardım eder.",
+      "guideTick": "Yapabildiğinde buraya bas. Ardından sonraki hedef gelir.",
+      "guideTests": "Her üç hedeften sonra kısa bir sınav gelir. Büyük kare daha uzun bir sınavdır.",
+      "guideTree": "Buradan tüm ağaca geçip geri dönebilirsin. Her zaman kaldığın yerden devam edersin.",
+      "guideNext": "İleri",
+      "guideStart": "Başla"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Turkish, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO TURKISH belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is “Türkçe”, which stands as the predicate in the `outputLanguage` sentence (“Bu konuşmanın dili …”) without any case ending, so a tree's own `languageName` row also reads grammatically there. Turkish marks no grammatical gender, so no gender note is needed; the address form is the informal “sen”, as teachers use with pupils. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

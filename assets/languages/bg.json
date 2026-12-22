@@ -345,7 +345,7 @@
         "hard": "Трудно"
       },
       "difficultyHints": {
-        "easy": "Една учебна цел на задача, най-честите случаи и без капани.",
+        "easy": "Една стъпка на задача, прости числа и без капани.",
         "medium": "Като обикновена контролна: някои директни задачи, някои, които съчетават няколко цели.",
         "hard": "Повечето задачи съчетават цели, дават нов контекст или искат да обясниш или да намериш грешка."
       },
@@ -444,7 +444,45 @@
       "legend": "Легенда",
       "download": "Изтегли PDF"
     },
-    "restoreView": "Обратно към предишния изглед"
+    "restoreView": "Обратно към предишния изглед",
+    "path": {
+      "button": "Режим за учене",
+      "toTree": "Цялото дърво",
+      "mastered": "Това го мога",
+      "resume": "Продължи",
+      "shortTest": "Кратък тест",
+      "longTest": "По-дълъг тест",
+      "testDesc": "ИИ ти дава код, когато покажеш, че можеш това.",
+      "testHelp": "Натисни {copyIcon} и постави инструкцията в чат с ИИ. Там правиш теста. Ако сгрешиш нещо, получаваш помощ и нова задача. След всяка трета учебна цел има кратък тест върху последните цели, а след всяка девета – по-дълъг тест върху всичко, отбелязано като усвоено.",
+      "code": "Код",
+      "wrongCode": "Кодът не е верен. Провери го в чата.",
+      "skip": "Пропусни теста",
+      "skipHeading": "Да се пропусне ли тестът?",
+      "skipText": "Ти решаваш. Но да си припомняш наученото е едно от нещата, които най-много ти помагат да го запомниш.",
+      "skipHelp": "Когато се опитваш да си спомниш нещо, без да го гледаш, по-късно го помниш по-лесно. В известен експеримент (Рьодигер и Карпике, 2006) студентите, които сами са се проверявали, след седмица са помнели повече от тези, които са прочели текста отново. Фигурата е скица, а не измерени данни.",
+      "takeTest": "Направи теста",
+      "skipAnyway": "Пропусни въпреки това",
+      "figureWith": "С тестове",
+      "figureWithout": "Без тестове",
+      "figureTime": "Време",
+      "figureMemory": "Помня",
+      "figureAlt": "Скица: без тестове запомненото бързо намалява. Всеки тест отново го повишава, а след това то намалява по-бавно.",
+      "doneHeading": "Премина през цялото дърво",
+      "doneText": "Прави от време на време тест върху всичко, за да не го забравиш.",
+      "cheer1": "Браво!",
+      "cheer2": "Точно в целта!",
+      "cheer3": "Това го можеш!",
+      "cheerText": "Премина теста и показа, че можеш това:",
+      "cheerLong": "Наистина браво!",
+      "cheerLongText": "Премина по-дългия тест върху всичко, научено досега:",
+      "guideGoal": "Работиш върху едно нещо наведнъж. То е тук.",
+      "guideCopy": "Копирай инструкцията оттук и я постави в чат с ИИ. ИИ ти помага точно с това.",
+      "guideTick": "Натисни тук, когато го можеш. Тогава идва следващата учебна цел.",
+      "guideTests": "След всяка трета цел има кратък тест. Големият квадрат е по-дълъг тест.",
+      "guideTree": "Оттук превключваш към цялото дърво и обратно. Винаги продължаваш от същото място.",
+      "guideNext": "Напред",
+      "guideStart": "Започни"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Bulgarian, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO BULGARIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is «български», the form that follows «на» («на български»); it also reads acceptably inside the English core («Comment the code in български»). The gender note is the Bulgarian counterpart of the Swedish \"hen\": past participles and adjectives addressed to the user are gendered. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

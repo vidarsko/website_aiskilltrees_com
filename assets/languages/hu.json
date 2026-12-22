@@ -345,7 +345,7 @@
         "hard": "Nehéz"
       },
       "difficultyHints": {
-        "easy": "Feladatonként egy tanulási cél, a leggyakoribb esetek, csapdák nélkül.",
+        "easy": "Feladatonként egy lépés, egyszerű számok, csapdák nélkül.",
         "medium": "Mint egy átlagos dolgozat: néhány egyszerű feladat, néhány, amely több célt is összekapcsol.",
         "hard": "A legtöbb feladat célokat kapcsol össze, új helyzetekben, vagy azt kéri, hogy magyarázz el valamit vagy találj meg egy hibát."
       },
@@ -444,7 +444,45 @@
       "legend": "Jelmagyarázat",
       "download": "PDF letöltése"
     },
-    "restoreView": "Vissza az előző nézethez"
+    "restoreView": "Vissza az előző nézethez",
+    "path": {
+      "button": "Tanulási mód",
+      "toTree": "Az egész fa",
+      "mastered": "Ezt már tudom",
+      "resume": "Tovább",
+      "shortTest": "Rövid dolgozat",
+      "longTest": "Hosszabb dolgozat",
+      "testDesc": "Az MI ad egy kódot, ha megmutattad, hogy ezt tudod.",
+      "testHelp": "Nyomd meg az {copyIcon} gombot, és másold be az utasítást egy MI-csevegőbe. Ott írod meg a dolgozatot. Ha valami nem sikerül, segítséget és új feladatot kapsz. Minden harmadik tanulási cél után rövid dolgozat jön a legutóbbi célokból, minden kilencedik után pedig hosszabb mindabból, amit elsajátítottnak jelöltél.",
+      "code": "Kód",
+      "wrongCode": "Nem ez a kód. Nézd meg a csevegésben.",
+      "skip": "A dolgozat kihagyása",
+      "skipHeading": "Kihagyod a dolgozatot?",
+      "skipText": "Te döntesz. De a tanultak felidézése az egyik legjobb módja annak, hogy meg is maradjanak.",
+      "skipHelp": "Ha úgy próbálsz felidézni valamit, hogy nem nézed meg, később könnyebben emlékszel rá. Egy ismert kísérletben (Roediger és Karpicke, 2006) azok a hallgatók, akik tesztelték magukat, egy hét múlva többre emlékeztek, mint akik újra elolvasták a szöveget. Az ábra vázlat, nem mért adat.",
+      "takeTest": "Megírom a dolgozatot",
+      "skipAnyway": "Mégis kihagyom",
+      "figureWith": "Dolgozatokkal",
+      "figureWithout": "Dolgozatok nélkül",
+      "figureTime": "Idő",
+      "figureMemory": "Emlék",
+      "figureAlt": "Vázlat: dolgozatok nélkül gyorsan csökken, amire emlékszel. Minden dolgozat újra megemeli, utána pedig lassabban csökken.",
+      "doneHeading": "Végigértél az egész fán",
+      "doneText": "Írj néha dolgozatot az egészből, hogy ne felejtsd el.",
+      "cheer1": "Szép munka!",
+      "cheer2": "Telitalálat!",
+      "cheer3": "Ezt tudod!",
+      "cheerText": "Sikerült a dolgozat, megmutattad, hogy ezt tudod:",
+      "cheerLong": "Nagyon szép munka!",
+      "cheerLongText": "Sikerült a hosszabb dolgozat mindabból, amit eddig tanultál:",
+      "guideGoal": "Egyszerre egy dologgal foglalkozol. Itt látod.",
+      "guideCopy": "Itt másold ki az utasítást, és illeszd be egy MI-csevegőbe. Az MI pontosan ebben segít.",
+      "guideTick": "Nyomd meg ezt, ha már tudod. Akkor jön a következő tanulási cél.",
+      "guideTests": "Minden harmadik cél után rövid dolgozat jön. A nagy négyzet egy hosszabb dolgozat.",
+      "guideTree": "Itt válthatsz az egész fára és vissza. Mindig ott folytatod, ahol abbahagytad.",
+      "guideNext": "Tovább",
+      "guideStart": "Kezdjük"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Hungarian, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO HUNGARIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is the bare adjective \"magyar\", which also reads acceptably in the English core (\"Comment the code in magyar\"); `outputLanguage` puts it after a colon (\"A beszélgetés nyelve: magyar\") and refers back to it as \"ezen a nyelven\", so no case suffix is ever attached to it and a tree's own `languageName` row slots in too. Hungarian has no grammatical gender and a gender-neutral third person (ő), so no gender note is needed. Address is informal (tegezés), as teachers address pupils. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

@@ -345,7 +345,7 @@
         "hard": "Qiyin"
       },
       "difficultyHints": {
-        "easy": "Har bir topshiriqda bitta oʻquv maqsadi, eng koʻp uchraydigan holatlar va hech qanday tuzoqsiz.",
+        "easy": "Har bir topshiriqda bitta qadam, oddiy sonlar va hech qanday tuzoqsiz.",
         "medium": "Oddiy nazorat ishiga oʻxshaydi: baʼzi topshiriqlar oddiy, baʼzilari bir nechta maqsadni birlashtiradi.",
         "hard": "Koʻpchilik topshiriqlar maqsadlarni birlashtiradi, yangi vaziyatlarda beriladi yoki tushuntirishni yoxud xatoni topishni talab qiladi."
       },
@@ -444,7 +444,45 @@
       "legend": "Shartli belgilar",
       "download": "PDF yuklab olish"
     },
-    "restoreView": "Oldingi koʻrinishga qaytish"
+    "restoreView": "Oldingi koʻrinishga qaytish",
+    "path": {
+      "button": "Oʻrganish rejimi",
+      "toTree": "Butun daraxt",
+      "mastered": "Buni bilaman",
+      "resume": "Davom etish",
+      "shortTest": "Qisqa test",
+      "longTest": "Uzunroq test",
+      "testDesc": "Buni bilishingni koʻrsatganingda SI senga kod beradi.",
+      "testHelp": "{copyIcon} tugmasini bos va koʻrsatmani SI chatiga joyla. Testni oʻsha yerda topshirasan. Biror narsada xato qilsang, yordam va yangi topshiriq olasan. Har uchinchi oʻquv maqsadidan keyin oxirgi maqsadlar boʻyicha qisqa test, har toʻqqizinchisidan keyin esa oʻzlashtirilgan deb belgilagan hamma narsa boʻyicha uzunroq test keladi.",
+      "code": "Kod",
+      "wrongCode": "Kod toʻgʻri emas. Uni chatdan tekshir.",
+      "skip": "Testni oʻtkazib yuborish",
+      "skipHeading": "Test oʻtkazib yuborilsinmi?",
+      "skipText": "Oʻzing hal qilasan. Lekin oʻrganganlaringni eslash ularni yodda saqlashga eng koʻp yordam beradigan narsalardan biri.",
+      "skipHelp": "Biror narsani qaramasdan eslashga harakat qilsang, keyin uni eslash osonroq boʻladi. Mashhur tajribada (Roediger va Karpicke, 2006) oʻzini sinagan talabalar bir haftadan keyin matnni qayta oʻqiganlardan koʻproq narsani eslagan. Rasm — eskiz, oʻlchangan maʼlumot emas.",
+      "takeTest": "Testni topshirish",
+      "skipAnyway": "Baribir oʻtkazib yuborish",
+      "figureWith": "Testlar bilan",
+      "figureWithout": "Testlarsiz",
+      "figureTime": "Vaqt",
+      "figureMemory": "Xotira",
+      "figureAlt": "Eskiz: testlarsiz eslab qolganlaring tez kamayadi. Har bir test uni yana koʻtaradi, keyin esa sekinroq kamayadi.",
+      "doneHeading": "Butun daraxtni bosib oʻtding",
+      "doneText": "Unutmaslik uchun vaqti-vaqti bilan hamma narsa boʻyicha test topshir.",
+      "cheer1": "Barakalla!",
+      "cheer2": "Ayni nishonga!",
+      "cheer3": "Buni bilasan!",
+      "cheerText": "Testdan oʻtding va buni bilishingni koʻrsatding:",
+      "cheerLong": "Chindan ham barakalla!",
+      "cheerLongText": "Shu paytgacha oʻrgangan hamma narsang boʻyicha uzunroq testdan oʻtding:",
+      "guideGoal": "Bir vaqtda bitta narsa ustida ishlaysan. U shu yerda yozilgan.",
+      "guideCopy": "Koʻrsatmadan shu yerda nusxa ol va uni SI chatiga joyla. SI aynan shunda yordam beradi.",
+      "guideTick": "Bilganingda shu yerni bos. Shunda keyingi oʻquv maqsadi keladi.",
+      "guideTests": "Har uchinchi maqsaddan keyin qisqa test keladi. Katta kvadrat — uzunroq test.",
+      "guideTree": "Bu yerda butun daraxtga oʻtib, qaytasan. Doim toʻxtagan joyingdan davom etasan.",
+      "guideNext": "Keyingisi",
+      "guideStart": "Boshlash"
+    }
   },
   "prompt": {
     "_comment": "The fallback language layer. A tree whose language has no languages/<code>.json yet falls back to this file for the UI, but NOT for outputLanguage — the engine generates that from the tree's own `language` field, so a German tree converses in German on day one with no translation work. `writingStyle` holds one English example of the active-voice advice (Vidar, 2026-10-03: it should not be empty). Because this file also serves every language that has no file of its own, the example says to apply the same idea in the conversation language. The language-independent half of that advice is NOT missing — it lives in prompts/shared.json → writingStyleGeneral and applies to every tree regardless. NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the student from asking for another one. The student's right to ask for a different language, and what happens when they do, is language-independent and lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

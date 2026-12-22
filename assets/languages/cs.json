@@ -345,7 +345,7 @@
         "hard": "Těžký"
       },
       "difficultyHints": {
-        "easy": "Jeden cíl na úlohu, nejběžnější případy a žádné chytáky.",
+        "easy": "Jeden krok na úlohu, jednoduchá čísla a žádné chytáky.",
         "medium": "Jako běžná písemka: několik přímočarých úloh a několik, které spojují víc cílů.",
         "hard": "Většina úloh spojuje cíle, zasazuje je do nových situací nebo po tobě chce vysvětlení či hledání chyby."
       },
@@ -444,7 +444,45 @@
       "legend": "Legenda",
       "download": "Stáhnout PDF"
     },
-    "restoreView": "Zpět na předchozí zobrazení"
+    "restoreView": "Zpět na předchozí zobrazení",
+    "path": {
+      "button": "Režim učení",
+      "toTree": "Celý strom",
+      "mastered": "Tohle umím",
+      "resume": "Pokračovat",
+      "shortTest": "Krátký test",
+      "longTest": "Delší test",
+      "testDesc": "AI ti dá kód, až ukážeš, že to umíš.",
+      "testHelp": "Klepni na {copyIcon} a vlož instrukci do chatu s AI. Tam test vyplníš. Když se něco nepovede, dostaneš pomoc a novou úlohu. Po každém třetím cíli následuje krátký test z posledních cílů a po každém devátém delší test ze všeho, co máš označené jako zvládnuté.",
+      "code": "Kód",
+      "wrongCode": "Kód nesouhlasí. Zkontroluj ho v chatu.",
+      "skip": "Přeskočit test",
+      "skipHeading": "Přeskočit test?",
+      "skipText": "Je to na tobě. Ale vybavovat si naučené je jedna z věcí, které ti nejvíc pomůžou si to zapamatovat.",
+      "skipHelp": "Když si zkoušíš na něco vzpomenout bez dívání, později si to snáz vybavíš. Ve známém pokusu (Roediger a Karpicke, 2006) si studenti, kteří se sami testovali, po týdnu pamatovali víc než ti, kteří si text přečetli znovu. Obrázek je náčrt, ne naměřená data.",
+      "takeTest": "Udělat test",
+      "skipAnyway": "Přesto přeskočit",
+      "figureWith": "S testy",
+      "figureWithout": "Bez testů",
+      "figureTime": "Čas",
+      "figureMemory": "Paměť",
+      "figureAlt": "Náčrt: bez testů rychle klesá, co si pamatuješ. Každý test to zase zvedne a potom to klesá pomaleji.",
+      "doneHeading": "Máš za sebou celý strom",
+      "doneText": "Udělej si občas test ze všeho, ať to nezapomeneš.",
+      "cheer1": "Skvělá práce!",
+      "cheer2": "Trefa!",
+      "cheer3": "Tohle umíš!",
+      "cheerText": "Test máš za sebou. Tohle už umíš:",
+      "cheerLong": "Opravdu skvělá práce!",
+      "cheerLongText": "Máš za sebou delší test ze všeho, co bylo dosud:",
+      "guideGoal": "Pracuješ vždy na jedné věci. Najdeš ji tady.",
+      "guideCopy": "Tady zkopíruj instrukci a vlož ji do chatu s AI. AI ti pomůže přesně s tímhle.",
+      "guideTick": "Klepni sem, až to budeš umět. Pak přijde další cíl.",
+      "guideTests": "Po každém třetím cíli je krátký test. Velký čtverec je delší test.",
+      "guideTree": "Tady přepneš na celý strom a zpátky. Vždy pokračuješ tam, kde to zůstalo.",
+      "guideNext": "Další",
+      "guideStart": "Začít"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Czech, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO CZECH belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is the nominative \"čeština\", because `outputLanguage` puts it in the nominative (\"Jazykem celé této konverzace je …\") and refers back to it as \"v tomto jazyce\" rather than inflecting it, so a tree's own `languageName` row also reads grammatically there. The gender note is the Czech counterpart of the Swedish \"hen\": second-person past tense and adjectives are gendered. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

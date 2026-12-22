@@ -345,7 +345,7 @@
         "hard": "Difficile"
       },
       "difficultyHints": {
-        "easy": "Un objectif par exercice, les cas les plus courants et pas de pièges.",
+        "easy": "Une étape par exercice, des nombres simples et pas de pièges.",
         "medium": "Comme un contrôle ordinaire : des exercices directs, et d'autres qui combinent plusieurs objectifs.",
         "hard": "La plupart des exercices combinent des objectifs, utilisent de nouveaux contextes ou te demandent d'expliquer ou de trouver une erreur."
       },
@@ -444,7 +444,45 @@
       "legend": "Légende",
       "download": "Télécharger le PDF"
     },
-    "restoreView": "Revenir à la vue précédente"
+    "restoreView": "Revenir à la vue précédente",
+    "path": {
+      "button": "Mode apprentissage",
+      "toTree": "Tout l'arbre",
+      "mastered": "Je sais le faire",
+      "resume": "Continuer",
+      "shortTest": "Petit contrôle",
+      "longTest": "Contrôle plus long",
+      "testDesc": "L'IA te donne un code quand tu as montré que tu sais le faire.",
+      "testHelp": "Appuie sur {copyIcon} et colle l'instruction dans un chat avec une IA. C'est là que tu fais le contrôle. Si tu te trompes, tu reçois de l'aide et un nouvel exercice. Tous les trois objectifs, il y a un petit contrôle sur les derniers objectifs, et tous les neuf un contrôle plus long sur tout ce que tu as marqué comme acquis.",
+      "code": "Code",
+      "wrongCode": "Ce n'est pas le bon code. Vérifie-le dans le chat.",
+      "skip": "Sauter le contrôle",
+      "skipHeading": "Sauter le contrôle ?",
+      "skipText": "C'est toi qui décides. Mais retrouver de mémoire ce que tu as appris est l'une des choses qui aident le plus à le retenir.",
+      "skipHelp": "Essayer de se souvenir de quelque chose sans le regarder aide à s'en souvenir plus tard. Dans une expérience connue (Roediger et Karpicke, 2006), les étudiants qui s'étaient testés eux-mêmes se souvenaient de plus de choses après une semaine que ceux qui avaient relu le texte. La figure est un schéma, pas des données mesurées.",
+      "takeTest": "Faire le contrôle",
+      "skipAnyway": "Sauter quand même",
+      "figureWith": "Avec contrôles",
+      "figureWithout": "Sans contrôles",
+      "figureTime": "Temps",
+      "figureMemory": "Retenu",
+      "figureAlt": "Schéma : sans contrôles, ce que tu retiens baisse vite. Chaque contrôle le fait remonter, puis la baisse est plus lente.",
+      "doneHeading": "Tu as parcouru tout l'arbre",
+      "doneText": "Fais de temps en temps un contrôle sur l'ensemble pour ne rien oublier.",
+      "cheer1": "Bravo !",
+      "cheer2": "Bien joué !",
+      "cheer3": "Tu sais le faire !",
+      "cheerText": "Tu as réussi le contrôle et montré que tu sais faire ceci :",
+      "cheerLong": "Vraiment, bravo !",
+      "cheerLongText": "Tu as réussi le contrôle plus long, sur tout ce que tu as appris jusqu'ici :",
+      "guideGoal": "Tu travailles sur une chose à la fois. Elle s'affiche ici.",
+      "guideCopy": "Copie l'instruction ici et colle-la dans un chat avec une IA. L'IA t'aide sur ce point précis.",
+      "guideTick": "Appuie ici quand tu sais le faire. L'objectif suivant arrive alors.",
+      "guideTests": "Tous les trois objectifs, il y a un petit contrôle. Le grand carré est un contrôle plus long.",
+      "guideTree": "Ici, tu passes à l'arbre entier et tu reviens. Tu reprends toujours au même endroit.",
+      "guideNext": "Suivant",
+      "guideStart": "C'est parti"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, for French. Same role as languages/nb.json → prompt. Only what is SPECIFIC TO FRENCH belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json → writingStyleGeneral. The text is in French, as in nb.json and sv.json: advice on writing good French makes little sense phrased in English. `conversationLanguage` is «français», which reads right inside «en français» and also inside the English prompts («Comment the code in français»). The gender note is the French counterpart of the Swedish «hen»: adjectives and past participles with «être» agree with the person addressed. Nothing here is France-only, so Belgian, Swiss and Luxembourg trees can add their own usage in slots.courseSpecifics. NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the student from asking for another. The right to ask for another language is language-independent and lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

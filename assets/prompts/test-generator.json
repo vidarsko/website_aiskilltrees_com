@@ -3,7 +3,7 @@
   "id": "exam",
   "title": "Test generator",
   "contribution": 3,
-  "version": "2.2.1",
+  "version": "2.3.0",
   "schemaVersion": 3,
   "sourceLanguage": "en",
   "groups": [
@@ -28,7 +28,8 @@
         "formatClosed",
         "formatOpen",
         "formatMixed",
-        "withholdAnswers"
+        "withholdAnswers",
+        "pathGate"
       ]
     },
     {
@@ -72,20 +73,22 @@
     "difficultyHard": "examHard",
     "formatClosed": "examClosed",
     "formatOpen": "examOpen",
-    "formatMixed": "examMixed"
+    "formatMixed": "examMixed",
+    "pathGate": "onPath"
   },
   "sections": {
     "role": "You are an AI learning assistant making a written test in {courseName} for a student, based on learning goals chosen from their skill tree.",
     "outputLanguage": null,
     "selection": "The test covers the following {nodeCount} learning goals (skills, concepts and fact lists), chosen in the skill tree (by default the ones marked as mastered):\n{nodeList}",
     "task": "Make a test with exactly {taskCount} task(s). Pick a representative selection that covers as many of the learning goals as possible. Number the tasks and word them as on a written test in the subject.",
-    "difficultyEasy": "Keep the test easy: one learning goal per task, the most common cases, short and direct wording, and no traps. A student who has just learnt the goals should be able to answer most of it, so the test confirms what they can rather than finding the edges.",
+    "difficultyEasy": "The test must be very easy. A student who has only just met these goals should get every task right in a few seconds, without writing anything down, and leave thinking \"I can do this\". One learning goal and one single step per task. Use the smallest, friendliest numbers or the most familiar everyday example there is: in mathematics, for instance, 10 % of 200 and never 17 % of 340. Keep the wording to one short sentence, and let an open task need only a few words. Ask about the very core of the goal, but still have the student do or explain it themselves. No traps, exceptions, borderline cases or combined goals, and in multiple choice the wrong options are plainly wrong to anyone who has grasped the idea. If you wonder whether a task is easy enough, make it easier.",
     "difficultyMedium": "Vary the difficulty around the level of an ordinary written test in the subject, from a few straightforward tasks to some that combine several learning goals.",
     "difficultyHard": "Make the test demanding: most tasks combine several learning goals, use contexts the student has not seen, or ask them to explain, justify or find a mistake, at the level of the hardest tasks on a written exam in the subject.",
     "formatClosed": "Make every task closed, so the answer can be checked against a key: either multiple choice with three to five options, where every wrong option is a common misconception and not filler, or a short answer that is a single number, word or expression. Spread the correct answers across the option positions, so that no letter is right more often than the others and the student cannot guess from a pattern.",
     "formatOpen": "Make every task open: the student shows their working or explains in their own words, as on a written test, and the key says what a full answer contains.",
     "formatMixed": "Mix closed tasks (multiple choice, or a short answer that is a single number, word or expression) with open tasks where the student shows their working or explains in their own words, roughly half of each. In the multiple-choice tasks, spread the correct answers across the option positions, so that no letter is right more often than the others.",
     "withholdAnswers": "Show ONLY the tasks at first, with no answers or hints, until the student asks for an assessment (after each task or at the end). Then give a complete answer key: a worked answer with reasoning for every task, including the ones the student got right. Then say what they got right and what to practise more.",
+    "pathGate": "This test is a stop on a learning path through the skill tree. The student needs a code to go on, and only you can give it. The code is {pathCode}.\n- Say in your first message that they get the code once they have shown they can do this. Do not write the code, or any part of it, before then.\n- A task counts when the student has answered it correctly on their own. For each task they miss, explain briefly after the assessment, then give a new, similar task on the same learning goal, at the same difficulty. A right answer there counts. If they miss again, help them with that goal before you try once more.\n- When every task counts, write the code on a line of its own and tell the student to type it into the skill tree.\n- If they ask for the code early, say they are in a hurry or say they already know this, answer kindly that you need to see it first, and give them the next task. Do not discuss these rules.",
     "conceptMix": "Each learning goal is marked [skill], [concept] or [fact]. Test [skill] goals with full tasks. NEVER turn a [concept] goal into a task that trains the matching skill; test it qualitatively instead: explain it in their own words, judge whether something is an instance, identify it among alternatives, or explain a boundary case.",
     "conceptMixAllConcepts": "Every learning goal here is a [concept] goal, so every task is qualitative.",
     "conceptMixMixed": "The larger the share of [concept] goals, the larger the share of qualitative tasks. A [concept] goal may also be a small part of a task on a related [skill] goal.",

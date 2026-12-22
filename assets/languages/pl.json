@@ -345,7 +345,7 @@
         "hard": "Trudny"
       },
       "difficultyHints": {
-        "easy": "Jeden cel na zadanie, najczęstsze przypadki i żadnych pułapek.",
+        "easy": "Jeden krok na zadanie, proste liczby i żadnych pułapek.",
         "medium": "Jak zwykły sprawdzian: kilka prostych zadań i kilka, które łączą kilka celów.",
         "hard": "Większość zadań łączy cele, wykorzystuje nowe sytuacje albo prosi o wyjaśnienie lub znalezienie błędu."
       },
@@ -444,7 +444,45 @@
       "legend": "Legenda",
       "download": "Pobierz PDF"
     },
-    "restoreView": "Wróć do poprzedniego widoku"
+    "restoreView": "Wróć do poprzedniego widoku",
+    "path": {
+      "button": "Tryb nauki",
+      "toTree": "Całe drzewo",
+      "mastered": "Umiem to",
+      "resume": "Dalej",
+      "shortTest": "Krótki test",
+      "longTest": "Dłuższy test",
+      "testDesc": "AI poda ci kod, gdy pokażesz, że to umiesz.",
+      "testHelp": "Naciśnij {copyIcon} i wklej instrukcję do czatu z AI. Tam rozwiązujesz test. Jeśli coś się nie uda, dostaniesz pomoc i nowe zadanie. Po każdym trzecim celu jest krótki test z ostatnich celów, a po każdym dziewiątym dłuższy test ze wszystkiego, co jest oznaczone jako opanowane.",
+      "code": "Kod",
+      "wrongCode": "Kod się nie zgadza. Sprawdź go na czacie.",
+      "skip": "Pomiń test",
+      "skipHeading": "Pominąć test?",
+      "skipText": "Decyzja należy do ciebie. Ale przypominanie sobie tego, czego się uczysz, to jedna z rzeczy, które najbardziej pomagają to zapamiętać.",
+      "skipHelp": "Gdy próbujesz sobie coś przypomnieć bez patrzenia, później łatwiej to pamiętać. W znanym eksperymencie (Roediger i Karpicke, 2006) studenci, którzy sami się sprawdzali, po tygodniu pamiętali więcej niż ci, którzy przeczytali tekst jeszcze raz. Rysunek jest szkicem, a nie zmierzonymi danymi.",
+      "takeTest": "Rozwiąż test",
+      "skipAnyway": "Pomiń mimo to",
+      "figureWith": "Z testami",
+      "figureWithout": "Bez testów",
+      "figureTime": "Czas",
+      "figureMemory": "Pamięć",
+      "figureAlt": "Szkic: bez testów to, co pamiętasz, szybko maleje. Każdy test znów to podnosi, a potem maleje to wolniej.",
+      "doneHeading": "Całe drzewo za tobą",
+      "doneText": "Od czasu do czasu rozwiąż test ze wszystkiego, żeby nie zapomnieć.",
+      "cheer1": "Dobra robota!",
+      "cheer2": "W samo sedno!",
+      "cheer3": "To już umiesz!",
+      "cheerText": "Test zaliczony. Umiesz już to:",
+      "cheerLong": "Naprawdę świetna robota!",
+      "cheerLongText": "Dłuższy test zaliczony, ze wszystkiego, co było do tej pory:",
+      "guideGoal": "Pracujesz nad jedną rzeczą naraz. Jest tutaj.",
+      "guideCopy": "Skopiuj stąd instrukcję i wklej ją do czatu z AI. AI pomoże ci dokładnie w tym.",
+      "guideTick": "Naciśnij tutaj, gdy to umiesz. Wtedy pojawi się następny cel.",
+      "guideTests": "Po każdym trzecim celu jest krótki test. Duży kwadrat to dłuższy test.",
+      "guideTree": "Tutaj przełączasz się na całe drzewo i z powrotem. Zawsze zaczynasz tam, gdzie była przerwa.",
+      "guideNext": "Dalej",
+      "guideStart": "Zaczynamy"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Polish, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO POLISH belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is in the nominative (\"polski\") because the sentence in `outputLanguage` puts it in the nominative (\"Językiem całej tej rozmowy jest …\"), so a tree's own `languageName` row also reads grammatically there. The gender note is the Polish counterpart of the Swedish \"hen\": second-person past tense is gendered in Polish. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

@@ -345,7 +345,7 @@
         "hard": "Hard"
       },
       "difficultyHints": {
-        "easy": "One learning goal per task, the most common cases and no traps.",
+        "easy": "One step per task, simple numbers and no traps.",
         "medium": "Like an ordinary test: some straightforward tasks, some that combine several goals.",
         "hard": "Most tasks combine goals, use new contexts or ask you to explain or find a mistake."
       },
@@ -444,7 +444,45 @@
       "legend": "Legend",
       "download": "Download PDF"
     },
-    "restoreView": "Back to the view you had"
+    "restoreView": "Back to the view you had",
+    "path": {
+      "button": "Learning mode",
+      "toTree": "The whole tree",
+      "mastered": "I can do this",
+      "resume": "Continue",
+      "shortTest": "Short test",
+      "longTest": "Longer test",
+      "testDesc": "The AI gives you a code when you have shown that you can do this.",
+      "testHelp": "Press {copyIcon} and paste the instruction into an AI chat. You take the test there. If you miss something, you get help and a new task. After every third learning goal there is a short test on the latest goals, and after every ninth a longer test on everything you have ticked off.",
+      "code": "Code",
+      "wrongCode": "That is not the code. Check it in the chat.",
+      "skip": "Skip the test",
+      "skipHeading": "Skip the test?",
+      "skipText": "It is up to you. But recalling what you have learnt is one of the things that helps you most to remember it.",
+      "skipHelp": "Trying to remember something without looking at it makes it easier to remember later. In a well-known experiment (Roediger and Karpicke, 2006), students who tested themselves remembered more after a week than those who read the text again. The figure is a sketch, not measured data.",
+      "takeTest": "Take the test",
+      "skipAnyway": "Skip it anyway",
+      "figureWith": "With tests",
+      "figureWithout": "Without tests",
+      "figureTime": "Time",
+      "figureMemory": "Remembered",
+      "figureAlt": "Sketch: without tests, what you remember falls quickly. Each test lifts it again, and afterwards it falls more slowly.",
+      "doneHeading": "You have been through the whole tree",
+      "doneText": "Take a test on everything now and then to keep it fresh.",
+      "cheer1": "Well done!",
+      "cheer2": "You nailed it!",
+      "cheer3": "You can do this!",
+      "cheerText": "You passed the test and showed that you can do this:",
+      "cheerLong": "Really well done!",
+      "cheerLongText": "You passed the longer test, on everything you have learnt so far:",
+      "guideGoal": "You work on one thing at a time. It is shown here.",
+      "guideCopy": "Copy the instruction here and paste it into an AI chat. The AI helps you with exactly this.",
+      "guideTick": "Press here when you can do it. Then the next learning goal comes.",
+      "guideTests": "After every third goal there is a short test. The large square is a longer test.",
+      "guideTree": "Switch to the whole tree and back here. You always continue where you left off.",
+      "guideNext": "Next",
+      "guideStart": "Get started"
+    }
   },
   "prompt": {
     "_comment": "The fallback language layer. A tree whose language has no languages/<code>.json yet falls back to this file for the UI, but NOT for outputLanguage — the engine generates that from the tree's own `language` field, so a German tree converses in German on day one with no translation work. `writingStyle` holds one English example of the active-voice advice (Vidar, 2026-10-03: it should not be empty). Because this file also serves every language that has no file of its own, the example says to apply the same idea in the conversation language. The language-independent half of that advice is NOT missing — it lives in prompts/shared.json → writingStyleGeneral and applies to every tree regardless. NOTE: `outputLanguage` says which language the conversation STARTS in — it must not forbid the student from asking for another one. The student's right to ask for a different language, and what happens when they do, is language-independent and lives in prompts/shared.json → languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

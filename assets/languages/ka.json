@@ -345,7 +345,7 @@
         "hard": "რთული"
       },
       "difficultyHints": {
-        "easy": "თითო სასწავლო მიზანი თითო დავალებაში, ყველაზე გავრცელებული შემთხვევები და არანაირი ხაფანგი.",
+        "easy": "თითო ნაბიჯი თითო დავალებაში, მარტივი რიცხვები და არანაირი ხაფანგი.",
         "medium": "როგორც ჩვეულებრივი ტესტი: ზოგი დავალება მარტივია, ზოგი რამდენიმე მიზანს აერთიანებს.",
         "hard": "დავალებების უმეტესობა მიზნებს აერთიანებს, ახალ კონტექსტებს იყენებს ან გთხოვს, ახსნა რამე ან იპოვო შეცდომა."
       },
@@ -444,7 +444,45 @@
       "legend": "ლეგენდა",
       "download": "PDF-ის ჩამოტვირთვა"
     },
-    "restoreView": "წინა ხედზე დაბრუნება"
+    "restoreView": "წინა ხედზე დაბრუნება",
+    "path": {
+      "button": "სწავლის რეჟიმი",
+      "toTree": "მთელი ხე",
+      "mastered": "ეს შემიძლია",
+      "resume": "გაგრძელება",
+      "shortTest": "მოკლე ტესტი",
+      "longTest": "უფრო გრძელი ტესტი",
+      "testDesc": "AI კოდს მოგცემს, როცა აჩვენებ, რომ ეს შეგიძლია.",
+      "testHelp": "დააჭირე ღილაკს {copyIcon} და ჩასვი ინსტრუქცია AI-ჩატში. ტესტს იქ გააკეთებ. თუ რამე არ გამოგივა, მიიღებ დახმარებას და ახალ დავალებას. ყოველი მესამე სასწავლო მიზნის შემდეგ მოდის მოკლე ტესტი ბოლო მიზნებზე, ყოველი მეცხრის შემდეგ კი უფრო გრძელი ტესტი ყველაფერზე, რაც ათვისებულად მონიშნე.",
+      "code": "კოდი",
+      "wrongCode": "კოდი არ ემთხვევა. შეამოწმე ჩატში.",
+      "skip": "ტესტის გამოტოვება",
+      "skipHeading": "გამოვტოვოთ ტესტი?",
+      "skipText": "შენ წყვეტ. მაგრამ ნასწავლის გახსენება ერთ-ერთია იმათგან, რაც ყველაზე მეტად გეხმარება დამახსოვრებაში.",
+      "skipHelp": "როცა რაღაცის გახსენებას ჩახედვის გარეშე ცდილობ, მოგვიანებით მისი გახსენება უფრო ადვილია. ცნობილ ექსპერიმენტში (როდიგერი და კარპიკი, 2006) სტუდენტებს, რომლებმაც თავი თვითონ გამოცადეს, ერთი კვირის შემდეგ უფრო მეტი ახსოვდათ, ვიდრე მათ, ვინც ტექსტი ხელახლა წაიკითხა. ნახატი ესკიზია და არა გაზომილი მონაცემები.",
+      "takeTest": "ტესტის გაკეთება",
+      "skipAnyway": "მაინც გამოტოვება",
+      "figureWith": "ტესტებით",
+      "figureWithout": "ტესტების გარეშე",
+      "figureTime": "დრო",
+      "figureMemory": "მეხსიერება",
+      "figureAlt": "ესკიზი: ტესტების გარეშე ის, რაც გახსოვს, სწრაფად მცირდება. ყოველი ტესტი მას ისევ ზრდის, შემდეგ კი უფრო ნელა მცირდება.",
+      "doneHeading": "მთელი ხე გაიარე",
+      "doneText": "დროდადრო გააკეთე ტესტი ყველაფერზე, რომ არ დაგავიწყდეს.",
+      "cheer1": "ყოჩაღ!",
+      "cheer2": "ზუსტად მიზანში!",
+      "cheer3": "ეს შეგიძლია!",
+      "cheerText": "ტესტი ჩააბარე და აჩვენე, რომ ეს შეგიძლია:",
+      "cheerLong": "მართლა ყოჩაღ!",
+      "cheerLongText": "უფრო გრძელი ტესტი ჩააბარე ყველაფერზე, რაც აქამდე ისწავლე:",
+      "guideGoal": "ერთდროულად ერთ რამეზე მუშაობ. ის აქ წერია.",
+      "guideCopy": "აქედან დააკოპირე ინსტრუქცია და ჩასვი AI-ჩატში. AI სწორედ ამაში დაგეხმარება.",
+      "guideTick": "დააჭირე აქ, როცა შეგეძლება. მაშინ მოვა შემდეგი სასწავლო მიზანი.",
+      "guideTests": "ყოველი მესამე მიზნის შემდეგ მოკლე ტესტი მოდის. დიდი კვადრატი უფრო გრძელი ტესტია.",
+      "guideTree": "აქედან გადადიხარ მთელ ხეზე და უკან. ყოველთვის იქიდან აგრძელებ, სადაც გაჩერდი.",
+      "guideNext": "შემდეგი",
+      "guideStart": "დაწყება"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Georgian (Mkhedruli), same role as languages/nb.json -> prompt. Only what is SPECIFIC TO GEORGIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is the bare name \"ქართული\", and `outputLanguage` introduces it after a colon (\"... შემდეგ ენაზე: {conversationLanguage}\"), so it needs no case ending, and a tree's own `languageName` row also reads there. Georgian has no grammatical gender, so unlike pl/lt/uk there is no gender note; \"შენობით\"/\"თქვენობით\" are the Georgian terms for informal and formal address. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

@@ -345,7 +345,7 @@
         "hard": "Складний"
       },
       "difficultyHints": {
-        "easy": "Одна навчальна ціль на завдання, найтиповіші випадки й без пасток.",
+        "easy": "Один крок на завдання, прості числа й без пасток.",
         "medium": "Як звичайна контрольна: кілька простих завдань і кілька таких, що поєднують кілька цілей.",
         "hard": "Більшість завдань поєднує цілі, використовує нові контексти або просить пояснити чи знайти помилку."
       },
@@ -444,7 +444,45 @@
       "legend": "Легенда",
       "download": "Завантажити PDF"
     },
-    "restoreView": "Повернутися до попереднього вигляду"
+    "restoreView": "Повернутися до попереднього вигляду",
+    "path": {
+      "button": "Режим навчання",
+      "toTree": "Усе дерево",
+      "mastered": "Я це вмію",
+      "resume": "Продовжити",
+      "shortTest": "Короткий тест",
+      "longTest": "Довший тест",
+      "testDesc": "ШІ дасть тобі код, коли ти покажеш, що вмієш це.",
+      "testHelp": "Натисни {copyIcon} і встав інструкцію в ШІ-чат. Тест проходить там. Якщо щось не вийде, ти отримаєш допомогу й нове завдання. Після кожної третьої навчальної цілі йде короткий тест за останніми цілями, а після кожної дев'ятої — довший тест за всім, що позначено як опановане.",
+      "code": "Код",
+      "wrongCode": "Код не підходить. Перевір його в чаті.",
+      "skip": "Пропустити тест",
+      "skipHeading": "Пропустити тест?",
+      "skipText": "Вирішувати тобі. Але пригадувати вивчене — один із найкращих способів його запам'ятати.",
+      "skipHelp": "Коли намагаєшся пригадати щось не підглядаючи, потім це легше згадати знову. У відомому експерименті (Редігер і Карпік, 2006) студенти, які перевіряли себе, через тиждень пам'ятали більше, ніж ті, хто перечитав текст. Рисунок — це начерк, а не виміряні дані.",
+      "takeTest": "Пройти тест",
+      "skipAnyway": "Усе одно пропустити",
+      "figureWith": "З тестами",
+      "figureWithout": "Без тестів",
+      "figureTime": "Час",
+      "figureMemory": "Пам'ять",
+      "figureAlt": "Начерк: без тестів те, що ти пам'ятаєш, швидко зменшується. Кожен тест знову це піднімає, а потім воно зменшується повільніше.",
+      "doneHeading": "Усе дерево пройдено",
+      "doneText": "Час від часу проходь тест за всім, щоб не забути.",
+      "cheer1": "Чудова робота!",
+      "cheer2": "Точно в ціль!",
+      "cheer3": "Це ти вмієш!",
+      "cheerText": "Тест пройдено. Ти вмієш це:",
+      "cheerLong": "Справді чудова робота!",
+      "cheerLongText": "Довший тест пройдено — за всім, що вивчено досі:",
+      "guideGoal": "Ти працюєш над чимось одним. Це написано тут.",
+      "guideCopy": "Скопіюй інструкцію тут і встав її в ШІ-чат. ШІ допоможе саме з цим.",
+      "guideTick": "Натисни тут, коли навчишся. Тоді з'явиться наступна навчальна ціль.",
+      "guideTests": "Після кожної третьої цілі йде короткий тест. Великий квадрат — це довший тест.",
+      "guideTree": "Тут можна перейти до всього дерева й назад. Ти завжди продовжуєш з того самого місця.",
+      "guideNext": "Далі",
+      "guideStart": "Почати"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Ukrainian, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO UKRAINIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is in the nominative (\"українська\") because the sentence in `outputLanguage` puts it in the nominative (\"Мова всієї цієї розмови — …\"), so a tree's own `languageName` row also reads grammatically there. The gender note is the Ukrainian counterpart of the Swedish \"hen\": second-person past tense is gendered (зробив/зробила). The line about Russianisms is there because models writing Ukrainian tend to slip into Russian calques. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

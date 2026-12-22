@@ -345,7 +345,7 @@
         "hard": "Sunkus"
       },
       "difficultyHints": {
-        "easy": "Viena užduotis – vienas tikslas, dažniausi atvejai ir jokių spąstų.",
+        "easy": "Vienas žingsnis užduotyje, paprasti skaičiai ir jokių spąstų.",
         "medium": "Kaip įprastas kontrolinis: kelios paprastos užduotys ir kelios, jungiančios kelis tikslus.",
         "hard": "Dauguma užduočių jungia tikslus, naudoja naujas situacijas arba prašo paaiškinti ar rasti klaidą."
       },
@@ -444,7 +444,45 @@
       "legend": "Legenda",
       "download": "Atsisiųsti PDF"
     },
-    "restoreView": "Grįžti į ankstesnį vaizdą"
+    "restoreView": "Grįžti į ankstesnį vaizdą",
+    "path": {
+      "button": "Mokymosi režimas",
+      "toTree": "Visas medis",
+      "mastered": "Aš tai moku",
+      "resume": "Tęsti",
+      "shortTest": "Trumpas testas",
+      "longTest": "Ilgesnis testas",
+      "testDesc": "DI duos tau kodą, kai parodysi, kad tai moki.",
+      "testHelp": "Paspausk {copyIcon} ir įklijuok instrukciją į DI pokalbį. Testą atliksi ten. Jei kas nors nepavyks, gausi pagalbos ir naują užduotį. Po kas trečio tikslo būna trumpas testas iš naujausių tikslų, o po kas devinto – ilgesnis testas iš visko, ką pažymėjai kaip išmoktą.",
+      "code": "Kodas",
+      "wrongCode": "Kodas netinka. Patikrink jį pokalbyje.",
+      "skip": "Praleisti testą",
+      "skipHeading": "Praleisti testą?",
+      "skipText": "Spręsti tau. Tačiau prisiminti, ką išmokai, yra vienas iš dalykų, labiausiai padedančių to nepamiršti.",
+      "skipHelp": "Kai bandai ką nors prisiminti nežiūrint, vėliau tai prisiminti lengviau. Žinomame eksperimente (Roediger ir Karpicke, 2006) save tikrinę studentai po savaitės prisiminė daugiau nei tie, kurie tekstą perskaitė dar kartą. Paveikslas yra eskizas, o ne išmatuoti duomenys.",
+      "takeTest": "Atlikti testą",
+      "skipAnyway": "Vis tiek praleisti",
+      "figureWith": "Su testais",
+      "figureWithout": "Be testų",
+      "figureTime": "Laikas",
+      "figureMemory": "Atmintis",
+      "figureAlt": "Eskizas: be testų tai, ką prisimeni, greitai mažėja. Kiekvienas testas vėl tai pakelia, o paskui mažėja lėčiau.",
+      "doneHeading": "Perėjai visą medį",
+      "doneText": "Kartais atlik testą iš visko, kad nepamirštum.",
+      "cheer1": "Puikiai padirbėta!",
+      "cheer2": "Tiesiai į dešimtuką!",
+      "cheer3": "Tai tu moki!",
+      "cheerText": "Įveikei testą ir parodei, kad moki tai:",
+      "cheerLong": "Tikrai puikiai padirbėta!",
+      "cheerLongText": "Įveikei ilgesnį testą iš visko, ko iki šiol išmokai:",
+      "guideGoal": "Vienu metu dirbi su vienu dalyku. Jis yra čia.",
+      "guideCopy": "Čia nukopijuok instrukciją ir įklijuok ją į DI pokalbį. DI padės būtent su tuo.",
+      "guideTick": "Paspausk čia, kai tai mokėsi. Tada ateis kitas tikslas.",
+      "guideTests": "Po kas trečio tikslo būna trumpas testas. Didysis kvadratas yra ilgesnis testas.",
+      "guideTree": "Čia persijungi į visą medį ir atgal. Visada tęsi ten, kur baigei.",
+      "guideNext": "Toliau",
+      "guideStart": "Pradėti"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Lithuanian, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO LITHUANIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is \"lietuvių kalba\": the nominative and the instrumental are spelled the same, so it reads correctly both as a name in the English core and in \"Visą šį pokalbį vesk …\". The rest of `outputLanguage` refers back to it as \"šia kalba\" rather than inflecting it. The gender note is the Lithuanian counterpart of the Swedish \"hen\": participles and adjectives are gendered. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

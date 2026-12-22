@@ -345,7 +345,7 @@
         "hard": "Δύσκολο"
       },
       "difficultyHints": {
-        "easy": "Ένας μαθησιακός στόχος ανά άσκηση, οι πιο συνηθισμένες περιπτώσεις και καμία παγίδα.",
+        "easy": "Ένα βήμα ανά άσκηση, απλοί αριθμοί και καμία παγίδα.",
         "medium": "Σαν ένα κανονικό τεστ: κάποιες απλές ασκήσεις και κάποιες που συνδυάζουν πολλούς στόχους.",
         "hard": "Οι περισσότερες ασκήσεις συνδυάζουν στόχους, βάζουν νέα πλαίσια ή σου ζητούν να εξηγήσεις ή να βρεις ένα λάθος."
       },
@@ -444,7 +444,45 @@
       "legend": "Υπόμνημα",
       "download": "Λήψη PDF"
     },
-    "restoreView": "Πίσω στην προηγούμενη προβολή"
+    "restoreView": "Πίσω στην προηγούμενη προβολή",
+    "path": {
+      "button": "Λειτουργία μάθησης",
+      "toTree": "Όλο το δέντρο",
+      "mastered": "Το ξέρω αυτό",
+      "resume": "Συνέχεια",
+      "shortTest": "Σύντομο τεστ",
+      "longTest": "Μεγαλύτερο τεστ",
+      "testDesc": "Η ΤΝ σου δίνει έναν κωδικό όταν δείξεις ότι το ξέρεις.",
+      "testHelp": "Πάτα {copyIcon} και επικόλλησε την οδηγία σε μια συνομιλία με ΤΝ. Εκεί κάνεις το τεστ. Αν κάτι δεν πάει καλά, παίρνεις βοήθεια και μια νέα άσκηση. Κάθε τρεις μαθησιακούς στόχους έρχεται ένα σύντομο τεστ στους τελευταίους, και κάθε εννέα ένα μεγαλύτερο σε όλα όσα έχεις σημειώσει ως κατακτημένα.",
+      "code": "Κωδικός",
+      "wrongCode": "Ο κωδικός δεν είναι σωστός. Έλεγξέ τον στη συνομιλία.",
+      "skip": "Παράλειψε το τεστ",
+      "skipHeading": "Να παραλειφθεί το τεστ;",
+      "skipText": "Εσύ αποφασίζεις. Όμως το να ανακαλείς όσα έμαθες είναι από αυτά που βοηθούν περισσότερο να τα θυμάσαι.",
+      "skipHelp": "Όταν προσπαθείς να θυμηθείς κάτι χωρίς να το κοιτάς, το θυμάσαι πιο εύκολα αργότερα. Σε ένα γνωστό πείραμα (Roediger και Karpicke, 2006), οι φοιτητές που εξέτασαν τον εαυτό τους θυμούνταν περισσότερα μετά από μία εβδομάδα από όσους ξαναδιάβασαν το κείμενο. Το σχήμα είναι σκίτσο, όχι μετρημένα δεδομένα.",
+      "takeTest": "Κάνε το τεστ",
+      "skipAnyway": "Παράλειψέ το πάντως",
+      "figureWith": "Με τεστ",
+      "figureWithout": "Χωρίς τεστ",
+      "figureTime": "Χρόνος",
+      "figureMemory": "Μνήμη",
+      "figureAlt": "Σκίτσο: χωρίς τεστ, αυτά που θυμάσαι μειώνονται γρήγορα. Κάθε τεστ τα ανεβάζει ξανά και μετά μειώνονται πιο αργά.",
+      "doneHeading": "Πέρασες από όλο το δέντρο",
+      "doneText": "Κάνε πού και πού ένα τεστ σε όλα για να μην τα ξεχάσεις.",
+      "cheer1": "Μπράβο!",
+      "cheer2": "Διάνα!",
+      "cheer3": "Αυτό το ξέρεις!",
+      "cheerText": "Πέρασες το τεστ και έδειξες ότι ξέρεις αυτό:",
+      "cheerLong": "Πολλά μπράβο!",
+      "cheerLongText": "Πέρασες το μεγαλύτερο τεστ, σε όλα όσα έμαθες ως τώρα:",
+      "guideGoal": "Δουλεύεις ένα πράγμα κάθε φορά. Είναι γραμμένο εδώ.",
+      "guideCopy": "Αντίγραψε εδώ την οδηγία και επικόλλησέ την σε μια συνομιλία με ΤΝ. Η ΤΝ σε βοηθά ακριβώς σε αυτό.",
+      "guideTick": "Πάτα εδώ όταν το ξέρεις. Τότε έρχεται ο επόμενος μαθησιακός στόχος.",
+      "guideTests": "Κάθε τρεις στόχους έρχεται ένα σύντομο τεστ. Το μεγάλο τετράγωνο είναι ένα μεγαλύτερο τεστ.",
+      "guideTree": "Από εδώ πηγαίνεις σε όλο το δέντρο και πίσω. Συνεχίζεις πάντα από εκεί που σταμάτησες.",
+      "guideNext": "Επόμενο",
+      "guideStart": "Ξεκίνα"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Greek, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO GREEK belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is «ελληνικά», the neuter plural Greek uses for the language («στα ελληνικά»); it also reads acceptably inside the English core («Comment the code in ελληνικά»). The sentence on standard Modern Greek keeps the conversation in the common written language, since the same file serves Cyprus, where pupils may write in Cypriot Greek. The gender note is the Greek counterpart of the Swedish \"hen\": adjectives and participles addressed to the user are gendered. The bookish-word examples target the learned (katharevousa) register that survives in school texts. NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",

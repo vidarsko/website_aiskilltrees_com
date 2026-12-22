@@ -345,7 +345,7 @@
         "hard": "Grūts"
       },
       "difficultyHints": {
-        "easy": "Viens mērķis katrā uzdevumā, biežākie gadījumi un bez slazdiem.",
+        "easy": "Viens solis katrā uzdevumā, vienkārši skaitļi un bez slazdiem.",
         "medium": "Kā parasts pārbaudes darbs: daži vienkārši uzdevumi, daži, kas apvieno vairākus mērķus.",
         "hard": "Lielākā daļa uzdevumu apvieno mērķus, izmanto jaunus kontekstus vai liek izskaidrot vai atrast kļūdu."
       },
@@ -444,7 +444,45 @@
       "legend": "Leģenda",
       "download": "Lejupielādēt PDF"
     },
-    "restoreView": "Atpakaļ uz iepriekšējo skatu"
+    "restoreView": "Atpakaļ uz iepriekšējo skatu",
+    "path": {
+      "button": "Mācību režīms",
+      "toTree": "Viss koks",
+      "mastered": "Es to protu",
+      "resume": "Turpināt",
+      "shortTest": "Īss tests",
+      "longTest": "Garāks tests",
+      "testDesc": "MI tev iedos kodu, kad parādīsi, ka to proti.",
+      "testHelp": "Nospied {copyIcon} un ielīmē instrukciju MI tērzēšanā. Testu pildi tur. Ja kaut kas neizdodas, saņem palīdzību un jaunu uzdevumu. Pēc katra trešā mācību mērķa ir īss tests par pēdējiem mērķiem, bet pēc katra devītā – garāks tests par visu, kas atzīmēts kā apgūts.",
+      "code": "Kods",
+      "wrongCode": "Kods neder. Pārbaudi to tērzēšanā.",
+      "skip": "Izlaist testu",
+      "skipHeading": "Vai izlaist testu?",
+      "skipText": "Tu izlem. Taču atsaukt atmiņā iemācīto ir viena no lietām, kas visvairāk palīdz to neaizmirst.",
+      "skipHelp": "Ja mēģini kaut ko atcerēties neskatoties, vēlāk to atcerēties ir vieglāk. Pazīstamā eksperimentā (Rēdigers un Karpike, 2006) studenti, kuri paši sevi pārbaudīja, pēc nedēļas atcerējās vairāk nekā tie, kuri tekstu izlasīja vēlreiz. Attēls ir skice, nevis izmērīti dati.",
+      "takeTest": "Pildīt testu",
+      "skipAnyway": "Tomēr izlaist",
+      "figureWith": "Ar testiem",
+      "figureWithout": "Bez testiem",
+      "figureTime": "Laiks",
+      "figureMemory": "Atmiņa",
+      "figureAlt": "Skice: bez testiem atcerētais ātri samazinās. Katrs tests to atkal paceļ, un pēc tam tas samazinās lēnāk.",
+      "doneHeading": "Viss koks ir iziets",
+      "doneText": "Laiku pa laikam pildi testu par visu, lai neaizmirstu.",
+      "cheer1": "Lieliski!",
+      "cheer2": "Tieši mērķī!",
+      "cheer3": "To tu proti!",
+      "cheerText": "Tests ir nokārtots. Tu proti šo:",
+      "cheerLong": "Patiešām lieliski!",
+      "cheerLongText": "Garākais tests ir nokārtots – par visu līdz šim iemācīto:",
+      "guideGoal": "Tu strādā ar vienu lietu vienlaikus. Tā ir šeit.",
+      "guideCopy": "Šeit nokopē instrukciju un ielīmē to MI tērzēšanā. MI palīdzēs tieši ar šo.",
+      "guideTick": "Nospied šeit, kad to proti. Tad nāks nākamais mācību mērķis.",
+      "guideTests": "Pēc katra trešā mērķa ir īss tests. Lielais kvadrāts ir garāks tests.",
+      "guideTree": "Šeit vari pāriet uz visu koku un atpakaļ. Tu vienmēr turpini tur, kur beidzi.",
+      "guideNext": "Tālāk",
+      "guideStart": "Sākt"
+    }
   },
   "prompt": {
     "_comment": "The language layer in the AI instructions, in Latvian, same role as languages/nb.json -> prompt. Only what is SPECIFIC TO LATVIAN belongs here: the principles themselves (active voice, avoid bookish words) are language-independent and live in prompts/shared.json -> writingStyleGeneral. `conversationLanguage` is the nominative \"latviešu valoda\", and `outputLanguage` is written around a copula (\"Šīs sarunas valoda ir …\"), so neither the English prompts nor a config row `languageName` need an inflected form; the rest refers back to it as \"šajā valodā\". The gender note is the Latvian counterpart of the Swedish \"hen\": past participles and adjectives are gendered. Latvian teachers address pupils as \"tu\", not \"jūs\". NOTE: `outputLanguage` says which language the conversation STARTS in - it must not forbid the learner from asking for another. That right lives in prompts/shared.json -> languageSwitch. Do not write an absolute prohibition here: the two would contradict each other, and the model follows the prohibition.",
