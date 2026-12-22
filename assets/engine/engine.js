@@ -6816,7 +6816,7 @@ function pathTestCard(s, step) {
   card.appendChild(goalTagList(step.nodes));
   card.appendChild(makeEl('p', 'path-desc', t('path.testDesc')));
 
-  let difficulty = pathDifficulty(s, step);
+  let difficulty = pathDifficulty(s);
   const actions = instructionActions(() => composePathTest(step, s.code, difficulty),
     () => trackCopy('exam', { node_count: step.nodes.length, task_count: pathTaskCount(step) }));
   /* Valget huskes til de neste prøvene. */
@@ -7021,14 +7021,16 @@ function pathDoneCard() {
 }
 
 /* Hvorfor prøver hjelper, som en skisse: hukommelsen synker, og hver
-   prøve løfter den og gjør kurven slakere. Ingen tall, for det er en
-   skisse og ikke målte data. */
+   prøve løfter den og gjør kurven slakere. Fram til den første prøven er
+   de to kurvene den samme (første bit av pf-with er pf-without, delt ved
+   x = 112), for en prøve hjelper ikke før den er tatt. Ingen tall, for
+   det er en skisse og ikke målte data. */
 function skipFigure() {
   const fig = makeEl('figure', 'path-figure');
   fig.innerHTML = '<svg viewBox="0 0 420 200" role="img">' +
     '<path class="pf-axis" d="M34 14V172H410"/>' +
     '<path class="pf-without" d="M34 30C70 104 130 146 400 158"/>' +
-    '<path class="pf-with" d="M34 30C52 62 78 84 112 94V36C142 60 176 74 222 80V34C262 50 300 58 400 66"/>' +
+    '<path class="pf-with" d="M34 30C49.9 62.7 70.6 89.2 112 109.6V36C142 60 176 74 222 80V34C262 50 300 58 400 66"/>' +
     '<path class="pf-test" d="M112 27l8 8-8 8-8-8zM222 25l8 8-8 8-8-8z"/>' +
     '<text class="pf-label pf-l-with" x="404" y="52" text-anchor="end"></text>' +
     '<text class="pf-label pf-l-without" x="404" y="146" text-anchor="end"></text>' +
@@ -7086,9 +7088,9 @@ function pathTaskCount(step) {
   return step.long ? PATH_LONG_TASKS : step.nodes.length;
 }
 
-/* Til eleven velger selv, er den korte prøven lett og den lange middels. */
-function pathDifficulty(s, step) {
-  return s.difficulty || (step.long ? 'medium' : 'easy');
+/* Til eleven velger selv, er alle prøvene middels vanskelige. */
+function pathDifficulty(s) {
+  return s.difficulty || 'medium';
 }
 
 function composePathTest(step, code, difficulty) {
