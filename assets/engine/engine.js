@@ -6580,9 +6580,7 @@ function setupPathButton() {
   btn.addEventListener('click', () => { 
     if (pathOpen) { closePath(); return; }
     openPath();
-    /* Er ingenting krysset av, er eleven trolig ny her. */
-    const progress = getProgress();
-    if (!allNodes.some(n => isNodeMastered(n, progress))) openPathGuide();
+    schedulePathGuide();
   });
   document.getElementById('zoom-controls').appendChild(btn);
 
@@ -6917,7 +6915,28 @@ const PATH_GUIDE = [
   ['guideTree', '#path-btn'],
 ];
 let pathGuideClose = null;
-function closePathGuide() { if (pathGuideClose) pathGuideClose(); }
+let pathGuideTimer = 0;
+function closePathGuide() {
+  clearTimeout(pathGuideTimer);
+  if (pathGuideClose) pathGuideClose();
+}
+
+/* Er ingenting krysset av, er eleven trolig ny her. Skjermen får stå i
+   fred litt først, så eleven rekker å se den før veilederen dekker den.
+   Har eleven alt kommet i gang, kommer veilederen ikke. */
+const PATH_GUIDE_DELAY = 3000;
+function schedulePathGuide() {
+  const isNew = () => {
+    const progress = getProgress();
+    return !allNodes.some(n => isNodeMastered(n, progress));
+  };
+  if (!isNew()) return;
+  clearTimeout(pathGuideTimer);
+  pathGuideTimer = setTimeout(() => {
+    const busy = Array.from(document.querySelectorAll('[id$="-overlay"]')).some(o => o.getClientRects().length);
+    if (pathOpen && !busy && isNew()) openPathGuide();
+  }, PATH_GUIDE_DELAY);
+}
 
 function openPathGuide() {
   closePathGuide();
