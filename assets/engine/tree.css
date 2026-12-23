@@ -2793,13 +2793,14 @@ button.goal-tag:hover { opacity: 0.8; filter: none; }
 }
 #path-btn:hover { background: var(--primary-tint); transform: translateY(-1px); }
 #path-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-#zoom-controls button:disabled { opacity: 0.4; cursor: default; transform: none; }
+#zoom-controls button:disabled { visibility: hidden; }
 
 main { position: relative; }
 #path-view {
   position: absolute;
   inset: 0;
   z-index: 5;
+  overflow-x: hidden;
   overflow-y: auto;
   background: var(--bg);
 }
@@ -2811,9 +2812,10 @@ main { position: relative; }
   padding: 2.4rem 1.4rem 7rem;
 }
 
-.path-top { margin-bottom: 1.4rem; }
-.path-progress { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.5rem; }
-.path-strip { display: flex; align-items: center; gap: 0.45rem; min-width: 0; }
+.path-top { position: relative; margin-bottom: 2.2rem; }
+.path-top.flying { z-index: 2; }
+.path-progress { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.2rem; }
+.path-strip { display: flex; align-items: center; justify-content: center; gap: 0.45rem; min-width: 0; }
 .path-dot, .path-test { box-sizing: border-box; flex: 0 0 auto; padding: 0; border: 2px solid var(--border-strong); background: var(--surface); }
 .path-dot { width: 1.05rem; height: 1.05rem; border-radius: 50%; }
 .path-test { width: 0.95rem; height: 0.95rem; margin: 0 0.35rem; transform: rotate(45deg); }
@@ -2823,39 +2825,100 @@ main { position: relative; }
 .path-test.skipped { border-style: dashed; }
 .path-dot.here, .path-test.here { outline: 2px solid var(--text); outline-offset: 2px; }
 
-.path-card {
-  --card-hue: var(--accent);
-  --card-tint: var(--primary-tint);
+/* Én skjerm, ett spørsmål: alt står midt på, uten ramme rundt. */
+.path-screen { --card-hue: var(--accent); --card-tint: var(--primary-tint); position: relative; text-align: center; }
+.path-screen h2 { margin: 0 0 1.2rem; font-size: 2.1rem; line-height: 1.25; }
+.path-screen h2:focus { outline: none; }
+.path-say { margin: 0 0 1.4rem; font-size: 1.2rem; line-height: 1.55; }
+.path-screen .goal-tags { justify-content: center; margin-bottom: 2rem; }
+.path-screen .goal-tag { padding: 0.55rem 1rem; font-size: 1.15rem; }
+
+.path-goal {
+  --g-bg: var(--begrep-bg);
   --g-border: var(--begrep-border);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-top: 6px solid var(--g-border);
-  position: relative;
-  padding: 1.8rem 2rem 2rem;
+  padding: 2.2rem 1.6rem;
+  border: 3px solid var(--g-border);
+  border-radius: 10px;
+  background: var(--g-bg);
 }
-.path-card.type-skill { --g-border: var(--ferdighet-border); }
-.path-card.type-fact { --g-border: var(--fakta-border); }
-.path-card-test { --g-border: var(--accent); }
-.path-card h2 { margin: 0 0 1rem; font-size: 1.8rem; line-height: 1.25; }
-.path-card h2:focus { outline: none; }
-.path-meta { display: flex; align-items: center; gap: 0.55rem; min-height: 2.2rem; margin-bottom: 0.8rem; }
-.path-forward { margin-left: auto; }
+.path-goal.type-skill { --g-bg: var(--ferdighet-bg); --g-border: var(--ferdighet-border); border-radius: 26px; }
+.path-goal.type-fact { --g-bg: var(--fakta-bg); --g-border: var(--fakta-border); border-radius: 2px; }
+.path-goal h2 { margin: 0; overflow-wrap: anywhere; }
+.path-goal-code { display: block; margin-bottom: 0.3rem; font-size: 1.2rem; opacity: 0.75; }
+
+.path-ask {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.4rem 0;
+  padding: 0.6rem 1.2rem;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.path-ask:hover { border-color: var(--text); }
+.path-ask svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.15s ease; }
+.path-ask[aria-expanded="true"] svg { transform: rotate(180deg); }
+.path-more { margin-bottom: 1.6rem; padding: 1.3rem 1.5rem; border: 1px solid var(--border); background: var(--surface); text-align: left; }
+.path-more[hidden] { display: none; }
+.path-more .aidtag { margin-bottom: 0.8rem; }
 .path-lead { margin: 0 0 0.3rem; font-weight: 600; color: var(--accent); }
-.path-desc { margin: 0 0 1.6rem; font-size: 1.05rem; line-height: 1.7; color: var(--text-muted); }
+.path-desc { margin: 0; font-size: 1.05rem; line-height: 1.7; color: var(--text-muted); }
 .path-desc > p { margin: 0; }
 .path-desc strong { color: var(--text); }
-.path-card .definition-list { margin: 0; padding-left: 1.15rem; }
-.path-card .instruction-actions { display: flex; flex-wrap: wrap; margin-bottom: 0; }
-.path-card .instruction-text { margin: 1rem 0 0; min-height: 220px; }
-.path-card .mastered-toggle { margin: 0 0 0 auto; }
-.path-card .mastery-check.inline { width: 2.2rem; height: 2.2rem; opacity: 0.6; }
-.path-card .mastery-check.inline[aria-pressed="true"] { opacity: 1; }
-.path-card .goal-tags { margin-bottom: 1.2rem; }
+.path-more .definition-list { margin: 0; padding-left: 1.15rem; }
+.path-ifnot { margin: 0.4rem 0 0.9rem; }
 
-.path-difficulty { margin-bottom: 1.4rem; }
-.path-test-head { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1rem; position: relative; }
-.path-test-head h2 { margin: 0; }
-.path-code { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem; margin-top: 1.8rem; padding-top: 1.4rem; border-top: 1px solid var(--border); }
+.path-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 0; padding: 0; list-style: none; }
+.path-steps li { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; line-height: 1.4; }
+.path-step-fig { display: flex; align-items: center; justify-content: center; height: 4.6rem; }
+.path-step-fig > svg { width: 6.9rem; height: 4.6rem; }
+.path-step-fig svg [class^="ps-"] { fill: none; stroke: var(--border-strong); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.path-step-fig svg .ps-win { fill: var(--surface); }
+.path-step-fig svg .ps-text { stroke: var(--accent); stroke-width: 4; }
+.path-step-fig svg .ps-star { stroke: var(--accent); stroke-width: 6; }
+.path-step-fig svg .ps-dot { fill: var(--accent); stroke: none; }
+.path-step-fig svg .ps-goal { fill: var(--ferdighet-bg); stroke: var(--ferdighet-border); }
+.path-step-fig svg .ps-tick { stroke: var(--success); stroke-width: 5; }
+.path-step-fig svg .ps-arrow { stroke: var(--text-muted); stroke-width: 3.5; }
+.path-steps .instruction-actions { margin: 0; }
+.path-steps .icon-action { width: 4rem; height: 4rem; }
+.path-how .instruction-text { margin: 1rem 0 0; min-height: 220px; }
+
+.path-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.6rem; margin-top: 2.2rem; }
+.path-yes {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.8rem;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--success);
+  color: var(--surface);
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.path-yes svg { width: 1.6rem; height: 1.6rem; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.path-go { width: 4rem; height: 4rem; padding: 0.7rem; border: none; border-radius: 50%; background: var(--success); color: var(--surface); cursor: pointer; }
+.path-go svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.path-yes:hover, .path-go:hover { filter: brightness(1.08); }
+.path-yes:focus-visible, .path-go:focus-visible, .path-ask:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+/* Her står framdriften før den flytter seg opp. Pila kommer når den er borte. */
+.path-slot { display: flex; align-items: center; justify-content: center; margin-top: 1.6rem; }
+.path-slot.waiting .path-go { animation: path-appear 0.3s 1.7s ease-out both; }
+@keyframes path-appear { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+
+.path-difficulty { width: fit-content; margin: 0 auto 1.8rem; text-align: left; }
+.path-code { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.7rem; margin-top: 2rem; }
+.path-code .path-go { width: 2.9rem; height: 2.9rem; padding: 0.5rem; }
 .path-code label { font-weight: 600; }
 .path-code input {
   width: 7rem;
@@ -2890,8 +2953,10 @@ main { position: relative; }
 
 @media (max-width: 720px) {
   .path-inner { padding: 1.2rem 0.9rem 6rem; }
-  .path-card { padding: 1.3rem 1.1rem 1.5rem; }
-  .path-card h2 { font-size: 1.45rem; }
+  .path-screen h2 { font-size: 1.6rem; }
+  .path-goal { padding: 1.5rem 1rem; }
+  .path-steps { gap: 0.6rem; font-size: 0.92rem; }
+  .path-step-fig > svg { width: 5.4rem; height: 3.6rem; }
   .path-strip { gap: 0.28rem; }
   .path-dot { width: 0.85rem; height: 0.85rem; }
   .path-test { width: 0.75rem; height: 0.75rem; margin: 0 0.2rem; }
@@ -2899,15 +2964,10 @@ main { position: relative; }
   #zoom-controls { gap: 0.35rem; }
 }
 
-/* Rekka og «?» for veilederen. */
-.path-line { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
 .path-dot.pop { animation: path-pop 0.5s ease-out; }
 @keyframes path-pop { 0% { transform: scale(0.4); } 55% { transform: scale(1.6); } 100% { transform: scale(1); } }
 
 /* Etter en prøve eleven har klart. */
-.path-cheer { position: relative; text-align: center; }
-.path-cheer .goal-tags { justify-content: center; }
-.path-cheer .path-desc { margin-bottom: 1rem; }
 .path-cheer-badge { width: 5.5rem; margin: 0 auto 1rem; animation: path-badge 0.55s cubic-bezier(0.2, 1.5, 0.4, 1) both; }
 .path-cheer.long .path-cheer-badge { width: 7.5rem; }
 .path-cheer-badge svg { display: block; width: 100%; }
@@ -2926,19 +2986,8 @@ main { position: relative; }
   100% { opacity: 0; transform: translate(var(--dx), calc(var(--dy) + 120px)) rotate(var(--turn)); }
 }
 
-/* Veilederen: skyggen rundt hullet mørklegger resten av skjermen. */
-.path-guide { position: fixed; inset: 0; z-index: 60; overflow: hidden; }
-.path-guide-hole { position: absolute; border-radius: 10px; box-shadow: 0 0 0 200vmax var(--scrim); outline: 3px solid var(--surface); transition: all 0.25s ease; }
-.path-guide-box { position: absolute; box-sizing: border-box; width: min(22rem, calc(100vw - 16px)); padding: 1.1rem 1.2rem; background: var(--surface); box-shadow: var(--shadow-modal); }
-.path-guide-box .close-btn { float: right; margin: -0.2rem -0.2rem 0.4rem 0.8rem; }
-.path-guide-box p { margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.55; min-height: 4.65em; }
-.path-guide-foot { display: flex; align-items: center; justify-content: space-between; clear: both; }
-.path-guide-dots { display: flex; gap: 0.4rem; }
-.path-guide-dots i { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--border-strong); }
-.path-guide-dots i.on { background: var(--accent); }
-
 @media (prefers-reduced-motion: reduce) {
   .path-dot.pop, .path-cheer-badge, .cb-tick { animation: none; }
   .path-confetti { display: none; }
-  .path-guide-hole { transition: none; }
+  .path-ask svg { transition: none; }
 }

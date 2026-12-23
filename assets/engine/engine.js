@@ -6478,8 +6478,18 @@ function composeInstruction(node, extra) {
 /*   tested  - hvor mange av dem en prøve har vært innom                 */
 /*   skipped - etter hvor mange mål en prøve ble hoppet over             */
 /*   difficulty - vanskelighetsgraden eleven valgte sist, eller tom         */
+/*   begun   - om eleven har gått videre fra velkomsten til økta         */
+/*   cheered - om den første feiringen er vist. Da finnes framdriften    */
+/*             øverst på skjermen                                        */
+/*   known   - om eleven har sett hvordan en hel økt på ni mål er        */
 /*   code    - koden til prøven som venter. Den må overleve at sida      */
 /*             lastes på nytt mens eleven tar prøven i chatten.          */
+/*                                                                      */
+/* INGEN VEILEDER. Hver skjerm viser bare det eleven trenger akkurat da,  */
+/* og et element dukker opp først når det får en funksjon (Vidar,        */
+/* 2026-12-23): velkomst med tre mål, ett mål om gangen, stor feiring     */
+/* med framdriften etter det første målet, en prøve, og først da hele    */
+/* økta på ni mål. Skjermen velges i renderPath().                       */
 /*                                                                      */
 /* Koden er en myk sperre, ikke en sikker en: den står i instruksen      */
 /* eleven selv limer inn, og prøven kan hoppes over.                     */
@@ -6496,7 +6506,7 @@ const PATH_CODE_CHARS = 'ACDEFGHJKMNPQRTUVWXY34679';
 let pathOpen = false;
 /* Et ferdig mål eleven har gått tilbake til, eller null for neste steg. */
 let pathLookBack = null;
-/* Prøven eleven nettopp har klart, til hen går videre. Lagres ikke. */
+/* Feiringen som vises nå: 'first', 'short' eller 'long'. Lagres ikke. */
 let pathCheer = null;
 /* Målet som nettopp ble krysset av, så prikken i rekka kan sprette. */
 let pathJustTicked = null;
@@ -6518,8 +6528,13 @@ function getPathState() {
     return false;
   });
   tested = cycle.slice(0, tested).filter(id => nodesById.has(id)).length;
+  /* Den som var i gang før disse feltene fantes, skal ikke begynne på nytt. */
+  const flag = (v, old) => typeof v === 'boolean' ? v : old;
   return {
     open: !!s.open,
+    begun: flag(s.begun, cycle.length > 0),
+    cheered: flag(s.cheered, cycle.length > 0),
+    known: flag(s.known, tested > 0),
     cycle: kept,
     tested: tested,
     skipped: Array.isArray(s.skipped) ? s.skipped : [],
@@ -6577,11 +6592,7 @@ function setupPathButton() {
   const btn = makeEl('button');
   btn.id = 'path-btn';
   btn.type = 'button';
-  btn.addEventListener('click', () => { 
-    if (pathOpen) { closePath(); return; }
-    openPath();
-    schedulePathGuide();
-  });
+  btn.addEventListener('click', () => { if (pathOpen) closePath(); else openPath(); });
   document.getElementById('zoom-controls').appendChild(btn);
 
   const view = makeEl('section');
@@ -6599,7 +6610,8 @@ function updatePathButton() {
   btn.innerHTML = pathOpen ? PATH_ICONS.tree : PATH_ICONS.path;
   btn.title = label;
   btn.setAttribute('aria-label', label);
-  /* Zoomknappene gjelder kartet. De blir stående, men er av. */
+  /* Zoomknappene gjelder kartet. De er skjult her, men beholder plassen
+     (se tree.css), så denne knappen ikke flytter seg. */
   ['zoom-out-btn', 'zoom-in-btn', 'fit-view-btn'].forEach(id => {
     const b = document.getElementById(id);
     if (b) b.disabled = pathOpen;
@@ -6609,7 +6621,6 @@ function updatePathButton() {
 function showPath(open) {
   const view = document.getElementById('path-view');
   if (!view) return;
-  closePathGuide();
   pathOpen = open;
   pathLookBack = null;
   pathCheer = null;
@@ -6632,6 +6643,8 @@ function pathTick(node, on) {
   const s = getPathState();
   if (on && s.cycle.indexOf(node.id) === -1) s.cycle.push(node.id);
   pathLookBack = null;
+  if (on) s.begun = true;
+  if (on && !s.cheered) { s.cheered = true; pathCheer = 'first'; }
   /* Avhukingen først: getPathState() tar bort uprøvde mål uten hake. */
   const progress = getProgress();
   progress[node.id] = Object.assign({}, progress[node.id], { mastered: on });
@@ -6640,6 +6653,7 @@ function pathTick(node, on) {
   pathJustTicked = on ? node.id : null;
   refreshAfterProgressChange();
   pathJustTicked = null;
+  document.getElementById('path-view').scrollTop = 0;
   focusPath();
 }
 
@@ -6647,8 +6661,11 @@ function pathFinishTest(skipped) {
   const s = getPathState();
   const step = pathStep(s);
   const long = step.long;
-  if (!skipped) pathCheer = { long: long, nodes: step.nodes };
+  /* Etter den første prøven kommer skjermen som viser hele økta, og den
+     feirer selv. */
+  if (!skipped && (long || s.known)) pathCheer = long ? 'long' : 'short';
   if (long) {
+    s.begun = false;
     s.cycle = [];
     s.tested = 0;
     s.skipped = [];
@@ -6666,16 +6683,21 @@ function focusPath() {
   if (h) h.focus({ preventScroll: true });
 }
 
-/* Runden som en rekke: tre mål, prøve, tre mål, prøve, tre mål, lang
-   prøve. Et ferdig mål kan trykkes for å se på det igjen. */
-function pathStrip(s, step) {
+/* Framdriften øverst: hele kurset som en linje, og økta som en rekke: tre
+   mål, prøve, tre mål, prøve, tre mål, lang prøve. Fram til den første
+   prøven er tatt, vises bare de tre første målene. Et ferdig mål kan
+   trykkes for å se på det igjen. */
+function pathTop(s, step, withStrip) {
   const progress = getProgress();
   const total = allNodes.length;
   const done = allNodes.filter(n => isNodeMastered(n, progress)).length;
   const left = allNodes.filter(n => !isNodeMastered(n, progress) && s.cycle.indexOf(n.id) === -1).length;
-  const slots = Math.min(PATH_LONG, s.cycle.length + left);
+  const all = Math.min(PATH_LONG, s.cycle.length + left);
+  const slots = s.known || s.tested ? all : Math.min(all, Math.max(PATH_SHORT, s.cycle.length));
 
   const row = makeEl('div', 'path-top');
+  row.appendChild(pathProgress(done, total));
+  if (!withStrip) return row;
   const strip = makeEl('div', 'path-strip');
   for (let i = 0; i < slots; i++) {
     const id = s.cycle[i];
@@ -6694,7 +6716,7 @@ function pathStrip(s, step) {
     }
     const n = i + 1;
     if (n % PATH_SHORT === 0 || n === slots) {
-      const long = n === slots;
+      const long = n === all;
       const passed = n <= s.tested;
       const here = step.kind === 'test' && !pathLookBack && n === s.cycle.length;
       const mark = makeEl('span', 'path-test' + (long ? ' long' : '') + (here ? ' here' : '') +
@@ -6703,16 +6725,7 @@ function pathStrip(s, step) {
       strip.appendChild(mark);
     }
   }
-  row.appendChild(pathProgress(done, total));
-  const guide = makeEl('button', 'help-toggle', '?');
-  guide.type = 'button';
-  guide.title = t('helpToggle');
-  guide.setAttribute('aria-label', guide.title);
-  guide.addEventListener('click', openPathGuide);
-  const line = makeEl('div', 'path-line');
-  line.appendChild(strip);
-  line.appendChild(guide);
-  row.appendChild(line);
+  row.appendChild(strip);
   return row;
 }
 
@@ -6754,81 +6767,239 @@ function renderPath(focus) {
   if (!pathOpen || !view) return;
   const s = getPathState();
   const step = pathStep(s);
-  if (step.kind === 'test' && !s.code) {
+  const back = pathLookBack && nodesById.get(pathLookBack);
+  const screen = pathCheer ? 'cheer'
+    : back ? 'back'
+    : s.tested > 0 && !s.known ? 'session'
+    : step.kind === 'goal' && !s.cycle.length && !s.begun ? 'welcome'
+    : step.kind;
+  if (screen === 'test' && !s.code) {
     s.code = pathNewCode();
     setPathState(s);
   }
   view.innerHTML = '';
   const inner = makeEl('div', 'path-inner');
-  inner.appendChild(pathStrip(s, step));
-  const back = pathLookBack && nodesById.get(pathLookBack);
-  if (pathCheer) inner.appendChild(pathCheerCard(pathCheer));
-  else if (back) inner.appendChild(pathGoalCard(back, true));
-  else if (step.kind === 'goal') inner.appendChild(pathGoalCard(step.node, false));
-  else if (step.kind === 'test') inner.appendChild(pathTestCard(s, step));
-  else inner.appendChild(pathDoneCard());
+  const top = s.cheered ? pathTop(s, step, screen !== 'welcome' && screen !== 'done' && pathCheer !== 'long') : null;
+  if (top) inner.appendChild(top);
+  const card = screen === 'cheer' ? pathCheerCard(pathCheer)
+    : screen === 'back' ? pathGoalCard(back, true)
+    : screen === 'session' ? pathSessionCard(s)
+    : screen === 'welcome' ? pathWelcomeCard(s)
+    : screen === 'goal' ? pathGoalCard(step.node, false)
+    : screen === 'test' ? pathTestCard(s, step)
+    : pathDoneCard();
+  inner.appendChild(card);
   view.appendChild(inner);
   if (focus) { view.scrollTop = 0; focusPath(); }
+  if (!top) return;
+  const slot = card.querySelector('.path-slot');
+  if (slot) pathFly(top, slot);
+  if (pathJustTicked) {
+    pathFillBar(top);
+    if (!pathCheer) pathSmallCheer(top);
+  }
+}
+
+function pathLessMotion() {
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+/* Framdriften vises først midt på skjermen, og flytter seg så opp på
+   plassen sin. Den ligger øverst hele tiden; bare tegningen flyttes. */
+const PATH_FLY_MS = 2000;
+function pathFly(top, slot) {
+  slot.style.minHeight = top.offsetHeight + 'px';
+  if (pathLessMotion() || !top.animate) return;
+  const dy = slot.getBoundingClientRect().top - top.getBoundingClientRect().top;
+  const from = 'translateY(' + Math.round(dy) + 'px)';
+  top.classList.add('flying');
+  slot.classList.add('waiting');
+  top.animate([
+    { transform: from, opacity: 0, offset: 0 },
+    { transform: from, opacity: 1, offset: 0.15 },
+    { transform: from, opacity: 1, offset: 0.65, easing: 'cubic-bezier(0.5, 0, 0.2, 1)' },
+    { transform: 'none', opacity: 1, offset: 1 },
+  ], { duration: PATH_FLY_MS }).onfinish = () => top.classList.remove('flying');
+}
+
+function pathFillBar(top) {
+  const fill = top.querySelector('.progress-bar-fill');
+  if (!fill || !fill.animate || pathLessMotion()) return;
+  const done = allNodes.filter(n => isNodeMastered(n, getProgress())).length;
+  fill.animate([{ width: ((done - 1) / allNodes.length) * 100 + '%' }, { width: fill.style.width }],
+    { duration: 700, delay: pathCheer ? 400 : 0, easing: 'ease-out', fill: 'backwards' });
+}
+
+/* Den lille feiringen: noen figurer fra prikken som ble fylt, mens neste
+   skjerm alt er på plass. */
+function pathSmallCheer(top) {
+  const dot = top.querySelector('.path-dot.pop');
+  if (!dot) return;
+  const c = confetti(18, 0.4);
+  c.style.left = (dot.offsetLeft + dot.offsetWidth / 2) + 'px';
+  c.style.top = (dot.offsetTop + dot.offsetHeight / 2) + 'px';
+  top.appendChild(c);
+}
+
+/* Den ene veien videre på en skjerm: en grønn pil. */
+function pathGoButton(onClick) {
+  const b = makeEl('button', 'path-go');
+  b.type = 'button';
+  b.title = t('path.resume');
+  b.setAttribute('aria-label', b.title);
+  b.innerHTML = ICON_NEXT;
+  b.addEventListener('click', onClick);
+  return b;
+}
+
+/* Målene som kommer, i den rekkefølgen veien gir dem. */
+function pathUpcoming(count) {
+  const progress = Object.assign({}, getProgress());
+  const out = [];
+  while (out.length < count) {
+    const n = pathNextGoal(progress);
+    if (!n || out.indexOf(n) !== -1) break;
+    out.push(n);
+    progress[n.id] = Object.assign({}, progress[n.id], { mastered: true });
+  }
+  return out;
+}
+
+function pathWelcomeCard(s) {
+  const card = makeEl('article', 'path-screen');
+  card.appendChild(pathHeading(t(s.cheered ? 'path.nextSession' : 'path.welcome')));
+  card.appendChild(makeEl('p', 'path-say', t('path.sessionGoals')));
+  card.appendChild(goalTagList(pathUpcoming(s.known ? PATH_LONG : PATH_SHORT)));
+  card.appendChild(pathGoButton(() => {
+    const now = getPathState();
+    now.begun = true;
+    setPathState(now);
+    renderPath(true);
+  }));
+  return card;
+}
+
+/* Etter den første prøven: økta vokser fra tre til ni mål, og forklares. */
+function pathSessionCard(s) {
+  const passed = s.skipped.indexOf(s.tested) === -1;
+  const card = makeEl('article', 'path-screen path-cheer');
+  if (passed) { card.appendChild(confetti(40)); card.appendChild(pathBadge()); }
+  card.appendChild(pathHeading(t(passed ? 'path.cheer1' : 'path.sessionHeading')));
+  card.appendChild(makeEl('p', 'path-say', t('path.sessionText')));
+  const slot = makeEl('div', 'path-slot');
+  slot.appendChild(pathGoButton(() => {
+    const now = getPathState();
+    now.known = true;
+    setPathState(now);
+    renderPath(true);
+  }));
+  card.appendChild(slot);
+  return card;
+}
+
+/* Kopier, lim inn, kom tilbake: tre steg med figur. Kopier-knappen er
+   selv figuren i det første. */
+const PATH_FIGURES = {
+  paste: '<svg viewBox="0 0 96 64" aria-hidden="true"><rect class="ps-win" x="6" y="4" width="84" height="56" rx="6"/><path class="ps-line" d="M16 16h30M16 24h22"/><rect class="ps-field" x="14" y="34" width="68" height="18" rx="9"/><path class="ps-text" d="M23 43h30"/><circle class="ps-dot" cx="73" cy="43" r="5.5"/></svg>',
+  back: '<svg viewBox="0 0 96 64" aria-hidden="true"><rect class="ps-goal" x="34" y="14" width="56" height="36" rx="9"/><path class="ps-tick" d="M52 32l7 7 13-15"/><path class="ps-arrow" d="M6 32h20M19 25l7 7-7 7"/></svg>',
+  code: '<svg viewBox="0 0 96 64" aria-hidden="true"><path class="ps-win" d="M12 6h72a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6H34L22 60V50H12a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z"/><path class="ps-star" d="M24 28h6M38 28h6M52 28h6M66 28h6"/><path class="ps-line" d="M22 38h52"/></svg>',
+};
+function pathSteps(actions, third, thirdText) {
+  /* Instruksen selv kan leses i kartet. Her er det bare å kopiere den. */
+  actions.row.querySelector('.secondary').remove();
+  const wrap = makeEl('div', 'path-how');
+  const list = makeEl('ol', 'path-steps');
+  const add = (fig, text) => {
+    const li = makeEl('li');
+    const f = makeEl('div', 'path-step-fig');
+    if (typeof fig === 'string') f.innerHTML = fig; else f.appendChild(fig);
+    li.appendChild(f);
+    li.appendChild(makeEl('span', null, text));
+    list.appendChild(li);
+    return li;
+  };
+  add(actions.row, t('detail.copy'));
+  add(PATH_FIGURES.paste, t('path.stepPaste'));
+  add(PATH_FIGURES[third], thirdText);
+  wrap.appendChild(list);
+  /* Vises bare når nettleseren nekter å kopiere (se instructionActions). */
+  wrap.appendChild(actions.text);
+  return wrap;
 }
 
 function pathGoalCard(node, lookingBack) {
-  const card = makeEl('article', 'path-card type-' + node.type);
-  const meta = makeEl('div', 'path-meta');
-  meta.appendChild(makeEl('span', 'type-chip goal-tag type-' + node.type, typeLabelText(node.type)));
-  if (treeUsesAids()) { const tag = makeAidsTag(node); if (tag) meta.appendChild(tag); }
-  if (lookingBack) {
-    const on = makeEl('button', 'icon-ring-btn path-forward');
-    on.type = 'button';
-    on.title = t('path.resume');
-    on.setAttribute('aria-label', on.title);
-    on.innerHTML = ICON_NEXT;
-    on.addEventListener('click', () => { pathLookBack = null; renderPath(true); });
-    meta.appendChild(on);
-  }
-  card.appendChild(meta);
-  card.appendChild(pathHeading(node.goalIndex + ') ' + node.name));
+  const card = makeEl('article', 'path-screen');
+  const box = makeEl('div', 'path-goal type-' + node.type);
+  const h = pathHeading('');
+  h.appendChild(makeEl('span', 'path-goal-code', node.goalIndex));
+  h.appendChild(document.createTextNode(' ' + node.name));
+  box.appendChild(h);
+  card.appendChild(box);
+
+  const more = makeEl('div', 'path-more');
+  more.id = 'path-more';
+  more.hidden = true;
+  if (treeUsesAids()) { const tag = makeAidsTag(node); if (tag) more.appendChild(tag); }
   if (descriptionLines(node.description).length) {
-    card.appendChild(makeEl('p', 'path-lead', learnerLeadIn(node.type)));
+    more.appendChild(makeEl('p', 'path-lead', learnerLeadIn(node.type)));
   }
   const desc = descriptionBlock(node);
   desc.className = 'path-desc';
-  card.appendChild(desc);
+  more.appendChild(desc);
+  appendResources(more, node);
+  const ask = makeEl('button', 'path-ask', t('path.canYou'));
+  ask.type = 'button';
+  ask.setAttribute('aria-expanded', 'false');
+  ask.setAttribute('aria-controls', more.id);
+  ask.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>');
+  ask.addEventListener('click', () => {
+    more.hidden = !more.hidden;
+    ask.setAttribute('aria-expanded', String(!more.hidden));
+  });
+  card.appendChild(ask);
+  card.appendChild(more);
 
+  card.appendChild(makeEl('p', 'path-say path-ifnot', t('path.ifNot')));
   const actions = instructionActions(() => composePathInstruction(node),
     () => trackCopy('node', { node_id: node.id, node_title: node.name || null, node_topic: node.topic || null }));
-  actions.row.appendChild(createMasteryToggle(t('path.mastered'),
-    isNodeMastered(node, getProgress()), on => pathTick(node, on)));
-  card.appendChild(actions.row);
-  card.appendChild(actions.text);
-  appendResources(card, node);
+  card.appendChild(pathSteps(actions, 'back', t('path.stepBack')));
+
+  const foot = makeEl('div', 'path-foot');
+  if (lookingBack && isNodeMastered(node, getProgress())) {
+    foot.appendChild(createMasteryToggle(t('path.mastered'), true, on => pathTick(node, on)));
+  } else {
+    const yes = makeEl('button', 'path-yes');
+    yes.type = 'button';
+    yes.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    yes.appendChild(document.createTextNode(t('path.mastered')));
+    yes.addEventListener('click', () => pathTick(node, true));
+    foot.appendChild(yes);
+  }
+  if (lookingBack) foot.appendChild(pathGoButton(() => { pathLookBack = null; renderPath(true); }));
+  card.appendChild(foot);
   return card;
 }
 
 function pathTestCard(s, step) {
-  const card = makeEl('article', 'path-card path-card-test');
-  const head = makeEl('div', 'path-test-head');
-  head.appendChild(pathHeading(t(step.long ? 'path.longTest' : 'path.shortTest')));
-  const help = fillHelpText(makeEl('p', 'aist-help'), t('path.testHelp'));
-  help.hidden = true;
-  head.appendChild(helpToggle(help));
-  card.appendChild(head);
-  card.appendChild(help);
+  const card = makeEl('article', 'path-screen');
+  card.appendChild(pathHeading(t(step.long ? 'path.longTest' : 'path.shortTest')));
   card.appendChild(goalTagList(step.nodes));
-  card.appendChild(makeEl('p', 'path-desc', t('path.testDesc')));
 
   let difficulty = pathDifficulty(s);
   const actions = instructionActions(() => composePathTest(step, s.code, difficulty),
     () => trackCopy('exam', { node_count: step.nodes.length, task_count: pathTaskCount(step) }));
-  /* Valget huskes til de neste prøvene. */
-  const level = difficultyField(difficulty, v => {
-    difficulty = v;
-    setPathState(Object.assign(getPathState(), { difficulty: v }));
-    actions.refresh();
-  });
-  level.classList.add('path-difficulty');
-  card.appendChild(level);
-  card.appendChild(actions.row);
-  card.appendChild(actions.text);
+  /* Den første prøven har ikke valget: der er det nok å lære hvordan en
+     prøve foregår. Etterpå huskes valget til de neste. */
+  if (s.known) {
+    const level = difficultyField(difficulty, v => {
+      difficulty = v;
+      setPathState(Object.assign(getPathState(), { difficulty: v }));
+      actions.refresh();
+    });
+    level.classList.add('path-difficulty');
+    card.appendChild(level);
+  }
+  card.appendChild(pathSteps(actions, 'code', t('path.testDesc')));
 
   const form = makeEl('form', 'path-code');
   const label = makeEl('label', null, t('path.code'));
@@ -6839,11 +7010,8 @@ function pathTestCard(s, step) {
   input.autocomplete = 'off';
   input.spellcheck = false;
   input.maxLength = 12;
-  const go = makeEl('button', 'icon-ring-btn');
+  const go = pathGoButton(() => {});
   go.type = 'submit';
-  go.title = t('path.resume');
-  go.setAttribute('aria-label', go.title);
-  go.innerHTML = ICON_NEXT;
   /* Plassen til feilmeldingen er der hele tiden (prinsipp 12). */
   const wrong = makeEl('span', 'path-code-wrong');
   wrong.setAttribute('role', 'status');
@@ -6868,33 +7036,36 @@ function pathTestCard(s, step) {
   return card;
 }
 
-/* Etter en prøve eleven har klart: ros som sier hva hen har vist, og
-   figurer i de tre formene læringsmålene har. Den som har bedt om mindre
-   bevegelse, får kortet uten animasjonen (se tree.css). */
-function pathCheerCard(cheer) {
-  const card = makeEl('article', 'path-card path-card-test path-cheer' + (cheer.long ? ' long' : ''));
-  card.appendChild(confetti(cheer.long ? 60 : 32));
+function pathBadge() {
   const badge = makeEl('div', 'path-cheer-badge');
   badge.innerHTML = '<svg viewBox="0 0 80 80" aria-hidden="true"><path class="cb-shape" d="M40 4l36 36-36 36L4 40z"/><path class="cb-tick" pathLength="1" d="M25 41l11 11 20-22"/></svg>';
-  card.appendChild(badge);
+  return badge;
+}
+
+/* Feiringen, med figurer i de tre formene læringsmålene har. Størst etter
+   det første målet (Vidar, 2026-12-23), der framdriften kommer til syne og
+   finner plassen sin, og etter en hel økt. Den som har bedt om mindre
+   bevegelse, får skjermen uten animasjonene. */
+function pathCheerCard(kind) {
+  const big = kind !== 'short';
+  const card = makeEl('article', 'path-screen path-cheer' + (big ? ' long' : ''));
+  card.appendChild(confetti(kind === 'first' ? 90 : big ? 60 : 32));
+  card.appendChild(pathBadge());
   const pick = 1 + Math.floor(Math.random() * 3);
-  card.appendChild(pathHeading(t(cheer.long ? 'path.cheerLong' : 'path.cheer' + pick)));
-  card.appendChild(makeEl('p', 'path-desc', t(cheer.long ? 'path.cheerLongText' : 'path.cheerText')));
-  card.appendChild(goalTagList(cheer.nodes));
-  const on = makeEl('button', 'path-main-btn', t('path.resume'));
-  on.type = 'button';
-  on.addEventListener('click', () => { pathCheer = null; renderPath(true); });
-  card.appendChild(on);
+  card.appendChild(pathHeading(t(kind === 'first' ? 'path.hurra' : big ? 'path.cheerLong' : 'path.cheer' + pick)));
+  const slot = makeEl('div', big ? 'path-slot' : 'path-foot');
+  slot.appendChild(pathGoButton(() => { pathCheer = null; renderPath(true); }));
+  card.appendChild(slot);
   return card;
 }
 
-function confetti(count) {
+function confetti(count, reach) {
   const wrap = makeEl('div', 'path-confetti');
   wrap.setAttribute('aria-hidden', 'true');
   for (let i = 0; i < count; i++) {
     const c = makeEl('i', NODE_TYPES[i % NODE_TYPES.length]);
     const angle = Math.random() * Math.PI * 2;
-    const far = 90 + Math.random() * 230;
+    const far = (90 + Math.random() * 230) * (reach || 1);
     c.style.setProperty('--dx', Math.round(Math.cos(angle) * far) + 'px');
     c.style.setProperty('--dy', Math.round(Math.sin(angle) * far * 0.7 - 60) + 'px');
     c.style.setProperty('--turn', Math.round(Math.random() * 720 - 360) + 'deg');
@@ -6904,115 +7075,10 @@ function confetti(count) {
   return wrap;
 }
 
-/* Veilederen: lyser opp én del av skjermen om gangen og sier hva den er
-   til. Kommer av seg selv når eleven åpner modusen uten å ha krysset av
-   noe, og ligger ellers bak «?» ved rekka. */
-const PATH_GUIDE = [
-  ['guideGoal', '#path-view h2'],
-  ['guideCopy', '#path-view .instruction-actions .primary'],
-  ['guideTick', '#path-view .mastered-toggle'],
-  ['guideTests', '#path-view .path-strip'],
-  ['guideTree', '#path-btn'],
-];
-let pathGuideClose = null;
-let pathGuideTimer = 0;
-function closePathGuide() {
-  clearTimeout(pathGuideTimer);
-  if (pathGuideClose) pathGuideClose();
-}
-
-/* Er ingenting krysset av, er eleven trolig ny her. Skjermen får stå i
-   fred litt først, så eleven rekker å se den før veilederen dekker den.
-   Har eleven alt kommet i gang, kommer veilederen ikke. */
-const PATH_GUIDE_DELAY = 3000;
-function schedulePathGuide() {
-  const isNew = () => {
-    const progress = getProgress();
-    return !allNodes.some(n => isNodeMastered(n, progress));
-  };
-  if (!isNew()) return;
-  clearTimeout(pathGuideTimer);
-  pathGuideTimer = setTimeout(() => {
-    const busy = Array.from(document.querySelectorAll('[id$="-overlay"]')).some(o => o.getClientRects().length);
-    if (pathOpen && !busy && isNew()) openPathGuide();
-  }, PATH_GUIDE_DELAY);
-}
-
-function openPathGuide() {
-  closePathGuide();
-  /* Veilederen peker på delene av et målkort. Står eleven på en prøve,
-     hoppes stegene som ikke finnes der, over. */
-  const steps = PATH_GUIDE.filter(([, sel]) => document.querySelector(sel));
-  let at = 0;
-  const layer = makeEl('div', 'path-guide');
-  const hole = makeEl('div', 'path-guide-hole');
-  const box = makeEl('div', 'path-guide-box');
-  box.setAttribute('role', 'dialog');
-  box.setAttribute('aria-modal', 'true');
-  box.setAttribute('aria-label', t('path.button'));
-  const text = makeEl('p');
-  text.setAttribute('aria-live', 'polite');
-  const foot = makeEl('div', 'path-guide-foot');
-  const dots = makeEl('span', 'path-guide-dots');
-  steps.forEach(() => dots.appendChild(makeEl('i')));
-  const close = closeButton(() => closePathGuide());
-  const next = makeEl('button', 'path-main-btn', t('path.guideNext'));
-  next.type = 'button';
-  next.addEventListener('click', () => { if (at < steps.length - 1) { at++; place(true); } else closePathGuide(); });
-  foot.appendChild(dots);
-  foot.appendChild(next);
-  box.appendChild(close);
-  box.appendChild(text);
-  box.appendChild(foot);
-  layer.appendChild(hole);
-  layer.appendChild(box);
-  document.body.appendChild(layer);
-
-  function place(moved) {
-    const target = document.querySelector(steps[at][1]);
-    if (!target) { closePathGuide(); return; }
-    if (moved) {
-      target.scrollIntoView({ block: 'center' });
-      text.textContent = t('path.' + steps[at][0]);
-      Array.from(dots.children).forEach((d, i) => d.classList.toggle('on', i === at));
-      next.textContent = t(at === steps.length - 1 ? 'path.guideStart' : 'path.guideNext');
-    }
-    const r = target.getBoundingClientRect();
-    const pad = 8, gap = 14, vw = document.documentElement.clientWidth, vh = window.innerHeight;
-    hole.style.left = (r.left - pad) + 'px';
-    hole.style.top = (r.top - pad) + 'px';
-    hole.style.width = (r.width + 2 * pad) + 'px';
-    hole.style.height = (r.height + 2 * pad) + 'px';
-    const below = r.bottom + pad + gap;
-    const top = below + box.offsetHeight < vh - 8 ? below : r.top - pad - gap - box.offsetHeight;
-    box.style.top = Math.max(8, top) + 'px';
-    box.style.left = Math.max(8, Math.min(r.left - pad, vw - box.offsetWidth - 8)) + 'px';
-  }
-  const onKey = e => {
-    if (e.key === 'Escape') { e.stopPropagation(); closePathGuide(); }
-    else if (e.key === 'Tab') {
-      e.preventDefault();
-      (document.activeElement === next ? close : next).focus();
-    }
-  };
-  const onResize = () => place(false);
-  document.addEventListener('keydown', onKey, true);
-  window.addEventListener('resize', onResize);
-  pathGuideClose = () => {
-    pathGuideClose = null;
-    document.removeEventListener('keydown', onKey, true);
-    window.removeEventListener('resize', onResize);
-    layer.remove();
-    focusPath();
-  };
-  place(true);
-  next.focus({ preventScroll: true });
-}
-
 function pathDoneCard() {
-  const card = makeEl('article', 'path-card');
+  const card = makeEl('article', 'path-screen');
   card.appendChild(pathHeading(t('path.doneHeading')));
-  card.appendChild(makeEl('p', 'path-desc', t('path.doneText')));
+  card.appendChild(makeEl('p', 'path-say', t('path.doneText')));
   const test = makeEl('button', 'path-main-btn', t('exam.button'));
   test.type = 'button';
   test.addEventListener('click', openExamModal);
