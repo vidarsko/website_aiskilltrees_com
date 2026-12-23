@@ -6965,7 +6965,10 @@ function pathGoalCard(node, lookingBack) {
   const card = makeEl('article', 'path-screen');
   const box = makeEl('div', 'path-goal type-' + node.type);
   const h = pathHeading('');
-  h.appendChild(makeEl('span', 'path-goal-code', node.goalIndex));
+  /* Navnet på et begrep eller faktum er ingen handling, så verbet må stå der
+     for at «Kan du dette?» skal gi mening. Ferdigheter har verbet i navnet. */
+  const verb = node.type === 'concept' ? t('path.explain') : node.type === 'fact' ? t('path.recall') : '';
+  h.appendChild(makeEl('span', 'path-goal-code', node.goalIndex + (verb ? ') ' + verb : '')));
   h.appendChild(document.createTextNode(' ' + node.name));
   box.appendChild(h);
   card.appendChild(box);
