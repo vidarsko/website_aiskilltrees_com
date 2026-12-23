@@ -2874,8 +2874,8 @@ main { position: relative; }
 .path-more .definition-list { margin: 0; padding-left: 1.15rem; }
 .path-ifnot { margin: 0.4rem 0 0.9rem; }
 
-.path-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 0; padding: 0; list-style: none; }
-.path-steps li { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; line-height: 1.4; }
+.path-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 0; padding: 2rem 0 0; list-style: none; }
+.path-steps li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.6rem; line-height: 1.4; }
 .path-step-fig { display: flex; align-items: center; justify-content: center; height: 4.6rem; }
 .path-step-fig > svg { width: 6.9rem; height: 4.6rem; }
 .path-step-fig svg [class^="ps-"] { fill: none; stroke: var(--border-strong); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
@@ -2886,6 +2886,10 @@ main { position: relative; }
 .path-step-fig svg .ps-goal { fill: var(--ferdighet-bg); stroke: var(--ferdighet-border); }
 .path-step-fig svg .ps-tick { stroke: var(--success); stroke-width: 5; }
 .path-step-fig svg .ps-arrow { stroke: var(--text-muted); stroke-width: 3.5; }
+.path-click { position: absolute; left: calc(50% + 0.1rem); top: -2rem; display: flex; flex-direction: row-reverse; align-items: flex-start; gap: 0.25rem; color: var(--accent); font-weight: 700; line-height: 1.2; white-space: nowrap; animation: path-nudge 1.2s ease-in-out 3; }
+.path-click svg { flex: 0 0 auto; transform: scaleX(-1); width: 1.6rem; height: 1.8rem; margin-top: 0.3rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.path-click.used { visibility: hidden; }
+@keyframes path-nudge { 50% { transform: translateY(0.3rem); } }
 .path-steps .instruction-actions { margin: 0; }
 .path-steps .icon-action { width: 4rem; height: 4rem; }
 .path-how .instruction-text { margin: 1rem 0 0; min-height: 220px; }
@@ -2910,6 +2914,16 @@ main { position: relative; }
 .path-go svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .path-yes:hover, .path-go:hover { filter: brightness(1.08); }
 .path-yes:focus-visible, .path-go:focus-visible, .path-ask:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+/* Økta forklart som figur: tre mål og en prøve per linje. */
+.path-rounds { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 1.3rem 1.4rem; margin: 0 0 1.8rem; padding: 0; list-style: none; text-align: left; }
+.path-rounds li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; min-height: 2.6rem; }
+.path-round { display: flex; align-items: center; gap: 0.5rem; }
+.path-round .path-dot { width: 1.5rem; height: 1.5rem; }
+.path-round .path-test { width: 1.35rem; height: 1.35rem; margin: 0 0.35rem 0 0.7rem; }
+.path-round .path-test.long { width: 1.9rem; height: 1.9rem; }
+.path-round-text { font-size: 1.2rem; font-weight: 600; line-height: 1.35; }
+.path-round-text small { display: block; font-size: 1rem; font-weight: 400; color: var(--text-muted); }
 
 /* Her står framdriften før den flytter seg opp. Pila kommer når den er borte. */
 .path-slot { display: flex; align-items: center; justify-content: center; margin-top: 1.6rem; }
@@ -2951,8 +2965,15 @@ main { position: relative; }
 .path-skip-text { margin: 0 0 1.4rem; font-size: 1.1rem; line-height: 1.6; }
 .path-skip-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.4rem; }
 
+/* Der knappene nederst ellers ville ligget oppå teksten, slutter det som
+   ruller, over dem. En kant ruller ikke med innholdet. */
+@media (max-width: 1100px) {
+  #path-view { border-bottom: 5.6rem solid var(--bg); }
+  .path-inner { padding-bottom: 2rem; }
+}
+
 @media (max-width: 720px) {
-  .path-inner { padding: 1.2rem 0.9rem 6rem; }
+  .path-inner { padding: 1.2rem 0.9rem 2rem; }
   .path-screen h2 { font-size: 1.6rem; }
   .path-goal { padding: 1.5rem 1rem; }
   .path-steps { gap: 0.6rem; font-size: 0.92rem; }
@@ -2990,4 +3011,5 @@ main { position: relative; }
   .path-dot.pop, .path-cheer-badge, .cb-tick { animation: none; }
   .path-confetti { display: none; }
   .path-ask svg { transition: none; }
+  .path-click { animation: none; }
 }

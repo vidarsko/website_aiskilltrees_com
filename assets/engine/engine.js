@@ -6879,13 +6879,38 @@ function pathWelcomeCard(s) {
   return card;
 }
 
+/* Økta som figur, én linje per runde: tre mål og en prøve. Tegnene er de
+   samme som i rekka øverst, så figuren er også forklaringen på den. */
+function pathSessionFigure(s) {
+  const progress = getProgress();
+  const left = allNodes.filter(n => !isNodeMastered(n, progress) && s.cycle.indexOf(n.id) === -1).length;
+  const all = Math.min(PATH_LONG, s.cycle.length + left);
+  const list = makeEl('ul', 'path-rounds');
+  for (let from = 0; from < all; from += PATH_SHORT) {
+    const to = Math.min(from + PATH_SHORT, all);
+    const long = to === all;
+    const li = makeEl('li');
+    const fig = makeEl('span', 'path-round');
+    fig.setAttribute('aria-hidden', 'true');
+    for (let i = from; i < to; i++) fig.appendChild(makeEl('span', 'path-dot' + (i < s.cycle.length ? ' done' : '')));
+    fig.appendChild(makeEl('span', 'path-test' + (long ? ' long' : '') +
+      (to <= s.tested ? (s.skipped.indexOf(to) !== -1 ? ' skipped' : ' done') : '')));
+    li.appendChild(fig);
+    const text = makeEl('span', 'path-round-text', t(long ? 'path.longTest' : 'path.shortTest'));
+    if (long) text.appendChild(makeEl('small', null, t('path.everything')));
+    li.appendChild(text);
+    list.appendChild(li);
+  }
+  return list;
+}
+
 /* Etter den første prøven: økta vokser fra tre til ni mål, og forklares. */
 function pathSessionCard(s) {
   const passed = s.skipped.indexOf(s.tested) === -1;
   const card = makeEl('article', 'path-screen path-cheer');
   if (passed) { card.appendChild(confetti(40)); card.appendChild(pathBadge()); }
   card.appendChild(pathHeading(t(passed ? 'path.cheer1' : 'path.sessionHeading')));
-  card.appendChild(makeEl('p', 'path-say', t('path.sessionText')));
+  card.appendChild(pathSessionFigure(s));
   const slot = makeEl('div', 'path-slot');
   slot.appendChild(pathGoButton(() => {
     const now = getPathState();
@@ -6918,7 +6943,14 @@ function pathSteps(actions, third, thirdText) {
     list.appendChild(li);
     return li;
   };
-  add(actions.row, t('detail.copy'));
+  /* Bare den første av de tre figurene er en knapp. Pila peker på den til
+     den er trykket, og plassen blir stående (prinsipp 12). */
+  const first = add(actions.row, t('detail.copy'));
+  const hint = makeEl('span', 'path-click', t('path.click'));
+  hint.setAttribute('aria-hidden', 'true');
+  hint.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24"><path d="M3 4c9 0 13 5 13 15M11 14l5 5 5-5"/></svg>');
+  first.appendChild(hint);
+  actions.row.querySelector('.primary').addEventListener('click', () => hint.classList.add('used'));
   add(PATH_FIGURES.paste, t('path.stepPaste'));
   add(PATH_FIGURES[third], thirdText);
   wrap.appendChild(list);
@@ -6988,17 +7020,14 @@ function pathTestCard(s, step) {
   let difficulty = pathDifficulty(s);
   const actions = instructionActions(() => composePathTest(step, s.code, difficulty),
     () => trackCopy('exam', { node_count: step.nodes.length, task_count: pathTaskCount(step) }));
-  /* Den første prøven har ikke valget: der er det nok å lære hvordan en
-     prøve foregår. Etterpå huskes valget til de neste. */
-  if (s.known) {
-    const level = difficultyField(difficulty, v => {
-      difficulty = v;
-      setPathState(Object.assign(getPathState(), { difficulty: v }));
-      actions.refresh();
-    });
-    level.classList.add('path-difficulty');
-    card.appendChild(level);
-  }
+  /* Valget huskes til de neste prøvene. */
+  const level = difficultyField(difficulty, v => {
+    difficulty = v;
+    setPathState(Object.assign(getPathState(), { difficulty: v }));
+    actions.refresh();
+  });
+  level.classList.add('path-difficulty');
+  card.appendChild(level);
   card.appendChild(pathSteps(actions, 'code', t('path.testDesc')));
 
   const form = makeEl('form', 'path-code');
