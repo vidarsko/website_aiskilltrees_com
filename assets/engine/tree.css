@@ -303,17 +303,23 @@ header {
   display: flex;
   align-items: center;
   gap: 0.7rem;
-  padding-bottom: 0.6rem;
+  padding: 1rem 0 0.6rem;
   border-bottom: 1px solid var(--border);
 }
 
+/* Tallet står over linja uten å telle med i høyden, så linja er midt på
+   ikonene på hver side. */
 .progress-mid {
+  position: relative;
   flex: 1;
   min-width: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.35rem;
+}
+.progress-mid .progress-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(100% + 0.35rem);
+  text-align: center;
 }
 
 .progress-end {
@@ -2814,7 +2820,7 @@ main { position: relative; }
 
 .path-top { position: relative; margin-bottom: 2.2rem; }
 .path-top.flying { z-index: 2; }
-.path-progress { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.2rem; }
+.path-progress { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1rem; padding-top: 1rem; }
 .path-strip { display: flex; align-items: center; justify-content: center; gap: 0.45rem; min-width: 0; }
 .path-dot, .path-test { box-sizing: border-box; flex: 0 0 auto; padding: 0; border: 2px solid var(--border-strong); background: var(--surface); }
 .path-dot { width: 1.05rem; height: 1.05rem; border-radius: 50%; }
@@ -2872,7 +2878,7 @@ main { position: relative; }
 .path-desc > p { margin: 0; }
 .path-desc strong { color: var(--text); }
 .path-more .definition-list { margin: 0; padding-left: 1.15rem; }
-.path-ifnot { margin: 0.4rem 0 0.9rem; }
+.path-ifnot { margin: 0.8rem 0 0.9rem; font-size: 1.5rem; line-height: 1.3; }
 
 .path-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 0; padding: 2rem 0 0; list-style: none; }
 .path-steps li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.6rem; line-height: 1.4; }
@@ -2883,15 +2889,16 @@ main { position: relative; }
 .path-step-fig svg .ps-text { stroke: var(--accent); stroke-width: 4; }
 .path-step-fig svg .ps-star { stroke: var(--accent); stroke-width: 6; }
 .path-step-fig svg .ps-dot { fill: var(--accent); stroke: none; }
-.path-step-fig svg .ps-goal { fill: var(--ferdighet-bg); stroke: var(--ferdighet-border); }
-.path-step-fig svg .ps-tick { stroke: var(--success); stroke-width: 5; }
+.path-step-fig svg .ps-yes { fill: var(--success); stroke: none; }
+.path-step-fig svg .ps-tick { stroke: var(--surface); stroke-width: 4; }
+.path-step-fig svg .ps-label { stroke: var(--surface); stroke-width: 4; }
 .path-step-fig svg .ps-arrow { stroke: var(--text-muted); stroke-width: 3.5; }
 .path-click { position: absolute; left: calc(50% + 0.1rem); top: -2rem; display: flex; flex-direction: row-reverse; align-items: flex-start; gap: 0.25rem; color: var(--accent); font-weight: 700; line-height: 1.2; white-space: nowrap; animation: path-nudge 1.2s ease-in-out 3; }
 .path-click svg { flex: 0 0 auto; transform: scaleX(-1); width: 1.6rem; height: 1.8rem; margin-top: 0.3rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .path-click.used { visibility: hidden; }
 @keyframes path-nudge { 50% { transform: translateY(0.3rem); } }
 .path-steps .instruction-actions { margin: 0; }
-.path-steps .icon-action { width: 4rem; height: 4rem; }
+.path-steps .icon-action.primary { width: 4rem; height: 4rem; }
 .path-how .instruction-text { margin: 1rem 0 0; min-height: 220px; }
 
 .path-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.6rem; margin-top: 2.2rem; }

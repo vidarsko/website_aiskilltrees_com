@@ -6593,7 +6593,8 @@ function setupPathButton() {
   btn.id = 'path-btn';
   btn.type = 'button';
   btn.addEventListener('click', () => { if (pathOpen) closePath(); else openPath(); });
-  document.getElementById('zoom-controls').appendChild(btn);
+  /* Først i raden, så den står ved menyknappen også når zoomknappene er skjult. */
+  document.getElementById('zoom-controls').prepend(btn);
 
   const view = makeEl('section');
   view.id = 'path-view';
@@ -6926,12 +6927,10 @@ function pathSessionCard(s) {
    selv figuren i det første. */
 const PATH_FIGURES = {
   paste: '<svg viewBox="0 0 96 64" aria-hidden="true"><rect class="ps-win" x="6" y="4" width="84" height="56" rx="6"/><path class="ps-line" d="M16 16h30M16 24h22"/><rect class="ps-field" x="14" y="34" width="68" height="18" rx="9"/><path class="ps-text" d="M23 43h30"/><circle class="ps-dot" cx="73" cy="43" r="5.5"/></svg>',
-  back: '<svg viewBox="0 0 96 64" aria-hidden="true"><rect class="ps-goal" x="34" y="14" width="56" height="36" rx="9"/><path class="ps-tick" d="M52 32l7 7 13-15"/><path class="ps-arrow" d="M6 32h20M19 25l7 7-7 7"/></svg>',
+  back: '<svg viewBox="0 0 96 64" aria-hidden="true"><path class="ps-arrow" d="M4 32h16M14 26l6 6-6 6"/><rect class="ps-yes" x="28" y="18" width="64" height="28" rx="14"/><path class="ps-tick" d="M39 32l5 5 9-10"/><path class="ps-label" d="M62 32h18"/></svg>',
   code: '<svg viewBox="0 0 96 64" aria-hidden="true"><path class="ps-win" d="M12 6h72a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6H34L22 60V50H12a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z"/><path class="ps-star" d="M24 28h6M38 28h6M52 28h6M66 28h6"/><path class="ps-line" d="M22 38h52"/></svg>',
 };
 function pathSteps(actions, third, thirdText) {
-  /* Instruksen selv kan leses i kartet. Her er det bare å kopiere den. */
-  actions.row.querySelector('.secondary').remove();
   const wrap = makeEl('div', 'path-how');
   const list = makeEl('ol', 'path-steps');
   const add = (fig, text) => {
@@ -6943,9 +6942,13 @@ function pathSteps(actions, third, thirdText) {
     list.appendChild(li);
     return li;
   };
-  /* Bare den første av de tre figurene er en knapp. Pila peker på den til
-     den er trykket, og plassen blir stående (prinsipp 12). */
+  /* Kopier-knappen er den samme runde her som overalt ellers (Vidar,
+     2026-12-23). Bare den første av de tre figurene er en knapp, så pila
+     peker på den til den er trykket, og plassen blir stående (prinsipp 12).
+     Øyet under viser instruksen, så eleven kan lese hva som limes inn. */
+  const show = actions.row.querySelector('.secondary');
   const first = add(actions.row, t('detail.copy'));
+  first.appendChild(show);
   const hint = makeEl('span', 'path-click', t('path.click'));
   hint.setAttribute('aria-hidden', 'true');
   hint.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24"><path d="M3 4c9 0 13 5 13 15M11 14l5 5 5-5"/></svg>');
@@ -6954,7 +6957,6 @@ function pathSteps(actions, third, thirdText) {
   add(PATH_FIGURES.paste, t('path.stepPaste'));
   add(PATH_FIGURES[third], thirdText);
   wrap.appendChild(list);
-  /* Vises bare når nettleseren nekter å kopiere (se instructionActions). */
   wrap.appendChild(actions.text);
   return wrap;
 }
@@ -6991,7 +6993,7 @@ function pathGoalCard(node, lookingBack) {
   card.appendChild(ask);
   card.appendChild(more);
 
-  card.appendChild(makeEl('p', 'path-say path-ifnot', t('path.ifNot')));
+  card.appendChild(makeEl('h3', 'path-ifnot', t('path.ifNot')));
   const actions = instructionActions(() => composePathInstruction(node),
     () => trackCopy('node', { node_id: node.id, node_title: node.name || null, node_topic: node.topic || null }));
   card.appendChild(pathSteps(actions, 'back', t('path.stepBack')));
